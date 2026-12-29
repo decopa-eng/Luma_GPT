@@ -64,6 +64,9 @@ def snapshot(root,n=0):
     result=verify_records(schedule,rows,entries,record,state['status']=='COMPLETE')
     attempt_counts=check_attempts(rows,entries,attempts)
     validate_state(state,schedule,rows,result,attempt_counts)
+    from review_transaction import validate_lifecycle
+    events=enumerate_rows(root,'events')
+    validate_lifecycle(state,rows,attempts,events,lambda p:(root/p).read_bytes())
     return dict(status='PASS',execution_status=state['status'],execution_paused=state['execution_paused'],plan_version=schedule['version'],schedule_sha256=schedule['ordered_sha256'],attempts=attempt_counts,verified=result,forecast=forecast(schedule,rows,len(entries),n)),rows,record
 
 def build_index(rows,record,n):

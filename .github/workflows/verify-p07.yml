@@ -1,0 +1,28 @@
+name: Verify LUMA transaction and handoff P07
+on:
+  push:
+    branches: [main]
+    paths: ['review/preparation/requests/P07.json']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'decopa-eng/Luma_GPT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify lifecycle, status and existing paused state
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init work
+          cd work
+          git remote add origin https://github.com/decopa-eng/Luma_GPT.git
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          export PYTHONDONTWRITEBYTECODE=1
+          python3 tools/test_review_transaction.py
+          python3 tools/test_execution_status.py
+          python3 tools/test_review_progress.py
+          python3 tools/execution_status.py . --forecast 100

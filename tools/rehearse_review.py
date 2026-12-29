@@ -146,6 +146,9 @@ def exercise(origin,root):
             ctx=json.loads(run(root,'context'));require([x['unit_id'] for x in ctx['inputs']]==u['inputs'],'context lineage')
             r.update(analysis='Fixture cross/aggregate: document authority and actual evidence remain distinct.',disposition='SUPPORTED_IN_SCOPE',open_items_accounted=True)
             if u['kind']=='CROSS':
+                _,_,due=bridge('query',action='obligations')
+                require(due['due_count']==2 and due['next_offset'] is None,'due obligation count')
+                items=json.loads(due['text']);require({x['id'] for x in items}=={qid,'LG-FIXTURE'},'due obligations missing')
                 r.update(topic=u['topic'],question_ids=[qid],finding_ids=['LG-FIXTURE'],questions=[dict(id=qid,op='DISPOSE',status='RESOLVED_SOURCE_SUPPORTED',analysis='Decision authority L5 explicitly replaces C3 inventory; L8-L12 establish precedence.',severity='MEDIUM',source_locator=loc(rows[1]['source']['slices'][1],5))],legacy_dispositions=[dict(id='LG-FIXTURE',status='MISSING_EVIDENCE_DOCUMENTED',analysis='Synthetic legacy obligation: documentation does not establish physical qualification.',source_locator=loc(rows[1]['source']['slices'][1],5))])
                 missing=copy.deepcopy(r);missing['legacy_dispositions']=[]
                 reject('missing legacy disposition','DONE',record=missing,notes='fixture',derive_mechanical_fields=True,**own())
@@ -174,7 +177,7 @@ def exercise(origin,root):
     require(out==raw,'record paging loss')
     require(git(root,'remote')=='','fixture acquired remote')
     final,_,_=snapshot(origin);require(final==initial,'real paused state changed')
-    return dict(status='PASS',fixture_units=6,actual_source_read_units=2,actual_source_lines=117,actual_source_slices=5,source_facts=len(idx['facts']),attempts=report['attempts'],actions=dict(Counter(actions)),negative_cases=negative,legacy_fixture_disposition=1,open_required=0,record_paging='PASS',max_proposal_bytes=max(proposal_sizes),proposal_cap=MAX_PROPOSAL,max_draft_record_bytes=max(record_sizes),max_notes_bytes=max(notes_sizes),elapsed_seconds=round(time.monotonic()-start,3),real_semantic_credit=0,real_execution_paused=True,source_executed=False)
+    return dict(status='PASS',fixture_units=6,actual_source_read_units=2,actual_source_lines=117,actual_source_slices=5,source_facts=len(idx['facts']),attempts=report['attempts'],actions=dict(Counter(actions)),negative_cases=negative,legacy_fixture_disposition=1,open_required=0,record_paging='PASS',due_obligation_query='PASS',max_proposal_bytes=max(proposal_sizes),proposal_cap=MAX_PROPOSAL,max_draft_record_bytes=max(record_sizes),max_notes_bytes=max(notes_sizes),elapsed_seconds=round(time.monotonic()-start,3),real_semantic_credit=0,real_execution_paused=True,source_executed=False)
 def main():
     p=argparse.ArgumentParser();p.add_argument('workspace',type=Path);a=p.parse_args()
     with tempfile.TemporaryDirectory(prefix='luma-p09-') as d:

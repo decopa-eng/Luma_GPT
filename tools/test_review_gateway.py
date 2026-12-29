@@ -1,6 +1,6 @@
 import unittest
 import copy
-from review_gateway import page,wire,context,MAX_WIRE
+from review_gateway import page,wire,context,obligations,MAX_WIRE
 from review_publish import prepare,verify_commit,verify_paths
 import test_atomic_git_transaction as atomic
 class GatewayTests(unittest.TestCase):
@@ -21,6 +21,10 @@ class GatewayTests(unittest.TestCase):
         with self.assertRaises(ValueError):context({'kind':'CROSS','id':'C','inputs':['A']},lambda _:None,set())
     def test_context_capsule(self):
         with self.assertRaises(ValueError):context({'kind':'CROSS','id':'C','inputs':['A']},lambda _:(b'{"capsule":"'+b'x'*1001+b'"}',b''),{'A'})
+    def test_due_only(self):
+        u={'id':'A'};s={'legacy':{'LG-001':['A'],'LG-002':['B']}}
+        i={'questions':{'Q1':[{'owner_unit':'A','status':'OPEN_REQUIRED_REVIEW'}],'Q2':[{'owner_unit':'B','status':'OPEN_REQUIRED_REVIEW'}],'Q3':[{'owner_unit':'A','status':'OPEN_REQUIRED_REVIEW'},{'status':'MISSING_EVIDENCE_DOCUMENTED'}]},'findings':{},'legacy_dispositions':{}}
+        self.assertEqual({x['id'] for x in obligations(u,s,i)},{'Q1','LG-001'})
 class PublishTests(atomic.AtomicGitTests):
     # Run only new publication checks here; inherited P07 tests are not repeated.
     def test_publish_exact(self):

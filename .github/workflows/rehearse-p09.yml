@@ -27,6 +27,7 @@ jobs:
           git fetch --no-tags --depth=1 origin bb2d661833d1017ec67851d3490223ba887fccfc
           export PYTHONDONTWRITEBYTECODE=1
           unset PYTHONOPTIMIZE
+          python3 tools/test_review_gateway.py
           python3 tools/test_review_progress.py
           python3 tools/rehearse_review.py .
           python3 tools/review_gateway.py . status --forecast 100

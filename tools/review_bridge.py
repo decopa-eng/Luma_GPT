@@ -31,7 +31,7 @@ def bound_request(root,head):
 def execute(root,head):
     r=bound_request(root,head)
     if r.get('kind')=='query':
-        require(r.get('action') in ('status','next','source','context','record','draft'),'query action not allowed')
+        require(r.get('action') in ('status','next','source','context','record','draft','obligations'),'query action not allowed')
         raw=run(root,r['action'],r.get('forecast',0),r.get('preparation_probe') is True,r.get('record_id'),r.get('part','json'),r.get('offset',0),r.get('limit',4096))
         return frames(raw,MAX_WIRE)
     require(r.get('kind')=='proposal','unknown request kind')

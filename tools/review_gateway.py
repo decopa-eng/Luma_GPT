@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 from check_review import load,require
 from review_progress import sha,verified_file,git_blob
-from execution_status import snapshot
+from execution_status import snapshot,build_index
 from read_review_slice import frozen_locator,read_frozen_blob,read_slice
 from plan_workload import raw_lines
 MAX_WIRE=18000
@@ -60,6 +60,16 @@ def context(unit,record,completed_ids):
         capsules.append(dict(unit_id=id,record_sha256=sha(raw),capsule=r['capsule']))
     require(sum(len(c['capsule'].encode()) for c in capsules)<= (4096 if unit['kind']=='READ' else 6000),'context budget')
     return wire(dict(unit_id=unit['id'],inputs=capsules))
+def obligations(unit,schedule,index):
+    uid=unit['id'];result=[]
+    for kind in ('questions','findings'):
+        for id,events in sorted(index[kind].items()):
+            if events[0].get('owner_unit')==uid and events[-1]['status']=='OPEN_REQUIRED_REVIEW':
+                result.append(dict(kind=kind,id=id,events=events))
+    for id,roots in sorted(schedule['legacy'].items()):
+        if uid in roots and not any(e['unit_id']==uid for e in index['legacy_dispositions'].get(id,[])):
+            result.append(dict(kind='legacy',id=id,source='docs/FINDINGS.md',required_root=uid))
+    return result
 def run(root,action,n=0,probe=False,record_id=None,part='json',offset=0,limit=MAX_PAGE):
     report,rows,record=snapshot(root,n)
     state=load(root,'review/execution/STATE.json')
@@ -81,6 +91,10 @@ def run(root,action,n=0,probe=False,record_id=None,part='json',offset=0,limit=MA
         return wire(dict(paused=state['execution_paused'],claim=state['claim'],checkpoint=state['checkpoint'],unit=u))
     if action=='source':return source_output(root,u,source_binding(root))
     if action=='context':return context(u,record,ids)
+    if action=='obligations':
+        schedule=load(root,state['schedule_index']);items=obligations(u,schedule,build_index(rows,record,count))
+        raw=(json.dumps(items,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+        return wire(dict(unit_id=u['id'],due_count=len(items),**page(raw,offset,limit)))
     if action=='draft':
         cp=state['checkpoint'];require(cp is not None,'no checkpoint')
         raw=(root/cp['path']).read_bytes();require(sha(raw)==cp['sha256'],'draft mismatch')
@@ -88,6 +102,6 @@ def run(root,action,n=0,probe=False,record_id=None,part='json',offset=0,limit=MA
     raise ValueError('unknown action')
 def main():
     import sys
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('workspace',type=Path);p.add_argument('action',choices=('status','next','source','context','record','draft','audit-source'));p.add_argument('--forecast',type=int,default=0);p.add_argument('--preparation-probe',action='store_true');p.add_argument('--record-id');p.add_argument('--part',choices=('json','md'),default='json');p.add_argument('--offset',type=int,default=0);p.add_argument('--limit',type=int,default=MAX_PAGE);a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('workspace',type=Path);p.add_argument('action',choices=('status','next','source','context','record','draft','obligations','audit-source'));p.add_argument('--forecast',type=int,default=0);p.add_argument('--preparation-probe',action='store_true');p.add_argument('--record-id');p.add_argument('--part',choices=('json','md'),default='json');p.add_argument('--offset',type=int,default=0);p.add_argument('--limit',type=int,default=MAX_PAGE);a=p.parse_args()
     sys.stdout.buffer.write(run(a.workspace.resolve(),a.action,a.forecast,a.preparation_probe,a.record_id,a.part,a.offset,a.limit))
 if __name__=='__main__':main()

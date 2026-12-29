@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "baseline_id": "LB-2026-12-29-01",
+  "observation_id": "D0002",
+  "observed_date": "2026-12-29",
+  "source_repository": "decopa-eng/Luma",
+  "baseline_import_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "method": "Complete live branch listing, 3 branches; exact recursive old and observed development tree comparison, nontruncated. Other two branch HEADs equal baseline. Snapshot observation only, not continuous monitoring.",
+  "workspace_checked_commit": "ba7c03c86c46d87d2f723be1ff644f3e6241f990",
+  "branches": [
+    {
+      "key": "dev",
+      "branch": "docs/wp01-execution-readiness",
+      "baseline": "c58c97656f242bb959449073ae957992fd2adf31",
+      "observed": "e5b5fd5138e86c46d904c3944246742011642894",
+      "baseline_tree": "65dac307bc91ebdb7232c452ad1042e583cf345c",
+      "observed_tree": "849ed8643a9b84c4599ad4dae11dabe6910ca480",
+      "status": "CHANGED",
+      "added": [
+        {
+          "path": "docs/validation/EV-ESP32-135C-pinned-sdk-policy-argv-and-split-host-candidate.md",
+          "blob": "2f71e1f2856ac99b8034b44a10a8bdd3bd74d086",
+          "mode": "100644",
+          "bytes": 3699
+        }
+      ],
+      "removed": [],
+      "modified": [
+        {
+          "path": ".github/workflows/ev135-isolated-research.yml",
+          "old_blob": "2f3f7b251f84a85bc8909717d46ebe489d7a3e96",
+          "new_blob": "02465beff5d009c1b1c07a4182d77492643d6d52",
+          "old_bytes": 6869,
+          "new_bytes": 7405,
+          "old_mode": "100644",
+          "new_mode": "100644"
+        },
+        {
+          "path": "docs/planning/BLOCKERS.md",
+          "old_blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+          "new_blob": "dec79487818959f6dcb499c46f52f03ca768feb8",
+          "old_bytes": 41996,
+          "new_bytes": 42323,
+          "old_mode": "100644",
+          "new_mode": "100644"
+        },
+        {
+          "path": "docs/planning/PROGRESS.md",
+          "old_blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "new_blob": "834c4f4faa8cd1c84b50f8648c2b8fd4cb91d6b4",
+          "old_bytes": 158697,
+          "new_bytes": 159205,
+          "old_mode": "100644",
+          "new_mode": "100644"
+        },
+        {
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "old_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "new_blob": "ab6121af84d87d67d0a47a4dad545501fb34fd15",
+          "old_bytes": 529553,
+          "new_bytes": 529918,
+          "old_mode": "100644",
+          "new_mode": "100644"
+        },
+        {
+          "path": "tests/qualification/test_dsp_optimization_research_batch.py",
+          "old_blob": "9cea1450c56733dafb64ff893d003fff34cb072b",
+          "new_blob": "838b19860a0991b2e4c2b5cde0eefbf05cd54feb",
+          "old_bytes": 17325,
+          "new_bytes": 19730,
+          "old_mode": "100644",
+          "new_mode": "100644"
+        },
+        {
+          "path": "tests/qualification/test_optimization_comparison.py",
+          "old_blob": "e8fdc1bfc0b4b78c6e009398c9a50aaeaa749e34",
+          "new_blob": "2a4cb8c6619411bcd95cb0a214559e7a34bbb93b",
+          "old_bytes": 14701,
+          "new_bytes": 18876,
+          "old_mode": "100644",
+          "new_mode": "100644"
+        },
+        {
+          "path": "tests/qualification/test_run_host_qualification.py",
+          "old_blob": "9fab5d66a19f7849758a254a77305575f4089fde",
+          "new_blob": "c37c5f78e40813bee7e619a86102694803becd63",
+          "old_bytes": 5648,
+          "new_bytes": 12150,
+          "old_mode": "100644",
+          "new_mode": "100644"
+        },
+        {
+          "path": "tools/run_dsp_optimization_research_batch.py",
+          "old_blob": "dd50124af8c1558a34370116236697da38af6456",
+          "new_blob": "16a0a0ae0b8e242accf02c50118a19c0d7f98837",
+          "old_bytes": 21454,
+          "new_bytes": 22894,
+          "old_mode": "100644",
+          "new_mode": "100644"
+        },
+        {
+          "path": "tools/run_host_qualification.py",
+          "old_blob": "bb4d1a49bf5cb19305229b212f542c5bcd6bedb5",
+          "new_blob": "c42d921663f4d1c52e6f2c5cfcf406dffc44bd91",
+          "old_bytes": 15829,
+          "new_bytes": 16927,
+          "old_mode": "100644",
+          "new_mode": "100644"
+        },
+        {
+          "path": "tools/run_optimization_comparison.py",
+          "old_blob": "f17dc8328bba43ea5fe5b0a126084e81a897b9f1",
+          "new_blob": "1b8370524548d3641d71b58a148b5dfb85a43b4f",
+          "old_bytes": 18320,
+          "new_bytes": 26777,
+          "old_mode": "100644",
+          "new_mode": "100644"
+        }
+      ]
+    },
+    {
+      "key": "main",
+      "branch": "main",
+      "baseline": "788281d82736f1366e82716bc2c2ded674fb725a",
+      "observed": "788281d82736f1366e82716bc2c2ded674fb725a",
+      "status": "UNCHANGED",
+      "added": [],
+      "removed": [],
+      "modified": []
+    },
+    {
+      "key": "validation",
+      "branch": "validation/ev103-independent-ack-repair",
+      "baseline": "7c18c0d3d34b9cc0cfd217d7f6e8f60876510c7a",
+      "observed": "7c18c0d3d34b9cc0cfd217d7f6e8f60876510c7a",
+      "status": "UNCHANGED",
+      "added": [],
+      "removed": [],
+      "modified": []
+    }
+  ],
+  "new_branches": [],
+  "missing_branches": [],
+  "pending_path_changes": 11,
+  "changes_included_in_active_baseline": false,
+  "semantic_review": "NOT_PERFORMED"
+}

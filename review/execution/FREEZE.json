@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "status": "ACCEPTED",
+  "plan": "LGRP-004",
+  "immutable_schedule_version": "LGRP-004-CANDIDATE",
+  "schedule_index": "review/execution-candidate/INDEX.json",
+  "schedule_index_blob": "37e4fcd6eb985e3af39869222c01d724b7b639fc",
+  "schedule_sha256": "24b0d5f778152b534b60ad3c2078e6e1784709892d230faf56858da2a39674b6",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "total_units": 1761,
+  "counts": {
+    "READ": 1356,
+    "CROSS": 107,
+    "ROLLUP": 288,
+    "GATE": 9,
+    "RECONCILE": 1
+  },
+  "scope": {
+    "blobs": 669,
+    "bytes": 7559471,
+    "lines": 78932,
+    "slices": 1460
+  },
+  "phase_rows": [
+    {
+      "phase": "01",
+      "first_ordinal": 1,
+      "last_ordinal": 88,
+      "counts": {
+        "READ": 68,
+        "CROSS": 4,
+        "ROLLUP": 15,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "02",
+      "first_ordinal": 89,
+      "last_ordinal": 193,
+      "counts": {
+        "READ": 83,
+        "CROSS": 3,
+        "ROLLUP": 18,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "03",
+      "first_ordinal": 194,
+      "last_ordinal": 327,
+      "counts": {
+        "READ": 104,
+        "CROSS": 7,
+        "ROLLUP": 22,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "04",
+      "first_ordinal": 328,
+      "last_ordinal": 454,
+      "counts": {
+        "READ": 80,
+        "CROSS": 27,
+        "ROLLUP": 19,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "05",
+      "first_ordinal": 455,
+      "last_ordinal": 611,
+      "counts": {
+        "READ": 122,
+        "CROSS": 8,
+        "ROLLUP": 26,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "06",
+      "first_ordinal": 612,
+      "last_ordinal": 1135,
+      "counts": {
+        "READ": 429,
+        "CROSS": 7,
+        "ROLLUP": 87,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "07",
+      "first_ordinal": 1136,
+      "last_ordinal": 1303,
+      "counts": {
+        "READ": 136,
+        "CROSS": 3,
+        "ROLLUP": 28,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "08",
+      "first_ordinal": 1304,
+      "last_ordinal": 1459,
+      "counts": {
+        "READ": 90,
+        "CROSS": 45,
+        "ROLLUP": 20,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "09",
+      "first_ordinal": 1460,
+      "last_ordinal": 1757,
+      "counts": {
+        "READ": 244,
+        "CROSS": 3,
+        "ROLLUP": 50,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "10",
+      "first_ordinal": 1758,
+      "last_ordinal": 1761,
+      "counts": {
+        "ROLLUP": 3,
+        "RECONCILE": 1
+      }
+    }
+  ],
+  "topics": 22,
+  "legacy_findings": 13,
+  "approved_preparation_rounds": 10,
+  "acceptance_record": "review/preparation/rounds/P10.json",
+  "preactivation_audit": {
+    "run": 52538485142,
+    "job": 162549814516,
+    "commit": "ba7c03c86c46d87d2f723be1ff644f3e6241f990",
+    "tree": "e024515ddf746653ebe5e92a6b1febee9091901f",
+    "conclusion": "success",
+    "preparation_receipts": 9,
+    "receipt_hash_checks": 469,
+    "regenerated_files": {
+      "source_plan": 144,
+      "navigation": 97,
+      "acceptance": 59,
+      "execution": 113
+    },
+    "source_trees": 3,
+    "source_paths": 1086,
+    "scope": {
+      "blobs": 669,
+      "bytes": 7559471,
+      "lines": 78932,
+      "slices": 1460
+    },
+    "units": 1761,
+    "counts": {
+      "READ": 1356,
+      "CROSS": 107,
+      "ROLLUP": 288,
+      "GATE": 9,
+      "RECONCILE": 1
+    },
+    "topics": 22,
+    "legacy_findings": 13,
+    "source_outputs": 1356,
+    "maximum_wire_bytes": 13047,
+    "fixture_rehearsal": {
+      "units": 6,
+      "negative_cases_rejected": 6,
+      "source_facts": 25,
+      "actual_read_assignments": 2,
+      "actual_read_lines": 117,
+      "real_credit": 0
+    },
+    "verified_tool": {
+      "path": "tools/verify_p10.py",
+      "blob": "e8438369037adbb31d220aa95bc3c228d48bf4e8",
+      "bytes": 7018
+    },
+    "verified_workflow": {
+      "path": ".github/workflows/verify-p10.yml",
+      "blob": "5ecfcadfb32e76fda6822a0f41deff902bc0295c",
+      "bytes": 978
+    },
+    "ci_before_closure": {
+      "workflows": 12,
+      "manual": 10,
+      "automatic": 2
+    },
+    "source_executed": false,
+    "semantic_certified": false
+  },
+  "execution_state": "review/execution/STATE.json",
+  "scope_change_policy": "Frozen baseline only. Delta queue excluded; explicit versioned scope admission/credit mapping required for a new plan. No silent edits.",
+  "completion_rule": "One verified DONE unit per successful execution turn. PARTIAL/BLOCKED do not advance. Real remaining successful units exact; future actual chat turns conditional, not guaranteed.",
+  "product_accepted": false,
+  "firmware_tests": "NOT_RUN",
+  "initial_progress": {
+    "completed_units": 0,
+    "remaining_units": 1761,
+    "counts": {
+      "READ": 0,
+      "CROSS": 0,
+      "ROLLUP": 0,
+      "GATE": 0,
+      "RECONCILE": 0
+    },
+    "remaining_counts": {
+      "READ": 1356,
+      "CROSS": 107,
+      "ROLLUP": 288,
+      "GATE": 9,
+      "RECONCILE": 1
+    },
+    "source_lines": 0,
+    "source_bytes": 0,
+    "source_slices": 0,
+    "completed_blobs": 0,
+    "completed_topics": 0,
+    "last_unit": null,
+    "next_unit": "R3-0001",
+    "next_ordinal": 1,
+    "next_phase": "01"
+  },
+  "initial_attempts": {
+    "total": 0,
+    "DONE": 0,
+    "PARTIAL": 0,
+    "BLOCKED": 0
+  },
+  "first_unit": "R3-0001",
+  "last_unit": "R3-1366",
+  "semantic_credit_at_freeze": 0
+}

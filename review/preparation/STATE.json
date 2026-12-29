@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycle": "LGRP-PREP-10",
-  "status": "READY",
+  "status": "COMPLETE",
   "current_round": 10,
-  "completed_rounds": 9,
+  "completed_rounds": 10,
   "total_rounds": 10,
-  "execution_paused": true,
+  "execution_paused": false,
   "baseline_id": "LB-2026-12-29-01",
   "rounds": [
     {
@@ -84,15 +84,17 @@
       "n": 10,
       "title": "Bağımsız nihai kabul ve plan dondurma",
       "acceptance": "All prep acceptance gates pass or explicit blocker; exact active schedule, count, forecast and handoff; user sees plan freeze before semantic execution.",
-      "status": "PLANNED"
+      "status": "DONE",
+      "record": "review/preparation/rounds/P10.json",
+      "notes": "review/preparation/rounds/P10.md"
     }
   ],
   "rule": "One numbered preparation round per user turn; keep earlier evidence, do not mark DONE without verified acceptance. All semantic execution stays paused until round 10 freeze; a blocker does not count as a completed round. Schedule is exact only for frozen scope under one successfully closed package per turn; unforeseen blockers and new upstream scope cannot be guaranteed away.",
-  "remaining_rounds": 1,
-  "last_completed_round": 9,
-  "next_round": "P10",
+  "remaining_rounds": 0,
+  "last_completed_round": 10,
+  "next_round": null,
   "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
-  "final_execution_package_count": "UNFROZEN_UNTIL_P10",
+  "final_execution_package_count": 1761,
   "scope_record": "review/baseline/SCOPE.json",
   "delta_state": "review/delta/STATE.json",
   "candidate_plan": {
@@ -141,7 +143,7 @@
         "slices": 1460
       },
       "execution_state": "review/execution/STATE.json",
-      "status": "PROVISIONAL_PAUSED",
+      "status": "ACCEPTED_BY_FREEZE",
       "verified_state_commit": "f5187be7335f544d75e9ebeb19f0803ba5ffd1ea",
       "handoff_protocol": "review/execution/HANDOFF-PROTOCOL.md",
       "handoff_verified_commit": "1255bbfc7c9750b5978f81a265da92ac740c2f87",
@@ -150,5 +152,14 @@
       "rehearsal": "review/automation/REHEARSAL.md",
       "rehearsal_verified_commit": "aae2c248bae48e56f09c9bbd6b9e7fc1f1a9acf1"
     }
+  },
+  "active_plan": {
+    "name": "LGRP-004",
+    "freeze": "review/execution/FREEZE.json",
+    "immutable_index": "review/execution-candidate/INDEX.json",
+    "execution_state": "review/execution/STATE.json",
+    "schedule_sha256": "24b0d5f778152b534b60ad3c2078e6e1784709892d230faf56858da2a39674b6",
+    "total_units": 1761,
+    "status": "FROZEN_ACCEPTED"
   }
 }

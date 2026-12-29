@@ -2,7 +2,7 @@
   "schema": 2,
   "plan_version": "LGRP-002",
   "plan_index": "review/plan-v2/INDEX.json",
-  "revision": 11,
+  "revision": 12,
   "status": "READY",
   "claim": null,
   "active_package": null,
@@ -29,7 +29,7 @@
   "tests": "NOT_RUN",
   "upstream_modified": false,
   "execution_paused": true,
-  "pause_reason": "LGRP-PREP-10; legacy LGRP-002 scaffold paused. New candidate state review/execution/STATE.json also paused until P10. No semantic execution.",
+  "pause_reason": "SUPERSEDED historical LGRP-002 scaffold; permanently non-executable. Active plan LGRP-004 accepted by review/execution/FREEZE.json; use review/execution/STATE.json only.",
   "preparation_state": "review/preparation/STATE.json",
   "baseline_id": "LB-2026-12-29-01",
   "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
@@ -81,7 +81,7 @@
         "slices": 1460
       },
       "execution_state": "review/execution/STATE.json",
-      "status": "PROVISIONAL_PAUSED",
+      "status": "ACCEPTED_BY_FREEZE",
       "verified_state_commit": "f5187be7335f544d75e9ebeb19f0803ba5ffd1ea",
       "handoff_protocol": "review/execution/HANDOFF-PROTOCOL.md",
       "handoff_verified_commit": "1255bbfc7c9750b5978f81a265da92ac740c2f87",
@@ -90,5 +90,6 @@
       "rehearsal": "review/automation/REHEARSAL.md",
       "rehearsal_verified_commit": "aae2c248bae48e56f09c9bbd6b9e7fc1f1a9acf1"
     }
-  }
+  },
+  "active_execution_state": "review/execution/STATE.json"
 }

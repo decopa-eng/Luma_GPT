@@ -24,6 +24,6 @@ Son upstream kayıtlı araştırma EV-ESP32-135BA: native derleme çifti yapısa
 
 Tarihsel öncelikler: SDK argv ve bağımsız MQTT. Aktif sıra aşağıdaki plan. Kod geliştirme ancak kullanıcı talimatıyla.
 
-## Aktif çalışma — 10 turluk plan sağlamlaştırma
+## Aktif çalışma — LGRP-004
 
-**P09 DONE, P10 sıradaki; 9/10, 1 hazırlık turu kaldı.** [STATE](review/preparation/STATE.json) · [Devir](review/preparation/HANDOFF.md) · [P09](review/preparation/rounds/P09.md) · [Rehearsal](review/automation/REHEARSAL.md) · [1761 aday görev](review/execution-candidate/INDEX.json) · [Yürütme STATE](review/execution/STATE.json). Final 31 regressions, six-unit isolated workflow, six negatives PASS. Actual zero semantic credit, PAUSED. P10 independent acceptance/freeze; source unchanged, product tests NOT_RUN.
+**P10 DONE, hazırlık 10/10; gerçek inceleme READY.** [FREEZE](review/execution/FREEZE.json) · [Canlı STATE](review/execution/STATE.json) · [Aktif devir](review/execution/HANDOFF.md) · [P10](review/preparation/rounds/P10.md) · [Plan](review/execution-candidate/INDEX.json) · [Forecast](review/execution-candidate/FORECAST.json). Başlangıç 0/1761; sonraki gerçek görev R3-0001, canlı STATE'ten doğrula. Delta D0002 11 path, frozen scope dışında. 13 önceki bulgu korunuyor. Ürün testleri NOT_RUN.

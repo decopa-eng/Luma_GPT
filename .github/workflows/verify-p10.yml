@@ -1,29 +1,24 @@
-name: LUMA independent preparation freeze gate P10
+name: Verify recorded LUMA preparation freeze gate P10
 on:
-  push:
-    branches: [main]
-    paths: ['review/preparation/requests/P10.json']
+  workflow_dispatch:
 permissions:
   contents: read
-concurrency:
-  group: luma-gpt-p10-freeze
-  cancel-in-progress: false
 jobs:
-  audit:
+  verify:
     if: github.repository == 'decopa-eng/Luma_GPT' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
-      - name: Verify all preparation records, regenerate plan and replay activation boundary
+      - name: Reproduce preactivation acceptance at fixed commit
         shell: bash
         run: |
           set -euo pipefail
           git init work
           cd work
           git remote add origin https://github.com/decopa-eng/Luma_GPT.git
-          git fetch --no-tags origin "$GITHUB_SHA"
+          git fetch --no-tags origin ba7c03c86c46d87d2f723be1ff644f3e6241f990
           git checkout --detach FETCH_HEAD
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD)" = "ba7c03c86c46d87d2f723be1ff644f3e6241f990"
           export PYTHONDONTWRITEBYTECODE=1
           unset PYTHONOPTIMIZE
           python3 tools/verify_p10.py .

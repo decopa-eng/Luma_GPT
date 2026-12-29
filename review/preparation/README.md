@@ -23,3 +23,5 @@ P07 DONE: [kanıt](rounds/P07.md), [devir protokolü](../execution/HANDOFF-PROTO
 P08 DONE: [kanıt](rounds/P08.md), [automation protocol](../automation/PROTOCOL.md), [policy](../automation/POLICY.json), [gateway run](https://github.com/decopa-eng/Luma_GPT/actions/runs/52530813877), [bridge run](https://github.com/decopa-eng/Luma_GPT/actions/runs/52531326578). 16 targeted tests, actual bounded source transport PASS. P09 next, 2 prep rounds remain. No execution before P10.
 
 P09 DONE: [kanıt](rounds/P09.md), [rehearsal](../automation/REHEARSAL.md), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52537251542). 31 tests, six-unit isolated chain, six negative cases PASS. P10 next; 1 prep round remains. Actual execution PAUSED.
+
+P10 DONE: [kanıt](rounds/P10.md), [freeze](../execution/FREEZE.json), [active STATE](../execution/STATE.json), [handoff](../execution/HANDOFF.md), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52538485142). 10/10 preparation complete; 1761 frozen units, initial 0 real DONE; execution READY. Historical candidate generation labels retained, freeze authority.

@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "cycle": "LGRP-PREP-10",
+  "round": 10,
+  "id": "P10",
+  "status": "DONE",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "acceptance": {
+    "all_nine_prior_receipts_verified": true,
+    "prior_primary_runs_confirmed_success": 11,
+    "final_read_only_gate": "PASS",
+    "immutable_source_scope_verified": true,
+    "exact_schedule_frozen": true,
+    "all_five_unit_kinds_rehearsed": true,
+    "zero_initial_credit_verified": true,
+    "upstream_delta_isolated": true,
+    "preparation_completed": true,
+    "activation": "READY",
+    "first_real_unit": "R3-0001",
+    "product_accepted": false
+  },
+  "evidence": {
+    "audit": {
+      "run": 52538485142,
+      "job": 162549814516,
+      "commit": "ba7c03c86c46d87d2f723be1ff644f3e6241f990",
+      "tree": "e024515ddf746653ebe5e92a6b1febee9091901f",
+      "conclusion": "success",
+      "preparation_receipts": 9,
+      "receipt_hash_checks": 469,
+      "regenerated_files": {
+        "source_plan": 144,
+        "navigation": 97,
+        "acceptance": 59,
+        "execution": 113
+      },
+      "source_trees": 3,
+      "source_paths": 1086,
+      "scope": {
+        "blobs": 669,
+        "bytes": 7559471,
+        "lines": 78932,
+        "slices": 1460
+      },
+      "units": 1761,
+      "counts": {
+        "READ": 1356,
+        "CROSS": 107,
+        "ROLLUP": 288,
+        "GATE": 9,
+        "RECONCILE": 1
+      },
+      "topics": 22,
+      "legacy_findings": 13,
+      "source_outputs": 1356,
+      "maximum_wire_bytes": 13047,
+      "fixture_rehearsal": {
+        "units": 6,
+        "negative_cases_rejected": 6,
+        "source_facts": 25,
+        "actual_read_assignments": 2,
+        "actual_read_lines": 117,
+        "real_credit": 0
+      },
+      "verified_tool": {
+        "path": "tools/verify_p10.py",
+        "blob": "e8438369037adbb31d220aa95bc3c228d48bf4e8",
+        "bytes": 7018
+      },
+      "verified_workflow": {
+        "path": ".github/workflows/verify-p10.yml",
+        "blob": "5ecfcadfb32e76fda6822a0f41deff902bc0295c",
+        "bytes": 978
+      },
+      "ci_before_closure": {
+        "workflows": 12,
+        "manual": 10,
+        "automatic": 2
+      },
+      "source_executed": false,
+      "semantic_certified": false
+    },
+    "primary_prior_runs": [
+      52507513665,
+      52508598174,
+      52511543612,
+      52512764915,
+      52514603564,
+      52520310860,
+      52520668567,
+      52522345048,
+      52530813877,
+      52531326578,
+      52537251542
+    ],
+    "primary_prior_runs_conclusions": "11/11 success",
+    "p09_readback": "PASS",
+    "delta_observation": "review/delta/observations/D0002.json",
+    "source_executed": false,
+    "firmware_tests": "NOT_RUN"
+  },
+  "freeze": "review/execution/FREEZE.json",
+  "remaining_preparation_rounds": 0,
+  "next": "R3-0001",
+  "limitations": [
+    "Mechanical acceptance verifies plan identity, bounded transport, record integrity and representative lifecycle; it does not certify semantic knowledge of all source files or product qualification.",
+    "Exact 1761 successful units for frozen scope, not guaranteed number of actual chat turns; PARTIAL/BLOCKED, access/size issues or explicit scope revisions can add work. No hidden scope addition.",
+    "P09/P10 six-unit isolated rehearsal includes two actual document READ assignments and synthetic closure units; live semantic write and all future code/test review complexity remain unproven. No product tests.",
+    "Upstream dev moved: 1 added, 10 modified paths recorded separately in D0002. No new source admitted or conclusions about their contents. Original ZIP container bytes not stored; exact extracted source trees preserved.",
+    "Claim protocol is cooperative, not authentication against a malicious repository writer. Readback after publication is mandatory."
+  ]
+}

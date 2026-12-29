@@ -23,12 +23,11 @@ Her bulgu sabit kaynak revizyonu, dosya/konum, kanıt sınıfı, açık belirsiz
 - [Devam planı](docs/NEXT-STEPS.md)
 - [Makine okunabilir snapshot](records/snapshot-2026-12-29.json)
 
-## Aktif çalışma: LGRP-PREP-10 (hazırlık)
+## Aktif çalışma: LGRP-004 (FROZEN_ACCEPTED)
 
-- [Hazırlık planı](review/preparation/README.md), [STATE](review/preparation/STATE.json), [devir](review/preparation/HANDOFF.md)
-- [P01](review/preparation/rounds/P01.md), [P02](review/preparation/rounds/P02.md), [P03](review/preparation/rounds/P03.md), [P04](review/preparation/rounds/P04.md), [P05](review/preparation/rounds/P05.md), [P06](review/preparation/rounds/P06.md), [P07](review/preparation/rounds/P07.md), [P08](review/preparation/rounds/P08.md), [P09](review/preparation/rounds/P09.md)
-- [Immutable baseline](review/baseline/manifest.json), [sabit kapsam](review/baseline/SCOPE.json), [upstream delta](review/delta/STATE.json)
-- [Exact candidate plan](review/execution-candidate/INDEX.json), [forecast](review/execution-candidate/FORECAST.json), [candidate STATE](review/execution/STATE.json), [ledger contract](review/execution/CONTRACT.md), [atomic handoff](review/execution/HANDOFF-PROTOCOL.md)
-- [Acceptance](review/acceptance/CONTRACT.md), [deliverables](review/acceptance/DELIVERABLES.json), [authority](review/dependencies/AUTHORITY.md), [automation](review/automation/PROTOCOL.md), [CI policy](review/automation/POLICY.json), [rehearsal](review/automation/REHEARSAL.md)
+- [Nihai kabul P10](review/preparation/rounds/P10.md), [10/10 hazırlık](review/preparation/STATE.json), [FREEZE](review/execution/FREEZE.json)
+- **[Canlı yürütme STATE](review/execution/STATE.json) · [Aktif ajan devri](review/execution/HANDOFF.md)**
+- [Exact 1761-unit plan](review/execution-candidate/INDEX.json), [forecast](review/execution-candidate/FORECAST.json), [ledger](review/execution/CONTRACT.md), [atomic handoff](review/execution/HANDOFF-PROTOCOL.md)
+- [Frozen baseline](review/baseline/SCOPE.json), [separate upstream delta](review/delta/STATE.json), [acceptance](review/acceptance/CONTRACT.md), [deliverables](review/acceptance/DELIVERABLES.json), [automation](review/automation/PROTOCOL.md), [CI policy](review/automation/POLICY.json)
 
-P09 tamamlandı (9/10), P10 sıradaki. 1761 aday görev; final count P10. 13 gerçek bulgu korunuyor. Tüm gerçek yürütme PAUSED.
+Initial execution READY, 0/1761; first R3-0001. Current progress from live STATE only. Preparation complete; semantic work separate. Frozen plan exact successful units, actual retries separate; product tests NOT_RUN. Main Luma never written.

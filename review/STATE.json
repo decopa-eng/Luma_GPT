@@ -2,7 +2,7 @@
   "schema": 2,
   "plan_version": "LGRP-002",
   "plan_index": "review/plan-v2/INDEX.json",
-  "revision": 2,
+  "revision": 3,
   "status": "READY",
   "claim": null,
   "active_package": null,
@@ -27,5 +27,10 @@
   },
   "historical_work": "13 prior product findings retained; no completed coverage credit without exact verified LGRP-002 record",
   "tests": "NOT_RUN",
-  "upstream_modified": false
+  "upstream_modified": false,
+  "execution_paused": true,
+  "pause_reason": "LGRP-PREP-10; do not execute semantic READ/GATE packages until P10 acceptance and frozen-plan activation.",
+  "preparation_state": "review/preparation/STATE.json",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc"
 }

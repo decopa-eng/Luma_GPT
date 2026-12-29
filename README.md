@@ -23,13 +23,12 @@ Her bulgu sabit kaynak revizyonu, dosya/konum, kanıt sınıfı, açık belirsiz
 - [Devam planı](docs/NEXT-STEPS.md)
 - [Makine okunabilir snapshot](records/snapshot-2026-12-29.json)
 
-## Aktif kademeli öğrenme — LGRP-002
+## Aktif çalışma: LGRP-PREP-10 (hazırlık)
 
-- [Çalışma planı](review/WORK-PLAN.md) (382 paket, 372 okuma + 10 gate)
-- [Kaynak envanteri](review/index/INDEX.json)
-- [Kesin tur/satır atamaları](review/plan-v2/INDEX.json)
-- [STATE](review/STATE.json) ve [HANDOFF](review/HANDOFF.md)
-- [Kayıt şablonu](review/RECORD-TEMPLATE.md), [kaynak erişimi](review/SOURCE-ACCESS.md)
-- [Plan denetimi](review/PLAN-AUDIT-2026-12-29.md), [mekanik doğrulayıcı](tools/check_review.py)
+- [Hazırlık planı ve kuralları](review/preparation/README.md)
+- [Güncel hazırlık STATE](review/preparation/STATE.json), [devir](review/preparation/HANDOFF.md)
+- [P01 kaynak aktarım kaydı](review/preparation/rounds/P01.md)
+- [Immutable baseline](review/baseline/manifest.json), [dev](sources/LB-2026-12-29-01/dev/), [main](sources/LB-2026-12-29-01/main/), [validation](sources/LB-2026-12-29-01/validation/)
+- [Önceki provisional plan](review/WORK-PLAN.md), [anlamsal STATE](review/STATE.json) — PAUSED, P10 öncesi yürütme yok.
 
-LGRP-001 tarihsel; yalnız STATE'deki aktif plan yürütülür.
+P01 tamamlandı; P02 sıradaki. Frozen kaynaklar ana Luma'nın canlı gelişmesinden ayrıdır. Kaynak dosyaları değişmez; yeni upstream delta ayrı. 13 bulgu korunuyor.

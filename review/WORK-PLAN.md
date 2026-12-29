@@ -1,3 +1,5 @@
+> **DURAKLATILDI / PROVISIONAL:** Kullanıcı 10 hazırlık turu istedi. Aktif sıra [LGRP-PREP-10](preparation/STATE.json); P10 freeze öncesi bu yürütme planı başlatılmaz. Kaynak tabanı artık bu deponun [immutable baseline](baseline/manifest.json) ağaçlarıdır. Bu belge hazırlık denetiminde revize edilecek.
+
 # Kademeli LUMA inceleme planı — LGRP-002
 
 Aktif plan LGRP-001'i hiçbir kaynak kapsamını çıkarmadan değiştirir. Üç sabit upstream commit, 1086 dal/yol sürümü, 669 benzersiz blob, 7.559.471 byte ve 78.932 LF satırı. 417 aynı blob referansı tekrar okunmaz; altı farklı-path alias blob için ayrı yol rolü notu zorunlu. Luma_GPT bağımsız öğrenme ve denetim; ürün otoritesi upstream.

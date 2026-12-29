@@ -21,7 +21,10 @@
         "review/index/dev-06.json",
         "review/index/dev-07.json",
         "review/index/dev-08.json"
-      ]
+      ],
+      "frozen_repository": "decopa-eng/Luma_GPT",
+      "frozen_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+      "frozen_prefix": "sources/LB-2026-12-29-01/dev/"
     },
     {
       "key": "main",
@@ -33,7 +36,10 @@
       "bytes": 1588950,
       "inventory": [
         "review/index/main-01.json"
-      ]
+      ],
+      "frozen_repository": "decopa-eng/Luma_GPT",
+      "frozen_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+      "frozen_prefix": "sources/LB-2026-12-29-01/main/"
     },
     {
       "key": "validation",
@@ -50,7 +56,10 @@
         "review/index/validation-04.json",
         "review/index/validation-05.json",
         "review/index/validation-06.json"
-      ]
+      ],
+      "frozen_repository": "decopa-eng/Luma_GPT",
+      "frozen_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+      "frozen_prefix": "sources/LB-2026-12-29-01/validation/"
     }
   ],
   "branch_entries": 1086,
@@ -76,5 +85,12 @@
   "index_version": 2,
   "unique_lf_lines": 78932,
   "distinct_path_alias_blobs": 6,
-  "classification_note": "Blob shard phase/group fields are historical LGRP-001 hints; active assignments are solely LGRP-002."
+  "classification_note": "Blob shard phase/group fields are historical LGRP-001 hints; active assignments are solely LGRP-002.",
+  "baseline": {
+    "repository": "decopa-eng/Luma_GPT",
+    "id": "LB-2026-12-29-01",
+    "import_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+    "manifest": "review/baseline/manifest.json",
+    "prefix": "sources/LB-2026-12-29-01/"
+  }
 }

@@ -1,0 +1,5 @@
+# Hazırlık devri — P02
+
+**P01 DONE (1/10). P02 sıradaki, 9 hazırlık turu kaldı.** [Hazırlık STATE](STATE.json) tek otorite. [P01 kayıt](rounds/P01.md), [baseline manifest](../baseline/manifest.json), [import commit](https://github.com/decopa-eng/Luma_GPT/commit/bb2d661833d1017ec67851d3490223ba887fccfc).
+
+Kaynak erişimi artık bu deponun sabit import commit'inden `sources/LB-2026-12-29-01/{dev,main,validation}/`. Eski arşivlerin birebir açılmış içerikleri, üç exact Git tree ve runner SHA256 manifest kanıtı. Yerel ZIP/ana Luma bağlantısı zorunlu değil. Önce kendi repo HEAD ve immutable subtree kimliklerini kontrol et. P02: mevcut tüm indeks/alias/plan kayıtlarını frozen source ile mutabakat; baseline vs delta ayrı. Önceki 13 ürün bulgusu korunuyor; ürün incelemesi ve testleri DURAKLATILDI, P10 kabulüne kadar R2-0001 başlanmaz. P01 evidence commit ve log kaydı silinmez. Her tur bir Pxx, acceptance geçmediyse BLOCKED/partial ve kaldığı nokta; başarı olmadan sayaç artmaz. Ana Luma yazma yok. Ücretsiz runner yalnız gerekli, kaynak kodunu izinsiz yürütme yok.

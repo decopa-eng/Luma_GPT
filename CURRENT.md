@@ -24,8 +24,8 @@ Son upstream kayıtlı araştırma EV-ESP32-135BA: native derleme çifti yapısa
 
 Tarihsel öncelikler: SDK argv ve bağımsız MQTT. Aktif sıra aşağıdaki plan. Kod geliştirme ancak kullanıcı talimatıyla.
 
-## Aktif plan — LGRP-002
+## Aktif çalışma — 10 turluk plan sağlamlaştırma
 
-[Plan](review/WORK-PLAN.md) · [exact atamalar](review/plan-v2/INDEX.json) · [STATE](review/STATE.json) · [HANDOFF](review/HANDOFF.md) · [plan denetimi](review/PLAN-AUDIT-2026-12-29.md).
+Kullanıcı talimatı: ana Luma'dan bağımsız kaynak snapshot, 10 tur plan denetimi ve kesin devir. [Hazırlık STATE](review/preparation/STATE.json) · [Hazırlık devri](review/preparation/HANDOFF.md) · [Baseline manifest](review/baseline/manifest.json).
 
-382 paket (372 okuma + 10 gate), 0 tamamlandı; 669 blob/78932 satır. Sıradaki **R2-0001**, 21215 byte/160 satır. LGRP-001 superseded, 13 bulgu korunur. Yapısal plan ve araçlar yerel kaynakla doğrulandı; ürün test edilmedi, ana Luma değişmedi. Aktif sıra STATE.
+**P01 DONE, P02 sıradaki; 1/10, 9 hazırlık turu kaldı.** Kaynaklar bu depoda `sources/LB-2026-12-29-01/`, import commit `bb2d661833d1017ec67851d3490223ba887fccfc`, 1086 kaynak dosya, üç exact Git tree, runner PASS. Ana Luma değiştirilmedi. LGRP-002 planı 0/382, provisional ve paused; P10 freeze öncesi semantik inceleme yok. Önceki 13 bulgu korunuyor. Son toplam yürütme paketi sayısı P10'da belirlenir; frozen kapsam için N başarılı tur sonrası kesin pointer, bilinmeyen yeni upstream kapsamı için garanti yok.

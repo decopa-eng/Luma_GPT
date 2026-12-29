@@ -1,3 +1,9 @@
+# DURAKLATILDI — LGRP-PREP-10
+
+Şu an yürütme yok. Aktif devir: [review/preparation/HANDOFF.md](preparation/HANDOFF.md), [hazırlık STATE](preparation/STATE.json). P01 DONE, P02 sıradaki. 9 hazırlık turu kaldı. Eski LGRP-002 planı P10 freeze'e kadar provisional, R2-0001 başlatma.
+
+## Önceki kayıt (tarihsel, yürütme izni değil)
+
 # LUMA_GPT — aktif devir
 
 Plan LGRP-002, READY. 0/382 paket, 0/372 READ, 0/669 blob, 0/78932 satır. Önceki 13 bulgu korunur; LGRP-001 superseded, hiçbir paketi yürütülmedi.

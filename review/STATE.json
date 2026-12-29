@@ -2,7 +2,7 @@
   "schema": 2,
   "plan_version": "LGRP-002",
   "plan_index": "review/plan-v2/INDEX.json",
-  "revision": 9,
+  "revision": 10,
   "status": "READY",
   "claim": null,
   "active_package": null,
@@ -84,7 +84,9 @@
       "status": "PROVISIONAL_PAUSED",
       "verified_state_commit": "f5187be7335f544d75e9ebeb19f0803ba5ffd1ea",
       "handoff_protocol": "review/execution/HANDOFF-PROTOCOL.md",
-      "handoff_verified_commit": "1255bbfc7c9750b5978f81a265da92ac740c2f87"
+      "handoff_verified_commit": "1255bbfc7c9750b5978f81a265da92ac740c2f87",
+      "automation": "review/automation/PROTOCOL.md",
+      "automation_verified_commit": "280d53e02c3e766d9e784ead027d74b8a53e9e78"
     }
   }
 }

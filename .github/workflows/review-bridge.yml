@@ -27,5 +27,4 @@ jobs:
           git fetch --no-tags --depth=1 origin bb2d661833d1017ec67851d3490223ba887fccfc
           export PYTHONDONTWRITEBYTECODE=1
           unset PYTHONOPTIMIZE
-          python3 tools/test_review_bridge.py
           python3 tools/review_bridge.py . --head "$GITHUB_SHA"

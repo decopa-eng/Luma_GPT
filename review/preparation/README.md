@@ -19,3 +19,5 @@ P05 DONE: [kanıt](rounds/P05.md), [acceptance assignments](../acceptance/INDEX.
 P06 DONE: [kanıt](rounds/P06.md), [exact candidate](../execution-candidate/INDEX.json), [forecast](../execution-candidate/FORECAST.json), [ledger](../execution/CONTRACT.md), 19+11 fixtures PASS. P07 next; 4 prep turns remain. No execution before P10.
 
 P07 DONE: [kanıt](rounds/P07.md), [devir protokolü](../execution/HANDOFF-PROTOCOL.md), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52522345048). 52 final targeted fixtures PASS. P08 next; 3 prep turns remain. No execution before P10.
+
+P08 DONE: [kanıt](rounds/P08.md), [automation protocol](../automation/PROTOCOL.md), [policy](../automation/POLICY.json), [gateway run](https://github.com/decopa-eng/Luma_GPT/actions/runs/52530813877), [bridge run](https://github.com/decopa-eng/Luma_GPT/actions/runs/52531326578). 16 targeted tests, actual bounded source transport PASS. P09 next, 2 prep rounds remain. No execution before P10.

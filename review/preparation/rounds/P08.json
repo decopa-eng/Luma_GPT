@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "cycle": "LGRP-PREP-10",
+  "round": 8,
+  "id": "P08",
+  "status": "DONE",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "acceptance": {
+    "bounded_all_source_read_units": true,
+    "full_source_identity_and_slice_verified": true,
+    "read_only_runner_bridge": true,
+    "actual_connector_frame_readback": true,
+    "explicit_request_commit_binding": true,
+    "exact_proposal_tree_and_path_allowlist": true,
+    "stale_proposal_and_modified_tree_rejection": true,
+    "free_standard_runner_only": true,
+    "least_privilege_workflows": true,
+    "no_periodic_jobs": true,
+    "real_candidate_paused": true,
+    "source_and_schedule_unchanged": true
+  },
+  "evidence": {
+    "gateway": {
+      "run": 52530813877,
+      "job": 162523508865,
+      "verified_commit": "4e487231c357969a0aef9945c61df4066dc617e0",
+      "conclusion": "success",
+      "fixtures": {
+        "passed": 11,
+        "total": 11
+      },
+      "source_read_units": 1356,
+      "source_slices": 1460,
+      "max_wire_bytes": 13047,
+      "wire_cap": 18000,
+      "source_cap": 14000,
+      "actual_paused_state": "PASS"
+    },
+    "bridge": {
+      "run": 52531326578,
+      "job": 162525250690,
+      "verified_commit": "280d53e02c3e766d9e784ead027d74b8a53e9e78",
+      "conclusion": "success",
+      "fixtures": {
+        "passed": 5,
+        "total": 5
+      },
+      "live_transport": {
+        "unit": "R3-0001",
+        "bytes": 10611,
+        "chunks": 12,
+        "sha256": "4fadcb6ed8929f656aee5990a4ccaff3f916664245ffb2d317fe8c60096571c4",
+        "all_parts_decoded": true,
+        "independent_sha256_verified": true,
+        "source_readback_exact": true,
+        "files": 3,
+        "lines": 52,
+        "source_bytes": 9521,
+        "semantic_credit": 0
+      }
+    },
+    "connector": {
+      "preparation_commit": "4e487231c357969a0aef9945c61df4066dc617e0",
+      "expected_parent": "184ce0ee3c3455d6ae8c1512d06a3777b2b232d9",
+      "exact_parent": true,
+      "tree_diff_paths": 8,
+      "complete_tree_readback": true,
+      "stale_expected_sha_noop": {
+        "attempted": true,
+        "error": "UNKNOWN: Error code: UNKNOWN; Error: Action failed",
+        "head_unchanged": true,
+        "reason_not_independently_confirmed": true
+      },
+      "live_semantic_write": false,
+      "actual_proposal_publication": "isolated synthetic Git only"
+    },
+    "tools": [
+      {
+        "path": "tools/review_gateway.py",
+        "blob": "f8994da730ab1022b92721e09d384a8137afab9d",
+        "bytes": 6006
+      },
+      {
+        "path": "tools/review_publish.py",
+        "blob": "1c897f476ce0fbc63e1f68d741c9cec29e906be1",
+        "bytes": 5182
+      },
+      {
+        "path": "tools/test_review_gateway.py",
+        "blob": "3fa91b9c74adf76f70c19176cb29b3c65c5178ae",
+        "bytes": 2773
+      },
+      {
+        "path": "tools/review_bridge.py",
+        "blob": "c240059722a7de01187cf993de4b1bd65660d743",
+        "bytes": 2747
+      },
+      {
+        "path": "tools/test_review_bridge.py",
+        "blob": "ee1692b01aad241ce8b58fa409038ca1d0c050c8",
+        "bytes": 2070
+      }
+    ],
+    "source_executed": false,
+    "firmware_tests": "NOT_RUN",
+    "semantic_credit": 0
+  },
+  "automation_policy": "review/automation/POLICY.json",
+  "protocol": "review/automation/PROTOCOL.md",
+  "limitations": [
+    "Actual live bridge source query and independent connector decoding/hash verification passed. Live publication of a real semantic transaction remains prohibited until P10; proposal and Git tree checks tested in disposable synthetic Git. P09 must rehearse representative complete claim/checkpoint/DONE/cross/gate workflow.",
+    "Stale expected_sha no-op attempt returned a generic tool error and HEAD stayed unchanged; not proof of precise error cause or live concurrent race. Exact CAS adapter contract requires expected_sha and non-force; trusted writer can bypass it.",
+    "18000-byte query and 65536-byte proposal are transport budgets, not model-token or completion-time guarantees. Incomplete/truncated log or oversize proposal is rejected, local verified Git checkout alternative; no silent loss. Future actual record complexity is not measured.",
+    "Supplemental context across separate calls is cooperative: max two reference requests and combined 4096 B per unit. Gateway enforces per-query caps, not cross-call budget. P09 evaluates practical workflow.",
+    "Bridge request content is committed to own repository history, so no secrets or personal device information. The runner does not authenticate human takeover authorization; agent must validate it. No real source review credit."
+  ],
+  "next": "P09",
+  "remaining_preparation_rounds": 2
+}

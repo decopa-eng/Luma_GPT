@@ -26,6 +26,7 @@ jobs:
           export PYTHONDONTWRITEBYTECODE=1
           unset PYTHONOPTIMIZE
           python3 tools/test_review_gateway.py
+          python3 tools/test_review_bridge.py
           python3 tools/review_gateway.py . audit-source --preparation-probe
           python3 tools/review_gateway.py . source --preparation-probe > /tmp/p08-source.json
           python3 tools/review_gateway.py . status --forecast 100

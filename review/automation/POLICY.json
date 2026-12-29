@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "repository": "decopa-eng/Luma_GPT",
+  "branch": "main",
+  "runner": "ubuntu-24.04 standard GitHub-hosted",
+  "paid_runner_allowed": false,
+  "workflow_count": 10,
+  "automatic_workflows": [
+    {
+      "path": ".github/workflows/review-bridge.yml",
+      "trigger": "push only review/automation/REQUEST.json on main",
+      "job_count": 1,
+      "timeout_minutes": 5,
+      "permissions": "contents: read",
+      "repeated_fixture_tests": false
+    }
+  ],
+  "other_workflows": "manual only, historical evidence retained",
+  "cron": false,
+  "upstream_write": false,
+  "source_execution": false,
+  "external_actions": false,
+  "limits": {
+    "source_numbered_bytes": 14000,
+    "query_json_bytes": 18000,
+    "record_or_draft_page_bytes": 4096,
+    "maximum_input_capsules": 6,
+    "combined_capsules_bytes": 6000,
+    "read_continuation_context_bytes": 4096,
+    "request_bytes": 131072,
+    "proposal_json_bytes": 65536,
+    "base64_chunk_chars": 1200
+  },
+  "workflow_paths": [
+    ".github/workflows/generate-p03.yml",
+    ".github/workflows/generate-p05.yml",
+    ".github/workflows/generate-p06.yml",
+    ".github/workflows/import-frozen-sources.yml",
+    ".github/workflows/index-p04.yml",
+    ".github/workflows/review-bridge.yml",
+    ".github/workflows/verify-frozen-scope.yml",
+    ".github/workflows/verify-p06-status.yml",
+    ".github/workflows/verify-p07.yml",
+    ".github/workflows/verify-p08.yml"
+  ],
+  "verified_runs": [
+    52530813877,
+    52531326578
+  ],
+  "phase": "P08",
+  "note": "All active workflow permissions checked after closure. No recurring jobs. One read-only bridge run per explicit request. Retained manual verification suites are not automatically rerun."
+}

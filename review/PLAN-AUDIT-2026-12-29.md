@@ -1,0 +1,10 @@
+# LGRP-001 → LGRP-002 denetim kaydı
+
+Üç canlı upstream head değişmedi. Yerel ZIP CRC/UTF-8, path/full Git blob SHA1/byte envanteri: 573+79+434=1086, 669 blob, 7559471 byte, 78932 LF satırı. ZIP Unix mode metadata yok (000000); tüm live mode 100644, bu varsayım ayrı doğrulandı. En uzun LF satırı 3984 byte (newline hariç).
+
+Somut kusur: eski nominal ownership `docs/architecture/RESOURCE_MANAGEMENT.md` [24576,25225) interval'da başlayan satır yok; boş paket üretebiliyor. Yeni exact LF-aligned 769 dolu interval, overlap/gap yok. 400 READ→372; 9 faz gate+1 final; 401→382 paket. Farklı bütçe ve aynı grup son küçük parçaları birleşti. Karar otoritesi ve platform önce; CMake build fazında. Altı farklı-path alias blob için ayrı rol. Claim/cursor/prefix/hash/CAS ve gate ledger. Açık Q-ID ve karar otoritesi. Yerel clone DNS hatası; source ZIP veya connector fallback. Tamamlanma süresi garanti değil.
+
+## Doğrulama
+Yerel arşivlerden bağımsız Python rekonstrüksiyon: 382 paket, 372 READ, 10 gate, 769 slice, 669 blob, 78932 satır, 7559471 byte. Connector plan üretimi aynı ordered FNV-1a64 c5c7af1e24225b31 (phase/kind/blob/start/end/line_count). FNV consistency check; full Git SHA1 ve line metadata okuyucuyla doğrulandı.
+
+Checker yerel bağımsız rekonstrüksiyonda 13/13 fixture (2 positive, 11 negative): READY ve sentetik tek DONE; eksik interval, yanlış locator/line/plan ID, şişmiş progress, yanlış next/source, claim'siz active, checkpointsiz partial, değişmiş record, unread record reddi. Reader tüm 769 actual source slice ve 3 negatif (wrong hash, wrong line, nonaligned end). Yerel checker --with-records PASS (0 completed). Tested blobs: checker a2a2237eea4f06fcb3e21dea6802cfdf3628c36a; reader d5362c35de5b48c2b5a8c65d587c80ac07e1276e. Git blob sonuçları yerel test edilen kaynakla eşleşti. Yerel canlı checkout DNS engeli nedeniyle script canlı checkout üzerinde çalışmadı. Ürün build/test/physical NOT_RUN. Mekanik plan PASS semantik veya ürün PASS değildir. Önceki 13 bulgu korunur, kredi 0.

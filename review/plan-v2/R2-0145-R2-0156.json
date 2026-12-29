@@ -1,0 +1,330 @@
+[
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 17773,
+    "planned_lines": 225,
+    "slices": [
+      {
+        "blob": "0ff0f4baa9471d6205c4848221f15987fd6a664a",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_initial_publication_test.cpp",
+        "start": 0,
+        "end": 17773,
+        "blob_bytes": 17773,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 225,
+        "line_count": 225,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0145"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 24416,
+    "planned_lines": 282,
+    "slices": [
+      {
+        "blob": "2f708680b77b217e528449a136451ebdbc3d1946",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_light_fragments_test.cpp",
+        "start": 0,
+        "end": 11058,
+        "blob_bytes": 11058,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 136,
+        "line_count": 136,
+        "alias_paths": []
+      },
+      {
+        "blob": "a9bf2500dc267056aa5df2f0bc9f211df0d83a7b",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_light_ingress_test.cpp",
+        "start": 0,
+        "end": 13358,
+        "blob_bytes": 13358,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 146,
+        "line_count": 146,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0146"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 6045,
+    "planned_lines": 110,
+    "slices": [
+      {
+        "blob": "c61b65712d7b91df5fd1ecb06e5ebddf3d0e408e",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_native_birth_failure_test.cpp",
+        "start": 0,
+        "end": 6045,
+        "blob_bytes": 6045,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 110,
+        "line_count": 110,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0147"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 24257,
+    "planned_lines": 458,
+    "slices": [
+      {
+        "blob": "626a2252ded753fa5db80b8023ced32ac0a12090",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_native_callback_reentrancy_test.cpp",
+        "start": 0,
+        "end": 19423,
+        "blob_bytes": 19423,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 360,
+        "line_count": 360,
+        "alias_paths": []
+      },
+      {
+        "blob": "38f266c32964c36a697ea994668f2352bf9a1b9d",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_native_observation_test.cpp",
+        "start": 0,
+        "end": 4834,
+        "blob_bytes": 4834,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 98,
+        "line_count": 98,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0148"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 24573,
+    "planned_lines": 401,
+    "slices": [
+      {
+        "blob": "fdcb9e93033675ac5b1069a5545c75561ed94da7",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_native_receive_test.cpp",
+        "start": 0,
+        "end": 24573,
+        "blob_bytes": 40822,
+        "part": 1,
+        "parts": 2,
+        "first_line": 1,
+        "last_line": 401,
+        "line_count": 401,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0149"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 16249,
+    "planned_lines": 283,
+    "slices": [
+      {
+        "blob": "fdcb9e93033675ac5b1069a5545c75561ed94da7",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_native_receive_test.cpp",
+        "start": 24573,
+        "end": 40822,
+        "blob_bytes": 40822,
+        "part": 2,
+        "parts": 2,
+        "first_line": 402,
+        "last_line": 684,
+        "line_count": 283,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0150"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 13979,
+    "planned_lines": 171,
+    "slices": [
+      {
+        "blob": "a3d6b46bacddd391d14fdf510a736c439081f033",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_preset_ingress_test.cpp",
+        "start": 0,
+        "end": 13979,
+        "blob_bytes": 13979,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 171,
+        "line_count": 171,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0151"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 23289,
+    "planned_lines": 279,
+    "slices": [
+      {
+        "blob": "5391c4acb74d135dda1b413ce7324e47d7efeda0",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_preset_publication_test.cpp",
+        "start": 0,
+        "end": 23289,
+        "blob_bytes": 23289,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 279,
+        "line_count": 279,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0152"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 5849,
+    "planned_lines": 98,
+    "slices": [
+      {
+        "blob": "65d86729462422ab2ebdd2d1562d4c57bc909822",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_preset_root_cases.hpp",
+        "start": 0,
+        "end": 5849,
+        "blob_bytes": 5849,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 98,
+        "line_count": 98,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0153"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 24497,
+    "planned_lines": 337,
+    "slices": [
+      {
+        "blob": "10e6459bc84a5a8fec21dbdca4d31ca2dfcddf32",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_startup_root_cases.hpp",
+        "start": 0,
+        "end": 24497,
+        "blob_bytes": 69702,
+        "part": 1,
+        "parts": 3,
+        "first_line": 1,
+        "last_line": 337,
+        "line_count": 337,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0154"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 24555,
+    "planned_lines": 318,
+    "slices": [
+      {
+        "blob": "10e6459bc84a5a8fec21dbdca4d31ca2dfcddf32",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_startup_root_cases.hpp",
+        "start": 24497,
+        "end": 49052,
+        "blob_bytes": 69702,
+        "part": 2,
+        "parts": 3,
+        "first_line": 338,
+        "last_line": 655,
+        "line_count": 318,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0155"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 20650,
+    "planned_lines": 314,
+    "slices": [
+      {
+        "blob": "10e6459bc84a5a8fec21dbdca4d31ca2dfcddf32",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_startup_root_cases.hpp",
+        "start": 49052,
+        "end": 69702,
+        "blob_bytes": 69702,
+        "part": 3,
+        "parts": 3,
+        "first_line": 656,
+        "last_line": 969,
+        "line_count": 314,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0156"
+  }
+]

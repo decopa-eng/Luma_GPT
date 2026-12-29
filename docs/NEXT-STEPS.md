@@ -14,6 +14,6 @@ Bu bağımsız öneri planı resmi upstream WP01-WP16 planının yerine geçmez.
 
 Sadece gerçekten gerekli testler: değişiklikten etkilenen birim, kontrat, negatif ve entegrasyon yolları; derleyici/SDK ayarı değişirse ilgili native yapısal denetim. Gerçek cihaz testlerini taklit edilmiş host sonuçlarıyla kapatma. Kullanıcı yetkisi olmadan cihaz flash, eFuse, enerjilendirme veya release yok.
 
-## 2026-12-29 — plan sırası değişikliği
+## 2026-12-29 — aktif plan
 
-Kullanıcının kademeli, tek tura sığan ve devredilebilir inceleme talimatı için [LGRP-001](../review/WORK-PLAN.md) artık öğrenme çalışmasının yürütme sırasıdır. Yukarıdaki öncelikler bağlam ve bulgu referansı olarak kalır; gerçek sonraki paket [STATE](../review/STATE.json) içindedir.
+[LGRP-002](../review/WORK-PLAN.md) ve [STATE](../review/STATE.json) bağlayıcı sıra. Önceki öncelikler bağlam ve bulgu referansıdır; aktif sıra değildir.

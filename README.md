@@ -23,11 +23,13 @@ Her bulgu sabit kaynak revizyonu, dosya/konum, kanıt sınıfı, açık belirsiz
 - [Devam planı](docs/NEXT-STEPS.md)
 - [Makine okunabilir snapshot](records/snapshot-2026-12-29.json)
 
-## Kademeli öğrenme ve ajan devri
+## Aktif kademeli öğrenme — LGRP-002
 
-- [Çalışma planı (LGRP-001)](review/WORK-PLAN.md)
-- [Tüm kaynak envanteri](review/index/INDEX.json)
-- [Tur bazında kesin iş atamaları](review/plan/INDEX.json)
-- [Güncel makine durumu](review/STATE.json)
-- [Ajan devir kaydı](review/HANDOFF.md)
-- [Tur kayıt şablonu](review/RECORD-TEMPLATE.md)
+- [Çalışma planı](review/WORK-PLAN.md) (382 paket, 372 okuma + 10 gate)
+- [Kaynak envanteri](review/index/INDEX.json)
+- [Kesin tur/satır atamaları](review/plan-v2/INDEX.json)
+- [STATE](review/STATE.json) ve [HANDOFF](review/HANDOFF.md)
+- [Kayıt şablonu](review/RECORD-TEMPLATE.md), [kaynak erişimi](review/SOURCE-ACCESS.md)
+- [Plan denetimi](review/PLAN-AUDIT-2026-12-29.md), [mekanik doğrulayıcı](tools/check_review.py)
+
+LGRP-001 tarihsel; yalnız STATE'deki aktif plan yürütülür.

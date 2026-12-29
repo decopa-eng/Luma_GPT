@@ -1,0 +1,400 @@
+[
+  {
+    "phase": "03",
+    "group": "network",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 19245,
+    "planned_lines": 376,
+    "slices": [
+      {
+        "blob": "f673808105d49d69deed3690a1a225941bb73d9e",
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_light_discovery.hpp",
+        "start": 0,
+        "end": 3636,
+        "blob_bytes": 3636,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 68,
+        "line_count": 68,
+        "alias_paths": []
+      },
+      {
+        "blob": "b2c305447628ac4185c47dabd5151ab6ca220d8c",
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_light_state.hpp",
+        "start": 0,
+        "end": 3373,
+        "blob_bytes": 3373,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 67,
+        "line_count": 67,
+        "alias_paths": []
+      },
+      {
+        "blob": "8b47fd6603cf066499b043b7c24e758eadcd0c58",
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_preset_discovery.hpp",
+        "start": 0,
+        "end": 4439,
+        "blob_bytes": 4439,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 88,
+        "line_count": 88,
+        "alias_paths": []
+      },
+      {
+        "blob": "db48ac6b060215f1016e2b9f721f5635cbfa50ee",
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_publication.hpp",
+        "start": 0,
+        "end": 7797,
+        "blob_bytes": 7797,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 153,
+        "line_count": 153,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0067"
+  },
+  {
+    "phase": "03",
+    "group": "network",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 8806,
+    "planned_lines": 169,
+    "slices": [
+      {
+        "blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_topics.hpp",
+        "start": 0,
+        "end": 8806,
+        "blob_bytes": 8806,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 169,
+        "line_count": 169,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0068"
+  },
+  {
+    "phase": "03",
+    "group": "storage",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 23288,
+    "planned_lines": 378,
+    "slices": [
+      {
+        "blob": "5996623517e2987eada762d7bbadccbf1ba2389c",
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/history_checkpoint.hpp",
+        "start": 0,
+        "end": 19008,
+        "blob_bytes": 19008,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 301,
+        "line_count": 301,
+        "alias_paths": []
+      },
+      {
+        "blob": "0840c286dac570536d164411aa3fd987eeecf3a1",
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/history_floor.hpp",
+        "start": 0,
+        "end": 4280,
+        "blob_bytes": 4280,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 77,
+        "line_count": 77,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0069"
+  },
+  {
+    "phase": "03",
+    "group": "storage",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 11787,
+    "planned_lines": 197,
+    "slices": [
+      {
+        "blob": "053f9dce2c0f26118f0a3c5710e07aeabb2d1d31",
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/preset_history.hpp",
+        "start": 0,
+        "end": 11787,
+        "blob_bytes": 11787,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 197,
+        "line_count": 197,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0070"
+  },
+  {
+    "phase": "03",
+    "group": "storage",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 18396,
+    "planned_lines": 311,
+    "slices": [
+      {
+        "blob": "ac4f367c67c879ec7583bb00907884e195439588",
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+        "start": 0,
+        "end": 18396,
+        "blob_bytes": 18396,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 311,
+        "line_count": 311,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0071"
+  },
+  {
+    "phase": "03",
+    "group": "storage",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 10921,
+    "planned_lines": 203,
+    "slices": [
+      {
+        "blob": "37be70fdafdc9e16d62f4067c4d814a922f4228c",
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/preset_store.hpp",
+        "start": 0,
+        "end": 10921,
+        "blob_bytes": 10921,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 203,
+        "line_count": 203,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0072"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 13291,
+    "planned_lines": 226,
+    "slices": [
+      {
+        "blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+        "start": 0,
+        "end": 8940,
+        "blob_bytes": 8940,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 161,
+        "line_count": 161,
+        "alias_paths": []
+      },
+      {
+        "blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent_record.hpp",
+        "start": 0,
+        "end": 4351,
+        "blob_bytes": 4351,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 65,
+        "line_count": 65,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0073"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 21165,
+    "planned_lines": 314,
+    "slices": [
+      {
+        "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+        "start": 0,
+        "end": 21165,
+        "blob_bytes": 21165,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 314,
+        "line_count": 314,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0074"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 12548,
+    "planned_lines": 206,
+    "slices": [
+      {
+        "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+        "start": 0,
+        "end": 12548,
+        "blob_bytes": 12548,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 206,
+        "line_count": 206,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0075"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 12095,
+    "planned_lines": 218,
+    "slices": [
+      {
+        "blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_handoff.hpp",
+        "start": 0,
+        "end": 12095,
+        "blob_bytes": 12095,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 218,
+        "line_count": 218,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0076"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 23175,
+    "planned_lines": 358,
+    "slices": [
+      {
+        "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+        "start": 0,
+        "end": 13195,
+        "blob_bytes": 13195,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 193,
+        "line_count": 193,
+        "alias_paths": []
+      },
+      {
+        "blob": "6ce77ec2cf3e3ab635f3163c81729d346d8d19f9",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/release_journal.hpp",
+        "start": 0,
+        "end": 3330,
+        "blob_bytes": 3330,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 58,
+        "line_count": 58,
+        "alias_paths": []
+      },
+      {
+        "blob": "6a47d039886bacd2366e67068a5dbc945a4039a9",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+        "start": 0,
+        "end": 6650,
+        "blob_bytes": 6650,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 107,
+        "line_count": 107,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0077"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 4515,
+    "planned_lines": 74,
+    "slices": [
+      {
+        "blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+        "start": 0,
+        "end": 4515,
+        "blob_bytes": 4515,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 74,
+        "line_count": 74,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0078"
+  }
+]

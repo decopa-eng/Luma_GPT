@@ -1,12 +1,13 @@
-# LUMA_GPT — canlı devir kaydı
+# LUMA_GPT — aktif devir
 
-Plan: LGRP-001. Durum: READY. İlk iş: **R0001** ( root ), [plan shard](plan/R0001-R0012.json).
+Plan LGRP-002, READY. 0/382 paket, 0/372 READ, 0/669 blob, 0/78932 satır. Önceki 13 bulgu korunur; LGRP-001 superseded, hiçbir paketi yürütülmedi.
 
-Bu deponun [CURRENT.md](../CURRENT.md), [AGENTS.md](../AGENTS.md), [STATE.json](STATE.json), [plan](plan/INDEX.json), [kaynak indeksini](index/INDEX.json) ve [FINDINGS](../docs/FINDINGS.md) oku. Önceki bilgi özetleri resmi tamamlanma kanıtı değildir.
+Sıradaki **R2-0001** — [plan shard](plan-v2/R2-0001-R2-0012.json). 21215 byte / 160 satır:
+- `AGENTS.md` L1–L17; blob `130e216bcbed291bdaf00488647622c8ad572367`
+- `README.md` L1–L32; blob `a2da687b1f03999c277c1692ac1dcf7f5c0157b1`
+- `research/README.md` L1–L3; blob `3159c0105c002bfd68eb02898098d4abaac8ea0b`
+- `docs/architecture/README.md` L1–L39; blob `1dfe899f0cf8d39bce800badf9325e1b4d4650c1`
+- `docs/architecture/DECISION_AUTHORITY.md` L1–L26; blob `3d25f07a9c09987685321ef63fcd0e9d83401901`
+- `docs/architecture/ARCHITECTURE_CONSTITUTION.md` L1–L43; blob `1b79fd46dbc5b71cd1a9123f12fcf9b722c83ef9`
 
-- Kapanan: 0/401; kaynak kapsamı 0/669 benzersiz blob. Önceki 13 bulgu korunur.
-- İlk paketin girdi aralıkları: `AGENTS.md` [0,5972); `README.md` [0,3382); `research/README.md` [0,167).
-- Sabit kaynak SHA'ları STATE.json içinde. Upstream HEAD değişirse mevcut planı sessizce kaydırma; fark indeksini ayrı revizyon olarak kaydet, etkilenmiş kapsamı tekrar aç, aynı blob'u yeniden okuma.
-- Bir tur = bir paket; yalnız gerçekten okunan aralıklar kanıt olarak kaydedilir. Tamamlanmazsa PARTIAL/BLOCKED, checkpoint ve sonraki okunacak slice ile bırakılır.
-- Devralan ajan yeni commit'i ve STATE'i okur; aktif paket varsa var olan checkpoint'i doğrular ve yalnız kalan işi sürdürür. CAS expected HEAD ile yaz; çakışmada yeniden oku, force push yok.
-- Bu tur yalnız indeks/plan hazırlığı; test veya ürün değişikliği yok. Fiziksel işlem/release yok.
+Devralan [STATE](STATE.json), [plan](plan-v2/INDEX.json), [AGENTS](../AGENTS.md), [WORK-PLAN](WORK-PLAN.md), [FINDINGS](../docs/FINDINGS.md) okur. Claim/checkpoint yok. HEAD ve kaynak doğrula, claim, source review, record + ledger + STATE + HANDOFF + CURRENT CAS commit. Paket DONE veya exact checkpoint. Stale claim açık devir/CAS; otomatik timeout yok. Yeni upstream için delta. Yerel DNS engeli; mevcut ZIP/connector. Bu tur yalnız plan/araç doğrulaması; ana Luma ve ürün testi NOT_RUN.

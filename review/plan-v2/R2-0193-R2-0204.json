@@ -1,0 +1,470 @@
+[
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 24546,
+    "planned_lines": 328,
+    "slices": [
+      {
+        "blob": "e7283e9e058f0bdbdaf9cd10308589f5e2641c03",
+        "ref": "dev",
+        "path": "tests/unit/history_checkpoint_test.cpp",
+        "start": 0,
+        "end": 24546,
+        "blob_bytes": 28328,
+        "part": 1,
+        "parts": 2,
+        "first_line": 1,
+        "last_line": 328,
+        "line_count": 328,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0193"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 17827,
+    "planned_lines": 250,
+    "slices": [
+      {
+        "blob": "e7283e9e058f0bdbdaf9cd10308589f5e2641c03",
+        "ref": "dev",
+        "path": "tests/unit/history_checkpoint_test.cpp",
+        "start": 24546,
+        "end": 28328,
+        "blob_bytes": 28328,
+        "part": 2,
+        "parts": 2,
+        "first_line": 329,
+        "last_line": 373,
+        "line_count": 45,
+        "alias_paths": []
+      },
+      {
+        "blob": "29140e6c6fb92634349cbb201482c2a0e91c9b05",
+        "ref": "dev",
+        "path": "tests/unit/independent_segments_test.cpp",
+        "start": 0,
+        "end": 4724,
+        "blob_bytes": 4724,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 68,
+        "line_count": 68,
+        "alias_paths": []
+      },
+      {
+        "blob": "e673f09e7bef5b9b39c955730705aca046a532ef",
+        "ref": "dev",
+        "path": "tests/unit/intent_journal_fixture.hpp",
+        "start": 0,
+        "end": 9321,
+        "blob_bytes": 9321,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 137,
+        "line_count": 137,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0194"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 18452,
+    "planned_lines": 254,
+    "slices": [
+      {
+        "blob": "9ddf473566825004b322719ebbcc803c172461ed",
+        "ref": "dev",
+        "path": "tests/unit/intent_journal_ota_fixture.hpp",
+        "start": 0,
+        "end": 13439,
+        "blob_bytes": 13439,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 194,
+        "line_count": 194,
+        "alias_paths": []
+      },
+      {
+        "blob": "93690fcca812babdac6d02eded6c6c542450c6ed",
+        "ref": "dev",
+        "path": "tests/unit/intent_journal_ota_test.cpp",
+        "start": 0,
+        "end": 5013,
+        "blob_bytes": 5013,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 60,
+        "line_count": 60,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0195"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 24247,
+    "planned_lines": 325,
+    "slices": [
+      {
+        "blob": "ee66108f7a28ed69cb405cec7bd10eb246ed3ca8",
+        "ref": "dev",
+        "path": "tests/unit/intent_journal_test.cpp",
+        "start": 0,
+        "end": 12044,
+        "blob_bytes": 12044,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 141,
+        "line_count": 141,
+        "alias_paths": []
+      },
+      {
+        "blob": "e9328436db416f6b5f7044665577a65c5f87da83",
+        "ref": "dev",
+        "path": "tests/unit/light_intent_owner_test.cpp",
+        "start": 0,
+        "end": 6410,
+        "blob_bytes": 6410,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 97,
+        "line_count": 97,
+        "alias_paths": []
+      },
+      {
+        "blob": "42d4770f1633c25840b48f98b17422796d94ef8a",
+        "ref": "dev",
+        "path": "tests/unit/light_scene_owner_test.cpp",
+        "start": 0,
+        "end": 5793,
+        "blob_bytes": 5793,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 87,
+        "line_count": 87,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0196"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 16560,
+    "planned_lines": 185,
+    "slices": [
+      {
+        "blob": "b0794cdb035e377ab487394c3b9c2ff493dadd01",
+        "ref": "dev",
+        "path": "tests/unit/mqtt_bootstrap_test.cpp",
+        "start": 0,
+        "end": 16560,
+        "blob_bytes": 16560,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 185,
+        "line_count": 185,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0197"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 24054,
+    "planned_lines": 378,
+    "slices": [
+      {
+        "blob": "fe55c5ffa171fafd4095ecf3c8aa026b8d7c7063",
+        "ref": "dev",
+        "path": "tests/unit/mqtt_publication_test.cpp",
+        "start": 0,
+        "end": 8233,
+        "blob_bytes": 8233,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 145,
+        "line_count": 145,
+        "alias_paths": []
+      },
+      {
+        "blob": "d39fff0cf6052adbdf4ee5eb4681ea1d7c80ee95",
+        "ref": "dev",
+        "path": "tests/unit/mqtt_topics_test.cpp",
+        "start": 0,
+        "end": 9687,
+        "blob_bytes": 9687,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 131,
+        "line_count": 131,
+        "alias_paths": []
+      },
+      {
+        "blob": "0f63cbd2a835afa5ff19d5519cc4efbdebe912ef",
+        "ref": "dev",
+        "path": "tests/unit/native_output_inbox_test.cpp",
+        "start": 0,
+        "end": 6134,
+        "blob_bytes": 6134,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 102,
+        "line_count": 102,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0198"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 15806,
+    "planned_lines": 234,
+    "slices": [
+      {
+        "blob": "2c196d4e13c336c82c72427c9152d226ac0d3422",
+        "ref": "dev",
+        "path": "tests/unit/ota_admission_test.cpp",
+        "start": 0,
+        "end": 8895,
+        "blob_bytes": 8895,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 116,
+        "line_count": 116,
+        "alias_paths": []
+      },
+      {
+        "blob": "0333938227d0e4fc6aa93592ad65efd4dac7c105",
+        "ref": "dev",
+        "path": "tests/unit/ota_handoff_fixture.hpp",
+        "start": 0,
+        "end": 6911,
+        "blob_bytes": 6911,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 118,
+        "line_count": 118,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0199"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 19280,
+    "planned_lines": 264,
+    "slices": [
+      {
+        "blob": "53ef1ff7c26258e8cd46708b8873f1b9e8eb16d5",
+        "ref": "dev",
+        "path": "tests/unit/ota_handoff_test.cpp",
+        "start": 0,
+        "end": 10216,
+        "blob_bytes": 10216,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 119,
+        "line_count": 119,
+        "alias_paths": []
+      },
+      {
+        "blob": "f5dc18e4068303ab4010f577561f643f1134122b",
+        "ref": "dev",
+        "path": "tests/unit/ota_install_handoff_fixture.hpp",
+        "start": 0,
+        "end": 5013,
+        "blob_bytes": 5013,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 91,
+        "line_count": 91,
+        "alias_paths": []
+      },
+      {
+        "blob": "e0b67e14df917349977b6b0d862d4029b56257ad",
+        "ref": "dev",
+        "path": "tests/unit/ota_install_handoff_test.cpp",
+        "start": 0,
+        "end": 4051,
+        "blob_bytes": 4051,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 54,
+        "line_count": 54,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0200"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 22052,
+    "planned_lines": 268,
+    "slices": [
+      {
+        "blob": "f956716f0d0381922b005623605ff1dfa2b6ff06",
+        "ref": "dev",
+        "path": "tests/unit/ota_install_test.cpp",
+        "start": 0,
+        "end": 12830,
+        "blob_bytes": 12830,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 147,
+        "line_count": 147,
+        "alias_paths": []
+      },
+      {
+        "blob": "98d8c04e7a7bcd6b68569809a318de8ded636c79",
+        "ref": "dev",
+        "path": "tests/unit/ota_intent_test.cpp",
+        "start": 0,
+        "end": 9222,
+        "blob_bytes": 9222,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 121,
+        "line_count": 121,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0201"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 10790,
+    "planned_lines": 164,
+    "slices": [
+      {
+        "blob": "c8aff27d7a5cd074e3635ca13a4c069573e2fc56",
+        "ref": "dev",
+        "path": "tests/unit/output_coordinator_test.cpp",
+        "start": 0,
+        "end": 10790,
+        "blob_bytes": 10790,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 164,
+        "line_count": 164,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0202"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 20297,
+    "planned_lines": 319,
+    "slices": [
+      {
+        "blob": "4578e04dcec77a47d00255e21155dffa8b4fdd35",
+        "ref": "dev",
+        "path": "tests/unit/output_driver_test.cpp",
+        "start": 0,
+        "end": 20297,
+        "blob_bytes": 20297,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 319,
+        "line_count": 319,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0203"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 16573,
+    "planned_lines": 242,
+    "slices": [
+      {
+        "blob": "ff390e0a24fbbf077098d5afbd2b7263ff1b5f91",
+        "ref": "dev",
+        "path": "tests/unit/power_governor_test.cpp",
+        "start": 0,
+        "end": 8486,
+        "blob_bytes": 8486,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 137,
+        "line_count": 137,
+        "alias_paths": []
+      },
+      {
+        "blob": "6649a7aa0f5e80a0902f4c8a7c8bb0bb3fac34bb",
+        "ref": "dev",
+        "path": "tests/unit/preset_catalog_test.cpp",
+        "start": 0,
+        "end": 8087,
+        "blob_bytes": 8087,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 105,
+        "line_count": 105,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0204"
+  }
+]

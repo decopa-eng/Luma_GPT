@@ -1,20 +1,38 @@
-# Paket inceleme kaydı şablonu
+# LGRP-002 paket kayıt şablonu
 
-Paket: Rxxxx | Plan: LGRP-001 | Agent: <tanımlayıcı> | Durum: IN_PROGRESS / PARTIAL / BLOCKED / DONE
-Başlangıç ve bitiş UTC zamanı, başlangıç Luma_GPT HEAD, kaynak branch commit'leri, kullanılan ZIP/erişim yöntemi, plan shard ve blob kimlikleri. Başlangıçta mevcut STATE ile eşleştir.
+JSON `review/records/LGRP-002/<package>.json` ve aynı stem .md. Plan/claim id, agent, UTC başlangıç/bitiş, claim-base HEAD, kaynak SHA'ları, erişim yöntemi. Markdown'da scope, amaç, API/algoritma, invariant/failure, bağımlılık/authority, test kanıt sınıfı, bulgu ve sonraki iş. N/A gerekçeli.
 
-## Kapsam (her slice için bir satır)
-| path @ commit | Git blob SHA | nominal byte [start,end) | tam satır aralığı (1-based, inclusive) | doğrulanmış hash | okunan / kalan | semantik özet / sözleşme | referans / bulgu |
-|---|---|---|---|---|---|---|---|
-| | | | | | | | |
+```json
+{
+  "plan_version": "LGRP-002",
+  "package_id": "R2-xxxx",
+  "status": "DONE",
+  "claim_id": "unique-claim-id",
+  "source_heads": {},
+  "slices": [
+    {
+      "blob": "exact Git blob",
+      "ref": "dev",
+      "path": "exact path",
+      "start": 0,
+      "end": 100,
+      "first_line": 1,
+      "last_line": 5,
+      "line_count": 5,
+      "verified": true,
+      "read": true,
+      "summary": "Substantive source-grounded review",
+      "alias_notes": {}
+    }
+  ],
+  "finding_ids": [],
+  "cross_refs": [],
+  "tests": "NOT_RUN"
+}
+```
 
-Bir satırın tamamı yalnız ilk byte'ı plan aralığındaysa bu slice'a aittir. Sınır bağlamı okunabilir, ancak ikinci kez kapsam sayılmaz. Empty file: 0 satır, rolünü kaydet. Büyük dosya için önceki slice özetini ve açık sembol/section bağlantısını taşı. Kaynakta doğrulanmayan noktayı açık işaretle.
+Örneği gerçek planla doldur; slice exact ve summary zorunlu. alias_paths'teki her farklı yol için alias_notes[path] rolü. Q-ID: source(commit/path/line), relation, target_package veya blocker, OPEN/RESOLVED ve çözüm kaydı. Gate: slices boş, gate_checks_complete true, open_items listesi; MD her plan check sonucu, eksikse BLOCKED.
 
-## İnceleme
-- Dosya amacı, giriş/çıkış, temel algoritma ve invariant; hata ve güvenlik yolları; bağlayıcı/ tarihsel karar ayrımı; bağımlı dosyalar ve karşılığı.
-- Bulgular LG-ID + doğrulanmış satır bağlantısı + sınıf + öneri; bulgu yoksa bunu belirt. Çapraz inceleme gerektiğinde plan paket kimliği ve ilişki kaydet; bitmemiş işi DONE sayma.
-- Test: NOT_RUN veya gerçekten gerekli yetkili çalıştırma ve kanıt. Tarihsel PASS farklı.
-- Kapanış kontrolü: tüm slice hash/byte/line kapsamı, semantik notlar, bulgu listesi ve STATE sayaçları uyumlu.
-- Devre hazır: son tamamlanan slice, sonraki slice/paket, açık sorular, engeller, takip işinin yeri.
+Ledger satırı: package_id, status DONE, kind, bytes=planned_bytes, lines=planned_lines, completed_blobs=part==parts sayısı, record, notes (yollar), record_blob/notes_blob (Git SHA1, create_blob sonucu). State prefix'ten türetilir, revision artır, claim/active/checkpoint null; finalde next null status COMPLETE.
 
-Kayıt yolu `review/records/Rxxxx.md`; makine kaydı `review/records/Rxxxx.json` (plan_version, package_id, status, source_heads, slices[{blob,start,end,first_line,last_line,verified,read}], finding_ids, tests, next). Aynı commit içinde record + STATE + HANDOFF + CURRENT + gerektiğinde FINDINGS. Tamamlanmamış ara kayıt ilerleme sayacını artırmaz. Eski kayıt silinmez; düzeltme gerekçesi eklenir.
+PARTIAL/BLOCKED: gerçek biten slice/line ve not, kalan aralık, reason; STATE.checkpoint={package_id,next_slice (1-based veya N+1),next_line (slice içinde/null),reason,record}. Claim kaldır/active null; ledger/sayaç artmaz. IN_PROGRESS ara checkpoint'te claim kalır. Devralmada hash/not doğrula. DONE record değişikliğinde ledger hash ve gerekçe tek CAS commit, tarihçe korunur. Mekanik doğrulama semantik doğruluk sertifikası değil.

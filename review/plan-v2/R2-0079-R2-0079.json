@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "03",
+    "group": "phase-gate",
+    "profile": "gate",
+    "kind": "GATE",
+    "planned_bytes": 0,
+    "planned_lines": 0,
+    "slices": [],
+    "checks": [
+      "Verify phase ledger prefix, exact record blob hashes, package/range/line/byte totals and no omitted work",
+      "Module interfaces, resource ownership, safety, fixed bounds",
+      "Contracts-to-components relationships; implementation versus target",
+      "Record actionable open items, owners/target package or explicit blocker; test status and next pointer"
+    ],
+    "id": "R2-0079"
+  }
+]

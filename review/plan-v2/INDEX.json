@@ -1,0 +1,395 @@
+{
+  "schema": 2,
+  "version": "LGRP-002",
+  "supersedes": "LGRP-001",
+  "source_index": "review/index/INDEX.json",
+  "total_packages": 382,
+  "read_packages": 372,
+  "gate_packages": 10,
+  "unique_blobs": 669,
+  "total_bytes": 7559471,
+  "total_lines": 78932,
+  "total_slices": 769,
+  "ordered_fingerprint": "c5c7af1e24225b31",
+  "fingerprint_definition": "FNV-1a64 of ordered phase|kind|blob:start:end:line_count,... LF rows; consistency check, not cryptographic evidence",
+  "profiles": {
+    "technical": {
+      "max_bytes": 24576,
+      "max_slices": 8
+    },
+    "decision": {
+      "max_bytes": 24576,
+      "max_slices": 6
+    },
+    "narrative": {
+      "max_bytes": 32768,
+      "max_slices": 6
+    }
+  },
+  "ownership": "Exact complete LF lines; both byte endpoints precomputed from actual archive bytes; no empty slices; verify full blob hash and exact line bounds",
+  "local_measured_workload": {
+    "median_lines": 193,
+    "p90_lines": 378.7,
+    "max_lines": 924,
+    "max_bytes": 32767,
+    "under_8KiB_packages": 36
+  },
+  "phases": [
+    {
+      "phase": "01",
+      "title": "Karar otoritesi, ürün hedefleri ve iş planı",
+      "first": "R2-0001",
+      "last": "R2-0020",
+      "packages": 20,
+      "read_packages": 19,
+      "planned_bytes": 342699,
+      "planned_lines": 3374,
+      "unique_blobs": 24,
+      "shards": [
+        {
+          "path": "review/plan-v2/R2-0001-R2-0012.json",
+          "first": "R2-0001",
+          "last": "R2-0012",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0013-R2-0020.json",
+          "first": "R2-0013",
+          "last": "R2-0020",
+          "count": 8
+        }
+      ],
+      "ledger": "review/ledger-v2/phase-01.json"
+    },
+    {
+      "phase": "02",
+      "title": "Mimari sözleşmeler ve ADR",
+      "first": "R2-0021",
+      "last": "R2-0054",
+      "packages": 34,
+      "read_packages": 33,
+      "planned_bytes": 608201,
+      "planned_lines": 2746,
+      "unique_blobs": 101,
+      "shards": [
+        {
+          "path": "review/plan-v2/R2-0021-R2-0032.json",
+          "first": "R2-0021",
+          "last": "R2-0032",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0033-R2-0044.json",
+          "first": "R2-0033",
+          "last": "R2-0044",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0045-R2-0054.json",
+          "first": "R2-0045",
+          "last": "R2-0054",
+          "count": 10
+        }
+      ],
+      "ledger": "review/ledger-v2/phase-02.json"
+    },
+    {
+      "phase": "03",
+      "title": "Firmware modülleri",
+      "first": "R2-0055",
+      "last": "R2-0079",
+      "packages": 25,
+      "read_packages": 24,
+      "planned_bytes": 384712,
+      "planned_lines": 7083,
+      "unique_blobs": 60,
+      "shards": [
+        {
+          "path": "review/plan-v2/R2-0055-R2-0066.json",
+          "first": "R2-0055",
+          "last": "R2-0066",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0067-R2-0078.json",
+          "first": "R2-0067",
+          "last": "R2-0078",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0079-R2-0079.json",
+          "first": "R2-0079",
+          "last": "R2-0079",
+          "count": 1
+        }
+      ],
+      "ledger": "review/ledger-v2/phase-03.json"
+    },
+    {
+      "phase": "04",
+      "title": "Uygulama çekirdeği ve çalışma zamanı",
+      "first": "R2-0080",
+      "last": "R2-0098",
+      "packages": 19,
+      "read_packages": 18,
+      "planned_bytes": 319489,
+      "planned_lines": 5599,
+      "unique_blobs": 35,
+      "shards": [
+        {
+          "path": "review/plan-v2/R2-0080-R2-0091.json",
+          "first": "R2-0080",
+          "last": "R2-0091",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0092-R2-0098.json",
+          "first": "R2-0092",
+          "last": "R2-0098",
+          "count": 7
+        }
+      ],
+      "ledger": "review/ledger-v2/phase-04.json"
+    },
+    {
+      "phase": "05",
+      "title": "Derleme, SDK, optimizasyon ve CI",
+      "first": "R2-0099",
+      "last": "R2-0132",
+      "packages": 34,
+      "read_packages": 33,
+      "planned_bytes": 526312,
+      "planned_lines": 9493,
+      "unique_blobs": 55,
+      "shards": [
+        {
+          "path": "review/plan-v2/R2-0099-R2-0110.json",
+          "first": "R2-0099",
+          "last": "R2-0110",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0111-R2-0122.json",
+          "first": "R2-0111",
+          "last": "R2-0122",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0123-R2-0132.json",
+          "first": "R2-0123",
+          "last": "R2-0132",
+          "count": 10
+        }
+      ],
+      "ledger": "review/ledger-v2/phase-05.json"
+    },
+    {
+      "phase": "06",
+      "title": "Test kaynakları ve doğrulama",
+      "first": "R2-0133",
+      "last": "R2-0226",
+      "packages": 94,
+      "read_packages": 93,
+      "planned_bytes": 1787436,
+      "planned_lines": 26978,
+      "unique_blobs": 223,
+      "shards": [
+        {
+          "path": "review/plan-v2/R2-0133-R2-0144.json",
+          "first": "R2-0133",
+          "last": "R2-0144",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0145-R2-0156.json",
+          "first": "R2-0145",
+          "last": "R2-0156",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0157-R2-0168.json",
+          "first": "R2-0157",
+          "last": "R2-0168",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0169-R2-0180.json",
+          "first": "R2-0169",
+          "last": "R2-0180",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0181-R2-0192.json",
+          "first": "R2-0181",
+          "last": "R2-0192",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0193-R2-0204.json",
+          "first": "R2-0193",
+          "last": "R2-0204",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0205-R2-0216.json",
+          "first": "R2-0205",
+          "last": "R2-0216",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0217-R2-0226.json",
+          "first": "R2-0217",
+          "last": "R2-0226",
+          "count": 10
+        }
+      ],
+      "ledger": "review/ledger-v2/phase-06.json"
+    },
+    {
+      "phase": "07",
+      "title": "Araştırma arşivleri ve tarihsel gerekçeler",
+      "first": "R2-0227",
+      "last": "R2-0274",
+      "packages": 48,
+      "read_packages": 47,
+      "planned_bytes": 1277846,
+      "planned_lines": 8317,
+      "unique_blobs": 31,
+      "shards": [
+        {
+          "path": "review/plan-v2/R2-0227-R2-0238.json",
+          "first": "R2-0227",
+          "last": "R2-0238",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0239-R2-0250.json",
+          "first": "R2-0239",
+          "last": "R2-0250",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0251-R2-0262.json",
+          "first": "R2-0251",
+          "last": "R2-0262",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0263-R2-0274.json",
+          "first": "R2-0263",
+          "last": "R2-0274",
+          "count": 12
+        }
+      ],
+      "ledger": "review/ledger-v2/phase-07.json"
+    },
+    {
+      "phase": "08",
+      "title": "Kanıt kayıtları, ilerleme ve açık kapılar",
+      "first": "R2-0275",
+      "last": "R2-0303",
+      "packages": 29,
+      "read_packages": 28,
+      "planned_bytes": 844493,
+      "planned_lines": 3053,
+      "unique_blobs": 36,
+      "shards": [
+        {
+          "path": "review/plan-v2/R2-0275-R2-0286.json",
+          "first": "R2-0275",
+          "last": "R2-0286",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0287-R2-0298.json",
+          "first": "R2-0287",
+          "last": "R2-0298",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0299-R2-0303.json",
+          "first": "R2-0299",
+          "last": "R2-0303",
+          "count": 5
+        }
+      ],
+      "ledger": "review/ledger-v2/phase-08.json"
+    },
+    {
+      "phase": "09",
+      "title": "Diğer dallardaki farklı içerikler",
+      "first": "R2-0304",
+      "last": "R2-0381",
+      "packages": 78,
+      "read_packages": 77,
+      "planned_bytes": 1468283,
+      "planned_lines": 12289,
+      "unique_blobs": 104,
+      "shards": [
+        {
+          "path": "review/plan-v2/R2-0304-R2-0315.json",
+          "first": "R2-0304",
+          "last": "R2-0315",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0316-R2-0327.json",
+          "first": "R2-0316",
+          "last": "R2-0327",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0328-R2-0339.json",
+          "first": "R2-0328",
+          "last": "R2-0339",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0340-R2-0351.json",
+          "first": "R2-0340",
+          "last": "R2-0351",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0352-R2-0363.json",
+          "first": "R2-0352",
+          "last": "R2-0363",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0364-R2-0375.json",
+          "first": "R2-0364",
+          "last": "R2-0375",
+          "count": 12
+        },
+        {
+          "path": "review/plan-v2/R2-0376-R2-0381.json",
+          "first": "R2-0376",
+          "last": "R2-0381",
+          "count": 6
+        }
+      ],
+      "ledger": "review/ledger-v2/phase-09.json"
+    },
+    {
+      "phase": "10",
+      "title": "Nihai kapsam mutabakatı ve devir",
+      "first": "R2-0382",
+      "last": "R2-0382",
+      "packages": 1,
+      "read_packages": 0,
+      "planned_bytes": 0,
+      "planned_lines": 0,
+      "unique_blobs": 0,
+      "shards": [
+        {
+          "path": "review/plan-v2/R2-0382-R2-0382.json",
+          "first": "R2-0382",
+          "last": "R2-0382",
+          "count": 1
+        }
+      ],
+      "ledger": "review/ledger-v2/phase-10.json"
+    }
+  ]
+}

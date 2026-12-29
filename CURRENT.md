@@ -22,10 +22,10 @@ Son upstream kayıtlı araştırma EV-ESP32-135BA: native derleme çifti yapısa
 
 [Kaynak bazlı denetim](docs/reviews/2026-12-29-host-evidence.md): LG-009/LG-010 statik doğrulandı; LG-013 açıldı. LG-008 optional Clang sözleşmesi netleştirildi. 13 açık bulgu, 11 OBSERVED, 2 CANDIDATE. Firmware ve test yürütülmedi.
 
-Sonraki iş: SDK argv karşılaştırma kodu ve EV135BA kanıt zincirini ayrıntılı incele; LG-003 hipotezini gerçek kanıtla ayır. Kalan semantik kapsam ve MQTT dal eşdeğerliği açık. Kod geliştirme ancak kullanıcı talimatıyla.
+Tarihsel öncelikler: SDK argv ve bağımsız MQTT. Aktif sıra aşağıdaki plan. Kod geliştirme ancak kullanıcı talimatıyla.
 
-## Kullanıcı talimatı: kademeli tam inceleme (LGRP-001)
+## Aktif plan — LGRP-002
 
-[Çalışma planı](review/WORK-PLAN.md) · [tüm kaynak indeksi](review/index/INDEX.json) · [kesin tur listesi](review/plan/INDEX.json) · [STATE](review/STATE.json) · [devir](review/HANDOFF.md).
+[Plan](review/WORK-PLAN.md) · [exact atamalar](review/plan-v2/INDEX.json) · [STATE](review/STATE.json) · [HANDOFF](review/HANDOFF.md) · [plan denetimi](review/PLAN-AUDIT-2026-12-29.md).
 
-401 tur; 0 tamamlandı. Sıradaki **R0001**. Önceki 13 bulgu korunuyor. Bu plan önceki serbest çalışma sırasının yerine geçer; upstream resmi WP planı değildir. Her tur bir paketi bitirir veya kesin PARTIAL/BLOCKED checkpoint bırakır. Yeni agent yalnız bu kayıtlardan devralabilir. Ürün/test değişikliği yapılmadı.
+382 paket (372 okuma + 10 gate), 0 tamamlandı; 669 blob/78932 satır. Sıradaki **R2-0001**, 21215 byte/160 satır. LGRP-001 superseded, 13 bulgu korunur. Yapısal plan ve araçlar yerel kaynakla doğrulandı; ürün test edilmedi, ana Luma değişmedi. Aktif sıra STATE.

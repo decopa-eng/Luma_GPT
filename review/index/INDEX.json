@@ -57,7 +57,7 @@
   "unique_blobs": 669,
   "unique_bytes": 7559471,
   "duplicate_entries": 417,
-  "inventory_crosscheck": "FNV-1a64 over sorted path, Git blob SHA1, bytes, mode rows; matches local ZIP computed rows on all three branches; individual slice verifies Git blob hash",
+  "inventory_crosscheck": "All 1086 live Git tree modes 100644. ZIP mode metadata absent; local path/blob SHA1/size rows compared with live tree using live mode. ZIP CRC and UTF-8 verified; full blob hash and exact line bounds verified for all 769 planned slices in independent local reconstruction. FNV is a consistency check.",
   "blob_shards": [
     "review/index/blobs-01.json",
     "review/index/blobs-02.json",
@@ -71,5 +71,10 @@
     "review/index/blobs-10.json",
     "review/index/blobs-11.json",
     "review/index/blobs-12.json"
-  ]
+  ],
+  "assignment_authority": "review/plan-v2/INDEX.json",
+  "index_version": 2,
+  "unique_lf_lines": 78932,
+  "distinct_path_alias_blobs": 6,
+  "classification_note": "Blob shard phase/group fields are historical LGRP-001 hints; active assignments are solely LGRP-002."
 }

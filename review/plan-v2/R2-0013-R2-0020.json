@@ -1,0 +1,193 @@
+[
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 24556,
+    "planned_lines": 919,
+    "slices": [
+      {
+        "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+        "ref": "dev",
+        "path": "docs/planning/work-packages.json",
+        "start": 0,
+        "end": 24556,
+        "blob_bytes": 36491,
+        "part": 1,
+        "parts": 2,
+        "first_line": 1,
+        "last_line": 919,
+        "line_count": 919,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0013"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "technical",
+    "kind": "READ",
+    "planned_bytes": 11935,
+    "planned_lines": 438,
+    "slices": [
+      {
+        "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+        "ref": "dev",
+        "path": "docs/planning/work-packages.json",
+        "start": 24556,
+        "end": 36491,
+        "blob_bytes": 36491,
+        "part": 2,
+        "parts": 2,
+        "first_line": 920,
+        "last_line": 1357,
+        "line_count": 438,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0014"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "planned_bytes": 16157,
+    "planned_lines": 211,
+    "slices": [
+      {
+        "blob": "e2fb9ed68337fb6c6b340df3605336cb09532e35",
+        "ref": "dev",
+        "path": "docs/planning/TRACEABILITY_MATRIX.md",
+        "start": 0,
+        "end": 16157,
+        "blob_bytes": 16157,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 211,
+        "line_count": 211,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0015"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "planned_bytes": 24363,
+    "planned_lines": 113,
+    "slices": [
+      {
+        "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+        "ref": "dev",
+        "path": "docs/planning/BLOCKERS.md",
+        "start": 0,
+        "end": 24363,
+        "blob_bytes": 41996,
+        "part": 1,
+        "parts": 2,
+        "first_line": 1,
+        "last_line": 113,
+        "line_count": 113,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0016"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "planned_bytes": 17633,
+    "planned_lines": 65,
+    "slices": [
+      {
+        "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+        "ref": "dev",
+        "path": "docs/planning/BLOCKERS.md",
+        "start": 24363,
+        "end": 41996,
+        "blob_bytes": 41996,
+        "part": 2,
+        "parts": 2,
+        "first_line": 114,
+        "last_line": 178,
+        "line_count": 65,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0017"
+  },
+  {
+    "phase": "01",
+    "group": "planning",
+    "profile": "decision",
+    "kind": "READ",
+    "planned_bytes": 18735,
+    "planned_lines": 66,
+    "slices": [
+      {
+        "blob": "829cd962b5b043d6e9f720ac0e4871d9b40d7857",
+        "ref": "dev",
+        "path": "docs/planning/DEPENDENCY_PROVENANCE_CANDIDATE.md",
+        "start": 0,
+        "end": 18735,
+        "blob_bytes": 18735,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 66,
+        "line_count": 66,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0018"
+  },
+  {
+    "phase": "01",
+    "group": "planning",
+    "profile": "decision",
+    "kind": "READ",
+    "planned_bytes": 6396,
+    "planned_lines": 50,
+    "slices": [
+      {
+        "blob": "c09cf3195f15b5e8aeda63c3c8b137271f35d0a3",
+        "ref": "dev",
+        "path": "docs/planning/PROVENANCE.md",
+        "start": 0,
+        "end": 6396,
+        "blob_bytes": 6396,
+        "part": 1,
+        "parts": 1,
+        "first_line": 1,
+        "last_line": 50,
+        "line_count": 50,
+        "alias_paths": []
+      }
+    ],
+    "id": "R2-0019"
+  },
+  {
+    "phase": "01",
+    "group": "phase-gate",
+    "profile": "gate",
+    "kind": "GATE",
+    "planned_bytes": 0,
+    "planned_lines": 0,
+    "slices": [],
+    "checks": [
+      "Verify phase ledger prefix, exact record blob hashes, package/range/line/byte totals and no omitted work",
+      "Decision authority / active vs historical scope",
+      "P0 features, work packages, acceptance and hardware constraints; conflicts/open items linked",
+      "Record actionable open items, owners/target package or explicit blocker; test status and next pointer"
+    ],
+    "id": "R2-0020"
+  }
+]

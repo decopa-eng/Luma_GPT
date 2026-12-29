@@ -1,0 +1,19 @@
+[
+  {
+    "phase": "10",
+    "group": "phase-gate",
+    "profile": "gate",
+    "kind": "RECONCILE",
+    "planned_bytes": 0,
+    "planned_lines": 0,
+    "slices": [],
+    "checks": [
+      "Verify phase ledger prefix, exact record blob hashes, package/range/line/byte totals and no omitted work",
+      "All 669 blobs, 1086 aliases, 769 ranges, 78932 lines, 7559471 bytes and completed-prefix ledger",
+      "All phase gate summaries and unresolved item dispositions; record hashes and source-head/delta check",
+      "No semantic certification by a machine; no product acceptance claim",
+      "Record actionable open items, owners/target package or explicit blocker; test status and next pointer"
+    ],
+    "id": "R2-0382"
+  }
+]

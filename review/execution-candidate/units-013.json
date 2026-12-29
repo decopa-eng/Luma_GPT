@@ -1,0 +1,959 @@
+[
+  {
+    "id": "R3-0149",
+    "kind": "GATE",
+    "phase": "02",
+    "inputs": [
+      "A02-018"
+    ],
+    "source_credit": 0,
+    "phase_read_count": 83,
+    "phase_cross_topics": [
+      "X17"
+    ],
+    "ordinal": 193,
+    "predecessor": "A02-018",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0150",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 71,
+    "source_bytes": 2438,
+    "source_package": "R3-0150",
+    "continuation_dependencies": [],
+    "ordinal": 194,
+    "predecessor": "R3-0149",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2438,
+        "lines": 71,
+        "points": 79,
+        "output_bytes": 2704
+      },
+      "slices": [
+        {
+          "blob": "deb925175bc24e84464645abba1d6e3285a36a2c",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/applied_light_report.hpp",
+          "start": 0,
+          "end": 928,
+          "blob_bytes": 928,
+          "first_line": 1,
+          "last_line": 26,
+          "line_count": 26,
+          "workload": {
+            "bytes": 928,
+            "lines": 26,
+            "points": 32,
+            "output_bytes": 1023
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "aabefeea02534b70c2ddd6a25de24f8e37ee21b0",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/audio_block.hpp",
+          "start": 0,
+          "end": 1510,
+          "blob_bytes": 1510,
+          "first_line": 1,
+          "last_line": 45,
+          "line_count": 45,
+          "workload": {
+            "bytes": 1510,
+            "lines": 45,
+            "points": 47,
+            "output_bytes": 1681
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2438,
+      "planned_lines": 71,
+      "continuation_dependencies": [],
+      "id": "R3-0150",
+      "predecessor": "R3-0149"
+    }
+  },
+  {
+    "id": "R3-0151",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 85,
+    "source_bytes": 2816,
+    "source_package": "R3-0151",
+    "continuation_dependencies": [],
+    "ordinal": 195,
+    "predecessor": "R3-0150",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2816,
+        "lines": 85,
+        "points": 117,
+        "output_bytes": 3138
+      },
+      "slices": [
+        {
+          "blob": "3277004d5ee90e8f8c9aa749b979e323b19b2d80",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/bounded_queue.hpp",
+          "start": 0,
+          "end": 1591,
+          "blob_bytes": 1591,
+          "first_line": 1,
+          "last_line": 47,
+          "line_count": 47,
+          "workload": {
+            "bytes": 1591,
+            "lines": 47,
+            "points": 63,
+            "output_bytes": 1770
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/checked_arithmetic.hpp",
+          "start": 0,
+          "end": 1225,
+          "blob_bytes": 1225,
+          "first_line": 1,
+          "last_line": 38,
+          "line_count": 38,
+          "workload": {
+            "bytes": 1225,
+            "lines": 38,
+            "points": 54,
+            "output_bytes": 1368
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2816,
+      "planned_lines": 85,
+      "continuation_dependencies": [],
+      "id": "R3-0151",
+      "predecessor": "R3-0150"
+    }
+  },
+  {
+    "id": "R3-0152",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 87,
+    "source_bytes": 4050,
+    "source_package": "R3-0152",
+    "continuation_dependencies": [],
+    "ordinal": 196,
+    "predecessor": "R3-0151",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4050,
+        "lines": 87,
+        "points": 124,
+        "output_bytes": 4389
+      },
+      "slices": [
+        {
+          "blob": "9a88e020d62f07be2fc7e1b2416cfdd27947aed3",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/compact_light_patch.hpp",
+          "start": 0,
+          "end": 4050,
+          "blob_bytes": 4050,
+          "first_line": 1,
+          "last_line": 87,
+          "line_count": 87,
+          "workload": {
+            "bytes": 4050,
+            "lines": 87,
+            "points": 124,
+            "output_bytes": 4389
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4050,
+      "planned_lines": 87,
+      "continuation_dependencies": [],
+      "id": "R3-0152",
+      "predecessor": "R3-0151"
+    }
+  },
+  {
+    "id": "R3-0153",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 33,
+    "source_bytes": 1159,
+    "source_package": "R3-0153",
+    "continuation_dependencies": [],
+    "ordinal": 197,
+    "predecessor": "R3-0152",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1159,
+        "lines": 33,
+        "points": 52,
+        "output_bytes": 1282
+      },
+      "slices": [
+        {
+          "blob": "93064b47d911446b11615c55d887839c7a273c1d",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/control_stamp.hpp",
+          "start": 0,
+          "end": 1159,
+          "blob_bytes": 1159,
+          "first_line": 1,
+          "last_line": 33,
+          "line_count": 33,
+          "workload": {
+            "bytes": 1159,
+            "lines": 33,
+            "points": 52,
+            "output_bytes": 1282
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1159,
+      "planned_lines": 33,
+      "continuation_dependencies": [],
+      "id": "R3-0153",
+      "predecessor": "R3-0152"
+    }
+  },
+  {
+    "id": "R3-0154",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 95,
+    "source_bytes": 3971,
+    "source_package": "R3-0154",
+    "continuation_dependencies": [],
+    "ordinal": 198,
+    "predecessor": "R3-0153",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3971,
+        "lines": 95,
+        "points": 141,
+        "output_bytes": 4333
+      },
+      "slices": [
+        {
+          "blob": "7c412aec13173f49de12e57c7f9e77e151109042",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/device_capabilities.hpp",
+          "start": 0,
+          "end": 3679,
+          "blob_bytes": 3679,
+          "first_line": 1,
+          "last_line": 82,
+          "line_count": 82,
+          "workload": {
+            "bytes": 3679,
+            "lines": 82,
+            "points": 128,
+            "output_bytes": 3998
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "75fc5be62f945a590491de3ccc10d5e47aa3722a",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/final_rgb8.hpp",
+          "start": 0,
+          "end": 292,
+          "blob_bytes": 292,
+          "first_line": 1,
+          "last_line": 13,
+          "line_count": 13,
+          "workload": {
+            "bytes": 292,
+            "lines": 13,
+            "points": 13,
+            "output_bytes": 335
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3971,
+      "planned_lines": 95,
+      "continuation_dependencies": [],
+      "id": "R3-0154",
+      "predecessor": "R3-0153"
+    }
+  },
+  {
+    "id": "R3-0155",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 18,
+    "source_bytes": 696,
+    "source_package": "R3-0155",
+    "continuation_dependencies": [],
+    "ordinal": 199,
+    "predecessor": "R3-0154",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 696,
+        "lines": 18,
+        "points": 28,
+        "output_bytes": 759
+      },
+      "slices": [
+        {
+          "blob": "9ead96c9fbafaf09bb4fdeac6f1aae0f7f7e3826",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/geometry.hpp",
+          "start": 0,
+          "end": 696,
+          "blob_bytes": 696,
+          "first_line": 1,
+          "last_line": 18,
+          "line_count": 18,
+          "workload": {
+            "bytes": 696,
+            "lines": 18,
+            "points": 28,
+            "output_bytes": 759
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 696,
+      "planned_lines": 18,
+      "continuation_dependencies": [],
+      "id": "R3-0155",
+      "predecessor": "R3-0154"
+    }
+  },
+  {
+    "id": "R3-0156",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 92,
+    "source_bytes": 3944,
+    "source_package": "R3-0156",
+    "continuation_dependencies": [],
+    "ordinal": 200,
+    "predecessor": "R3-0155",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3944,
+        "lines": 92,
+        "points": 129,
+        "output_bytes": 4303
+      },
+      "slices": [
+        {
+          "blob": "25c56c97228447fc5ecd94cc3ee320227dc87784",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/light_patch.hpp",
+          "start": 0,
+          "end": 3944,
+          "blob_bytes": 6079,
+          "first_line": 1,
+          "last_line": 92,
+          "line_count": 92,
+          "workload": {
+            "bytes": 3944,
+            "lines": 92,
+            "points": 129,
+            "output_bytes": 4303
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3944,
+      "planned_lines": 92,
+      "continuation_dependencies": [],
+      "id": "R3-0156",
+      "predecessor": "R3-0155"
+    }
+  },
+  {
+    "id": "R3-0157",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 38,
+    "source_bytes": 2135,
+    "source_package": "R3-0157",
+    "continuation_dependencies": [
+      "R3-0156"
+    ],
+    "ordinal": 201,
+    "predecessor": "R3-0156",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2135,
+        "lines": 38,
+        "points": 88,
+        "output_bytes": 2318
+      },
+      "slices": [
+        {
+          "blob": "25c56c97228447fc5ecd94cc3ee320227dc87784",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/light_patch.hpp",
+          "start": 3944,
+          "end": 6079,
+          "blob_bytes": 6079,
+          "first_line": 93,
+          "last_line": 130,
+          "line_count": 38,
+          "workload": {
+            "bytes": 2135,
+            "lines": 38,
+            "points": 88,
+            "output_bytes": 2318
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2135,
+      "planned_lines": 38,
+      "continuation_dependencies": [
+        "R3-0156"
+      ],
+      "id": "R3-0157",
+      "predecessor": "R3-0156"
+    }
+  },
+  {
+    "id": "R3-0158",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 100,
+    "source_bytes": 5404,
+    "source_package": "R3-0158",
+    "continuation_dependencies": [],
+    "ordinal": 202,
+    "predecessor": "R3-0157",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5404,
+        "lines": 100,
+        "points": 169,
+        "output_bytes": 5796
+      },
+      "slices": [
+        {
+          "blob": "dd8f6045f80961a9025436066531960976b69aa7",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/preset_catalog.hpp",
+          "start": 0,
+          "end": 5404,
+          "blob_bytes": 9568,
+          "first_line": 1,
+          "last_line": 100,
+          "line_count": 100,
+          "workload": {
+            "bytes": 5404,
+            "lines": 100,
+            "points": 169,
+            "output_bytes": 5796
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5404,
+      "planned_lines": 100,
+      "continuation_dependencies": [],
+      "id": "R3-0158",
+      "predecessor": "R3-0157"
+    }
+  },
+  {
+    "id": "R3-0159",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 67,
+    "source_bytes": 4164,
+    "source_package": "R3-0159",
+    "continuation_dependencies": [
+      "R3-0158"
+    ],
+    "ordinal": 203,
+    "predecessor": "R3-0158",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4164,
+        "lines": 67,
+        "points": 132,
+        "output_bytes": 4499
+      },
+      "slices": [
+        {
+          "blob": "dd8f6045f80961a9025436066531960976b69aa7",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/preset_catalog.hpp",
+          "start": 5404,
+          "end": 9568,
+          "blob_bytes": 9568,
+          "first_line": 101,
+          "last_line": 167,
+          "line_count": 67,
+          "workload": {
+            "bytes": 4164,
+            "lines": 67,
+            "points": 132,
+            "output_bytes": 4499
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4164,
+      "planned_lines": 67,
+      "continuation_dependencies": [
+        "R3-0158"
+      ],
+      "id": "R3-0159",
+      "predecessor": "R3-0158"
+    }
+  },
+  {
+    "id": "R3-0160",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 86,
+    "source_bytes": 3315,
+    "source_package": "R3-0160",
+    "continuation_dependencies": [],
+    "ordinal": 204,
+    "predecessor": "R3-0159",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3315,
+        "lines": 86,
+        "points": 121,
+        "output_bytes": 3641
+      },
+      "slices": [
+        {
+          "blob": "133bd3248dd4c636e03f8ad3cfde580dd29557fd",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/preset_reference.hpp",
+          "start": 0,
+          "end": 531,
+          "blob_bytes": 531,
+          "first_line": 1,
+          "last_line": 15,
+          "line_count": 15,
+          "workload": {
+            "bytes": 531,
+            "lines": 15,
+            "points": 20,
+            "output_bytes": 582
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "3ca27063713da332f25302277f29bcd1fe1fa043",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/reference_board_profile.hpp",
+          "start": 0,
+          "end": 2784,
+          "blob_bytes": 2784,
+          "first_line": 1,
+          "last_line": 71,
+          "line_count": 71,
+          "workload": {
+            "bytes": 2784,
+            "lines": 71,
+            "points": 101,
+            "output_bytes": 3059
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3315,
+      "planned_lines": 86,
+      "continuation_dependencies": [],
+      "id": "R3-0160",
+      "predecessor": "R3-0159"
+    }
+  },
+  {
+    "id": "R3-0161",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 66,
+    "source_bytes": 2493,
+    "source_package": "R3-0161",
+    "continuation_dependencies": [],
+    "ordinal": 205,
+    "predecessor": "R3-0160",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2493,
+        "lines": 66,
+        "points": 96,
+        "output_bytes": 2748
+      },
+      "slices": [
+        {
+          "blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/result.hpp",
+          "start": 0,
+          "end": 2493,
+          "blob_bytes": 2493,
+          "first_line": 1,
+          "last_line": 66,
+          "line_count": 66,
+          "workload": {
+            "bytes": 2493,
+            "lines": 66,
+            "points": 96,
+            "output_bytes": 2748
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2493,
+      "planned_lines": 66,
+      "continuation_dependencies": [],
+      "id": "R3-0161",
+      "predecessor": "R3-0160"
+    }
+  },
+  {
+    "id": "R3-0162",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 91,
+    "source_bytes": 4814,
+    "source_package": "R3-0162",
+    "continuation_dependencies": [],
+    "ordinal": 206,
+    "predecessor": "R3-0161",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4814,
+        "lines": 91,
+        "points": 157,
+        "output_bytes": 5169
+      },
+      "slices": [
+        {
+          "blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+          "start": 0,
+          "end": 4814,
+          "blob_bytes": 6100,
+          "first_line": 1,
+          "last_line": 91,
+          "line_count": 91,
+          "workload": {
+            "bytes": 4814,
+            "lines": 91,
+            "points": 157,
+            "output_bytes": 5169
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4814,
+      "planned_lines": 91,
+      "continuation_dependencies": [],
+      "id": "R3-0162",
+      "predecessor": "R3-0161"
+    }
+  },
+  {
+    "id": "R3-0163",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 23,
+    "source_bytes": 1286,
+    "source_package": "R3-0163",
+    "continuation_dependencies": [
+      "R3-0162"
+    ],
+    "ordinal": 207,
+    "predecessor": "R3-0162",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1286,
+        "lines": 23,
+        "points": 34,
+        "output_bytes": 1393
+      },
+      "slices": [
+        {
+          "blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+          "start": 4814,
+          "end": 6100,
+          "blob_bytes": 6100,
+          "first_line": 92,
+          "last_line": 114,
+          "line_count": 23,
+          "workload": {
+            "bytes": 1286,
+            "lines": 23,
+            "points": 34,
+            "output_bytes": 1393
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1286,
+      "planned_lines": 23,
+      "continuation_dependencies": [
+        "R3-0162"
+      ],
+      "id": "R3-0163",
+      "predecessor": "R3-0162"
+    }
+  },
+  {
+    "id": "R3-0164",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 79,
+    "source_bytes": 3543,
+    "source_package": "R3-0164",
+    "continuation_dependencies": [],
+    "ordinal": 208,
+    "predecessor": "R3-0163",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "contracts",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3543,
+        "lines": 79,
+        "points": 125,
+        "output_bytes": 3850
+      },
+      "slices": [
+        {
+          "blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/storage_record.hpp",
+          "start": 0,
+          "end": 3543,
+          "blob_bytes": 3543,
+          "first_line": 1,
+          "last_line": 79,
+          "line_count": 79,
+          "workload": {
+            "bytes": 3543,
+            "lines": 79,
+            "points": 125,
+            "output_bytes": 3850
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3543,
+      "planned_lines": 79,
+      "continuation_dependencies": [],
+      "id": "R3-0164",
+      "predecessor": "R3-0163"
+    }
+  }
+]

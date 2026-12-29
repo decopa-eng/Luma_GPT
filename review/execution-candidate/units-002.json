@@ -1,0 +1,934 @@
+[
+  {
+    "id": "R3-0008",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 53,
+    "source_bytes": 6173,
+    "source_package": "R3-0008",
+    "continuation_dependencies": [
+      "R3-0007"
+    ],
+    "ordinal": 17,
+    "predecessor": "R3-0007",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6173,
+        "lines": 53,
+        "points": 112,
+        "output_bytes": 6394
+      },
+      "slices": [
+        {
+          "blob": "f33cad1fb0ad6e9088770d91a1c4f52ec6cb0454",
+          "ref": "dev",
+          "path": "docs/research/FEATURE_DECISIONS.md",
+          "start": 7196,
+          "end": 13369,
+          "blob_bytes": 13369,
+          "first_line": 56,
+          "last_line": 108,
+          "line_count": 53,
+          "workload": {
+            "bytes": 6173,
+            "lines": 53,
+            "points": 112,
+            "output_bytes": 6394
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6173,
+      "planned_lines": 53,
+      "continuation_dependencies": [
+        "R3-0007"
+      ],
+      "id": "R3-0008",
+      "predecessor": "R3-0007"
+    }
+  },
+  {
+    "id": "R3-0009",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 43,
+    "source_bytes": 9294,
+    "source_package": "R3-0009",
+    "continuation_dependencies": [],
+    "ordinal": 18,
+    "predecessor": "R3-0008",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9294,
+        "lines": 43,
+        "points": 153,
+        "output_bytes": 9457
+      },
+      "slices": [
+        {
+          "blob": "52329807cf2e43ffa40175e10d0e39b705271bc7",
+          "ref": "dev",
+          "path": "docs/research/ACCEPTANCE_CRITERIA.md",
+          "start": 0,
+          "end": 9294,
+          "blob_bytes": 12057,
+          "first_line": 1,
+          "last_line": 43,
+          "line_count": 43,
+          "workload": {
+            "bytes": 9294,
+            "lines": 43,
+            "points": 153,
+            "output_bytes": 9457
+          },
+          "end_boundary": "BLANK",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9294,
+      "planned_lines": 43,
+      "continuation_dependencies": [],
+      "id": "R3-0009",
+      "predecessor": "R3-0008"
+    }
+  },
+  {
+    "id": "R3-0010",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 12,
+    "source_bytes": 2763,
+    "source_package": "R3-0010",
+    "continuation_dependencies": [
+      "R3-0009"
+    ],
+    "ordinal": 19,
+    "predecessor": "R3-0009",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2763,
+        "lines": 12,
+        "points": 33,
+        "output_bytes": 2811
+      },
+      "slices": [
+        {
+          "blob": "52329807cf2e43ffa40175e10d0e39b705271bc7",
+          "ref": "dev",
+          "path": "docs/research/ACCEPTANCE_CRITERIA.md",
+          "start": 9294,
+          "end": 12057,
+          "blob_bytes": 12057,
+          "first_line": 44,
+          "last_line": 55,
+          "line_count": 12,
+          "workload": {
+            "bytes": 2763,
+            "lines": 12,
+            "points": 33,
+            "output_bytes": 2811
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2763,
+      "planned_lines": 12,
+      "continuation_dependencies": [
+        "R3-0009"
+      ],
+      "id": "R3-0010",
+      "predecessor": "R3-0009"
+    }
+  },
+  {
+    "id": "R3-0011",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 20,
+    "source_bytes": 2775,
+    "source_package": "R3-0011",
+    "continuation_dependencies": [],
+    "ordinal": 20,
+    "predecessor": "R3-0010",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2775,
+        "lines": 20,
+        "points": 40,
+        "output_bytes": 2846
+      },
+      "slices": [
+        {
+          "blob": "75b430895542ca40d65b4af34ebfed86274c63be",
+          "ref": "dev",
+          "path": "docs/research/DUAL_RESOURCE_BUDGET.md",
+          "start": 0,
+          "end": 2775,
+          "blob_bytes": 2775,
+          "first_line": 1,
+          "last_line": 20,
+          "line_count": 20,
+          "workload": {
+            "bytes": 2775,
+            "lines": 20,
+            "points": 40,
+            "output_bytes": 2846
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2775,
+      "planned_lines": 20,
+      "continuation_dependencies": [],
+      "id": "R3-0011",
+      "predecessor": "R3-0010"
+    }
+  },
+  {
+    "id": "R3-0012",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 68,
+    "source_bytes": 7530,
+    "source_package": "R3-0012",
+    "continuation_dependencies": [],
+    "ordinal": 21,
+    "predecessor": "R3-0011",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 7530,
+        "lines": 68,
+        "points": 148,
+        "output_bytes": 7793
+      },
+      "slices": [
+        {
+          "blob": "8437fc22742f1b434ede27d54bb8d8fb1e10a4db",
+          "ref": "dev",
+          "path": "docs/research/LUMA_EFFECT_ENGINE_VISION.md",
+          "start": 0,
+          "end": 7530,
+          "blob_bytes": 21294,
+          "first_line": 1,
+          "last_line": 68,
+          "line_count": 68,
+          "workload": {
+            "bytes": 7530,
+            "lines": 68,
+            "points": 148,
+            "output_bytes": 7793
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 7530,
+      "planned_lines": 68,
+      "continuation_dependencies": [],
+      "id": "R3-0012",
+      "predecessor": "R3-0011"
+    }
+  },
+  {
+    "id": "R3-0013",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 61,
+    "source_bytes": 8594,
+    "source_package": "R3-0013",
+    "continuation_dependencies": [
+      "R3-0012"
+    ],
+    "ordinal": 22,
+    "predecessor": "R3-0012",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8594,
+        "lines": 61,
+        "points": 120,
+        "output_bytes": 8868
+      },
+      "slices": [
+        {
+          "blob": "8437fc22742f1b434ede27d54bb8d8fb1e10a4db",
+          "ref": "dev",
+          "path": "docs/research/LUMA_EFFECT_ENGINE_VISION.md",
+          "start": 7530,
+          "end": 16124,
+          "blob_bytes": 21294,
+          "first_line": 69,
+          "last_line": 129,
+          "line_count": 61,
+          "workload": {
+            "bytes": 8594,
+            "lines": 61,
+            "points": 120,
+            "output_bytes": 8868
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8594,
+      "planned_lines": 61,
+      "continuation_dependencies": [
+        "R3-0012"
+      ],
+      "id": "R3-0013",
+      "predecessor": "R3-0012"
+    }
+  },
+  {
+    "id": "R3-0014",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 38,
+    "source_bytes": 5170,
+    "source_package": "R3-0014",
+    "continuation_dependencies": [
+      "R3-0013"
+    ],
+    "ordinal": 23,
+    "predecessor": "R3-0013",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5170,
+        "lines": 38,
+        "points": 95,
+        "output_bytes": 5360
+      },
+      "slices": [
+        {
+          "blob": "8437fc22742f1b434ede27d54bb8d8fb1e10a4db",
+          "ref": "dev",
+          "path": "docs/research/LUMA_EFFECT_ENGINE_VISION.md",
+          "start": 16124,
+          "end": 21294,
+          "blob_bytes": 21294,
+          "first_line": 130,
+          "last_line": 167,
+          "line_count": 38,
+          "workload": {
+            "bytes": 5170,
+            "lines": 38,
+            "points": 95,
+            "output_bytes": 5360
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5170,
+      "planned_lines": 38,
+      "continuation_dependencies": [
+        "R3-0013"
+      ],
+      "id": "R3-0014",
+      "predecessor": "R3-0013"
+    }
+  },
+  {
+    "id": "R3-0015",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 39,
+    "source_bytes": 4959,
+    "source_package": "R3-0015",
+    "continuation_dependencies": [],
+    "ordinal": 24,
+    "predecessor": "R3-0014",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4959,
+        "lines": 39,
+        "points": 106,
+        "output_bytes": 5106
+      },
+      "slices": [
+        {
+          "blob": "3653a8e58b8ffab391efff7aeffdda5952f64699",
+          "ref": "dev",
+          "path": "docs/research/PLATFORM_PARITY.md",
+          "start": 0,
+          "end": 4959,
+          "blob_bytes": 4959,
+          "first_line": 1,
+          "last_line": 39,
+          "line_count": 39,
+          "workload": {
+            "bytes": 4959,
+            "lines": 39,
+            "points": 106,
+            "output_bytes": 5106
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4959,
+      "planned_lines": 39,
+      "continuation_dependencies": [],
+      "id": "R3-0015",
+      "predecessor": "R3-0014"
+    }
+  },
+  {
+    "id": "R3-0016",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 35,
+    "source_bytes": 6405,
+    "source_package": "R3-0016",
+    "continuation_dependencies": [],
+    "ordinal": 25,
+    "predecessor": "R3-0015",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6405,
+        "lines": 35,
+        "points": 94,
+        "output_bytes": 6536
+      },
+      "slices": [
+        {
+          "blob": "999651e4417c8ac47fb6d19a6542546f2948e592",
+          "ref": "dev",
+          "path": "docs/research/DEVELOPMENT_ROADMAP.md",
+          "start": 0,
+          "end": 6405,
+          "blob_bytes": 6405,
+          "first_line": 1,
+          "last_line": 35,
+          "line_count": 35,
+          "workload": {
+            "bytes": 6405,
+            "lines": 35,
+            "points": 94,
+            "output_bytes": 6536
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6405,
+      "planned_lines": 35,
+      "continuation_dependencies": [],
+      "id": "R3-0016",
+      "predecessor": "R3-0015"
+    }
+  },
+  {
+    "id": "R3-0017",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 58,
+    "source_bytes": 7607,
+    "source_package": "R3-0017",
+    "continuation_dependencies": [],
+    "ordinal": 26,
+    "predecessor": "R3-0016",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 7607,
+        "lines": 58,
+        "points": 160,
+        "output_bytes": 7830
+      },
+      "slices": [
+        {
+          "blob": "0157c10299d00c11e80d9c04cc7ae0d86c279c01",
+          "ref": "dev",
+          "path": "docs/research/RISK_REGISTER.md",
+          "start": 0,
+          "end": 7607,
+          "blob_bytes": 39174,
+          "first_line": 1,
+          "last_line": 58,
+          "line_count": 58,
+          "workload": {
+            "bytes": 7607,
+            "lines": 58,
+            "points": 160,
+            "output_bytes": 7830
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 7607,
+      "planned_lines": 58,
+      "continuation_dependencies": [],
+      "id": "R3-0017",
+      "predecessor": "R3-0016"
+    }
+  },
+  {
+    "id": "R3-0018",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 57,
+    "source_bytes": 9708,
+    "source_package": "R3-0018",
+    "continuation_dependencies": [
+      "R3-0017"
+    ],
+    "ordinal": 27,
+    "predecessor": "R3-0017",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9708,
+        "lines": 57,
+        "points": 150,
+        "output_bytes": 9952
+      },
+      "slices": [
+        {
+          "blob": "0157c10299d00c11e80d9c04cc7ae0d86c279c01",
+          "ref": "dev",
+          "path": "docs/research/RISK_REGISTER.md",
+          "start": 7607,
+          "end": 17315,
+          "blob_bytes": 39174,
+          "first_line": 59,
+          "last_line": 115,
+          "line_count": 57,
+          "workload": {
+            "bytes": 9708,
+            "lines": 57,
+            "points": 150,
+            "output_bytes": 9952
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 2,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9708,
+      "planned_lines": 57,
+      "continuation_dependencies": [
+        "R3-0017"
+      ],
+      "id": "R3-0018",
+      "predecessor": "R3-0017"
+    }
+  },
+  {
+    "id": "R3-0019",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 43,
+    "source_bytes": 9849,
+    "source_package": "R3-0019",
+    "continuation_dependencies": [
+      "R3-0018"
+    ],
+    "ordinal": 28,
+    "predecessor": "R3-0018",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9849,
+        "lines": 43,
+        "points": 128,
+        "output_bytes": 10064
+      },
+      "slices": [
+        {
+          "blob": "0157c10299d00c11e80d9c04cc7ae0d86c279c01",
+          "ref": "dev",
+          "path": "docs/research/RISK_REGISTER.md",
+          "start": 17315,
+          "end": 27164,
+          "blob_bytes": 39174,
+          "first_line": 116,
+          "last_line": 158,
+          "line_count": 43,
+          "workload": {
+            "bytes": 9849,
+            "lines": 43,
+            "points": 128,
+            "output_bytes": 10064
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 3,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9849,
+      "planned_lines": 43,
+      "continuation_dependencies": [
+        "R3-0018"
+      ],
+      "id": "R3-0019",
+      "predecessor": "R3-0018"
+    }
+  },
+  {
+    "id": "R3-0020",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 36,
+    "source_bytes": 9492,
+    "source_package": "R3-0020",
+    "continuation_dependencies": [
+      "R3-0019"
+    ],
+    "ordinal": 29,
+    "predecessor": "R3-0019",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9492,
+        "lines": 36,
+        "points": 119,
+        "output_bytes": 9672
+      },
+      "slices": [
+        {
+          "blob": "0157c10299d00c11e80d9c04cc7ae0d86c279c01",
+          "ref": "dev",
+          "path": "docs/research/RISK_REGISTER.md",
+          "start": 27164,
+          "end": 36656,
+          "blob_bytes": 39174,
+          "first_line": 159,
+          "last_line": 194,
+          "line_count": 36,
+          "workload": {
+            "bytes": 9492,
+            "lines": 36,
+            "points": 119,
+            "output_bytes": 9672
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 4,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9492,
+      "planned_lines": 36,
+      "continuation_dependencies": [
+        "R3-0019"
+      ],
+      "id": "R3-0020",
+      "predecessor": "R3-0019"
+    }
+  },
+  {
+    "id": "R3-0021",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 7,
+    "source_bytes": 2518,
+    "source_package": "R3-0021",
+    "continuation_dependencies": [
+      "R3-0020"
+    ],
+    "ordinal": 30,
+    "predecessor": "R3-0020",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2518,
+        "lines": 7,
+        "points": 27,
+        "output_bytes": 2553
+      },
+      "slices": [
+        {
+          "blob": "0157c10299d00c11e80d9c04cc7ae0d86c279c01",
+          "ref": "dev",
+          "path": "docs/research/RISK_REGISTER.md",
+          "start": 36656,
+          "end": 39174,
+          "blob_bytes": 39174,
+          "first_line": 195,
+          "last_line": 201,
+          "line_count": 7,
+          "workload": {
+            "bytes": 2518,
+            "lines": 7,
+            "points": 27,
+            "output_bytes": 2553
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 5,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2518,
+      "planned_lines": 7,
+      "continuation_dependencies": [
+        "R3-0020"
+      ],
+      "id": "R3-0021",
+      "predecessor": "R3-0020"
+    }
+  },
+  {
+    "id": "R3-0022",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 26,
+    "source_bytes": 9914,
+    "source_package": "R3-0022",
+    "continuation_dependencies": [],
+    "ordinal": 31,
+    "predecessor": "R3-0021",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9914,
+        "lines": 26,
+        "points": 126,
+        "output_bytes": 10009
+      },
+      "slices": [
+        {
+          "blob": "6f4607f858eb586d4a6bb3dc7cb2d66766d7aef0",
+          "ref": "dev",
+          "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+          "start": 0,
+          "end": 9914,
+          "blob_bytes": 45654,
+          "first_line": 1,
+          "last_line": 26,
+          "line_count": 26,
+          "workload": {
+            "bytes": 9914,
+            "lines": 26,
+            "points": 126,
+            "output_bytes": 10009
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": false,
+          "part": 1,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9914,
+      "planned_lines": 26,
+      "continuation_dependencies": [],
+      "id": "R3-0022",
+      "predecessor": "R3-0021"
+    }
+  },
+  {
+    "id": "R3-0023",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 23,
+    "source_bytes": 9716,
+    "source_package": "R3-0023",
+    "continuation_dependencies": [
+      "R3-0022"
+    ],
+    "ordinal": 32,
+    "predecessor": "R3-0022",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9716,
+        "lines": 23,
+        "points": 130,
+        "output_bytes": 9808
+      },
+      "slices": [
+        {
+          "blob": "6f4607f858eb586d4a6bb3dc7cb2d66766d7aef0",
+          "ref": "dev",
+          "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+          "start": 9914,
+          "end": 19630,
+          "blob_bytes": 45654,
+          "first_line": 27,
+          "last_line": 49,
+          "line_count": 23,
+          "workload": {
+            "bytes": 9716,
+            "lines": 23,
+            "points": 130,
+            "output_bytes": 9808
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 2,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9716,
+      "planned_lines": 23,
+      "continuation_dependencies": [
+        "R3-0022"
+      ],
+      "id": "R3-0023",
+      "predecessor": "R3-0022"
+    }
+  }
+]

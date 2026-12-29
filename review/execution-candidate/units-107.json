@@ -1,0 +1,588 @@
+[
+  {
+    "id": "R3-1358",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 84,
+    "source_bytes": 2774,
+    "source_package": "R3-1358",
+    "continuation_dependencies": [],
+    "ordinal": 1697,
+    "predecessor": "R3-1357",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2774,
+        "lines": 84,
+        "points": 112,
+        "output_bytes": 3101
+      },
+      "slices": [
+        {
+          "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+          "ref": "validation",
+          "path": "tools/audit_qualification.py",
+          "start": 0,
+          "end": 2774,
+          "blob_bytes": 20353,
+          "first_line": 1,
+          "last_line": 84,
+          "line_count": 84,
+          "workload": {
+            "bytes": 2774,
+            "lines": 84,
+            "points": 112,
+            "output_bytes": 3101
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2774,
+      "planned_lines": 84,
+      "continuation_dependencies": [],
+      "id": "R3-1358",
+      "predecessor": "R3-1357"
+    }
+  },
+  {
+    "id": "R3-1359",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 95,
+    "source_bytes": 5797,
+    "source_package": "R3-1359",
+    "continuation_dependencies": [
+      "R3-1358"
+    ],
+    "ordinal": 1698,
+    "predecessor": "R3-1358",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5797,
+        "lines": 95,
+        "points": 167,
+        "output_bytes": 6257
+      },
+      "slices": [
+        {
+          "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+          "ref": "validation",
+          "path": "tools/audit_qualification.py",
+          "start": 2774,
+          "end": 8571,
+          "blob_bytes": 20353,
+          "first_line": 85,
+          "last_line": 179,
+          "line_count": 95,
+          "workload": {
+            "bytes": 5797,
+            "lines": 95,
+            "points": 167,
+            "output_bytes": 6257
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5797,
+      "planned_lines": 95,
+      "continuation_dependencies": [
+        "R3-1358"
+      ],
+      "id": "R3-1359",
+      "predecessor": "R3-1358"
+    }
+  },
+  {
+    "id": "R3-1360",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 83,
+    "source_bytes": 4534,
+    "source_package": "R3-1360",
+    "continuation_dependencies": [
+      "R3-1359"
+    ],
+    "ordinal": 1699,
+    "predecessor": "R3-1359",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4534,
+        "lines": 83,
+        "points": 147,
+        "output_bytes": 4949
+      },
+      "slices": [
+        {
+          "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+          "ref": "validation",
+          "path": "tools/audit_qualification.py",
+          "start": 8571,
+          "end": 13105,
+          "blob_bytes": 20353,
+          "first_line": 180,
+          "last_line": 262,
+          "line_count": 83,
+          "workload": {
+            "bytes": 4534,
+            "lines": 83,
+            "points": 147,
+            "output_bytes": 4949
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4534,
+      "planned_lines": 83,
+      "continuation_dependencies": [
+        "R3-1359"
+      ],
+      "id": "R3-1360",
+      "predecessor": "R3-1359"
+    }
+  },
+  {
+    "id": "R3-1361",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 6570,
+    "source_package": "R3-1361",
+    "continuation_dependencies": [
+      "R3-1360"
+    ],
+    "ordinal": 1700,
+    "predecessor": "R3-1360",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6570,
+        "lines": 99,
+        "points": 179,
+        "output_bytes": 7065
+      },
+      "slices": [
+        {
+          "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+          "ref": "validation",
+          "path": "tools/audit_qualification.py",
+          "start": 13105,
+          "end": 19675,
+          "blob_bytes": 20353,
+          "first_line": 263,
+          "last_line": 361,
+          "line_count": 99,
+          "workload": {
+            "bytes": 6570,
+            "lines": 99,
+            "points": 179,
+            "output_bytes": 7065
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 4,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6570,
+      "planned_lines": 99,
+      "continuation_dependencies": [
+        "R3-1360"
+      ],
+      "id": "R3-1361",
+      "predecessor": "R3-1360"
+    }
+  },
+  {
+    "id": "R3-1362",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 16,
+    "source_bytes": 678,
+    "source_package": "R3-1362",
+    "continuation_dependencies": [
+      "R3-1361"
+    ],
+    "ordinal": 1701,
+    "predecessor": "R3-1361",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 678,
+        "lines": 16,
+        "points": 22,
+        "output_bytes": 758
+      },
+      "slices": [
+        {
+          "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+          "ref": "validation",
+          "path": "tools/audit_qualification.py",
+          "start": 19675,
+          "end": 20353,
+          "blob_bytes": 20353,
+          "first_line": 362,
+          "last_line": 377,
+          "line_count": 16,
+          "workload": {
+            "bytes": 678,
+            "lines": 16,
+            "points": 22,
+            "output_bytes": 758
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 5,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 678,
+      "planned_lines": 16,
+      "continuation_dependencies": [
+        "R3-1361"
+      ],
+      "id": "R3-1362",
+      "predecessor": "R3-1361"
+    }
+  },
+  {
+    "id": "R3-1363",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 5100,
+    "source_package": "R3-1363",
+    "continuation_dependencies": [],
+    "ordinal": 1702,
+    "predecessor": "R3-1362",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5100,
+        "lines": 99,
+        "points": 155,
+        "output_bytes": 5487
+      },
+      "slices": [
+        {
+          "blob": "32ad0337132be7a6dc5e9f0ed096e4099e1dacb7",
+          "ref": "validation",
+          "path": "tools/build_qualification.py",
+          "start": 0,
+          "end": 5100,
+          "blob_bytes": 5148,
+          "first_line": 1,
+          "last_line": 99,
+          "line_count": 99,
+          "workload": {
+            "bytes": 5100,
+            "lines": 99,
+            "points": 155,
+            "output_bytes": 5487
+          },
+          "end_boundary": "BLANK",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5100,
+      "planned_lines": 99,
+      "continuation_dependencies": [],
+      "id": "R3-1363",
+      "predecessor": "R3-1362"
+    }
+  },
+  {
+    "id": "R3-1364",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 2,
+    "source_bytes": 48,
+    "source_package": "R3-1364",
+    "continuation_dependencies": [
+      "R3-1363"
+    ],
+    "ordinal": 1703,
+    "predecessor": "R3-1363",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 48,
+        "lines": 2,
+        "points": 3,
+        "output_bytes": 58
+      },
+      "slices": [
+        {
+          "blob": "32ad0337132be7a6dc5e9f0ed096e4099e1dacb7",
+          "ref": "validation",
+          "path": "tools/build_qualification.py",
+          "start": 5100,
+          "end": 5148,
+          "blob_bytes": 5148,
+          "first_line": 100,
+          "last_line": 101,
+          "line_count": 2,
+          "workload": {
+            "bytes": 48,
+            "lines": 2,
+            "points": 3,
+            "output_bytes": 58
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 48,
+      "planned_lines": 2,
+      "continuation_dependencies": [
+        "R3-1363"
+      ],
+      "id": "R3-1364",
+      "predecessor": "R3-1363"
+    }
+  },
+  {
+    "id": "C-X18-001",
+    "kind": "CROSS",
+    "phase": "09",
+    "inputs": [
+      "R3-0134",
+      "R3-0203",
+      "R3-0204",
+      "R3-0205",
+      "R3-0206",
+      "R3-0207"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X18",
+    "question": "Compare independent ACK repair with active implementation and identify equivalence limits.",
+    "ordinal": 1704,
+    "predecessor": "R3-1364",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X18-002",
+    "kind": "CROSS",
+    "phase": "09",
+    "inputs": [
+      "R3-0208",
+      "R3-1287",
+      "R3-1288",
+      "R3-1289",
+      "R3-1290",
+      "R3-1291"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X18",
+    "question": "Compare independent ACK repair with active implementation and identify equivalence limits.",
+    "ordinal": 1705,
+    "predecessor": "C-X18-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X18-003",
+    "kind": "CROSS",
+    "phase": "09",
+    "inputs": [
+      "C-X18-001",
+      "C-X18-002",
+      "R3-1292"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X18",
+    "question": "Compare independent ACK repair with active implementation and identify equivalence limits.",
+    "ordinal": 1706,
+    "predecessor": "C-X18-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A09-001",
+    "kind": "ROLLUP",
+    "phase": "09",
+    "inputs": [
+      "R3-1121",
+      "R3-1122",
+      "R3-1123",
+      "R3-1124",
+      "R3-1125",
+      "R3-1126"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1707,
+    "predecessor": "C-X18-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A09-002",
+    "kind": "ROLLUP",
+    "phase": "09",
+    "inputs": [
+      "R3-1127",
+      "R3-1128",
+      "R3-1129",
+      "R3-1130",
+      "R3-1131",
+      "R3-1132"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1708,
+    "predecessor": "A09-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A09-003",
+    "kind": "ROLLUP",
+    "phase": "09",
+    "inputs": [
+      "R3-1133",
+      "R3-1134",
+      "R3-1135",
+      "R3-1136",
+      "R3-1137",
+      "R3-1138"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1709,
+    "predecessor": "A09-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A09-004",
+    "kind": "ROLLUP",
+    "phase": "09",
+    "inputs": [
+      "R3-1139",
+      "R3-1140",
+      "R3-1141",
+      "R3-1142",
+      "R3-1143",
+      "R3-1144"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1710,
+    "predecessor": "A09-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A09-005",
+    "kind": "ROLLUP",
+    "phase": "09",
+    "inputs": [
+      "R3-1145",
+      "R3-1146",
+      "R3-1147",
+      "R3-1148",
+      "R3-1149",
+      "R3-1150"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1711,
+    "predecessor": "A09-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A09-006",
+    "kind": "ROLLUP",
+    "phase": "09",
+    "inputs": [
+      "R3-1151",
+      "R3-1152",
+      "R3-1153",
+      "R3-1154",
+      "R3-1155",
+      "R3-1156"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1712,
+    "predecessor": "A09-005",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

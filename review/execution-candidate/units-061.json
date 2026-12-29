@@ -1,0 +1,990 @@
+[
+  {
+    "id": "R3-0808",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 49,
+    "source_bytes": 3206,
+    "source_package": "R3-0808",
+    "continuation_dependencies": [],
+    "ordinal": 961,
+    "predecessor": "R3-0807",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3206,
+        "lines": 49,
+        "points": 95,
+        "output_bytes": 3393
+      },
+      "slices": [
+        {
+          "blob": "6d7ad29e858d11936c492411b36afaa7310f9632",
+          "ref": "dev",
+          "path": "tests/unit/test_applied_light_observation_mutants.py",
+          "start": 0,
+          "end": 3206,
+          "blob_bytes": 3206,
+          "first_line": 1,
+          "last_line": 49,
+          "line_count": 49,
+          "workload": {
+            "bytes": 3206,
+            "lines": 49,
+            "points": 95,
+            "output_bytes": 3393
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3206,
+      "planned_lines": 49,
+      "continuation_dependencies": [],
+      "id": "R3-0808",
+      "predecessor": "R3-0807"
+    }
+  },
+  {
+    "id": "R3-0809",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 54,
+    "source_bytes": 4302,
+    "source_package": "R3-0809",
+    "continuation_dependencies": [],
+    "ordinal": 962,
+    "predecessor": "R3-0808",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4302,
+        "lines": 54,
+        "points": 127,
+        "output_bytes": 4509
+      },
+      "slices": [
+        {
+          "blob": "c037013721d77663e8b3ab1bf3eb1d84b1851ffa",
+          "ref": "dev",
+          "path": "tests/unit/test_audio_consumer_mutants.py",
+          "start": 0,
+          "end": 4302,
+          "blob_bytes": 4302,
+          "first_line": 1,
+          "last_line": 54,
+          "line_count": 54,
+          "workload": {
+            "bytes": 4302,
+            "lines": 54,
+            "points": 127,
+            "output_bytes": 4509
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4302,
+      "planned_lines": 54,
+      "continuation_dependencies": [],
+      "id": "R3-0809",
+      "predecessor": "R3-0808"
+    }
+  },
+  {
+    "id": "R3-0810",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 75,
+    "source_bytes": 4931,
+    "source_package": "R3-0810",
+    "continuation_dependencies": [],
+    "ordinal": 963,
+    "predecessor": "R3-0809",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4931,
+        "lines": 75,
+        "points": 161,
+        "output_bytes": 5213
+      },
+      "slices": [
+        {
+          "blob": "7e6dee3eef09c44c6506cccbb997cc984e80904f",
+          "ref": "dev",
+          "path": "tests/unit/test_audio_ingress_mutants.py",
+          "start": 0,
+          "end": 3151,
+          "blob_bytes": 3151,
+          "first_line": 1,
+          "last_line": 44,
+          "line_count": 44,
+          "workload": {
+            "bytes": 3151,
+            "lines": 44,
+            "points": 102,
+            "output_bytes": 3318
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "92e9e3b7283fe8522bd30e133dbd260e8bdae309",
+          "ref": "dev",
+          "path": "tests/unit/test_audio_modulation_timing_mutants.py",
+          "start": 0,
+          "end": 1780,
+          "blob_bytes": 1780,
+          "first_line": 1,
+          "last_line": 31,
+          "line_count": 31,
+          "workload": {
+            "bytes": 1780,
+            "lines": 31,
+            "points": 59,
+            "output_bytes": 1895
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4931,
+      "planned_lines": 75,
+      "continuation_dependencies": [],
+      "id": "R3-0810",
+      "predecessor": "R3-0809"
+    }
+  },
+  {
+    "id": "R3-0811",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 82,
+    "source_bytes": 5769,
+    "source_package": "R3-0811",
+    "continuation_dependencies": [],
+    "ordinal": 964,
+    "predecessor": "R3-0810",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5769,
+        "lines": 82,
+        "points": 181,
+        "output_bytes": 6079
+      },
+      "slices": [
+        {
+          "blob": "2ccd020ed998997ebac9a3c23d124ad58b64c569",
+          "ref": "dev",
+          "path": "tests/unit/test_audio_restart_mutants.py",
+          "start": 0,
+          "end": 3622,
+          "blob_bytes": 3622,
+          "first_line": 1,
+          "last_line": 45,
+          "line_count": 45,
+          "workload": {
+            "bytes": 3622,
+            "lines": 45,
+            "points": 110,
+            "output_bytes": 3793
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "f730e640e171128ef31da10803f088cab81d6e34",
+          "ref": "dev",
+          "path": "tests/unit/test_audio_spectral_mutants.py",
+          "start": 0,
+          "end": 2147,
+          "blob_bytes": 2147,
+          "first_line": 1,
+          "last_line": 37,
+          "line_count": 37,
+          "workload": {
+            "bytes": 2147,
+            "lines": 37,
+            "points": 71,
+            "output_bytes": 2286
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5769,
+      "planned_lines": 82,
+      "continuation_dependencies": [],
+      "id": "R3-0811",
+      "predecessor": "R3-0810"
+    }
+  },
+  {
+    "id": "R3-0812",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 84,
+    "source_bytes": 4828,
+    "source_package": "R3-0812",
+    "continuation_dependencies": [],
+    "ordinal": 965,
+    "predecessor": "R3-0811",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4828,
+        "lines": 84,
+        "points": 141,
+        "output_bytes": 5146
+      },
+      "slices": [
+        {
+          "blob": "ab6d50d7b17e917336c362f86caedbc899cc207e",
+          "ref": "dev",
+          "path": "tests/unit/test_audio_stream_mutants.py",
+          "start": 0,
+          "end": 2302,
+          "blob_bytes": 2302,
+          "first_line": 1,
+          "last_line": 37,
+          "line_count": 37,
+          "workload": {
+            "bytes": 2302,
+            "lines": 37,
+            "points": 68,
+            "output_bytes": 2441
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "a19dac07e872c766bdb7b5108b3e132dd5f11bf5",
+          "ref": "dev",
+          "path": "tests/unit/test_basic_effects_mutants.py",
+          "start": 0,
+          "end": 2526,
+          "blob_bytes": 2526,
+          "first_line": 1,
+          "last_line": 47,
+          "line_count": 47,
+          "workload": {
+            "bytes": 2526,
+            "lines": 47,
+            "points": 73,
+            "output_bytes": 2705
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4828,
+      "planned_lines": 84,
+      "continuation_dependencies": [],
+      "id": "R3-0812",
+      "predecessor": "R3-0811"
+    }
+  },
+  {
+    "id": "R3-0813",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 49,
+    "source_bytes": 2517,
+    "source_package": "R3-0813",
+    "continuation_dependencies": [],
+    "ordinal": 966,
+    "predecessor": "R3-0812",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2517,
+        "lines": 49,
+        "points": 83,
+        "output_bytes": 2704
+      },
+      "slices": [
+        {
+          "blob": "a2fbf4b42ac6eca388ba20eee23b7929ac92d201",
+          "ref": "dev",
+          "path": "tests/unit/test_color_mapping_mutants.py",
+          "start": 0,
+          "end": 2517,
+          "blob_bytes": 2517,
+          "first_line": 1,
+          "last_line": 49,
+          "line_count": 49,
+          "workload": {
+            "bytes": 2517,
+            "lines": 49,
+            "points": 83,
+            "output_bytes": 2704
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2517,
+      "planned_lines": 49,
+      "continuation_dependencies": [],
+      "id": "R3-0813",
+      "predecessor": "R3-0812"
+    }
+  },
+  {
+    "id": "R3-0814",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 67,
+    "source_bytes": 4088,
+    "source_package": "R3-0814",
+    "continuation_dependencies": [],
+    "ordinal": 967,
+    "predecessor": "R3-0813",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4088,
+        "lines": 67,
+        "points": 112,
+        "output_bytes": 4347
+      },
+      "slices": [
+        {
+          "blob": "7ca416a0130ffa03e373e460a3056b34f8493f39",
+          "ref": "dev",
+          "path": "tests/unit/test_compact_command_mutants.py",
+          "start": 0,
+          "end": 4088,
+          "blob_bytes": 4088,
+          "first_line": 1,
+          "last_line": 67,
+          "line_count": 67,
+          "workload": {
+            "bytes": 4088,
+            "lines": 67,
+            "points": 112,
+            "output_bytes": 4347
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4088,
+      "planned_lines": 67,
+      "continuation_dependencies": [],
+      "id": "R3-0814",
+      "predecessor": "R3-0813"
+    }
+  },
+  {
+    "id": "R3-0815",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 52,
+    "source_bytes": 3406,
+    "source_package": "R3-0815",
+    "continuation_dependencies": [],
+    "ordinal": 968,
+    "predecessor": "R3-0814",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3406,
+        "lines": 52,
+        "points": 150,
+        "output_bytes": 3605
+      },
+      "slices": [
+        {
+          "blob": "13649891c2db8c038aaf201c20cdccb3c5df8906",
+          "ref": "dev",
+          "path": "tests/unit/test_consent_admission_mutants.py",
+          "start": 0,
+          "end": 3406,
+          "blob_bytes": 5390,
+          "first_line": 1,
+          "last_line": 52,
+          "line_count": 52,
+          "workload": {
+            "bytes": 3406,
+            "lines": 52,
+            "points": 150,
+            "output_bytes": 3605
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3406,
+      "planned_lines": 52,
+      "continuation_dependencies": [],
+      "id": "R3-0815",
+      "predecessor": "R3-0814"
+    }
+  },
+  {
+    "id": "R3-0816",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 34,
+    "source_bytes": 1984,
+    "source_package": "R3-0816",
+    "continuation_dependencies": [
+      "R3-0815"
+    ],
+    "ordinal": 969,
+    "predecessor": "R3-0815",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1984,
+        "lines": 34,
+        "points": 68,
+        "output_bytes": 2120
+      },
+      "slices": [
+        {
+          "blob": "13649891c2db8c038aaf201c20cdccb3c5df8906",
+          "ref": "dev",
+          "path": "tests/unit/test_consent_admission_mutants.py",
+          "start": 3406,
+          "end": 5390,
+          "blob_bytes": 5390,
+          "first_line": 53,
+          "last_line": 86,
+          "line_count": 34,
+          "workload": {
+            "bytes": 1984,
+            "lines": 34,
+            "points": 68,
+            "output_bytes": 2120
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1984,
+      "planned_lines": 34,
+      "continuation_dependencies": [
+        "R3-0815"
+      ],
+      "id": "R3-0816",
+      "predecessor": "R3-0815"
+    }
+  },
+  {
+    "id": "R3-0817",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 57,
+    "source_bytes": 3989,
+    "source_package": "R3-0817",
+    "continuation_dependencies": [],
+    "ordinal": 970,
+    "predecessor": "R3-0816",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3989,
+        "lines": 57,
+        "points": 119,
+        "output_bytes": 4208
+      },
+      "slices": [
+        {
+          "blob": "9164a6c91bcfc96307332c915e34c071d0c49c09",
+          "ref": "dev",
+          "path": "tests/unit/test_effect_scene_transaction_mutants.py",
+          "start": 0,
+          "end": 3989,
+          "blob_bytes": 3989,
+          "first_line": 1,
+          "last_line": 57,
+          "line_count": 57,
+          "workload": {
+            "bytes": 3989,
+            "lines": 57,
+            "points": 119,
+            "output_bytes": 4208
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3989,
+      "planned_lines": 57,
+      "continuation_dependencies": [],
+      "id": "R3-0817",
+      "predecessor": "R3-0816"
+    }
+  },
+  {
+    "id": "R3-0818",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 91,
+    "source_bytes": 5224,
+    "source_package": "R3-0818",
+    "continuation_dependencies": [],
+    "ordinal": 971,
+    "predecessor": "R3-0817",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5224,
+        "lines": 91,
+        "points": 170,
+        "output_bytes": 5570
+      },
+      "slices": [
+        {
+          "blob": "38fe4887093cfc885ab74ab3035e6db4fc657c72",
+          "ref": "dev",
+          "path": "tests/unit/test_fixed_byte_pool_mutants.py",
+          "start": 0,
+          "end": 2697,
+          "blob_bytes": 2697,
+          "first_line": 1,
+          "last_line": 46,
+          "line_count": 46,
+          "workload": {
+            "bytes": 2697,
+            "lines": 46,
+            "points": 85,
+            "output_bytes": 2872
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "b147bce92908e58f98d25f40c9132d7384186242",
+          "ref": "dev",
+          "path": "tests/unit/test_frame_pacer_mutants.py",
+          "start": 0,
+          "end": 2527,
+          "blob_bytes": 2527,
+          "first_line": 1,
+          "last_line": 45,
+          "line_count": 45,
+          "workload": {
+            "bytes": 2527,
+            "lines": 45,
+            "points": 85,
+            "output_bytes": 2698
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5224,
+      "planned_lines": 91,
+      "continuation_dependencies": [],
+      "id": "R3-0818",
+      "predecessor": "R3-0817"
+    }
+  },
+  {
+    "id": "R3-0819",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 45,
+    "source_bytes": 2475,
+    "source_package": "R3-0819",
+    "continuation_dependencies": [],
+    "ordinal": 972,
+    "predecessor": "R3-0818",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2475,
+        "lines": 45,
+        "points": 78,
+        "output_bytes": 2646
+      },
+      "slices": [
+        {
+          "blob": "21f7c13cba73b6bc0a87f3f83a47e05ea7dec0f2",
+          "ref": "dev",
+          "path": "tests/unit/test_frame_slot_mutants.py",
+          "start": 0,
+          "end": 2475,
+          "blob_bytes": 2475,
+          "first_line": 1,
+          "last_line": 45,
+          "line_count": 45,
+          "workload": {
+            "bytes": 2475,
+            "lines": 45,
+            "points": 78,
+            "output_bytes": 2646
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2475,
+      "planned_lines": 45,
+      "continuation_dependencies": [],
+      "id": "R3-0819",
+      "predecessor": "R3-0818"
+    }
+  },
+  {
+    "id": "R3-0820",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 55,
+    "source_bytes": 3682,
+    "source_package": "R3-0820",
+    "continuation_dependencies": [],
+    "ordinal": 973,
+    "predecessor": "R3-0819",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3682,
+        "lines": 55,
+        "points": 114,
+        "output_bytes": 3893
+      },
+      "slices": [
+        {
+          "blob": "a75dea81a4e6018ab624af7667c1876551b4d9e3",
+          "ref": "dev",
+          "path": "tests/unit/test_generated_render_mutants.py",
+          "start": 0,
+          "end": 3682,
+          "blob_bytes": 3682,
+          "first_line": 1,
+          "last_line": 55,
+          "line_count": 55,
+          "workload": {
+            "bytes": 3682,
+            "lines": 55,
+            "points": 114,
+            "output_bytes": 3893
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3682,
+      "planned_lines": 55,
+      "continuation_dependencies": [],
+      "id": "R3-0820",
+      "predecessor": "R3-0819"
+    }
+  },
+  {
+    "id": "R3-0821",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 42,
+    "source_bytes": 2652,
+    "source_package": "R3-0821",
+    "continuation_dependencies": [],
+    "ordinal": 974,
+    "predecessor": "R3-0820",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2652,
+        "lines": 42,
+        "points": 82,
+        "output_bytes": 2811
+      },
+      "slices": [
+        {
+          "blob": "78385d48d7d02743a591a70347d169e343ac5527",
+          "ref": "dev",
+          "path": "tests/unit/test_grouped_render_mutants.py",
+          "start": 0,
+          "end": 2652,
+          "blob_bytes": 2652,
+          "first_line": 1,
+          "last_line": 42,
+          "line_count": 42,
+          "workload": {
+            "bytes": 2652,
+            "lines": 42,
+            "points": 82,
+            "output_bytes": 2811
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2652,
+      "planned_lines": 42,
+      "continuation_dependencies": [],
+      "id": "R3-0821",
+      "predecessor": "R3-0820"
+    }
+  },
+  {
+    "id": "R3-0822",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 62,
+    "source_bytes": 4376,
+    "source_package": "R3-0822",
+    "continuation_dependencies": [],
+    "ordinal": 975,
+    "predecessor": "R3-0821",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4376,
+        "lines": 62,
+        "points": 150,
+        "output_bytes": 4615
+      },
+      "slices": [
+        {
+          "blob": "cd84a625785895f387f944315109363edf0be5e8",
+          "ref": "dev",
+          "path": "tests/unit/test_history_checkpoint_mutants.py",
+          "start": 0,
+          "end": 4376,
+          "blob_bytes": 4376,
+          "first_line": 1,
+          "last_line": 62,
+          "line_count": 62,
+          "workload": {
+            "bytes": 4376,
+            "lines": 62,
+            "points": 150,
+            "output_bytes": 4615
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4376,
+      "planned_lines": 62,
+      "continuation_dependencies": [],
+      "id": "R3-0822",
+      "predecessor": "R3-0821"
+    }
+  },
+  {
+    "id": "R3-0823",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 61,
+    "source_bytes": 3986,
+    "source_package": "R3-0823",
+    "continuation_dependencies": [],
+    "ordinal": 976,
+    "predecessor": "R3-0822",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3986,
+        "lines": 61,
+        "points": 113,
+        "output_bytes": 4221
+      },
+      "slices": [
+        {
+          "blob": "929d1db9be03bebf3e53fbc8ec4c84220ebb4256",
+          "ref": "dev",
+          "path": "tests/unit/test_independent_segments_mutants.py",
+          "start": 0,
+          "end": 3986,
+          "blob_bytes": 3986,
+          "first_line": 1,
+          "last_line": 61,
+          "line_count": 61,
+          "workload": {
+            "bytes": 3986,
+            "lines": 61,
+            "points": 113,
+            "output_bytes": 4221
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3986,
+      "planned_lines": 61,
+      "continuation_dependencies": [],
+      "id": "R3-0823",
+      "predecessor": "R3-0822"
+    }
+  }
+]

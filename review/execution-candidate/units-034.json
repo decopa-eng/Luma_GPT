@@ -1,0 +1,942 @@
+[
+  {
+    "id": "R3-0410",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 5478,
+    "source_package": "R3-0410",
+    "continuation_dependencies": [],
+    "ordinal": 529,
+    "predecessor": "R3-0409",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5478,
+        "lines": 99,
+        "points": 147,
+        "output_bytes": 5865
+      },
+      "slices": [
+        {
+          "blob": "4cfc7578397d865bcc020a9361e651bffee4f850",
+          "ref": "dev",
+          "path": "tools/qualify_sdk_transport.py",
+          "start": 0,
+          "end": 5478,
+          "blob_bytes": 19907,
+          "first_line": 1,
+          "last_line": 99,
+          "line_count": 99,
+          "workload": {
+            "bytes": 5478,
+            "lines": 99,
+            "points": 147,
+            "output_bytes": 5865
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5478,
+      "planned_lines": 99,
+      "continuation_dependencies": [],
+      "id": "R3-0410",
+      "predecessor": "R3-0409"
+    }
+  },
+  {
+    "id": "R3-0411",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 91,
+    "source_bytes": 5573,
+    "source_package": "R3-0411",
+    "continuation_dependencies": [
+      "R3-0410"
+    ],
+    "ordinal": 530,
+    "predecessor": "R3-0410",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5573,
+        "lines": 91,
+        "points": 152,
+        "output_bytes": 6028
+      },
+      "slices": [
+        {
+          "blob": "4cfc7578397d865bcc020a9361e651bffee4f850",
+          "ref": "dev",
+          "path": "tools/qualify_sdk_transport.py",
+          "start": 5478,
+          "end": 11051,
+          "blob_bytes": 19907,
+          "first_line": 100,
+          "last_line": 190,
+          "line_count": 91,
+          "workload": {
+            "bytes": 5573,
+            "lines": 91,
+            "points": 152,
+            "output_bytes": 6028
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5573,
+      "planned_lines": 91,
+      "continuation_dependencies": [
+        "R3-0410"
+      ],
+      "id": "R3-0411",
+      "predecessor": "R3-0410"
+    }
+  },
+  {
+    "id": "R3-0412",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 5364,
+    "source_package": "R3-0412",
+    "continuation_dependencies": [
+      "R3-0411"
+    ],
+    "ordinal": 531,
+    "predecessor": "R3-0411",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5364,
+        "lines": 93,
+        "points": 155,
+        "output_bytes": 5829
+      },
+      "slices": [
+        {
+          "blob": "4cfc7578397d865bcc020a9361e651bffee4f850",
+          "ref": "dev",
+          "path": "tools/qualify_sdk_transport.py",
+          "start": 11051,
+          "end": 16415,
+          "blob_bytes": 19907,
+          "first_line": 191,
+          "last_line": 283,
+          "line_count": 93,
+          "workload": {
+            "bytes": 5364,
+            "lines": 93,
+            "points": 155,
+            "output_bytes": 5829
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5364,
+      "planned_lines": 93,
+      "continuation_dependencies": [
+        "R3-0411"
+      ],
+      "id": "R3-0412",
+      "predecessor": "R3-0411"
+    }
+  },
+  {
+    "id": "R3-0413",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 53,
+    "source_bytes": 3492,
+    "source_package": "R3-0413",
+    "continuation_dependencies": [
+      "R3-0412"
+    ],
+    "ordinal": 532,
+    "predecessor": "R3-0412",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3492,
+        "lines": 53,
+        "points": 83,
+        "output_bytes": 3757
+      },
+      "slices": [
+        {
+          "blob": "4cfc7578397d865bcc020a9361e651bffee4f850",
+          "ref": "dev",
+          "path": "tools/qualify_sdk_transport.py",
+          "start": 16415,
+          "end": 19907,
+          "blob_bytes": 19907,
+          "first_line": 284,
+          "last_line": 336,
+          "line_count": 53,
+          "workload": {
+            "bytes": 3492,
+            "lines": 53,
+            "points": 83,
+            "output_bytes": 3757
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3492,
+      "planned_lines": 53,
+      "continuation_dependencies": [
+        "R3-0412"
+      ],
+      "id": "R3-0413",
+      "predecessor": "R3-0412"
+    }
+  },
+  {
+    "id": "R3-0414",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 87,
+    "source_bytes": 4190,
+    "source_package": "R3-0414",
+    "continuation_dependencies": [],
+    "ordinal": 533,
+    "predecessor": "R3-0413",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4190,
+        "lines": 87,
+        "points": 140,
+        "output_bytes": 4529
+      },
+      "slices": [
+        {
+          "blob": "332afcad3c6c7bece51088de7946b83a51ac2b35",
+          "ref": "dev",
+          "path": "tools/recover_host_checkout.py",
+          "start": 0,
+          "end": 4190,
+          "blob_bytes": 10814,
+          "first_line": 1,
+          "last_line": 87,
+          "line_count": 87,
+          "workload": {
+            "bytes": 4190,
+            "lines": 87,
+            "points": 140,
+            "output_bytes": 4529
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4190,
+      "planned_lines": 87,
+      "continuation_dependencies": [],
+      "id": "R3-0414",
+      "predecessor": "R3-0413"
+    }
+  },
+  {
+    "id": "R3-0415",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 94,
+    "source_bytes": 6430,
+    "source_package": "R3-0415",
+    "continuation_dependencies": [
+      "R3-0414"
+    ],
+    "ordinal": 534,
+    "predecessor": "R3-0414",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6430,
+        "lines": 94,
+        "points": 180,
+        "output_bytes": 6888
+      },
+      "slices": [
+        {
+          "blob": "332afcad3c6c7bece51088de7946b83a51ac2b35",
+          "ref": "dev",
+          "path": "tools/recover_host_checkout.py",
+          "start": 4190,
+          "end": 10620,
+          "blob_bytes": 10814,
+          "first_line": 88,
+          "last_line": 181,
+          "line_count": 94,
+          "workload": {
+            "bytes": 6430,
+            "lines": 94,
+            "points": 180,
+            "output_bytes": 6888
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6430,
+      "planned_lines": 94,
+      "continuation_dependencies": [
+        "R3-0414"
+      ],
+      "id": "R3-0415",
+      "predecessor": "R3-0414"
+    }
+  },
+  {
+    "id": "R3-0416",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 7,
+    "source_bytes": 194,
+    "source_package": "R3-0416",
+    "continuation_dependencies": [
+      "R3-0415"
+    ],
+    "ordinal": 535,
+    "predecessor": "R3-0415",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 194,
+        "lines": 7,
+        "points": 10,
+        "output_bytes": 229
+      },
+      "slices": [
+        {
+          "blob": "332afcad3c6c7bece51088de7946b83a51ac2b35",
+          "ref": "dev",
+          "path": "tools/recover_host_checkout.py",
+          "start": 10620,
+          "end": 10814,
+          "blob_bytes": 10814,
+          "first_line": 182,
+          "last_line": 188,
+          "line_count": 7,
+          "workload": {
+            "bytes": 194,
+            "lines": 7,
+            "points": 10,
+            "output_bytes": 229
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 194,
+      "planned_lines": 7,
+      "continuation_dependencies": [
+        "R3-0415"
+      ],
+      "id": "R3-0416",
+      "predecessor": "R3-0415"
+    }
+  },
+  {
+    "id": "R3-0417",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 4365,
+    "source_package": "R3-0417",
+    "continuation_dependencies": [],
+    "ordinal": 536,
+    "predecessor": "R3-0416",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4365,
+        "lines": 99,
+        "points": 137,
+        "output_bytes": 4752
+      },
+      "slices": [
+        {
+          "blob": "dd50124af8c1558a34370116236697da38af6456",
+          "ref": "dev",
+          "path": "tools/run_dsp_optimization_research_batch.py",
+          "start": 0,
+          "end": 4365,
+          "blob_bytes": 21454,
+          "first_line": 1,
+          "last_line": 99,
+          "line_count": 99,
+          "workload": {
+            "bytes": 4365,
+            "lines": 99,
+            "points": 137,
+            "output_bytes": 4752
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4365,
+      "planned_lines": 99,
+      "continuation_dependencies": [],
+      "id": "R3-0417",
+      "predecessor": "R3-0416"
+    }
+  },
+  {
+    "id": "R3-0418",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 91,
+    "source_bytes": 5657,
+    "source_package": "R3-0418",
+    "continuation_dependencies": [
+      "R3-0417"
+    ],
+    "ordinal": 537,
+    "predecessor": "R3-0417",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5657,
+        "lines": 91,
+        "points": 154,
+        "output_bytes": 6112
+      },
+      "slices": [
+        {
+          "blob": "dd50124af8c1558a34370116236697da38af6456",
+          "ref": "dev",
+          "path": "tools/run_dsp_optimization_research_batch.py",
+          "start": 4365,
+          "end": 10022,
+          "blob_bytes": 21454,
+          "first_line": 100,
+          "last_line": 190,
+          "line_count": 91,
+          "workload": {
+            "bytes": 5657,
+            "lines": 91,
+            "points": 154,
+            "output_bytes": 6112
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5657,
+      "planned_lines": 91,
+      "continuation_dependencies": [
+        "R3-0417"
+      ],
+      "id": "R3-0418",
+      "predecessor": "R3-0417"
+    }
+  },
+  {
+    "id": "R3-0419",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 100,
+    "source_bytes": 5392,
+    "source_package": "R3-0419",
+    "continuation_dependencies": [
+      "R3-0418"
+    ],
+    "ordinal": 538,
+    "predecessor": "R3-0418",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5392,
+        "lines": 100,
+        "points": 163,
+        "output_bytes": 5892
+      },
+      "slices": [
+        {
+          "blob": "dd50124af8c1558a34370116236697da38af6456",
+          "ref": "dev",
+          "path": "tools/run_dsp_optimization_research_batch.py",
+          "start": 10022,
+          "end": 15414,
+          "blob_bytes": 21454,
+          "first_line": 191,
+          "last_line": 290,
+          "line_count": 100,
+          "workload": {
+            "bytes": 5392,
+            "lines": 100,
+            "points": 163,
+            "output_bytes": 5892
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5392,
+      "planned_lines": 100,
+      "continuation_dependencies": [
+        "R3-0418"
+      ],
+      "id": "R3-0419",
+      "predecessor": "R3-0418"
+    }
+  },
+  {
+    "id": "R3-0420",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 6040,
+    "source_package": "R3-0420",
+    "continuation_dependencies": [
+      "R3-0419"
+    ],
+    "ordinal": 539,
+    "predecessor": "R3-0419",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6040,
+        "lines": 93,
+        "points": 157,
+        "output_bytes": 6505
+      },
+      "slices": [
+        {
+          "blob": "dd50124af8c1558a34370116236697da38af6456",
+          "ref": "dev",
+          "path": "tools/run_dsp_optimization_research_batch.py",
+          "start": 15414,
+          "end": 21454,
+          "blob_bytes": 21454,
+          "first_line": 291,
+          "last_line": 383,
+          "line_count": 93,
+          "workload": {
+            "bytes": 6040,
+            "lines": 93,
+            "points": 157,
+            "output_bytes": 6505
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6040,
+      "planned_lines": 93,
+      "continuation_dependencies": [
+        "R3-0419"
+      ],
+      "id": "R3-0420",
+      "predecessor": "R3-0419"
+    }
+  },
+  {
+    "id": "R3-0421",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 83,
+    "source_bytes": 3817,
+    "source_package": "R3-0421",
+    "continuation_dependencies": [],
+    "ordinal": 540,
+    "predecessor": "R3-0420",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3817,
+        "lines": 83,
+        "points": 116,
+        "output_bytes": 4140
+      },
+      "slices": [
+        {
+          "blob": "0a4886f17bb91f7404d5f24007e259530ea20a03",
+          "ref": "dev",
+          "path": "tools/run_dsp_recheck_batch.py",
+          "start": 0,
+          "end": 3817,
+          "blob_bytes": 18145,
+          "first_line": 1,
+          "last_line": 83,
+          "line_count": 83,
+          "workload": {
+            "bytes": 3817,
+            "lines": 83,
+            "points": 116,
+            "output_bytes": 4140
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3817,
+      "planned_lines": 83,
+      "continuation_dependencies": [],
+      "id": "R3-0421",
+      "predecessor": "R3-0420"
+    }
+  },
+  {
+    "id": "R3-0422",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 65,
+    "source_bytes": 4305,
+    "source_package": "R3-0422",
+    "continuation_dependencies": [
+      "R3-0421"
+    ],
+    "ordinal": 541,
+    "predecessor": "R3-0421",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4305,
+        "lines": 65,
+        "points": 114,
+        "output_bytes": 4614
+      },
+      "slices": [
+        {
+          "blob": "0a4886f17bb91f7404d5f24007e259530ea20a03",
+          "ref": "dev",
+          "path": "tools/run_dsp_recheck_batch.py",
+          "start": 3817,
+          "end": 8122,
+          "blob_bytes": 18145,
+          "first_line": 84,
+          "last_line": 148,
+          "line_count": 65,
+          "workload": {
+            "bytes": 4305,
+            "lines": 65,
+            "points": 114,
+            "output_bytes": 4614
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4305,
+      "planned_lines": 65,
+      "continuation_dependencies": [
+        "R3-0421"
+      ],
+      "id": "R3-0422",
+      "predecessor": "R3-0421"
+    }
+  },
+  {
+    "id": "R3-0423",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 5300,
+    "source_package": "R3-0423",
+    "continuation_dependencies": [
+      "R3-0422"
+    ],
+    "ordinal": 542,
+    "predecessor": "R3-0422",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5300,
+        "lines": 99,
+        "points": 163,
+        "output_bytes": 5795
+      },
+      "slices": [
+        {
+          "blob": "0a4886f17bb91f7404d5f24007e259530ea20a03",
+          "ref": "dev",
+          "path": "tools/run_dsp_recheck_batch.py",
+          "start": 8122,
+          "end": 13422,
+          "blob_bytes": 18145,
+          "first_line": 149,
+          "last_line": 247,
+          "line_count": 99,
+          "workload": {
+            "bytes": 5300,
+            "lines": 99,
+            "points": 163,
+            "output_bytes": 5795
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5300,
+      "planned_lines": 99,
+      "continuation_dependencies": [
+        "R3-0422"
+      ],
+      "id": "R3-0423",
+      "predecessor": "R3-0422"
+    }
+  },
+  {
+    "id": "R3-0424",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 66,
+    "source_bytes": 4723,
+    "source_package": "R3-0424",
+    "continuation_dependencies": [
+      "R3-0423"
+    ],
+    "ordinal": 543,
+    "predecessor": "R3-0423",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4723,
+        "lines": 66,
+        "points": 121,
+        "output_bytes": 5053
+      },
+      "slices": [
+        {
+          "blob": "0a4886f17bb91f7404d5f24007e259530ea20a03",
+          "ref": "dev",
+          "path": "tools/run_dsp_recheck_batch.py",
+          "start": 13422,
+          "end": 18145,
+          "blob_bytes": 18145,
+          "first_line": 248,
+          "last_line": 313,
+          "line_count": 66,
+          "workload": {
+            "bytes": 4723,
+            "lines": 66,
+            "points": 121,
+            "output_bytes": 5053
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4723,
+      "planned_lines": 66,
+      "continuation_dependencies": [
+        "R3-0423"
+      ],
+      "id": "R3-0424",
+      "predecessor": "R3-0423"
+    }
+  },
+  {
+    "id": "R3-0425",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 88,
+    "source_bytes": 3422,
+    "source_package": "R3-0425",
+    "continuation_dependencies": [],
+    "ordinal": 544,
+    "predecessor": "R3-0424",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3422,
+        "lines": 88,
+        "points": 113,
+        "output_bytes": 3765
+      },
+      "slices": [
+        {
+          "blob": "8a4a9ea9528b2e7d0ccc85a537b6d58aacbdfeb2",
+          "ref": "dev",
+          "path": "tools/run_evidence_batch.py",
+          "start": 0,
+          "end": 3422,
+          "blob_bytes": 17427,
+          "first_line": 1,
+          "last_line": 88,
+          "line_count": 88,
+          "workload": {
+            "bytes": 3422,
+            "lines": 88,
+            "points": 113,
+            "output_bytes": 3765
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3422,
+      "planned_lines": 88,
+      "continuation_dependencies": [],
+      "id": "R3-0425",
+      "predecessor": "R3-0424"
+    }
+  }
+]

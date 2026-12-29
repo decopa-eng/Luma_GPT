@@ -1,0 +1,995 @@
+{
+  "schema": 1,
+  "version": "LGRP-004-CANDIDATE",
+  "status": "PROVISIONAL_PAUSED",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "acceptance_hash": "d28f5c8abc82739834ed66532fd1510ca970a1d1556136c7b3d31e4b07c751be",
+  "ordered_sha256": "24b0d5f778152b534b60ad3c2078e6e1784709892d230faf56858da2a39674b6",
+  "total_units": 1761,
+  "counts": {
+    "READ": 1356,
+    "CROSS": 107,
+    "ROLLUP": 288,
+    "GATE": 9,
+    "RECONCILE": 1
+  },
+  "scope": {
+    "blobs": 669,
+    "bytes": 7559471,
+    "lines": 78932,
+    "slices": 1460
+  },
+  "topic_roots": {
+    "X21": "C-X21-004",
+    "X17": "C-X17-003",
+    "X07": "C-X07-003",
+    "X10": "C-X10-004",
+    "X03": "C-X03-004",
+    "X04": "C-X04-003",
+    "X05": "C-X05-003",
+    "X06": "C-X06-003",
+    "X08": "C-X08-004",
+    "X09": "C-X09-006",
+    "X19": "C-X19-004",
+    "X01": "C-X01-001",
+    "X02": "C-X02-001",
+    "X11": "C-X11-003",
+    "X12": "C-X12-003",
+    "X13": "C-X13-004",
+    "X22": "C-X22-003",
+    "X16": "C-X16-003",
+    "X14": "C-X14-019",
+    "X15": "C-X15-013",
+    "X20": "C-X20-013",
+    "X18": "C-X18-003"
+  },
+  "legacy": {
+    "LG-001": [
+      "C-X11-003"
+    ],
+    "LG-002": [
+      "C-X15-013"
+    ],
+    "LG-003": [
+      "C-X15-013"
+    ],
+    "LG-004": [
+      "C-X01-001",
+      "C-X16-003"
+    ],
+    "LG-005": [
+      "C-X01-001",
+      "C-X20-013"
+    ],
+    "LG-006": [
+      "C-X01-001",
+      "C-X16-003"
+    ],
+    "LG-007": [
+      "C-X14-019"
+    ],
+    "LG-008": [
+      "C-X13-004"
+    ],
+    "LG-009": [
+      "C-X13-004"
+    ],
+    "LG-010": [
+      "C-X13-004"
+    ],
+    "LG-011": [
+      "C-X18-003"
+    ],
+    "LG-012": [
+      "C-X06-003",
+      "C-X11-003"
+    ],
+    "LG-013": [
+      "C-X13-004",
+      "C-X22-003"
+    ]
+  },
+  "fact_classes": [
+    "AUTHORITY",
+    "REQUIREMENT",
+    "CONTRACT",
+    "IMPLEMENTATION",
+    "TEST_ORACLE",
+    "EVIDENCE",
+    "RESOURCE",
+    "RISK",
+    "GAP",
+    "DEPENDENCY",
+    "HISTORICAL_CONTEXT"
+  ],
+  "shards": [
+    {
+      "path": "review/execution-candidate/units-001.json",
+      "count": 16,
+      "first_ordinal": 1,
+      "last_ordinal": 16,
+      "sha256": "79d8453700c6e43edb49ac2534d78273327622fb0433e97f3a1070049829d3fd"
+    },
+    {
+      "path": "review/execution-candidate/units-002.json",
+      "count": 16,
+      "first_ordinal": 17,
+      "last_ordinal": 32,
+      "sha256": "b7ef58cf953777b3c46f289e33217ad654d86eea59ff79d6e3089d5e7aabda2b"
+    },
+    {
+      "path": "review/execution-candidate/units-003.json",
+      "count": 16,
+      "first_ordinal": 33,
+      "last_ordinal": 48,
+      "sha256": "65b21daffd62a90d7365a803b99548e984679a66ab1248e415aeedcc7ed2507e"
+    },
+    {
+      "path": "review/execution-candidate/units-004.json",
+      "count": 16,
+      "first_ordinal": 49,
+      "last_ordinal": 64,
+      "sha256": "4dad5123dae4c45cd61a915467ff9bb7c079d60b84623cb5865132a040b159fd"
+    },
+    {
+      "path": "review/execution-candidate/units-005.json",
+      "count": 16,
+      "first_ordinal": 65,
+      "last_ordinal": 80,
+      "sha256": "a2a9525894986596cb1df1b32c6e6101ce4090efb66dddeabb818e0a8876f6b0"
+    },
+    {
+      "path": "review/execution-candidate/units-006.json",
+      "count": 16,
+      "first_ordinal": 81,
+      "last_ordinal": 96,
+      "sha256": "b8b1d43014772403a215a4d773919788f306bd3ec75c741b86c02479e14611a6"
+    },
+    {
+      "path": "review/execution-candidate/units-007.json",
+      "count": 16,
+      "first_ordinal": 97,
+      "last_ordinal": 112,
+      "sha256": "8e787d58a081201547ba6481502af5378f31a38ba5e4194842085990d3df4aeb"
+    },
+    {
+      "path": "review/execution-candidate/units-008.json",
+      "count": 16,
+      "first_ordinal": 113,
+      "last_ordinal": 128,
+      "sha256": "7ebb43a450e2e80fe42a17e260e5baa54cebc3934c874c3a2abfecd8cf58877b"
+    },
+    {
+      "path": "review/execution-candidate/units-009.json",
+      "count": 16,
+      "first_ordinal": 129,
+      "last_ordinal": 144,
+      "sha256": "3c1e90a83e5c6e0d79057fe6de328b116cd0194fe4908721be4575509dfa6cd1"
+    },
+    {
+      "path": "review/execution-candidate/units-010.json",
+      "count": 16,
+      "first_ordinal": 145,
+      "last_ordinal": 160,
+      "sha256": "e6e5aa649a3eedf8bdd86e2f5b74056bf5d912ce50b21486899ff4344d5bf29a"
+    },
+    {
+      "path": "review/execution-candidate/units-011.json",
+      "count": 16,
+      "first_ordinal": 161,
+      "last_ordinal": 176,
+      "sha256": "5c013f2246e0031c43b5d4fe7275b73c6062c69810bda30ec12dde0f0dbc25ed"
+    },
+    {
+      "path": "review/execution-candidate/units-012.json",
+      "count": 16,
+      "first_ordinal": 177,
+      "last_ordinal": 192,
+      "sha256": "56e3e83ade9b2964121a38c23121f44d732ea801108d8927ef1f5ecd3a07596f"
+    },
+    {
+      "path": "review/execution-candidate/units-013.json",
+      "count": 16,
+      "first_ordinal": 193,
+      "last_ordinal": 208,
+      "sha256": "8602220faacfa1ddfd06dbcc911b2eca0c963f1dea485a944d7514c23b9ba2a7"
+    },
+    {
+      "path": "review/execution-candidate/units-014.json",
+      "count": 16,
+      "first_ordinal": 209,
+      "last_ordinal": 224,
+      "sha256": "d8788d3690f60c29800ee55f9a82d26686482840ef38d37b9db5c71f9cde4480"
+    },
+    {
+      "path": "review/execution-candidate/units-015.json",
+      "count": 16,
+      "first_ordinal": 225,
+      "last_ordinal": 240,
+      "sha256": "f29e74bf55902d33e298718eb578560c0b7ba229141824bcc075aabf3e89a998"
+    },
+    {
+      "path": "review/execution-candidate/units-016.json",
+      "count": 16,
+      "first_ordinal": 241,
+      "last_ordinal": 256,
+      "sha256": "96e7031cfcbe85e1435fa8ae7763177672541b4acc55430f24c885ea1f5c3a12"
+    },
+    {
+      "path": "review/execution-candidate/units-017.json",
+      "count": 16,
+      "first_ordinal": 257,
+      "last_ordinal": 272,
+      "sha256": "423a99caa32b9880fe6021eba3f0a3af16390769ae37ee015b00e40f9d525237"
+    },
+    {
+      "path": "review/execution-candidate/units-018.json",
+      "count": 16,
+      "first_ordinal": 273,
+      "last_ordinal": 288,
+      "sha256": "140aae8be3cf6a5acb97b5692980703eabf41482f61cec610af5613ec3f471aa"
+    },
+    {
+      "path": "review/execution-candidate/units-019.json",
+      "count": 16,
+      "first_ordinal": 289,
+      "last_ordinal": 304,
+      "sha256": "9c7cb3a66528f181e248455cd189449ecf2b0d76a82a850d7d4870dd9e7f6223"
+    },
+    {
+      "path": "review/execution-candidate/units-020.json",
+      "count": 16,
+      "first_ordinal": 305,
+      "last_ordinal": 320,
+      "sha256": "d0cac334a24cf51ab9ca62ae5b8e88c63d37b051417aad6b58d6a58da05b8305"
+    },
+    {
+      "path": "review/execution-candidate/units-021.json",
+      "count": 16,
+      "first_ordinal": 321,
+      "last_ordinal": 336,
+      "sha256": "bdcd8df4c40755b552e838cfceef9854b6dc3c2e79437598107d7858352bb0df"
+    },
+    {
+      "path": "review/execution-candidate/units-022.json",
+      "count": 16,
+      "first_ordinal": 337,
+      "last_ordinal": 352,
+      "sha256": "b55d89c8212c559b739f2ff886403efbed603b59c1b07ece4576d1c576d00806"
+    },
+    {
+      "path": "review/execution-candidate/units-023.json",
+      "count": 16,
+      "first_ordinal": 353,
+      "last_ordinal": 368,
+      "sha256": "2ad0f69719968e490a2c46e17e64c184fbdc24e732eaa2d7df9dad06b211a761"
+    },
+    {
+      "path": "review/execution-candidate/units-024.json",
+      "count": 16,
+      "first_ordinal": 369,
+      "last_ordinal": 384,
+      "sha256": "0122c752e3acc8b2b3b5af84c73ca8dad377bb326f04a4bd55cfe75bff5a13cd"
+    },
+    {
+      "path": "review/execution-candidate/units-025.json",
+      "count": 16,
+      "first_ordinal": 385,
+      "last_ordinal": 400,
+      "sha256": "423ccf3fd343fbfed5ab900cbf0b94ce2a2fda2d1f4aaae79919a400c94cb699"
+    },
+    {
+      "path": "review/execution-candidate/units-026.json",
+      "count": 16,
+      "first_ordinal": 401,
+      "last_ordinal": 416,
+      "sha256": "1498a3870fe528a2aef4da1951ef0b09ae93a9112a64e2bc125cf16c1d52e441"
+    },
+    {
+      "path": "review/execution-candidate/units-027.json",
+      "count": 16,
+      "first_ordinal": 417,
+      "last_ordinal": 432,
+      "sha256": "4cf0118ee6dda700f3a9c44e70ccdfacae28091c4279c9d5300811d14eacc8c8"
+    },
+    {
+      "path": "review/execution-candidate/units-028.json",
+      "count": 16,
+      "first_ordinal": 433,
+      "last_ordinal": 448,
+      "sha256": "fe8b3096f31939a981161013c74e41f1dd6c946438c444a56d5cbf910c82f609"
+    },
+    {
+      "path": "review/execution-candidate/units-029.json",
+      "count": 16,
+      "first_ordinal": 449,
+      "last_ordinal": 464,
+      "sha256": "b9ba8d9246e504a84576f89703cc8fa51395cb85cbf83468e61c9afee757aaab"
+    },
+    {
+      "path": "review/execution-candidate/units-030.json",
+      "count": 16,
+      "first_ordinal": 465,
+      "last_ordinal": 480,
+      "sha256": "99d82940e03287c3484843f222b9f5c4d0c47577e4c26dbd9009eb362787e88b"
+    },
+    {
+      "path": "review/execution-candidate/units-031.json",
+      "count": 16,
+      "first_ordinal": 481,
+      "last_ordinal": 496,
+      "sha256": "d5f159a028f2b16a12d0a49b7d15d0a874df4047eeb9a906907d84d03419d2cc"
+    },
+    {
+      "path": "review/execution-candidate/units-032.json",
+      "count": 16,
+      "first_ordinal": 497,
+      "last_ordinal": 512,
+      "sha256": "92cf86f2ffe22b78eb67bcc19b6671165c5df9808fe567146896925f98f4eca3"
+    },
+    {
+      "path": "review/execution-candidate/units-033.json",
+      "count": 16,
+      "first_ordinal": 513,
+      "last_ordinal": 528,
+      "sha256": "cdb17574f1c9c00250cda3776f5ee77be2323805f1a0cadfe5c2acd47e5a1db0"
+    },
+    {
+      "path": "review/execution-candidate/units-034.json",
+      "count": 16,
+      "first_ordinal": 529,
+      "last_ordinal": 544,
+      "sha256": "79b7ec72b280f5533639853db506be9c9d2a1f5fd1c27cbc340bb1ea2208a841"
+    },
+    {
+      "path": "review/execution-candidate/units-035.json",
+      "count": 16,
+      "first_ordinal": 545,
+      "last_ordinal": 560,
+      "sha256": "eb7611103ffa261f4eb3f72b6e5ca1b093536604a07efa73a0239eba6e378ae9"
+    },
+    {
+      "path": "review/execution-candidate/units-036.json",
+      "count": 16,
+      "first_ordinal": 561,
+      "last_ordinal": 576,
+      "sha256": "26eca625ec0978c181aa826557f0dd9fbf47ef86b12c48b7676917a2b9caa273"
+    },
+    {
+      "path": "review/execution-candidate/units-037.json",
+      "count": 16,
+      "first_ordinal": 577,
+      "last_ordinal": 592,
+      "sha256": "d59cd7a90c04f23e8121e51b1f14da648f169ec534556fd7babeddd7bfe03dd2"
+    },
+    {
+      "path": "review/execution-candidate/units-038.json",
+      "count": 16,
+      "first_ordinal": 593,
+      "last_ordinal": 608,
+      "sha256": "1f939d8a2013ce2cc8e0717434bc77b9a552ee36f12901d57004491606588883"
+    },
+    {
+      "path": "review/execution-candidate/units-039.json",
+      "count": 16,
+      "first_ordinal": 609,
+      "last_ordinal": 624,
+      "sha256": "a72e082050152ac54d3bdb0e2ea7d329417a028795eabd8163d71dff82391fda"
+    },
+    {
+      "path": "review/execution-candidate/units-040.json",
+      "count": 16,
+      "first_ordinal": 625,
+      "last_ordinal": 640,
+      "sha256": "c984c6c40f4fe90f78522c4be7e94bdf50d022ccfd9faad67e334f44a80d4a77"
+    },
+    {
+      "path": "review/execution-candidate/units-041.json",
+      "count": 16,
+      "first_ordinal": 641,
+      "last_ordinal": 656,
+      "sha256": "223952e2be117944daf38b80f674688dc06939b75d1d41cf7dc635715dbf48ef"
+    },
+    {
+      "path": "review/execution-candidate/units-042.json",
+      "count": 16,
+      "first_ordinal": 657,
+      "last_ordinal": 672,
+      "sha256": "f243a089a279ba2bd8b9047b634740dfb1b9a1e34e526fa56b8a2d7a998301d6"
+    },
+    {
+      "path": "review/execution-candidate/units-043.json",
+      "count": 16,
+      "first_ordinal": 673,
+      "last_ordinal": 688,
+      "sha256": "a8d052ecaf068f3a2fe7629a7db6af725d5240e4aef0ec85f433d5c40682a8bb"
+    },
+    {
+      "path": "review/execution-candidate/units-044.json",
+      "count": 16,
+      "first_ordinal": 689,
+      "last_ordinal": 704,
+      "sha256": "2787c2d4c37a207ca275a2954cf531002a0f65f3965bf60ae1f36e18dbae20dc"
+    },
+    {
+      "path": "review/execution-candidate/units-045.json",
+      "count": 16,
+      "first_ordinal": 705,
+      "last_ordinal": 720,
+      "sha256": "bf088e41342193926357773b1ee5d870267c5620af1e5a7435b9142a27c592d0"
+    },
+    {
+      "path": "review/execution-candidate/units-046.json",
+      "count": 16,
+      "first_ordinal": 721,
+      "last_ordinal": 736,
+      "sha256": "b293d408e6507b934a0c1f7d91a2d50aa218cfd62c6f4b78e5171076ed222bef"
+    },
+    {
+      "path": "review/execution-candidate/units-047.json",
+      "count": 16,
+      "first_ordinal": 737,
+      "last_ordinal": 752,
+      "sha256": "cab12ace28796373ad54a8cc42d755a0bfaf068be96b99237469c30c2d9523ba"
+    },
+    {
+      "path": "review/execution-candidate/units-048.json",
+      "count": 16,
+      "first_ordinal": 753,
+      "last_ordinal": 768,
+      "sha256": "64a3000b7aed17178150d5d2d00f5d1d41e3fe7cab9d27a77fbd848b5afcfbb2"
+    },
+    {
+      "path": "review/execution-candidate/units-049.json",
+      "count": 16,
+      "first_ordinal": 769,
+      "last_ordinal": 784,
+      "sha256": "89e5320e640dbecead91e0ba40757316f2b7e256e74cf272fb9c4c17d520cf89"
+    },
+    {
+      "path": "review/execution-candidate/units-050.json",
+      "count": 16,
+      "first_ordinal": 785,
+      "last_ordinal": 800,
+      "sha256": "197ce362a1f0a78d1d972d19a1df458f31559df8c247ef2edd4858228eac40ac"
+    },
+    {
+      "path": "review/execution-candidate/units-051.json",
+      "count": 16,
+      "first_ordinal": 801,
+      "last_ordinal": 816,
+      "sha256": "b423c3d0d1082930fbb66f06b3afc91cacc53df932b0329a01ee01a3c5d504d2"
+    },
+    {
+      "path": "review/execution-candidate/units-052.json",
+      "count": 16,
+      "first_ordinal": 817,
+      "last_ordinal": 832,
+      "sha256": "c29b1cfab17da4d7ce3930f723931eca701dee531a5bb9a850baa3b914fe3fd6"
+    },
+    {
+      "path": "review/execution-candidate/units-053.json",
+      "count": 16,
+      "first_ordinal": 833,
+      "last_ordinal": 848,
+      "sha256": "120a4002679d34162dc1c9975ed97d7b6a72a6af4dbfa522a41ca1e36ea21ec4"
+    },
+    {
+      "path": "review/execution-candidate/units-054.json",
+      "count": 16,
+      "first_ordinal": 849,
+      "last_ordinal": 864,
+      "sha256": "f8c45021bfe4b0d82bc765e9b3e46c4706c2f52d352c3e160752776703dc248b"
+    },
+    {
+      "path": "review/execution-candidate/units-055.json",
+      "count": 16,
+      "first_ordinal": 865,
+      "last_ordinal": 880,
+      "sha256": "c2a27c97547f0ae5e5485301f54b768e923a1c6f5b971076f327af6ce5c5ad88"
+    },
+    {
+      "path": "review/execution-candidate/units-056.json",
+      "count": 16,
+      "first_ordinal": 881,
+      "last_ordinal": 896,
+      "sha256": "f01da53a813514bebb26d3b92550886f2fdf3667907b06035a5822492d3bf094"
+    },
+    {
+      "path": "review/execution-candidate/units-057.json",
+      "count": 16,
+      "first_ordinal": 897,
+      "last_ordinal": 912,
+      "sha256": "e906ba84f8277afa9d03bec012e0495e974fe3332865b757c84e933a48e53c1f"
+    },
+    {
+      "path": "review/execution-candidate/units-058.json",
+      "count": 16,
+      "first_ordinal": 913,
+      "last_ordinal": 928,
+      "sha256": "3a83f19ff9b2bf5d41d8dc7826fce0e9210ed48120fe036ea8e6d59d5865fd61"
+    },
+    {
+      "path": "review/execution-candidate/units-059.json",
+      "count": 16,
+      "first_ordinal": 929,
+      "last_ordinal": 944,
+      "sha256": "c4ae91b9686b0a456b17577c5c3f5fb7999d6b5a7c27e6a5b3e15e8b9102928a"
+    },
+    {
+      "path": "review/execution-candidate/units-060.json",
+      "count": 16,
+      "first_ordinal": 945,
+      "last_ordinal": 960,
+      "sha256": "88a993d322785cbfc82785e207b87adedd9d3eb065f22e1f4c8f134dad1201e4"
+    },
+    {
+      "path": "review/execution-candidate/units-061.json",
+      "count": 16,
+      "first_ordinal": 961,
+      "last_ordinal": 976,
+      "sha256": "392be858a86bcee777d44c737c2de5412899d92b40c76fb1748a493647c9484a"
+    },
+    {
+      "path": "review/execution-candidate/units-062.json",
+      "count": 16,
+      "first_ordinal": 977,
+      "last_ordinal": 992,
+      "sha256": "5a1ca540c840ff516750fd9944ccdbc59bddf9003a9f70d6cd7f588cc815a8c5"
+    },
+    {
+      "path": "review/execution-candidate/units-063.json",
+      "count": 16,
+      "first_ordinal": 993,
+      "last_ordinal": 1008,
+      "sha256": "25fd472f370a67f406599eb20d1d31c138bedeb17349811db1e1b5ec56405082"
+    },
+    {
+      "path": "review/execution-candidate/units-064.json",
+      "count": 16,
+      "first_ordinal": 1009,
+      "last_ordinal": 1024,
+      "sha256": "0313cd46a44e850d4cbfd76f59d2291762e3aed8f8197dd17ef8f1483d463025"
+    },
+    {
+      "path": "review/execution-candidate/units-065.json",
+      "count": 16,
+      "first_ordinal": 1025,
+      "last_ordinal": 1040,
+      "sha256": "a1199d472aa15832354b391e4de399566c828ea9ff03bf75fb38d4ebe55ee615"
+    },
+    {
+      "path": "review/execution-candidate/units-066.json",
+      "count": 16,
+      "first_ordinal": 1041,
+      "last_ordinal": 1056,
+      "sha256": "7ef9100cb9d5215972f352b608248e29089b331ea47d612e8e416ff57ddeffe5"
+    },
+    {
+      "path": "review/execution-candidate/units-067.json",
+      "count": 16,
+      "first_ordinal": 1057,
+      "last_ordinal": 1072,
+      "sha256": "bdf4c0e2b72fac9cee50b308e26a2ca7ba0ad069808c47b150daefcaed023c4e"
+    },
+    {
+      "path": "review/execution-candidate/units-068.json",
+      "count": 16,
+      "first_ordinal": 1073,
+      "last_ordinal": 1088,
+      "sha256": "0fe560ed960a2742e1e97713a6b1bd0f10dc1d25f8edce85e242699e78623145"
+    },
+    {
+      "path": "review/execution-candidate/units-069.json",
+      "count": 16,
+      "first_ordinal": 1089,
+      "last_ordinal": 1104,
+      "sha256": "6d3a4bb0c30974281edd2c9914c92fe3de4dcfc017b207121a45ed9f8425509e"
+    },
+    {
+      "path": "review/execution-candidate/units-070.json",
+      "count": 16,
+      "first_ordinal": 1105,
+      "last_ordinal": 1120,
+      "sha256": "3f2b7dc542311e974fa1ffa8a68b043b4fad545a8b58df0aa271558d4cfa011b"
+    },
+    {
+      "path": "review/execution-candidate/units-071.json",
+      "count": 16,
+      "first_ordinal": 1121,
+      "last_ordinal": 1136,
+      "sha256": "a17f23c8f4eb9decd11ca2734e3c3ea72f4e46f08f251a065e4773fdcb15b0be"
+    },
+    {
+      "path": "review/execution-candidate/units-072.json",
+      "count": 16,
+      "first_ordinal": 1137,
+      "last_ordinal": 1152,
+      "sha256": "7484e380252334a180de8d7985756074de2200118888aa52f480bd0e0b62a2b6"
+    },
+    {
+      "path": "review/execution-candidate/units-073.json",
+      "count": 16,
+      "first_ordinal": 1153,
+      "last_ordinal": 1168,
+      "sha256": "f537142b3ca544f86eb32135b38b72c9f1c5bd6bedc29d3504b09cf428860cd8"
+    },
+    {
+      "path": "review/execution-candidate/units-074.json",
+      "count": 16,
+      "first_ordinal": 1169,
+      "last_ordinal": 1184,
+      "sha256": "a30ac4186fe8e3cced98927a0d5563acb4ea0860898a2fe6d4eb129dab8546b1"
+    },
+    {
+      "path": "review/execution-candidate/units-075.json",
+      "count": 16,
+      "first_ordinal": 1185,
+      "last_ordinal": 1200,
+      "sha256": "efe4af79c1ba77f42904ecc4a9299c16235a72bb6c552a1222937295865cf5b1"
+    },
+    {
+      "path": "review/execution-candidate/units-076.json",
+      "count": 16,
+      "first_ordinal": 1201,
+      "last_ordinal": 1216,
+      "sha256": "4b1af15d6997d01f1acdd5ed27c450077a2d6d4f69a3ceee18abae1b1b241abf"
+    },
+    {
+      "path": "review/execution-candidate/units-077.json",
+      "count": 16,
+      "first_ordinal": 1217,
+      "last_ordinal": 1232,
+      "sha256": "a6ac05d960d291bc137769076693b8bb29b93a1fcfdf22b8abee5e2640996b10"
+    },
+    {
+      "path": "review/execution-candidate/units-078.json",
+      "count": 16,
+      "first_ordinal": 1233,
+      "last_ordinal": 1248,
+      "sha256": "7959735e7e1cb250fe5f2b1dda129a0877fe1ce5fe21f3b975bd677a8c192ead"
+    },
+    {
+      "path": "review/execution-candidate/units-079.json",
+      "count": 16,
+      "first_ordinal": 1249,
+      "last_ordinal": 1264,
+      "sha256": "942475010538921090fcb71cd9a08fbbe166dea4a6414acebac9b8e89037ca8f"
+    },
+    {
+      "path": "review/execution-candidate/units-080.json",
+      "count": 16,
+      "first_ordinal": 1265,
+      "last_ordinal": 1280,
+      "sha256": "4ec95fa4b810709a7f762c5f4b2aa825918ef51981e3406ae495ca749704118d"
+    },
+    {
+      "path": "review/execution-candidate/units-081.json",
+      "count": 16,
+      "first_ordinal": 1281,
+      "last_ordinal": 1296,
+      "sha256": "deb7ba1de24986eeb2fede42d238dcd391085140e8eff4f8fc2602ccb9816da4"
+    },
+    {
+      "path": "review/execution-candidate/units-082.json",
+      "count": 16,
+      "first_ordinal": 1297,
+      "last_ordinal": 1312,
+      "sha256": "efe3c96813dcf8bbb1751cc4bb7a6e31552164c9f3e0aae5b35274bf6dbd56ba"
+    },
+    {
+      "path": "review/execution-candidate/units-083.json",
+      "count": 16,
+      "first_ordinal": 1313,
+      "last_ordinal": 1328,
+      "sha256": "2a5321ac98b7c052060c62abb99e99ee473909db0dfad3207dbbf9dd3f591a24"
+    },
+    {
+      "path": "review/execution-candidate/units-084.json",
+      "count": 16,
+      "first_ordinal": 1329,
+      "last_ordinal": 1344,
+      "sha256": "2c3eb90ba82d1d5fbc7b6a2eaa6440e2cdb73ec86629aa366be3ca980a4a9b19"
+    },
+    {
+      "path": "review/execution-candidate/units-085.json",
+      "count": 16,
+      "first_ordinal": 1345,
+      "last_ordinal": 1360,
+      "sha256": "0dce842d2534a5845f7adb32d196231d7d2d9655eef3b2f3e60fcde6b2e9bfc5"
+    },
+    {
+      "path": "review/execution-candidate/units-086.json",
+      "count": 16,
+      "first_ordinal": 1361,
+      "last_ordinal": 1376,
+      "sha256": "8d015e001a80ddf252f5fd8f83ffd66556dd23da0c0f75acd631da2e57539129"
+    },
+    {
+      "path": "review/execution-candidate/units-087.json",
+      "count": 16,
+      "first_ordinal": 1377,
+      "last_ordinal": 1392,
+      "sha256": "51f0c1101d3cb9363f64df6488d27ccb559215f77046b6f888b90a6be223ea72"
+    },
+    {
+      "path": "review/execution-candidate/units-088.json",
+      "count": 16,
+      "first_ordinal": 1393,
+      "last_ordinal": 1408,
+      "sha256": "1a2f76e0151ec11ec64e9d66d2ab39bd3d63ed217f7cf5c472fe0ccb85aeb182"
+    },
+    {
+      "path": "review/execution-candidate/units-089.json",
+      "count": 16,
+      "first_ordinal": 1409,
+      "last_ordinal": 1424,
+      "sha256": "adea2776ae014a44bd63dd4c6d35e515589ffd6bf8326e8a6e0f54ba363702d2"
+    },
+    {
+      "path": "review/execution-candidate/units-090.json",
+      "count": 16,
+      "first_ordinal": 1425,
+      "last_ordinal": 1440,
+      "sha256": "ab1a6acda8143c82798014bcc963e4a1ba51d4be81464ac122d002ea8d092c23"
+    },
+    {
+      "path": "review/execution-candidate/units-091.json",
+      "count": 16,
+      "first_ordinal": 1441,
+      "last_ordinal": 1456,
+      "sha256": "f4497088ffc1af3704dd78e4c3513cede15b305886d0e0e07b04dd5fadddbc91"
+    },
+    {
+      "path": "review/execution-candidate/units-092.json",
+      "count": 16,
+      "first_ordinal": 1457,
+      "last_ordinal": 1472,
+      "sha256": "6861461ea6454d55b2c2d185cd1bc536add7a1c5052416008201f40bf166739f"
+    },
+    {
+      "path": "review/execution-candidate/units-093.json",
+      "count": 16,
+      "first_ordinal": 1473,
+      "last_ordinal": 1488,
+      "sha256": "3f769334aad94b4f15b5463e552c07cd95d5f9ea64707808b554792121b4366b"
+    },
+    {
+      "path": "review/execution-candidate/units-094.json",
+      "count": 16,
+      "first_ordinal": 1489,
+      "last_ordinal": 1504,
+      "sha256": "dd251ad6f77c93e1b39cab965bd5c90c4cd2c87cb9faa4f8bcac92f8bd7fe3e8"
+    },
+    {
+      "path": "review/execution-candidate/units-095.json",
+      "count": 16,
+      "first_ordinal": 1505,
+      "last_ordinal": 1520,
+      "sha256": "b1b8c61e17beaf0d1c3c6df10cdf505c194b426c047d0960f9e92e74482b304f"
+    },
+    {
+      "path": "review/execution-candidate/units-096.json",
+      "count": 16,
+      "first_ordinal": 1521,
+      "last_ordinal": 1536,
+      "sha256": "0ecf2e0f2d35cad5b9972ce7fa3660d8c9a2614a4e3a19c7bf8021c07e1ca83c"
+    },
+    {
+      "path": "review/execution-candidate/units-097.json",
+      "count": 16,
+      "first_ordinal": 1537,
+      "last_ordinal": 1552,
+      "sha256": "344f39f30ec91980f51e0c04b891c5e49f57b14faf042327f3edb778525f3b8d"
+    },
+    {
+      "path": "review/execution-candidate/units-098.json",
+      "count": 16,
+      "first_ordinal": 1553,
+      "last_ordinal": 1568,
+      "sha256": "f03f490104c2e3b50b7f1cdd28f14c77b10d4409d08550df2d0f206a80ae81b2"
+    },
+    {
+      "path": "review/execution-candidate/units-099.json",
+      "count": 16,
+      "first_ordinal": 1569,
+      "last_ordinal": 1584,
+      "sha256": "9540080f4b9b4869150b122c847398f02ad7ac6753fc9f4a97722c55a747399d"
+    },
+    {
+      "path": "review/execution-candidate/units-100.json",
+      "count": 16,
+      "first_ordinal": 1585,
+      "last_ordinal": 1600,
+      "sha256": "dbc119bc1c750694b4ccc9a0d0faa5a4b708ddaece7a0360be670e47fc444981"
+    },
+    {
+      "path": "review/execution-candidate/units-101.json",
+      "count": 16,
+      "first_ordinal": 1601,
+      "last_ordinal": 1616,
+      "sha256": "1f81581f510761633e781858dd78ee7565c2a5023b7b05dbce4403931f006a72"
+    },
+    {
+      "path": "review/execution-candidate/units-102.json",
+      "count": 16,
+      "first_ordinal": 1617,
+      "last_ordinal": 1632,
+      "sha256": "aebef3795a58590ba66ac59318180a2df36643f935262a21aab325b81b42e9cb"
+    },
+    {
+      "path": "review/execution-candidate/units-103.json",
+      "count": 16,
+      "first_ordinal": 1633,
+      "last_ordinal": 1648,
+      "sha256": "040e25480d1dbe1972dd398f8754ca7613079c70bcf91bf2aaca3e3d4eca749c"
+    },
+    {
+      "path": "review/execution-candidate/units-104.json",
+      "count": 16,
+      "first_ordinal": 1649,
+      "last_ordinal": 1664,
+      "sha256": "ed6384626964d12a3032ad7746d2ec0082ac8546c87ad886a3c1ccf9cdef651b"
+    },
+    {
+      "path": "review/execution-candidate/units-105.json",
+      "count": 16,
+      "first_ordinal": 1665,
+      "last_ordinal": 1680,
+      "sha256": "f6ef7412daa555fdf176d55294b2cfff5888bd5e276e02595ced70975ea3404f"
+    },
+    {
+      "path": "review/execution-candidate/units-106.json",
+      "count": 16,
+      "first_ordinal": 1681,
+      "last_ordinal": 1696,
+      "sha256": "18fc6cb0f8c45506ad9c03414e76ec88789278f74db60dc49aa9ac5f9262af80"
+    },
+    {
+      "path": "review/execution-candidate/units-107.json",
+      "count": 16,
+      "first_ordinal": 1697,
+      "last_ordinal": 1712,
+      "sha256": "3b82385d1d78bb42f127850d84a95597194d1c80bd0fe84e63b924954051fc0f"
+    },
+    {
+      "path": "review/execution-candidate/units-108.json",
+      "count": 16,
+      "first_ordinal": 1713,
+      "last_ordinal": 1728,
+      "sha256": "995fe1c2bed55105e26774bcc7e3585812f8c62906fac7a4f56be873a5a236d3"
+    },
+    {
+      "path": "review/execution-candidate/units-109.json",
+      "count": 16,
+      "first_ordinal": 1729,
+      "last_ordinal": 1744,
+      "sha256": "2f2949da76249dd16f9bdda0f26f4056601ae2414e04e382ddb35a5f4ff0265c"
+    },
+    {
+      "path": "review/execution-candidate/units-110.json",
+      "count": 16,
+      "first_ordinal": 1745,
+      "last_ordinal": 1760,
+      "sha256": "a9be3516a8e6e1a3557341494d26f1b6a7ef8ba678ca25a7b328a24e4ddcc76f"
+    },
+    {
+      "path": "review/execution-candidate/units-111.json",
+      "count": 1,
+      "first_ordinal": 1761,
+      "last_ordinal": 1761,
+      "sha256": "f49681bfba4ace7d7da35fbc4c6830fa73dc9d976eeac3878ade13c867a04fe8"
+    }
+  ],
+  "phase_rows": [
+    {
+      "phase": "01",
+      "first_ordinal": 1,
+      "last_ordinal": 88,
+      "counts": {
+        "READ": 68,
+        "CROSS": 4,
+        "ROLLUP": 15,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "02",
+      "first_ordinal": 89,
+      "last_ordinal": 193,
+      "counts": {
+        "READ": 83,
+        "CROSS": 3,
+        "ROLLUP": 18,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "03",
+      "first_ordinal": 194,
+      "last_ordinal": 327,
+      "counts": {
+        "READ": 104,
+        "CROSS": 7,
+        "ROLLUP": 22,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "04",
+      "first_ordinal": 328,
+      "last_ordinal": 454,
+      "counts": {
+        "READ": 80,
+        "CROSS": 27,
+        "ROLLUP": 19,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "05",
+      "first_ordinal": 455,
+      "last_ordinal": 611,
+      "counts": {
+        "READ": 122,
+        "CROSS": 8,
+        "ROLLUP": 26,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "06",
+      "first_ordinal": 612,
+      "last_ordinal": 1135,
+      "counts": {
+        "READ": 429,
+        "CROSS": 7,
+        "ROLLUP": 87,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "07",
+      "first_ordinal": 1136,
+      "last_ordinal": 1303,
+      "counts": {
+        "READ": 136,
+        "CROSS": 3,
+        "ROLLUP": 28,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "08",
+      "first_ordinal": 1304,
+      "last_ordinal": 1459,
+      "counts": {
+        "READ": 90,
+        "CROSS": 45,
+        "ROLLUP": 20,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "09",
+      "first_ordinal": 1460,
+      "last_ordinal": 1757,
+      "counts": {
+        "READ": 244,
+        "CROSS": 3,
+        "ROLLUP": 50,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "10",
+      "first_ordinal": 1758,
+      "last_ordinal": 1761,
+      "counts": {
+        "ROLLUP": 3,
+        "RECONCILE": 1
+      }
+    }
+  ]
+}

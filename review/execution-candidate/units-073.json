@@ -1,0 +1,954 @@
+[
+  {
+    "id": "R3-0906",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 44,
+    "source_bytes": 8777,
+    "source_package": "R3-0906",
+    "continuation_dependencies": [
+      "R3-0905"
+    ],
+    "ordinal": 1153,
+    "predecessor": "R3-0905",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8777,
+        "lines": 44,
+        "points": 105,
+        "output_bytes": 8997
+      },
+      "slices": [
+        {
+          "blob": "391e8c8715cc7f041814b2c7de0b878f91c7eb16",
+          "ref": "dev",
+          "path": "docs/research/08-17-firmware-architecture-performance.md",
+          "start": 88710,
+          "end": 97487,
+          "blob_bytes": 106016,
+          "first_line": 512,
+          "last_line": 555,
+          "line_count": 44,
+          "workload": {
+            "bytes": 8777,
+            "lines": 44,
+            "points": 105,
+            "output_bytes": 8997
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 9,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8777,
+      "planned_lines": 44,
+      "continuation_dependencies": [
+        "R3-0905"
+      ],
+      "id": "R3-0906",
+      "predecessor": "R3-0905"
+    }
+  },
+  {
+    "id": "R3-0907",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 38,
+    "source_bytes": 8529,
+    "source_package": "R3-0907",
+    "continuation_dependencies": [
+      "R3-0906"
+    ],
+    "ordinal": 1154,
+    "predecessor": "R3-0906",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8529,
+        "lines": 38,
+        "points": 92,
+        "output_bytes": 8719
+      },
+      "slices": [
+        {
+          "blob": "391e8c8715cc7f041814b2c7de0b878f91c7eb16",
+          "ref": "dev",
+          "path": "docs/research/08-17-firmware-architecture-performance.md",
+          "start": 97487,
+          "end": 106016,
+          "blob_bytes": 106016,
+          "first_line": 556,
+          "last_line": 593,
+          "line_count": 38,
+          "workload": {
+            "bytes": 8529,
+            "lines": 38,
+            "points": 92,
+            "output_bytes": 8719
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 10,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8529,
+      "planned_lines": 38,
+      "continuation_dependencies": [
+        "R3-0906"
+      ],
+      "id": "R3-0907",
+      "predecessor": "R3-0906"
+    }
+  },
+  {
+    "id": "R3-0908",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 10619,
+    "source_package": "R3-0908",
+    "continuation_dependencies": [],
+    "ordinal": 1155,
+    "predecessor": "R3-0907",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10619,
+        "lines": 89,
+        "points": 179,
+        "output_bytes": 10966
+      },
+      "slices": [
+        {
+          "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+          "ref": "dev",
+          "path": "docs/research/18-27-effects-color-rendering.md",
+          "start": 0,
+          "end": 10619,
+          "blob_bytes": 96509,
+          "first_line": 1,
+          "last_line": 89,
+          "line_count": 89,
+          "workload": {
+            "bytes": 10619,
+            "lines": 89,
+            "points": 179,
+            "output_bytes": 10966
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10619,
+      "planned_lines": 89,
+      "continuation_dependencies": [],
+      "id": "R3-0908",
+      "predecessor": "R3-0907"
+    }
+  },
+  {
+    "id": "R3-0909",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 78,
+    "source_bytes": 9683,
+    "source_package": "R3-0909",
+    "continuation_dependencies": [
+      "R3-0908"
+    ],
+    "ordinal": 1156,
+    "predecessor": "R3-0908",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9683,
+        "lines": 78,
+        "points": 179,
+        "output_bytes": 10063
+      },
+      "slices": [
+        {
+          "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+          "ref": "dev",
+          "path": "docs/research/18-27-effects-color-rendering.md",
+          "start": 10619,
+          "end": 20302,
+          "blob_bytes": 96509,
+          "first_line": 90,
+          "last_line": 167,
+          "line_count": 78,
+          "workload": {
+            "bytes": 9683,
+            "lines": 78,
+            "points": 179,
+            "output_bytes": 10063
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 2,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9683,
+      "planned_lines": 78,
+      "continuation_dependencies": [
+        "R3-0908"
+      ],
+      "id": "R3-0909",
+      "predecessor": "R3-0908"
+    }
+  },
+  {
+    "id": "R3-0910",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 78,
+    "source_bytes": 9100,
+    "source_package": "R3-0910",
+    "continuation_dependencies": [
+      "R3-0909"
+    ],
+    "ordinal": 1157,
+    "predecessor": "R3-0909",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9100,
+        "lines": 78,
+        "points": 162,
+        "output_bytes": 9490
+      },
+      "slices": [
+        {
+          "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+          "ref": "dev",
+          "path": "docs/research/18-27-effects-color-rendering.md",
+          "start": 20302,
+          "end": 29402,
+          "blob_bytes": 96509,
+          "first_line": 168,
+          "last_line": 245,
+          "line_count": 78,
+          "workload": {
+            "bytes": 9100,
+            "lines": 78,
+            "points": 162,
+            "output_bytes": 9490
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 3,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9100,
+      "planned_lines": 78,
+      "continuation_dependencies": [
+        "R3-0909"
+      ],
+      "id": "R3-0910",
+      "predecessor": "R3-0909"
+    }
+  },
+  {
+    "id": "R3-0911",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 81,
+    "source_bytes": 12255,
+    "source_package": "R3-0911",
+    "continuation_dependencies": [
+      "R3-0910"
+    ],
+    "ordinal": 1158,
+    "predecessor": "R3-0910",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 12255,
+        "lines": 81,
+        "points": 186,
+        "output_bytes": 12660
+      },
+      "slices": [
+        {
+          "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+          "ref": "dev",
+          "path": "docs/research/18-27-effects-color-rendering.md",
+          "start": 29402,
+          "end": 41657,
+          "blob_bytes": 96509,
+          "first_line": 246,
+          "last_line": 326,
+          "line_count": 81,
+          "workload": {
+            "bytes": 12255,
+            "lines": 81,
+            "points": 186,
+            "output_bytes": 12660
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 4,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 12255,
+      "planned_lines": 81,
+      "continuation_dependencies": [
+        "R3-0910"
+      ],
+      "id": "R3-0911",
+      "predecessor": "R3-0910"
+    }
+  },
+  {
+    "id": "R3-0912",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 83,
+    "source_bytes": 11346,
+    "source_package": "R3-0912",
+    "continuation_dependencies": [
+      "R3-0911"
+    ],
+    "ordinal": 1159,
+    "predecessor": "R3-0911",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11346,
+        "lines": 83,
+        "points": 187,
+        "output_bytes": 11761
+      },
+      "slices": [
+        {
+          "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+          "ref": "dev",
+          "path": "docs/research/18-27-effects-color-rendering.md",
+          "start": 41657,
+          "end": 53003,
+          "blob_bytes": 96509,
+          "first_line": 327,
+          "last_line": 409,
+          "line_count": 83,
+          "workload": {
+            "bytes": 11346,
+            "lines": 83,
+            "points": 187,
+            "output_bytes": 11761
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 5,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11346,
+      "planned_lines": 83,
+      "continuation_dependencies": [
+        "R3-0911"
+      ],
+      "id": "R3-0912",
+      "predecessor": "R3-0911"
+    }
+  },
+  {
+    "id": "R3-0913",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 53,
+    "source_bytes": 10281,
+    "source_package": "R3-0913",
+    "continuation_dependencies": [
+      "R3-0912"
+    ],
+    "ordinal": 1160,
+    "predecessor": "R3-0912",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10281,
+        "lines": 53,
+        "points": 143,
+        "output_bytes": 10546
+      },
+      "slices": [
+        {
+          "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+          "ref": "dev",
+          "path": "docs/research/18-27-effects-color-rendering.md",
+          "start": 53003,
+          "end": 63284,
+          "blob_bytes": 96509,
+          "first_line": 410,
+          "last_line": 462,
+          "line_count": 53,
+          "workload": {
+            "bytes": 10281,
+            "lines": 53,
+            "points": 143,
+            "output_bytes": 10546
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 6,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10281,
+      "planned_lines": 53,
+      "continuation_dependencies": [
+        "R3-0912"
+      ],
+      "id": "R3-0913",
+      "predecessor": "R3-0912"
+    }
+  },
+  {
+    "id": "R3-0914",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 9838,
+    "source_package": "R3-0914",
+    "continuation_dependencies": [
+      "R3-0913"
+    ],
+    "ordinal": 1161,
+    "predecessor": "R3-0913",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9838,
+        "lines": 70,
+        "points": 190,
+        "output_bytes": 10188
+      },
+      "slices": [
+        {
+          "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+          "ref": "dev",
+          "path": "docs/research/18-27-effects-color-rendering.md",
+          "start": 63284,
+          "end": 73122,
+          "blob_bytes": 96509,
+          "first_line": 463,
+          "last_line": 532,
+          "line_count": 70,
+          "workload": {
+            "bytes": 9838,
+            "lines": 70,
+            "points": 190,
+            "output_bytes": 10188
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 7,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9838,
+      "planned_lines": 70,
+      "continuation_dependencies": [
+        "R3-0913"
+      ],
+      "id": "R3-0914",
+      "predecessor": "R3-0913"
+    }
+  },
+  {
+    "id": "R3-0915",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 51,
+    "source_bytes": 10998,
+    "source_package": "R3-0915",
+    "continuation_dependencies": [
+      "R3-0914"
+    ],
+    "ordinal": 1162,
+    "predecessor": "R3-0914",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10998,
+        "lines": 51,
+        "points": 133,
+        "output_bytes": 11253
+      },
+      "slices": [
+        {
+          "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+          "ref": "dev",
+          "path": "docs/research/18-27-effects-color-rendering.md",
+          "start": 73122,
+          "end": 84120,
+          "blob_bytes": 96509,
+          "first_line": 533,
+          "last_line": 583,
+          "line_count": 51,
+          "workload": {
+            "bytes": 10998,
+            "lines": 51,
+            "points": 133,
+            "output_bytes": 11253
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 8,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10998,
+      "planned_lines": 51,
+      "continuation_dependencies": [
+        "R3-0914"
+      ],
+      "id": "R3-0915",
+      "predecessor": "R3-0914"
+    }
+  },
+  {
+    "id": "R3-0916",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 59,
+    "source_bytes": 11047,
+    "source_package": "R3-0916",
+    "continuation_dependencies": [
+      "R3-0915"
+    ],
+    "ordinal": 1163,
+    "predecessor": "R3-0915",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11047,
+        "lines": 59,
+        "points": 153,
+        "output_bytes": 11342
+      },
+      "slices": [
+        {
+          "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+          "ref": "dev",
+          "path": "docs/research/18-27-effects-color-rendering.md",
+          "start": 84120,
+          "end": 95167,
+          "blob_bytes": 96509,
+          "first_line": 584,
+          "last_line": 642,
+          "line_count": 59,
+          "workload": {
+            "bytes": 11047,
+            "lines": 59,
+            "points": 153,
+            "output_bytes": 11342
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 9,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11047,
+      "planned_lines": 59,
+      "continuation_dependencies": [
+        "R3-0915"
+      ],
+      "id": "R3-0916",
+      "predecessor": "R3-0915"
+    }
+  },
+  {
+    "id": "R3-0917",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 8,
+    "source_bytes": 1342,
+    "source_package": "R3-0917",
+    "continuation_dependencies": [
+      "R3-0916"
+    ],
+    "ordinal": 1164,
+    "predecessor": "R3-0916",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1342,
+        "lines": 8,
+        "points": 19,
+        "output_bytes": 1382
+      },
+      "slices": [
+        {
+          "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+          "ref": "dev",
+          "path": "docs/research/18-27-effects-color-rendering.md",
+          "start": 95167,
+          "end": 96509,
+          "blob_bytes": 96509,
+          "first_line": 643,
+          "last_line": 650,
+          "line_count": 8,
+          "workload": {
+            "bytes": 1342,
+            "lines": 8,
+            "points": 19,
+            "output_bytes": 1382
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 10,
+          "parts": 10,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1342,
+      "planned_lines": 8,
+      "continuation_dependencies": [
+        "R3-0916"
+      ],
+      "id": "R3-0917",
+      "predecessor": "R3-0916"
+    }
+  },
+  {
+    "id": "R3-0918",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 63,
+    "source_bytes": 11578,
+    "source_package": "R3-0918",
+    "continuation_dependencies": [],
+    "ordinal": 1165,
+    "predecessor": "R3-0917",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11578,
+        "lines": 63,
+        "points": 174,
+        "output_bytes": 11821
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 0,
+          "end": 11578,
+          "blob_bytes": 204935,
+          "first_line": 1,
+          "last_line": 63,
+          "line_count": 63,
+          "workload": {
+            "bytes": 11578,
+            "lines": 63,
+            "points": 174,
+            "output_bytes": 11821
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11578,
+      "planned_lines": 63,
+      "continuation_dependencies": [],
+      "id": "R3-0918",
+      "predecessor": "R3-0917"
+    }
+  },
+  {
+    "id": "R3-0919",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 78,
+    "source_bytes": 11037,
+    "source_package": "R3-0919",
+    "continuation_dependencies": [
+      "R3-0918"
+    ],
+    "ordinal": 1166,
+    "predecessor": "R3-0918",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11037,
+        "lines": 78,
+        "points": 156,
+        "output_bytes": 11391
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 11578,
+          "end": 22615,
+          "blob_bytes": 204935,
+          "first_line": 64,
+          "last_line": 141,
+          "line_count": 78,
+          "workload": {
+            "bytes": 11037,
+            "lines": 78,
+            "points": 156,
+            "output_bytes": 11391
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 2,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11037,
+      "planned_lines": 78,
+      "continuation_dependencies": [
+        "R3-0918"
+      ],
+      "id": "R3-0919",
+      "predecessor": "R3-0918"
+    }
+  },
+  {
+    "id": "R3-0920",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 46,
+    "source_bytes": 12099,
+    "source_package": "R3-0920",
+    "continuation_dependencies": [
+      "R3-0919"
+    ],
+    "ordinal": 1167,
+    "predecessor": "R3-0919",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 12099,
+        "lines": 46,
+        "points": 133,
+        "output_bytes": 12329
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 22615,
+          "end": 34714,
+          "blob_bytes": 204935,
+          "first_line": 142,
+          "last_line": 187,
+          "line_count": 46,
+          "workload": {
+            "bytes": 12099,
+            "lines": 46,
+            "points": 133,
+            "output_bytes": 12329
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 3,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 12099,
+      "planned_lines": 46,
+      "continuation_dependencies": [
+        "R3-0919"
+      ],
+      "id": "R3-0920",
+      "predecessor": "R3-0919"
+    }
+  },
+  {
+    "id": "R3-0921",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 53,
+    "source_bytes": 6627,
+    "source_package": "R3-0921",
+    "continuation_dependencies": [
+      "R3-0920"
+    ],
+    "ordinal": 1168,
+    "predecessor": "R3-0920",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6627,
+        "lines": 53,
+        "points": 133,
+        "output_bytes": 6892
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 34714,
+          "end": 41341,
+          "blob_bytes": 204935,
+          "first_line": 188,
+          "last_line": 240,
+          "line_count": 53,
+          "workload": {
+            "bytes": 6627,
+            "lines": 53,
+            "points": 133,
+            "output_bytes": 6892
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 4,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6627,
+      "planned_lines": 53,
+      "continuation_dependencies": [
+        "R3-0920"
+      ],
+      "id": "R3-0921",
+      "predecessor": "R3-0920"
+    }
+  }
+]

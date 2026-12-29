@@ -1,0 +1,934 @@
+[
+  {
+    "id": "R3-0296",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 38,
+    "source_bytes": 1792,
+    "source_package": "R3-0296",
+    "continuation_dependencies": [
+      "R3-0295"
+    ],
+    "ordinal": 369,
+    "predecessor": "R3-0295",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1792,
+        "lines": 38,
+        "points": 73,
+        "output_bytes": 1982
+      },
+      "slices": [
+        {
+          "blob": "7dee4ea76437c570d1522b22371eeb55c6f32252",
+          "ref": "dev",
+          "path": "firmware/main/output_owner.hpp",
+          "start": 10151,
+          "end": 11943,
+          "blob_bytes": 11943,
+          "first_line": 173,
+          "last_line": 210,
+          "line_count": 38,
+          "workload": {
+            "bytes": 1792,
+            "lines": 38,
+            "points": 73,
+            "output_bytes": 1982
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1792,
+      "planned_lines": 38,
+      "continuation_dependencies": [
+        "R3-0295"
+      ],
+      "id": "R3-0296",
+      "predecessor": "R3-0295"
+    }
+  },
+  {
+    "id": "R3-0297",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 4698,
+    "source_package": "R3-0297",
+    "continuation_dependencies": [],
+    "ordinal": 370,
+    "predecessor": "R3-0296",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4698,
+        "lines": 93,
+        "points": 155,
+        "output_bytes": 5061
+      },
+      "slices": [
+        {
+          "blob": "794ff1bc6ad29228620ed484ee2108b9d6fbf4df",
+          "ref": "dev",
+          "path": "firmware/main/owner_command_admission.hpp",
+          "start": 0,
+          "end": 4698,
+          "blob_bytes": 10582,
+          "first_line": 1,
+          "last_line": 93,
+          "line_count": 93,
+          "workload": {
+            "bytes": 4698,
+            "lines": 93,
+            "points": 155,
+            "output_bytes": 5061
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4698,
+      "planned_lines": 93,
+      "continuation_dependencies": [],
+      "id": "R3-0297",
+      "predecessor": "R3-0296"
+    }
+  },
+  {
+    "id": "R3-0298",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 4743,
+    "source_package": "R3-0298",
+    "continuation_dependencies": [
+      "R3-0297"
+    ],
+    "ordinal": 371,
+    "predecessor": "R3-0297",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4743,
+        "lines": 70,
+        "points": 177,
+        "output_bytes": 5087
+      },
+      "slices": [
+        {
+          "blob": "794ff1bc6ad29228620ed484ee2108b9d6fbf4df",
+          "ref": "dev",
+          "path": "firmware/main/owner_command_admission.hpp",
+          "start": 4698,
+          "end": 9441,
+          "blob_bytes": 10582,
+          "first_line": 94,
+          "last_line": 163,
+          "line_count": 70,
+          "workload": {
+            "bytes": 4743,
+            "lines": 70,
+            "points": 177,
+            "output_bytes": 5087
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4743,
+      "planned_lines": 70,
+      "continuation_dependencies": [
+        "R3-0297"
+      ],
+      "id": "R3-0298",
+      "predecessor": "R3-0297"
+    }
+  },
+  {
+    "id": "R3-0299",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 28,
+    "source_bytes": 1141,
+    "source_package": "R3-0299",
+    "continuation_dependencies": [
+      "R3-0298"
+    ],
+    "ordinal": 372,
+    "predecessor": "R3-0298",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1141,
+        "lines": 28,
+        "points": 45,
+        "output_bytes": 1281
+      },
+      "slices": [
+        {
+          "blob": "794ff1bc6ad29228620ed484ee2108b9d6fbf4df",
+          "ref": "dev",
+          "path": "firmware/main/owner_command_admission.hpp",
+          "start": 9441,
+          "end": 10582,
+          "blob_bytes": 10582,
+          "first_line": 164,
+          "last_line": 191,
+          "line_count": 28,
+          "workload": {
+            "bytes": 1141,
+            "lines": 28,
+            "points": 45,
+            "output_bytes": 1281
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1141,
+      "planned_lines": 28,
+      "continuation_dependencies": [
+        "R3-0298"
+      ],
+      "id": "R3-0299",
+      "predecessor": "R3-0298"
+    }
+  },
+  {
+    "id": "R3-0300",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 71,
+    "source_bytes": 3736,
+    "source_package": "R3-0300",
+    "continuation_dependencies": [],
+    "ordinal": 373,
+    "predecessor": "R3-0299",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3736,
+        "lines": 71,
+        "points": 111,
+        "output_bytes": 4011
+      },
+      "slices": [
+        {
+          "blob": "5173a522cdab66ec713dce543156f12f78119772",
+          "ref": "dev",
+          "path": "firmware/main/preset_catalog_access.hpp",
+          "start": 0,
+          "end": 3736,
+          "blob_bytes": 22866,
+          "first_line": 1,
+          "last_line": 71,
+          "line_count": 71,
+          "workload": {
+            "bytes": 3736,
+            "lines": 71,
+            "points": 111,
+            "output_bytes": 4011
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3736,
+      "planned_lines": 71,
+      "continuation_dependencies": [],
+      "id": "R3-0300",
+      "predecessor": "R3-0299"
+    }
+  },
+  {
+    "id": "R3-0301",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 81,
+    "source_bytes": 5034,
+    "source_package": "R3-0301",
+    "continuation_dependencies": [
+      "R3-0300"
+    ],
+    "ordinal": 374,
+    "predecessor": "R3-0300",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5034,
+        "lines": 81,
+        "points": 155,
+        "output_bytes": 5411
+      },
+      "slices": [
+        {
+          "blob": "5173a522cdab66ec713dce543156f12f78119772",
+          "ref": "dev",
+          "path": "firmware/main/preset_catalog_access.hpp",
+          "start": 3736,
+          "end": 8770,
+          "blob_bytes": 22866,
+          "first_line": 72,
+          "last_line": 152,
+          "line_count": 81,
+          "workload": {
+            "bytes": 5034,
+            "lines": 81,
+            "points": 155,
+            "output_bytes": 5411
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5034,
+      "planned_lines": 81,
+      "continuation_dependencies": [
+        "R3-0300"
+      ],
+      "id": "R3-0301",
+      "predecessor": "R3-0300"
+    }
+  },
+  {
+    "id": "R3-0302",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 5451,
+    "source_package": "R3-0302",
+    "continuation_dependencies": [
+      "R3-0301"
+    ],
+    "ordinal": 375,
+    "predecessor": "R3-0301",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5451,
+        "lines": 89,
+        "points": 170,
+        "output_bytes": 5896
+      },
+      "slices": [
+        {
+          "blob": "5173a522cdab66ec713dce543156f12f78119772",
+          "ref": "dev",
+          "path": "firmware/main/preset_catalog_access.hpp",
+          "start": 8770,
+          "end": 14221,
+          "blob_bytes": 22866,
+          "first_line": 153,
+          "last_line": 241,
+          "line_count": 89,
+          "workload": {
+            "bytes": 5451,
+            "lines": 89,
+            "points": 170,
+            "output_bytes": 5896
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5451,
+      "planned_lines": 89,
+      "continuation_dependencies": [
+        "R3-0301"
+      ],
+      "id": "R3-0302",
+      "predecessor": "R3-0301"
+    }
+  },
+  {
+    "id": "R3-0303",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 5102,
+    "source_package": "R3-0303",
+    "continuation_dependencies": [
+      "R3-0302"
+    ],
+    "ordinal": 376,
+    "predecessor": "R3-0302",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5102,
+        "lines": 70,
+        "points": 171,
+        "output_bytes": 5452
+      },
+      "slices": [
+        {
+          "blob": "5173a522cdab66ec713dce543156f12f78119772",
+          "ref": "dev",
+          "path": "firmware/main/preset_catalog_access.hpp",
+          "start": 14221,
+          "end": 19323,
+          "blob_bytes": 22866,
+          "first_line": 242,
+          "last_line": 311,
+          "line_count": 70,
+          "workload": {
+            "bytes": 5102,
+            "lines": 70,
+            "points": 171,
+            "output_bytes": 5452
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 4,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5102,
+      "planned_lines": 70,
+      "continuation_dependencies": [
+        "R3-0302"
+      ],
+      "id": "R3-0303",
+      "predecessor": "R3-0302"
+    }
+  },
+  {
+    "id": "R3-0304",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 58,
+    "source_bytes": 3543,
+    "source_package": "R3-0304",
+    "continuation_dependencies": [
+      "R3-0303"
+    ],
+    "ordinal": 377,
+    "predecessor": "R3-0303",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3543,
+        "lines": 58,
+        "points": 149,
+        "output_bytes": 3833
+      },
+      "slices": [
+        {
+          "blob": "5173a522cdab66ec713dce543156f12f78119772",
+          "ref": "dev",
+          "path": "firmware/main/preset_catalog_access.hpp",
+          "start": 19323,
+          "end": 22866,
+          "blob_bytes": 22866,
+          "first_line": 312,
+          "last_line": 369,
+          "line_count": 58,
+          "workload": {
+            "bytes": 3543,
+            "lines": 58,
+            "points": 149,
+            "output_bytes": 3833
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 5,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3543,
+      "planned_lines": 58,
+      "continuation_dependencies": [
+        "R3-0303"
+      ],
+      "id": "R3-0304",
+      "predecessor": "R3-0303"
+    }
+  },
+  {
+    "id": "R3-0305",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 88,
+    "source_bytes": 4893,
+    "source_package": "R3-0305",
+    "continuation_dependencies": [],
+    "ordinal": 378,
+    "predecessor": "R3-0304",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4893,
+        "lines": 88,
+        "points": 154,
+        "output_bytes": 5236
+      },
+      "slices": [
+        {
+          "blob": "1b2bf710f60b8d3c65fe819024dbf60762a768bf",
+          "ref": "dev",
+          "path": "firmware/main/qualification_core.cpp",
+          "start": 0,
+          "end": 4893,
+          "blob_bytes": 10393,
+          "first_line": 1,
+          "last_line": 88,
+          "line_count": 88,
+          "workload": {
+            "bytes": 4893,
+            "lines": 88,
+            "points": 154,
+            "output_bytes": 5236
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4893,
+      "planned_lines": 88,
+      "continuation_dependencies": [],
+      "id": "R3-0305",
+      "predecessor": "R3-0304"
+    }
+  },
+  {
+    "id": "R3-0306",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 74,
+    "source_bytes": 4112,
+    "source_package": "R3-0306",
+    "continuation_dependencies": [
+      "R3-0305"
+    ],
+    "ordinal": 379,
+    "predecessor": "R3-0305",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4112,
+        "lines": 74,
+        "points": 132,
+        "output_bytes": 4471
+      },
+      "slices": [
+        {
+          "blob": "1b2bf710f60b8d3c65fe819024dbf60762a768bf",
+          "ref": "dev",
+          "path": "firmware/main/qualification_core.cpp",
+          "start": 4893,
+          "end": 9005,
+          "blob_bytes": 10393,
+          "first_line": 89,
+          "last_line": 162,
+          "line_count": 74,
+          "workload": {
+            "bytes": 4112,
+            "lines": 74,
+            "points": 132,
+            "output_bytes": 4471
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4112,
+      "planned_lines": 74,
+      "continuation_dependencies": [
+        "R3-0305"
+      ],
+      "id": "R3-0306",
+      "predecessor": "R3-0305"
+    }
+  },
+  {
+    "id": "R3-0307",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 22,
+    "source_bytes": 1388,
+    "source_package": "R3-0307",
+    "continuation_dependencies": [
+      "R3-0306"
+    ],
+    "ordinal": 380,
+    "predecessor": "R3-0306",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1388,
+        "lines": 22,
+        "points": 51,
+        "output_bytes": 1498
+      },
+      "slices": [
+        {
+          "blob": "1b2bf710f60b8d3c65fe819024dbf60762a768bf",
+          "ref": "dev",
+          "path": "firmware/main/qualification_core.cpp",
+          "start": 9005,
+          "end": 10393,
+          "blob_bytes": 10393,
+          "first_line": 163,
+          "last_line": 184,
+          "line_count": 22,
+          "workload": {
+            "bytes": 1388,
+            "lines": 22,
+            "points": 51,
+            "output_bytes": 1498
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1388,
+      "planned_lines": 22,
+      "continuation_dependencies": [
+        "R3-0306"
+      ],
+      "id": "R3-0307",
+      "predecessor": "R3-0306"
+    }
+  },
+  {
+    "id": "R3-0308",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 37,
+    "source_bytes": 1852,
+    "source_package": "R3-0308",
+    "continuation_dependencies": [],
+    "ordinal": 381,
+    "predecessor": "R3-0307",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1852,
+        "lines": 37,
+        "points": 43,
+        "output_bytes": 1991
+      },
+      "slices": [
+        {
+          "blob": "b8022cb0693b21e72df990e90658c844902ca438",
+          "ref": "dev",
+          "path": "firmware/main/qualification_core.hpp",
+          "start": 0,
+          "end": 1852,
+          "blob_bytes": 1852,
+          "first_line": 1,
+          "last_line": 37,
+          "line_count": 37,
+          "workload": {
+            "bytes": 1852,
+            "lines": 37,
+            "points": 43,
+            "output_bytes": 1991
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1852,
+      "planned_lines": 37,
+      "continuation_dependencies": [],
+      "id": "R3-0308",
+      "predecessor": "R3-0307"
+    }
+  },
+  {
+    "id": "R3-0309",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 5402,
+    "source_package": "R3-0309",
+    "continuation_dependencies": [],
+    "ordinal": 382,
+    "predecessor": "R3-0308",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5402,
+        "lines": 89,
+        "points": 175,
+        "output_bytes": 5749
+      },
+      "slices": [
+        {
+          "blob": "2384ed1e651da9e6b08b8073eb9bec177193415f",
+          "ref": "dev",
+          "path": "firmware/main/qualification_main.cpp",
+          "start": 0,
+          "end": 5402,
+          "blob_bytes": 5402,
+          "first_line": 1,
+          "last_line": 89,
+          "line_count": 89,
+          "workload": {
+            "bytes": 5402,
+            "lines": 89,
+            "points": 175,
+            "output_bytes": 5749
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5402,
+      "planned_lines": 89,
+      "continuation_dependencies": [],
+      "id": "R3-0309",
+      "predecessor": "R3-0308"
+    }
+  },
+  {
+    "id": "R3-0310",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 98,
+    "source_bytes": 4051,
+    "source_package": "R3-0310",
+    "continuation_dependencies": [],
+    "ordinal": 383,
+    "predecessor": "R3-0309",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4051,
+        "lines": 98,
+        "points": 98,
+        "output_bytes": 4434
+      },
+      "slices": [
+        {
+          "blob": "d679cb243deabde37b2a77774eb7c82bf8fc6392",
+          "ref": "dev",
+          "path": "firmware/main/qualification_portable_headers.hpp",
+          "start": 0,
+          "end": 4051,
+          "blob_bytes": 4051,
+          "first_line": 1,
+          "last_line": 98,
+          "line_count": 98,
+          "workload": {
+            "bytes": 4051,
+            "lines": 98,
+            "points": 98,
+            "output_bytes": 4434
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4051,
+      "planned_lines": 98,
+      "continuation_dependencies": [],
+      "id": "R3-0310",
+      "predecessor": "R3-0309"
+    }
+  },
+  {
+    "id": "R3-0311",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 81,
+    "source_bytes": 4471,
+    "source_package": "R3-0311",
+    "continuation_dependencies": [],
+    "ordinal": 384,
+    "predecessor": "R3-0310",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4471,
+        "lines": 81,
+        "points": 134,
+        "output_bytes": 4786
+      },
+      "slices": [
+        {
+          "blob": "82411187779d86d7aa122ccc4552aafcde1cb2cd",
+          "ref": "dev",
+          "path": "firmware/main/qualification_sdk_abi.inc",
+          "start": 0,
+          "end": 4471,
+          "blob_bytes": 6719,
+          "first_line": 1,
+          "last_line": 81,
+          "line_count": 81,
+          "workload": {
+            "bytes": 4471,
+            "lines": 81,
+            "points": 134,
+            "output_bytes": 4786
+          },
+          "end_boundary": "BLANK",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4471,
+      "planned_lines": 81,
+      "continuation_dependencies": [],
+      "id": "R3-0311",
+      "predecessor": "R3-0310"
+    }
+  }
+]

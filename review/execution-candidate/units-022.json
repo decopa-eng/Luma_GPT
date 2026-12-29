@@ -1,0 +1,934 @@
+[
+  {
+    "id": "R3-0264",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 82,
+    "source_bytes": 4399,
+    "source_package": "R3-0264",
+    "continuation_dependencies": [],
+    "ordinal": 337,
+    "predecessor": "R3-0263",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4399,
+        "lines": 82,
+        "points": 168,
+        "output_bytes": 4718
+      },
+      "slices": [
+        {
+          "blob": "615b295424615dcc454f22de4ad8c050a7cb6984",
+          "ref": "dev",
+          "path": "firmware/main/ledger_light_commit.hpp",
+          "start": 0,
+          "end": 4399,
+          "blob_bytes": 4399,
+          "first_line": 1,
+          "last_line": 82,
+          "line_count": 82,
+          "workload": {
+            "bytes": 4399,
+            "lines": 82,
+            "points": 168,
+            "output_bytes": 4718
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4399,
+      "planned_lines": 82,
+      "continuation_dependencies": [],
+      "id": "R3-0264",
+      "predecessor": "R3-0263"
+    }
+  },
+  {
+    "id": "R3-0265",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 87,
+    "source_bytes": 5057,
+    "source_package": "R3-0265",
+    "continuation_dependencies": [],
+    "ordinal": 338,
+    "predecessor": "R3-0264",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5057,
+        "lines": 87,
+        "points": 172,
+        "output_bytes": 5396
+      },
+      "slices": [
+        {
+          "blob": "125cb83b79a2c2d83129d2a51ff3f18eab5abff0",
+          "ref": "dev",
+          "path": "firmware/main/local_consent_authority.hpp",
+          "start": 0,
+          "end": 5057,
+          "blob_bytes": 8322,
+          "first_line": 1,
+          "last_line": 87,
+          "line_count": 87,
+          "workload": {
+            "bytes": 5057,
+            "lines": 87,
+            "points": 172,
+            "output_bytes": 5396
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5057,
+      "planned_lines": 87,
+      "continuation_dependencies": [],
+      "id": "R3-0265",
+      "predecessor": "R3-0264"
+    }
+  },
+  {
+    "id": "R3-0266",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 60,
+    "source_bytes": 3265,
+    "source_package": "R3-0266",
+    "continuation_dependencies": [
+      "R3-0265"
+    ],
+    "ordinal": 339,
+    "predecessor": "R3-0265",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3265,
+        "lines": 60,
+        "points": 123,
+        "output_bytes": 3553
+      },
+      "slices": [
+        {
+          "blob": "125cb83b79a2c2d83129d2a51ff3f18eab5abff0",
+          "ref": "dev",
+          "path": "firmware/main/local_consent_authority.hpp",
+          "start": 5057,
+          "end": 8322,
+          "blob_bytes": 8322,
+          "first_line": 88,
+          "last_line": 147,
+          "line_count": 60,
+          "workload": {
+            "bytes": 3265,
+            "lines": 60,
+            "points": 123,
+            "output_bytes": 3553
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3265,
+      "planned_lines": 60,
+      "continuation_dependencies": [
+        "R3-0265"
+      ],
+      "id": "R3-0266",
+      "predecessor": "R3-0265"
+    }
+  },
+  {
+    "id": "R3-0267",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 4152,
+    "source_package": "R3-0267",
+    "continuation_dependencies": [],
+    "ordinal": 340,
+    "predecessor": "R3-0266",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4152,
+        "lines": 70,
+        "points": 169,
+        "output_bytes": 4423
+      },
+      "slices": [
+        {
+          "blob": "9391ddb9ecec4bb4eceab0b459897e1bde404116",
+          "ref": "dev",
+          "path": "firmware/main/maintenance_interlock.hpp",
+          "start": 0,
+          "end": 4152,
+          "blob_bytes": 9930,
+          "first_line": 1,
+          "last_line": 70,
+          "line_count": 70,
+          "workload": {
+            "bytes": 4152,
+            "lines": 70,
+            "points": 169,
+            "output_bytes": 4423
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4152,
+      "planned_lines": 70,
+      "continuation_dependencies": [],
+      "id": "R3-0267",
+      "predecessor": "R3-0266"
+    }
+  },
+  {
+    "id": "R3-0268",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 67,
+    "source_bytes": 3897,
+    "source_package": "R3-0268",
+    "continuation_dependencies": [
+      "R3-0267"
+    ],
+    "ordinal": 341,
+    "predecessor": "R3-0267",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3897,
+        "lines": 67,
+        "points": 174,
+        "output_bytes": 4203
+      },
+      "slices": [
+        {
+          "blob": "9391ddb9ecec4bb4eceab0b459897e1bde404116",
+          "ref": "dev",
+          "path": "firmware/main/maintenance_interlock.hpp",
+          "start": 4152,
+          "end": 8049,
+          "blob_bytes": 9930,
+          "first_line": 71,
+          "last_line": 137,
+          "line_count": 67,
+          "workload": {
+            "bytes": 3897,
+            "lines": 67,
+            "points": 174,
+            "output_bytes": 4203
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3897,
+      "planned_lines": 67,
+      "continuation_dependencies": [
+        "R3-0267"
+      ],
+      "id": "R3-0268",
+      "predecessor": "R3-0267"
+    }
+  },
+  {
+    "id": "R3-0269",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 38,
+    "source_bytes": 1881,
+    "source_package": "R3-0269",
+    "continuation_dependencies": [
+      "R3-0268"
+    ],
+    "ordinal": 342,
+    "predecessor": "R3-0268",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1881,
+        "lines": 38,
+        "points": 81,
+        "output_bytes": 2071
+      },
+      "slices": [
+        {
+          "blob": "9391ddb9ecec4bb4eceab0b459897e1bde404116",
+          "ref": "dev",
+          "path": "firmware/main/maintenance_interlock.hpp",
+          "start": 8049,
+          "end": 9930,
+          "blob_bytes": 9930,
+          "first_line": 138,
+          "last_line": 175,
+          "line_count": 38,
+          "workload": {
+            "bytes": 1881,
+            "lines": 38,
+            "points": 81,
+            "output_bytes": 2071
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1881,
+      "planned_lines": 38,
+      "continuation_dependencies": [
+        "R3-0268"
+      ],
+      "id": "R3-0269",
+      "predecessor": "R3-0268"
+    }
+  },
+  {
+    "id": "R3-0270",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 5567,
+    "source_package": "R3-0270",
+    "continuation_dependencies": [],
+    "ordinal": 343,
+    "predecessor": "R3-0269",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5567,
+        "lines": 93,
+        "points": 166,
+        "output_bytes": 5930
+      },
+      "slices": [
+        {
+          "blob": "ed0b79d55a499934a3020298cbdbe21a044af713",
+          "ref": "dev",
+          "path": "firmware/main/mqtt_coherent_startup.hpp",
+          "start": 0,
+          "end": 5567,
+          "blob_bytes": 18081,
+          "first_line": 1,
+          "last_line": 93,
+          "line_count": 93,
+          "workload": {
+            "bytes": 5567,
+            "lines": 93,
+            "points": 166,
+            "output_bytes": 5930
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5567,
+      "planned_lines": 93,
+      "continuation_dependencies": [],
+      "id": "R3-0270",
+      "predecessor": "R3-0269"
+    }
+  },
+  {
+    "id": "R3-0271",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 59,
+    "source_bytes": 3652,
+    "source_package": "R3-0271",
+    "continuation_dependencies": [
+      "R3-0270"
+    ],
+    "ordinal": 344,
+    "predecessor": "R3-0270",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3652,
+        "lines": 59,
+        "points": 126,
+        "output_bytes": 3941
+      },
+      "slices": [
+        {
+          "blob": "ed0b79d55a499934a3020298cbdbe21a044af713",
+          "ref": "dev",
+          "path": "firmware/main/mqtt_coherent_startup.hpp",
+          "start": 5567,
+          "end": 9219,
+          "blob_bytes": 18081,
+          "first_line": 94,
+          "last_line": 152,
+          "line_count": 59,
+          "workload": {
+            "bytes": 3652,
+            "lines": 59,
+            "points": 126,
+            "output_bytes": 3941
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3652,
+      "planned_lines": 59,
+      "continuation_dependencies": [
+        "R3-0270"
+      ],
+      "id": "R3-0271",
+      "predecessor": "R3-0270"
+    }
+  },
+  {
+    "id": "R3-0272",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 72,
+    "source_bytes": 5065,
+    "source_package": "R3-0272",
+    "continuation_dependencies": [
+      "R3-0271"
+    ],
+    "ordinal": 345,
+    "predecessor": "R3-0271",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5065,
+        "lines": 72,
+        "points": 162,
+        "output_bytes": 5425
+      },
+      "slices": [
+        {
+          "blob": "ed0b79d55a499934a3020298cbdbe21a044af713",
+          "ref": "dev",
+          "path": "firmware/main/mqtt_coherent_startup.hpp",
+          "start": 9219,
+          "end": 14284,
+          "blob_bytes": 18081,
+          "first_line": 153,
+          "last_line": 224,
+          "line_count": 72,
+          "workload": {
+            "bytes": 5065,
+            "lines": 72,
+            "points": 162,
+            "output_bytes": 5425
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5065,
+      "planned_lines": 72,
+      "continuation_dependencies": [
+        "R3-0271"
+      ],
+      "id": "R3-0272",
+      "predecessor": "R3-0271"
+    }
+  },
+  {
+    "id": "R3-0273",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 65,
+    "source_bytes": 3797,
+    "source_package": "R3-0273",
+    "continuation_dependencies": [
+      "R3-0272"
+    ],
+    "ordinal": 346,
+    "predecessor": "R3-0272",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3797,
+        "lines": 65,
+        "points": 134,
+        "output_bytes": 4122
+      },
+      "slices": [
+        {
+          "blob": "ed0b79d55a499934a3020298cbdbe21a044af713",
+          "ref": "dev",
+          "path": "firmware/main/mqtt_coherent_startup.hpp",
+          "start": 14284,
+          "end": 18081,
+          "blob_bytes": 18081,
+          "first_line": 225,
+          "last_line": 289,
+          "line_count": 65,
+          "workload": {
+            "bytes": 3797,
+            "lines": 65,
+            "points": 134,
+            "output_bytes": 4122
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3797,
+      "planned_lines": 65,
+      "continuation_dependencies": [
+        "R3-0272"
+      ],
+      "id": "R3-0273",
+      "predecessor": "R3-0272"
+    }
+  },
+  {
+    "id": "R3-0274",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 28,
+    "source_bytes": 1325,
+    "source_package": "R3-0274",
+    "continuation_dependencies": [],
+    "ordinal": 347,
+    "predecessor": "R3-0273",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1325,
+        "lines": 28,
+        "points": 41,
+        "output_bytes": 1428
+      },
+      "slices": [
+        {
+          "blob": "c26db42063777ea81b63c0e4d7c838284f0950da",
+          "ref": "dev",
+          "path": "firmware/main/mqtt_command_fragments.hpp",
+          "start": 0,
+          "end": 1325,
+          "blob_bytes": 1325,
+          "first_line": 1,
+          "last_line": 28,
+          "line_count": 28,
+          "workload": {
+            "bytes": 1325,
+            "lines": 28,
+            "points": 41,
+            "output_bytes": 1428
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1325,
+      "planned_lines": 28,
+      "continuation_dependencies": [],
+      "id": "R3-0274",
+      "predecessor": "R3-0273"
+    }
+  },
+  {
+    "id": "R3-0275",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 91,
+    "source_bytes": 5246,
+    "source_package": "R3-0275",
+    "continuation_dependencies": [],
+    "ordinal": 348,
+    "predecessor": "R3-0274",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5246,
+        "lines": 91,
+        "points": 169,
+        "output_bytes": 5601
+      },
+      "slices": [
+        {
+          "blob": "360191229d12cd8150377a0a4f48cfa3cf112173",
+          "ref": "dev",
+          "path": "firmware/main/mqtt_initial_publication.hpp",
+          "start": 0,
+          "end": 5246,
+          "blob_bytes": 7270,
+          "first_line": 1,
+          "last_line": 91,
+          "line_count": 91,
+          "workload": {
+            "bytes": 5246,
+            "lines": 91,
+            "points": 169,
+            "output_bytes": 5601
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5246,
+      "planned_lines": 91,
+      "continuation_dependencies": [],
+      "id": "R3-0275",
+      "predecessor": "R3-0274"
+    }
+  },
+  {
+    "id": "R3-0276",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 33,
+    "source_bytes": 2024,
+    "source_package": "R3-0276",
+    "continuation_dependencies": [
+      "R3-0275"
+    ],
+    "ordinal": 349,
+    "predecessor": "R3-0275",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2024,
+        "lines": 33,
+        "points": 75,
+        "output_bytes": 2181
+      },
+      "slices": [
+        {
+          "blob": "360191229d12cd8150377a0a4f48cfa3cf112173",
+          "ref": "dev",
+          "path": "firmware/main/mqtt_initial_publication.hpp",
+          "start": 5246,
+          "end": 7270,
+          "blob_bytes": 7270,
+          "first_line": 92,
+          "last_line": 124,
+          "line_count": 33,
+          "workload": {
+            "bytes": 2024,
+            "lines": 33,
+            "points": 75,
+            "output_bytes": 2181
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2024,
+      "planned_lines": 33,
+      "continuation_dependencies": [
+        "R3-0275"
+      ],
+      "id": "R3-0276",
+      "predecessor": "R3-0275"
+    }
+  },
+  {
+    "id": "R3-0277",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 4925,
+    "source_package": "R3-0277",
+    "continuation_dependencies": [],
+    "ordinal": 350,
+    "predecessor": "R3-0276",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4925,
+        "lines": 93,
+        "points": 160,
+        "output_bytes": 5288
+      },
+      "slices": [
+        {
+          "blob": "b30432c3eeb7f2777c0d0a58f1cbda9a55c20395",
+          "ref": "dev",
+          "path": "firmware/main/mqtt_light_fragments.hpp",
+          "start": 0,
+          "end": 4925,
+          "blob_bytes": 12454,
+          "first_line": 1,
+          "last_line": 93,
+          "line_count": 93,
+          "workload": {
+            "bytes": 4925,
+            "lines": 93,
+            "points": 160,
+            "output_bytes": 5288
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4925,
+      "planned_lines": 93,
+      "continuation_dependencies": [],
+      "id": "R3-0277",
+      "predecessor": "R3-0276"
+    }
+  },
+  {
+    "id": "R3-0278",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 71,
+    "source_bytes": 4479,
+    "source_package": "R3-0278",
+    "continuation_dependencies": [
+      "R3-0277"
+    ],
+    "ordinal": 351,
+    "predecessor": "R3-0277",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4479,
+        "lines": 71,
+        "points": 161,
+        "output_bytes": 4828
+      },
+      "slices": [
+        {
+          "blob": "b30432c3eeb7f2777c0d0a58f1cbda9a55c20395",
+          "ref": "dev",
+          "path": "firmware/main/mqtt_light_fragments.hpp",
+          "start": 4925,
+          "end": 9404,
+          "blob_bytes": 12454,
+          "first_line": 94,
+          "last_line": 164,
+          "line_count": 71,
+          "workload": {
+            "bytes": 4479,
+            "lines": 71,
+            "points": 161,
+            "output_bytes": 4828
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4479,
+      "planned_lines": 71,
+      "continuation_dependencies": [
+        "R3-0277"
+      ],
+      "id": "R3-0278",
+      "predecessor": "R3-0277"
+    }
+  },
+  {
+    "id": "R3-0279",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 58,
+    "source_bytes": 3050,
+    "source_package": "R3-0279",
+    "continuation_dependencies": [
+      "R3-0278"
+    ],
+    "ordinal": 352,
+    "predecessor": "R3-0278",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3050,
+        "lines": 58,
+        "points": 92,
+        "output_bytes": 3340
+      },
+      "slices": [
+        {
+          "blob": "b30432c3eeb7f2777c0d0a58f1cbda9a55c20395",
+          "ref": "dev",
+          "path": "firmware/main/mqtt_light_fragments.hpp",
+          "start": 9404,
+          "end": 12454,
+          "blob_bytes": 12454,
+          "first_line": 165,
+          "last_line": 222,
+          "line_count": 58,
+          "workload": {
+            "bytes": 3050,
+            "lines": 58,
+            "points": 92,
+            "output_bytes": 3340
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3050,
+      "planned_lines": 58,
+      "continuation_dependencies": [
+        "R3-0278"
+      ],
+      "id": "R3-0279",
+      "predecessor": "R3-0278"
+    }
+  }
+]

@@ -1,0 +1,954 @@
+[
+  {
+    "id": "R3-0938",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 66,
+    "source_bytes": 11243,
+    "source_package": "R3-0938",
+    "continuation_dependencies": [
+      "R3-0937"
+    ],
+    "ordinal": 1185,
+    "predecessor": "R3-0937",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11243,
+        "lines": 66,
+        "points": 144,
+        "output_bytes": 11639
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 183367,
+          "end": 194610,
+          "blob_bytes": 204935,
+          "first_line": 1260,
+          "last_line": 1325,
+          "line_count": 66,
+          "workload": {
+            "bytes": 11243,
+            "lines": 66,
+            "points": 144,
+            "output_bytes": 11639
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 21,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11243,
+      "planned_lines": 66,
+      "continuation_dependencies": [
+        "R3-0937"
+      ],
+      "id": "R3-0938",
+      "predecessor": "R3-0937"
+    }
+  },
+  {
+    "id": "R3-0939",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 60,
+    "source_bytes": 10325,
+    "source_package": "R3-0939",
+    "continuation_dependencies": [
+      "R3-0938"
+    ],
+    "ordinal": 1186,
+    "predecessor": "R3-0938",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10325,
+        "lines": 60,
+        "points": 185,
+        "output_bytes": 10685
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 194610,
+          "end": 204935,
+          "blob_bytes": 204935,
+          "first_line": 1326,
+          "last_line": 1385,
+          "line_count": 60,
+          "workload": {
+            "bytes": 10325,
+            "lines": 60,
+            "points": 185,
+            "output_bytes": 10685
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 22,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10325,
+      "planned_lines": 60,
+      "continuation_dependencies": [
+        "R3-0938"
+      ],
+      "id": "R3-0939",
+      "predecessor": "R3-0938"
+    }
+  },
+  {
+    "id": "R3-0940",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 74,
+    "source_bytes": 12031,
+    "source_package": "R3-0940",
+    "continuation_dependencies": [],
+    "ordinal": 1187,
+    "predecessor": "R3-0939",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 12031,
+        "lines": 74,
+        "points": 176,
+        "output_bytes": 12318
+      },
+      "slices": [
+        {
+          "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+          "ref": "dev",
+          "path": "docs/research/38-47-network-automation-integrations.md",
+          "start": 0,
+          "end": 12031,
+          "blob_bytes": 90911,
+          "first_line": 1,
+          "last_line": 74,
+          "line_count": 74,
+          "workload": {
+            "bytes": 12031,
+            "lines": 74,
+            "points": 176,
+            "output_bytes": 12318
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 9,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 12031,
+      "planned_lines": 74,
+      "continuation_dependencies": [],
+      "id": "R3-0940",
+      "predecessor": "R3-0939"
+    }
+  },
+  {
+    "id": "R3-0941",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 39,
+    "source_bytes": 10543,
+    "source_package": "R3-0941",
+    "continuation_dependencies": [
+      "R3-0940"
+    ],
+    "ordinal": 1188,
+    "predecessor": "R3-0940",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10543,
+        "lines": 39,
+        "points": 101,
+        "output_bytes": 10713
+      },
+      "slices": [
+        {
+          "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+          "ref": "dev",
+          "path": "docs/research/38-47-network-automation-integrations.md",
+          "start": 12031,
+          "end": 22574,
+          "blob_bytes": 90911,
+          "first_line": 75,
+          "last_line": 113,
+          "line_count": 39,
+          "workload": {
+            "bytes": 10543,
+            "lines": 39,
+            "points": 101,
+            "output_bytes": 10713
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 2,
+          "parts": 9,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10543,
+      "planned_lines": 39,
+      "continuation_dependencies": [
+        "R3-0940"
+      ],
+      "id": "R3-0941",
+      "predecessor": "R3-0940"
+    }
+  },
+  {
+    "id": "R3-0942",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 49,
+    "source_bytes": 10984,
+    "source_package": "R3-0942",
+    "continuation_dependencies": [
+      "R3-0941"
+    ],
+    "ordinal": 1189,
+    "predecessor": "R3-0941",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10984,
+        "lines": 49,
+        "points": 108,
+        "output_bytes": 11229
+      },
+      "slices": [
+        {
+          "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+          "ref": "dev",
+          "path": "docs/research/38-47-network-automation-integrations.md",
+          "start": 22574,
+          "end": 33558,
+          "blob_bytes": 90911,
+          "first_line": 114,
+          "last_line": 162,
+          "line_count": 49,
+          "workload": {
+            "bytes": 10984,
+            "lines": 49,
+            "points": 108,
+            "output_bytes": 11229
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 3,
+          "parts": 9,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10984,
+      "planned_lines": 49,
+      "continuation_dependencies": [
+        "R3-0941"
+      ],
+      "id": "R3-0942",
+      "predecessor": "R3-0941"
+    }
+  },
+  {
+    "id": "R3-0943",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 28,
+    "source_bytes": 9460,
+    "source_package": "R3-0943",
+    "continuation_dependencies": [
+      "R3-0942"
+    ],
+    "ordinal": 1190,
+    "predecessor": "R3-0942",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9460,
+        "lines": 28,
+        "points": 69,
+        "output_bytes": 9600
+      },
+      "slices": [
+        {
+          "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+          "ref": "dev",
+          "path": "docs/research/38-47-network-automation-integrations.md",
+          "start": 33558,
+          "end": 43018,
+          "blob_bytes": 90911,
+          "first_line": 163,
+          "last_line": 190,
+          "line_count": 28,
+          "workload": {
+            "bytes": 9460,
+            "lines": 28,
+            "points": 69,
+            "output_bytes": 9600
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 4,
+          "parts": 9,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9460,
+      "planned_lines": 28,
+      "continuation_dependencies": [
+        "R3-0942"
+      ],
+      "id": "R3-0943",
+      "predecessor": "R3-0942"
+    }
+  },
+  {
+    "id": "R3-0944",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 44,
+    "source_bytes": 9750,
+    "source_package": "R3-0944",
+    "continuation_dependencies": [
+      "R3-0943"
+    ],
+    "ordinal": 1191,
+    "predecessor": "R3-0943",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9750,
+        "lines": 44,
+        "points": 116,
+        "output_bytes": 9970
+      },
+      "slices": [
+        {
+          "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+          "ref": "dev",
+          "path": "docs/research/38-47-network-automation-integrations.md",
+          "start": 43018,
+          "end": 52768,
+          "blob_bytes": 90911,
+          "first_line": 191,
+          "last_line": 234,
+          "line_count": 44,
+          "workload": {
+            "bytes": 9750,
+            "lines": 44,
+            "points": 116,
+            "output_bytes": 9970
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 5,
+          "parts": 9,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9750,
+      "planned_lines": 44,
+      "continuation_dependencies": [
+        "R3-0943"
+      ],
+      "id": "R3-0944",
+      "predecessor": "R3-0943"
+    }
+  },
+  {
+    "id": "R3-0945",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 43,
+    "source_bytes": 12081,
+    "source_package": "R3-0945",
+    "continuation_dependencies": [
+      "R3-0944"
+    ],
+    "ordinal": 1192,
+    "predecessor": "R3-0944",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 12081,
+        "lines": 43,
+        "points": 132,
+        "output_bytes": 12296
+      },
+      "slices": [
+        {
+          "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+          "ref": "dev",
+          "path": "docs/research/38-47-network-automation-integrations.md",
+          "start": 52768,
+          "end": 64849,
+          "blob_bytes": 90911,
+          "first_line": 235,
+          "last_line": 277,
+          "line_count": 43,
+          "workload": {
+            "bytes": 12081,
+            "lines": 43,
+            "points": 132,
+            "output_bytes": 12296
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 6,
+          "parts": 9,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 12081,
+      "planned_lines": 43,
+      "continuation_dependencies": [
+        "R3-0944"
+      ],
+      "id": "R3-0945",
+      "predecessor": "R3-0944"
+    }
+  },
+  {
+    "id": "R3-0946",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 52,
+    "source_bytes": 11702,
+    "source_package": "R3-0946",
+    "continuation_dependencies": [
+      "R3-0945"
+    ],
+    "ordinal": 1193,
+    "predecessor": "R3-0945",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11702,
+        "lines": 52,
+        "points": 142,
+        "output_bytes": 11962
+      },
+      "slices": [
+        {
+          "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+          "ref": "dev",
+          "path": "docs/research/38-47-network-automation-integrations.md",
+          "start": 64849,
+          "end": 76551,
+          "blob_bytes": 90911,
+          "first_line": 278,
+          "last_line": 329,
+          "line_count": 52,
+          "workload": {
+            "bytes": 11702,
+            "lines": 52,
+            "points": 142,
+            "output_bytes": 11962
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 7,
+          "parts": 9,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11702,
+      "planned_lines": 52,
+      "continuation_dependencies": [
+        "R3-0945"
+      ],
+      "id": "R3-0946",
+      "predecessor": "R3-0945"
+    }
+  },
+  {
+    "id": "R3-0947",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 27,
+    "source_bytes": 8108,
+    "source_package": "R3-0947",
+    "continuation_dependencies": [
+      "R3-0946"
+    ],
+    "ordinal": 1194,
+    "predecessor": "R3-0946",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8108,
+        "lines": 27,
+        "points": 72,
+        "output_bytes": 8243
+      },
+      "slices": [
+        {
+          "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+          "ref": "dev",
+          "path": "docs/research/38-47-network-automation-integrations.md",
+          "start": 76551,
+          "end": 84659,
+          "blob_bytes": 90911,
+          "first_line": 330,
+          "last_line": 356,
+          "line_count": 27,
+          "workload": {
+            "bytes": 8108,
+            "lines": 27,
+            "points": 72,
+            "output_bytes": 8243
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 8,
+          "parts": 9,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8108,
+      "planned_lines": 27,
+      "continuation_dependencies": [
+        "R3-0946"
+      ],
+      "id": "R3-0947",
+      "predecessor": "R3-0946"
+    }
+  },
+  {
+    "id": "R3-0948",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 18,
+    "source_bytes": 6252,
+    "source_package": "R3-0948",
+    "continuation_dependencies": [
+      "R3-0947"
+    ],
+    "ordinal": 1195,
+    "predecessor": "R3-0947",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6252,
+        "lines": 18,
+        "points": 64,
+        "output_bytes": 6342
+      },
+      "slices": [
+        {
+          "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+          "ref": "dev",
+          "path": "docs/research/38-47-network-automation-integrations.md",
+          "start": 84659,
+          "end": 90911,
+          "blob_bytes": 90911,
+          "first_line": 357,
+          "last_line": 374,
+          "line_count": 18,
+          "workload": {
+            "bytes": 6252,
+            "lines": 18,
+            "points": 64,
+            "output_bytes": 6342
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 9,
+          "parts": 9,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6252,
+      "planned_lines": 18,
+      "continuation_dependencies": [
+        "R3-0947"
+      ],
+      "id": "R3-0948",
+      "predecessor": "R3-0947"
+    }
+  },
+  {
+    "id": "R3-0949",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 66,
+    "source_bytes": 11393,
+    "source_package": "R3-0949",
+    "continuation_dependencies": [],
+    "ordinal": 1196,
+    "predecessor": "R3-0948",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11393,
+        "lines": 66,
+        "points": 153,
+        "output_bytes": 11648
+      },
+      "slices": [
+        {
+          "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+          "ref": "dev",
+          "path": "docs/research/48-57-hardware-electronics.md",
+          "start": 0,
+          "end": 11393,
+          "blob_bytes": 72417,
+          "first_line": 1,
+          "last_line": 66,
+          "line_count": 66,
+          "workload": {
+            "bytes": 11393,
+            "lines": 66,
+            "points": 153,
+            "output_bytes": 11648
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 7,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11393,
+      "planned_lines": 66,
+      "continuation_dependencies": [],
+      "id": "R3-0949",
+      "predecessor": "R3-0948"
+    }
+  },
+  {
+    "id": "R3-0950",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 55,
+    "source_bytes": 10902,
+    "source_package": "R3-0950",
+    "continuation_dependencies": [
+      "R3-0949"
+    ],
+    "ordinal": 1197,
+    "predecessor": "R3-0949",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10902,
+        "lines": 55,
+        "points": 122,
+        "output_bytes": 11144
+      },
+      "slices": [
+        {
+          "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+          "ref": "dev",
+          "path": "docs/research/48-57-hardware-electronics.md",
+          "start": 11393,
+          "end": 22295,
+          "blob_bytes": 72417,
+          "first_line": 67,
+          "last_line": 121,
+          "line_count": 55,
+          "workload": {
+            "bytes": 10902,
+            "lines": 55,
+            "points": 122,
+            "output_bytes": 11144
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 2,
+          "parts": 7,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10902,
+      "planned_lines": 55,
+      "continuation_dependencies": [
+        "R3-0949"
+      ],
+      "id": "R3-0950",
+      "predecessor": "R3-0949"
+    }
+  },
+  {
+    "id": "R3-0951",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 83,
+    "source_bytes": 10967,
+    "source_package": "R3-0951",
+    "continuation_dependencies": [
+      "R3-0950"
+    ],
+    "ordinal": 1198,
+    "predecessor": "R3-0950",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10967,
+        "lines": 83,
+        "points": 139,
+        "output_bytes": 11382
+      },
+      "slices": [
+        {
+          "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+          "ref": "dev",
+          "path": "docs/research/48-57-hardware-electronics.md",
+          "start": 22295,
+          "end": 33262,
+          "blob_bytes": 72417,
+          "first_line": 122,
+          "last_line": 204,
+          "line_count": 83,
+          "workload": {
+            "bytes": 10967,
+            "lines": 83,
+            "points": 139,
+            "output_bytes": 11382
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 3,
+          "parts": 7,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10967,
+      "planned_lines": 83,
+      "continuation_dependencies": [
+        "R3-0950"
+      ],
+      "id": "R3-0951",
+      "predecessor": "R3-0950"
+    }
+  },
+  {
+    "id": "R3-0952",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 90,
+    "source_bytes": 11847,
+    "source_package": "R3-0952",
+    "continuation_dependencies": [
+      "R3-0951"
+    ],
+    "ordinal": 1199,
+    "predecessor": "R3-0951",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11847,
+        "lines": 90,
+        "points": 198,
+        "output_bytes": 12297
+      },
+      "slices": [
+        {
+          "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+          "ref": "dev",
+          "path": "docs/research/48-57-hardware-electronics.md",
+          "start": 33262,
+          "end": 45109,
+          "blob_bytes": 72417,
+          "first_line": 205,
+          "last_line": 294,
+          "line_count": 90,
+          "workload": {
+            "bytes": 11847,
+            "lines": 90,
+            "points": 198,
+            "output_bytes": 12297
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 4,
+          "parts": 7,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11847,
+      "planned_lines": 90,
+      "continuation_dependencies": [
+        "R3-0951"
+      ],
+      "id": "R3-0952",
+      "predecessor": "R3-0951"
+    }
+  },
+  {
+    "id": "R3-0953",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 60,
+    "source_bytes": 9865,
+    "source_package": "R3-0953",
+    "continuation_dependencies": [
+      "R3-0952"
+    ],
+    "ordinal": 1200,
+    "predecessor": "R3-0952",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9865,
+        "lines": 60,
+        "points": 143,
+        "output_bytes": 10165
+      },
+      "slices": [
+        {
+          "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+          "ref": "dev",
+          "path": "docs/research/48-57-hardware-electronics.md",
+          "start": 45109,
+          "end": 54974,
+          "blob_bytes": 72417,
+          "first_line": 295,
+          "last_line": 354,
+          "line_count": 60,
+          "workload": {
+            "bytes": 9865,
+            "lines": 60,
+            "points": 143,
+            "output_bytes": 10165
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 5,
+          "parts": 7,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9865,
+      "planned_lines": 60,
+      "continuation_dependencies": [
+        "R3-0952"
+      ],
+      "id": "R3-0953",
+      "predecessor": "R3-0952"
+    }
+  }
+]

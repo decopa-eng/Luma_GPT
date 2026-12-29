@@ -1,0 +1,938 @@
+[
+  {
+    "id": "R3-0213",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 60,
+    "source_bytes": 3012,
+    "source_package": "R3-0213",
+    "continuation_dependencies": [
+      "R3-0212"
+    ],
+    "ordinal": 257,
+    "predecessor": "R3-0212",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3012,
+        "lines": 60,
+        "points": 139,
+        "output_bytes": 3306
+      },
+      "slices": [
+        {
+          "blob": "db48ac6b060215f1016e2b9f721f5635cbfa50ee",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_publication.hpp",
+          "start": 4785,
+          "end": 7797,
+          "blob_bytes": 7797,
+          "first_line": 94,
+          "last_line": 153,
+          "line_count": 60,
+          "workload": {
+            "bytes": 3012,
+            "lines": 60,
+            "points": 139,
+            "output_bytes": 3306
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3012,
+      "planned_lines": 60,
+      "continuation_dependencies": [
+        "R3-0212"
+      ],
+      "id": "R3-0213",
+      "predecessor": "R3-0212"
+    }
+  },
+  {
+    "id": "R3-0214",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 91,
+    "source_bytes": 4538,
+    "source_package": "R3-0214",
+    "continuation_dependencies": [],
+    "ordinal": 258,
+    "predecessor": "R3-0213",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4538,
+        "lines": 91,
+        "points": 176,
+        "output_bytes": 4893
+      },
+      "slices": [
+        {
+          "blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_topics.hpp",
+          "start": 0,
+          "end": 4538,
+          "blob_bytes": 8806,
+          "first_line": 1,
+          "last_line": 91,
+          "line_count": 91,
+          "workload": {
+            "bytes": 4538,
+            "lines": 91,
+            "points": 176,
+            "output_bytes": 4893
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4538,
+      "planned_lines": 91,
+      "continuation_dependencies": [],
+      "id": "R3-0214",
+      "predecessor": "R3-0213"
+    }
+  },
+  {
+    "id": "R3-0215",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 78,
+    "source_bytes": 4268,
+    "source_package": "R3-0215",
+    "continuation_dependencies": [
+      "R3-0214"
+    ],
+    "ordinal": 259,
+    "predecessor": "R3-0214",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4268,
+        "lines": 78,
+        "points": 144,
+        "output_bytes": 4650
+      },
+      "slices": [
+        {
+          "blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_topics.hpp",
+          "start": 4538,
+          "end": 8806,
+          "blob_bytes": 8806,
+          "first_line": 92,
+          "last_line": 169,
+          "line_count": 78,
+          "workload": {
+            "bytes": 4268,
+            "lines": 78,
+            "points": 144,
+            "output_bytes": 4650
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4268,
+      "planned_lines": 78,
+      "continuation_dependencies": [
+        "R3-0214"
+      ],
+      "id": "R3-0215",
+      "predecessor": "R3-0214"
+    }
+  },
+  {
+    "id": "R3-0216",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 94,
+    "source_bytes": 5573,
+    "source_package": "R3-0216",
+    "continuation_dependencies": [],
+    "ordinal": 260,
+    "predecessor": "R3-0215",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5573,
+        "lines": 94,
+        "points": 179,
+        "output_bytes": 5940
+      },
+      "slices": [
+        {
+          "blob": "5996623517e2987eada762d7bbadccbf1ba2389c",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/history_checkpoint.hpp",
+          "start": 0,
+          "end": 5573,
+          "blob_bytes": 19008,
+          "first_line": 1,
+          "last_line": 94,
+          "line_count": 94,
+          "workload": {
+            "bytes": 5573,
+            "lines": 94,
+            "points": 179,
+            "output_bytes": 5940
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5573,
+      "planned_lines": 94,
+      "continuation_dependencies": [],
+      "id": "R3-0216",
+      "predecessor": "R3-0215"
+    }
+  },
+  {
+    "id": "R3-0217",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 77,
+    "source_bytes": 5098,
+    "source_package": "R3-0217",
+    "continuation_dependencies": [
+      "R3-0216"
+    ],
+    "ordinal": 261,
+    "predecessor": "R3-0216",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5098,
+        "lines": 77,
+        "points": 176,
+        "output_bytes": 5478
+      },
+      "slices": [
+        {
+          "blob": "5996623517e2987eada762d7bbadccbf1ba2389c",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/history_checkpoint.hpp",
+          "start": 5573,
+          "end": 10671,
+          "blob_bytes": 19008,
+          "first_line": 95,
+          "last_line": 171,
+          "line_count": 77,
+          "workload": {
+            "bytes": 5098,
+            "lines": 77,
+            "points": 176,
+            "output_bytes": 5478
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5098,
+      "planned_lines": 77,
+      "continuation_dependencies": [
+        "R3-0216"
+      ],
+      "id": "R3-0217",
+      "predecessor": "R3-0216"
+    }
+  },
+  {
+    "id": "R3-0218",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 79,
+    "source_bytes": 5004,
+    "source_package": "R3-0218",
+    "continuation_dependencies": [
+      "R3-0217"
+    ],
+    "ordinal": 262,
+    "predecessor": "R3-0217",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5004,
+        "lines": 79,
+        "points": 178,
+        "output_bytes": 5399
+      },
+      "slices": [
+        {
+          "blob": "5996623517e2987eada762d7bbadccbf1ba2389c",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/history_checkpoint.hpp",
+          "start": 10671,
+          "end": 15675,
+          "blob_bytes": 19008,
+          "first_line": 172,
+          "last_line": 250,
+          "line_count": 79,
+          "workload": {
+            "bytes": 5004,
+            "lines": 79,
+            "points": 178,
+            "output_bytes": 5399
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5004,
+      "planned_lines": 79,
+      "continuation_dependencies": [
+        "R3-0217"
+      ],
+      "id": "R3-0218",
+      "predecessor": "R3-0217"
+    }
+  },
+  {
+    "id": "R3-0219",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 51,
+    "source_bytes": 3333,
+    "source_package": "R3-0219",
+    "continuation_dependencies": [
+      "R3-0218"
+    ],
+    "ordinal": 263,
+    "predecessor": "R3-0218",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3333,
+        "lines": 51,
+        "points": 132,
+        "output_bytes": 3588
+      },
+      "slices": [
+        {
+          "blob": "5996623517e2987eada762d7bbadccbf1ba2389c",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/history_checkpoint.hpp",
+          "start": 15675,
+          "end": 19008,
+          "blob_bytes": 19008,
+          "first_line": 251,
+          "last_line": 301,
+          "line_count": 51,
+          "workload": {
+            "bytes": 3333,
+            "lines": 51,
+            "points": 132,
+            "output_bytes": 3588
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3333,
+      "planned_lines": 51,
+      "continuation_dependencies": [
+        "R3-0218"
+      ],
+      "id": "R3-0219",
+      "predecessor": "R3-0218"
+    }
+  },
+  {
+    "id": "R3-0220",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 77,
+    "source_bytes": 4280,
+    "source_package": "R3-0220",
+    "continuation_dependencies": [],
+    "ordinal": 264,
+    "predecessor": "R3-0219",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4280,
+        "lines": 77,
+        "points": 158,
+        "output_bytes": 4579
+      },
+      "slices": [
+        {
+          "blob": "0840c286dac570536d164411aa3fd987eeecf3a1",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/history_floor.hpp",
+          "start": 0,
+          "end": 4280,
+          "blob_bytes": 4280,
+          "first_line": 1,
+          "last_line": 77,
+          "line_count": 77,
+          "workload": {
+            "bytes": 4280,
+            "lines": 77,
+            "points": 158,
+            "output_bytes": 4579
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4280,
+      "planned_lines": 77,
+      "continuation_dependencies": [],
+      "id": "R3-0220",
+      "predecessor": "R3-0219"
+    }
+  },
+  {
+    "id": "R3-0221",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 87,
+    "source_bytes": 4469,
+    "source_package": "R3-0221",
+    "continuation_dependencies": [],
+    "ordinal": 265,
+    "predecessor": "R3-0220",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4469,
+        "lines": 87,
+        "points": 148,
+        "output_bytes": 4808
+      },
+      "slices": [
+        {
+          "blob": "053f9dce2c0f26118f0a3c5710e07aeabb2d1d31",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/preset_history.hpp",
+          "start": 0,
+          "end": 4469,
+          "blob_bytes": 11787,
+          "first_line": 1,
+          "last_line": 87,
+          "line_count": 87,
+          "workload": {
+            "bytes": 4469,
+            "lines": 87,
+            "points": 148,
+            "output_bytes": 4808
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4469,
+      "planned_lines": 87,
+      "continuation_dependencies": [],
+      "id": "R3-0221",
+      "predecessor": "R3-0220"
+    }
+  },
+  {
+    "id": "R3-0222",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 71,
+    "source_bytes": 4651,
+    "source_package": "R3-0222",
+    "continuation_dependencies": [
+      "R3-0221"
+    ],
+    "ordinal": 266,
+    "predecessor": "R3-0221",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4651,
+        "lines": 71,
+        "points": 160,
+        "output_bytes": 4994
+      },
+      "slices": [
+        {
+          "blob": "053f9dce2c0f26118f0a3c5710e07aeabb2d1d31",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/preset_history.hpp",
+          "start": 4469,
+          "end": 9120,
+          "blob_bytes": 11787,
+          "first_line": 88,
+          "last_line": 158,
+          "line_count": 71,
+          "workload": {
+            "bytes": 4651,
+            "lines": 71,
+            "points": 160,
+            "output_bytes": 4994
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4651,
+      "planned_lines": 71,
+      "continuation_dependencies": [
+        "R3-0221"
+      ],
+      "id": "R3-0222",
+      "predecessor": "R3-0221"
+    }
+  },
+  {
+    "id": "R3-0223",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 39,
+    "source_bytes": 2667,
+    "source_package": "R3-0223",
+    "continuation_dependencies": [
+      "R3-0222"
+    ],
+    "ordinal": 267,
+    "predecessor": "R3-0222",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2667,
+        "lines": 39,
+        "points": 88,
+        "output_bytes": 2862
+      },
+      "slices": [
+        {
+          "blob": "053f9dce2c0f26118f0a3c5710e07aeabb2d1d31",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/preset_history.hpp",
+          "start": 9120,
+          "end": 11787,
+          "blob_bytes": 11787,
+          "first_line": 159,
+          "last_line": 197,
+          "line_count": 39,
+          "workload": {
+            "bytes": 2667,
+            "lines": 39,
+            "points": 88,
+            "output_bytes": 2862
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2667,
+      "planned_lines": 39,
+      "continuation_dependencies": [
+        "R3-0222"
+      ],
+      "id": "R3-0223",
+      "predecessor": "R3-0222"
+    }
+  },
+  {
+    "id": "R3-0224",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 98,
+    "source_bytes": 5121,
+    "source_package": "R3-0224",
+    "continuation_dependencies": [],
+    "ordinal": 268,
+    "predecessor": "R3-0223",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5121,
+        "lines": 98,
+        "points": 172,
+        "output_bytes": 5504
+      },
+      "slices": [
+        {
+          "blob": "ac4f367c67c879ec7583bb00907884e195439588",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+          "start": 0,
+          "end": 5121,
+          "blob_bytes": 18396,
+          "first_line": 1,
+          "last_line": 98,
+          "line_count": 98,
+          "workload": {
+            "bytes": 5121,
+            "lines": 98,
+            "points": 172,
+            "output_bytes": 5504
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5121,
+      "planned_lines": 98,
+      "continuation_dependencies": [],
+      "id": "R3-0224",
+      "predecessor": "R3-0223"
+    }
+  },
+  {
+    "id": "R3-0225",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 71,
+    "source_bytes": 4673,
+    "source_package": "R3-0225",
+    "continuation_dependencies": [
+      "R3-0224"
+    ],
+    "ordinal": 269,
+    "predecessor": "R3-0224",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4673,
+        "lines": 71,
+        "points": 148,
+        "output_bytes": 5027
+      },
+      "slices": [
+        {
+          "blob": "ac4f367c67c879ec7583bb00907884e195439588",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+          "start": 5121,
+          "end": 9794,
+          "blob_bytes": 18396,
+          "first_line": 99,
+          "last_line": 169,
+          "line_count": 71,
+          "workload": {
+            "bytes": 4673,
+            "lines": 71,
+            "points": 148,
+            "output_bytes": 5027
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4673,
+      "planned_lines": 71,
+      "continuation_dependencies": [
+        "R3-0224"
+      ],
+      "id": "R3-0225",
+      "predecessor": "R3-0224"
+    }
+  },
+  {
+    "id": "R3-0226",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 4986,
+    "source_package": "R3-0226",
+    "continuation_dependencies": [
+      "R3-0225"
+    ],
+    "ordinal": 270,
+    "predecessor": "R3-0225",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4986,
+        "lines": 89,
+        "points": 178,
+        "output_bytes": 5431
+      },
+      "slices": [
+        {
+          "blob": "ac4f367c67c879ec7583bb00907884e195439588",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+          "start": 9794,
+          "end": 14780,
+          "blob_bytes": 18396,
+          "first_line": 170,
+          "last_line": 258,
+          "line_count": 89,
+          "workload": {
+            "bytes": 4986,
+            "lines": 89,
+            "points": 178,
+            "output_bytes": 5431
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4986,
+      "planned_lines": 89,
+      "continuation_dependencies": [
+        "R3-0225"
+      ],
+      "id": "R3-0226",
+      "predecessor": "R3-0225"
+    }
+  },
+  {
+    "id": "R3-0227",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 53,
+    "source_bytes": 3616,
+    "source_package": "R3-0227",
+    "continuation_dependencies": [
+      "R3-0226"
+    ],
+    "ordinal": 271,
+    "predecessor": "R3-0226",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3616,
+        "lines": 53,
+        "points": 121,
+        "output_bytes": 3881
+      },
+      "slices": [
+        {
+          "blob": "ac4f367c67c879ec7583bb00907884e195439588",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+          "start": 14780,
+          "end": 18396,
+          "blob_bytes": 18396,
+          "first_line": 259,
+          "last_line": 311,
+          "line_count": 53,
+          "workload": {
+            "bytes": 3616,
+            "lines": 53,
+            "points": 121,
+            "output_bytes": 3881
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3616,
+      "planned_lines": 53,
+      "continuation_dependencies": [
+        "R3-0226"
+      ],
+      "id": "R3-0227",
+      "predecessor": "R3-0226"
+    }
+  },
+  {
+    "id": "R3-0228",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 5231,
+    "source_package": "R3-0228",
+    "continuation_dependencies": [],
+    "ordinal": 272,
+    "predecessor": "R3-0227",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "storage",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5231,
+        "lines": 99,
+        "points": 158,
+        "output_bytes": 5618
+      },
+      "slices": [
+        {
+          "blob": "37be70fdafdc9e16d62f4067c4d814a922f4228c",
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/preset_store.hpp",
+          "start": 0,
+          "end": 5231,
+          "blob_bytes": 10921,
+          "first_line": 1,
+          "last_line": 99,
+          "line_count": 99,
+          "workload": {
+            "bytes": 5231,
+            "lines": 99,
+            "points": 158,
+            "output_bytes": 5618
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5231,
+      "planned_lines": 99,
+      "continuation_dependencies": [],
+      "id": "R3-0228",
+      "predecessor": "R3-0227"
+    }
+  }
+]

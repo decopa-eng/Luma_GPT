@@ -1,0 +1,587 @@
+[
+  {
+    "id": "R3-0328",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 5350,
+    "source_package": "R3-0328",
+    "continuation_dependencies": [],
+    "ordinal": 401,
+    "predecessor": "R3-0327",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5350,
+        "lines": 99,
+        "points": 164,
+        "output_bytes": 5737
+      },
+      "slices": [
+        {
+          "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+          "ref": "dev",
+          "path": "firmware/main/runtime_scheduler.hpp",
+          "start": 0,
+          "end": 5350,
+          "blob_bytes": 16823,
+          "first_line": 1,
+          "last_line": 99,
+          "line_count": 99,
+          "workload": {
+            "bytes": 5350,
+            "lines": 99,
+            "points": 164,
+            "output_bytes": 5737
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5350,
+      "planned_lines": 99,
+      "continuation_dependencies": [],
+      "id": "R3-0328",
+      "predecessor": "R3-0327"
+    }
+  },
+  {
+    "id": "R3-0329",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 83,
+    "source_bytes": 4608,
+    "source_package": "R3-0329",
+    "continuation_dependencies": [
+      "R3-0328"
+    ],
+    "ordinal": 402,
+    "predecessor": "R3-0328",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4608,
+        "lines": 83,
+        "points": 174,
+        "output_bytes": 5023
+      },
+      "slices": [
+        {
+          "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+          "ref": "dev",
+          "path": "firmware/main/runtime_scheduler.hpp",
+          "start": 5350,
+          "end": 9958,
+          "blob_bytes": 16823,
+          "first_line": 100,
+          "last_line": 182,
+          "line_count": 83,
+          "workload": {
+            "bytes": 4608,
+            "lines": 83,
+            "points": 174,
+            "output_bytes": 5023
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4608,
+      "planned_lines": 83,
+      "continuation_dependencies": [
+        "R3-0328"
+      ],
+      "id": "R3-0329",
+      "predecessor": "R3-0328"
+    }
+  },
+  {
+    "id": "R3-0330",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 62,
+    "source_bytes": 3606,
+    "source_package": "R3-0330",
+    "continuation_dependencies": [
+      "R3-0329"
+    ],
+    "ordinal": 403,
+    "predecessor": "R3-0329",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3606,
+        "lines": 62,
+        "points": 157,
+        "output_bytes": 3916
+      },
+      "slices": [
+        {
+          "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+          "ref": "dev",
+          "path": "firmware/main/runtime_scheduler.hpp",
+          "start": 9958,
+          "end": 13564,
+          "blob_bytes": 16823,
+          "first_line": 183,
+          "last_line": 244,
+          "line_count": 62,
+          "workload": {
+            "bytes": 3606,
+            "lines": 62,
+            "points": 157,
+            "output_bytes": 3916
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3606,
+      "planned_lines": 62,
+      "continuation_dependencies": [
+        "R3-0329"
+      ],
+      "id": "R3-0330",
+      "predecessor": "R3-0329"
+    }
+  },
+  {
+    "id": "R3-0331",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 62,
+    "source_bytes": 3259,
+    "source_package": "R3-0331",
+    "continuation_dependencies": [
+      "R3-0330"
+    ],
+    "ordinal": 404,
+    "predecessor": "R3-0330",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3259,
+        "lines": 62,
+        "points": 138,
+        "output_bytes": 3569
+      },
+      "slices": [
+        {
+          "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+          "ref": "dev",
+          "path": "firmware/main/runtime_scheduler.hpp",
+          "start": 13564,
+          "end": 16823,
+          "blob_bytes": 16823,
+          "first_line": 245,
+          "last_line": 306,
+          "line_count": 62,
+          "workload": {
+            "bytes": 3259,
+            "lines": 62,
+            "points": 138,
+            "output_bytes": 3569
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3259,
+      "planned_lines": 62,
+      "continuation_dependencies": [
+        "R3-0330"
+      ],
+      "id": "R3-0331",
+      "predecessor": "R3-0330"
+    }
+  },
+  {
+    "id": "R3-0332",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 42,
+    "source_bytes": 2139,
+    "source_package": "R3-0332",
+    "continuation_dependencies": [],
+    "ordinal": 405,
+    "predecessor": "R3-0331",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2139,
+        "lines": 42,
+        "points": 78,
+        "output_bytes": 2298
+      },
+      "slices": [
+        {
+          "blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+          "ref": "dev",
+          "path": "firmware/main/scene_reference_commit.hpp",
+          "start": 0,
+          "end": 2139,
+          "blob_bytes": 2139,
+          "first_line": 1,
+          "last_line": 42,
+          "line_count": 42,
+          "workload": {
+            "bytes": 2139,
+            "lines": 42,
+            "points": 78,
+            "output_bytes": 2298
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2139,
+      "planned_lines": 42,
+      "continuation_dependencies": [],
+      "id": "R3-0332",
+      "predecessor": "R3-0331"
+    }
+  },
+  {
+    "id": "R3-0333",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 77,
+    "source_bytes": 4517,
+    "source_package": "R3-0333",
+    "continuation_dependencies": [],
+    "ordinal": 406,
+    "predecessor": "R3-0332",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4517,
+        "lines": 77,
+        "points": 166,
+        "output_bytes": 4816
+      },
+      "slices": [
+        {
+          "blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+          "ref": "dev",
+          "path": "firmware/main/scoped_request_admission.hpp",
+          "start": 0,
+          "end": 4517,
+          "blob_bytes": 6450,
+          "first_line": 1,
+          "last_line": 77,
+          "line_count": 77,
+          "workload": {
+            "bytes": 4517,
+            "lines": 77,
+            "points": 166,
+            "output_bytes": 4816
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4517,
+      "planned_lines": 77,
+      "continuation_dependencies": [],
+      "id": "R3-0333",
+      "predecessor": "R3-0332"
+    }
+  },
+  {
+    "id": "R3-0334",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 38,
+    "source_bytes": 1933,
+    "source_package": "R3-0334",
+    "continuation_dependencies": [
+      "R3-0333"
+    ],
+    "ordinal": 407,
+    "predecessor": "R3-0333",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1933,
+        "lines": 38,
+        "points": 79,
+        "output_bytes": 2101
+      },
+      "slices": [
+        {
+          "blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+          "ref": "dev",
+          "path": "firmware/main/scoped_request_admission.hpp",
+          "start": 4517,
+          "end": 6450,
+          "blob_bytes": 6450,
+          "first_line": 78,
+          "last_line": 115,
+          "line_count": 38,
+          "workload": {
+            "bytes": 1933,
+            "lines": 38,
+            "points": 79,
+            "output_bytes": 2101
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1933,
+      "planned_lines": 38,
+      "continuation_dependencies": [
+        "R3-0333"
+      ],
+      "id": "R3-0334",
+      "predecessor": "R3-0333"
+    }
+  },
+  {
+    "id": "C-X03-001",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0089",
+      "R3-0090",
+      "R3-0094",
+      "R3-0095",
+      "R3-0174",
+      "R3-0175"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X03",
+    "question": "Trace command admission, sole owner, epoch/fence, protection OFF and scene commit.",
+    "ordinal": 408,
+    "predecessor": "R3-0334",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X03-002",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0317",
+      "R3-0318",
+      "R3-0319",
+      "R3-0320",
+      "R3-0321",
+      "R3-0322"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X03",
+    "question": "Trace command admission, sole owner, epoch/fence, protection OFF and scene commit.",
+    "ordinal": 409,
+    "predecessor": "C-X03-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X03-003",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0323",
+      "R3-0324",
+      "R3-0325",
+      "R3-0326",
+      "R3-0327"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X03",
+    "question": "Trace command admission, sole owner, epoch/fence, protection OFF and scene commit.",
+    "ordinal": 410,
+    "predecessor": "C-X03-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X03-004",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "C-X03-001",
+      "C-X03-002",
+      "C-X03-003"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X03",
+    "question": "Trace command admission, sole owner, epoch/fence, protection OFF and scene commit.",
+    "ordinal": 411,
+    "predecessor": "C-X03-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X04-001",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0011",
+      "R3-0091",
+      "R3-0092",
+      "R3-0093",
+      "R3-0172",
+      "R3-0173"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X04",
+    "question": "Trace reservation and release, peak budgets, pacing, power admission and unmeasured limits.",
+    "ordinal": 412,
+    "predecessor": "C-X03-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X04-002",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0191",
+      "R3-0192",
+      "R3-0328",
+      "R3-0329",
+      "R3-0330",
+      "R3-0331"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X04",
+    "question": "Trace reservation and release, peak budgets, pacing, power admission and unmeasured limits.",
+    "ordinal": 413,
+    "predecessor": "C-X04-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X04-003",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "C-X04-001",
+      "C-X04-002"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X04",
+    "question": "Trace reservation and release, peak budgets, pacing, power admission and unmeasured limits.",
+    "ordinal": 414,
+    "predecessor": "C-X04-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X05-001",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0067",
+      "R3-0165",
+      "R3-0197",
+      "R3-0262",
+      "R3-0263",
+      "R3-0294"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X05",
+    "question": "Trace lease ownership, DMA/RMT stop/ACK, stale completion, quarantine and physical proof.",
+    "ordinal": 415,
+    "predecessor": "C-X04-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X05-002",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0295",
+      "R3-0296"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X05",
+    "question": "Trace lease ownership, DMA/RMT stop/ACK, stale completion, quarantine and physical proof.",
+    "ordinal": 416,
+    "predecessor": "C-X05-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

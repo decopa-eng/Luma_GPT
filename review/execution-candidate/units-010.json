@@ -1,0 +1,1470 @@
+[
+  {
+    "id": "R3-0121",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 49,
+    "source_bytes": 9652,
+    "source_package": "R3-0121",
+    "continuation_dependencies": [],
+    "ordinal": 145,
+    "predecessor": "R3-0120",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9652,
+        "lines": 49,
+        "points": 106,
+        "output_bytes": 9821
+      },
+      "slices": [
+        {
+          "blob": "d3183ec32df5898fff84dd774c3702a938097bd8",
+          "ref": "dev",
+          "path": "docs/adr/0025-rotating-intent-journal.md",
+          "start": 0,
+          "end": 3165,
+          "blob_bytes": 3165,
+          "first_line": 1,
+          "last_line": 15,
+          "line_count": 15,
+          "workload": {
+            "bytes": 3165,
+            "lines": 15,
+            "points": 31,
+            "output_bytes": 3216
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "4d8da137983d4061f5bd74bd5683b51bccbbbb2c",
+          "ref": "dev",
+          "path": "docs/adr/0026-forward-catalog-continuity.md",
+          "start": 0,
+          "end": 3260,
+          "blob_bytes": 3260,
+          "first_line": 1,
+          "last_line": 17,
+          "line_count": 17,
+          "workload": {
+            "bytes": 3260,
+            "lines": 17,
+            "points": 37,
+            "output_bytes": 3319
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "a329e1e86930186c4d459bf1ba1e13b4a5982511",
+          "ref": "dev",
+          "path": "docs/adr/0027-committed-catalog-owner-continuity.md",
+          "start": 0,
+          "end": 3227,
+          "blob_bytes": 3227,
+          "first_line": 1,
+          "last_line": 17,
+          "line_count": 17,
+          "workload": {
+            "bytes": 3227,
+            "lines": 17,
+            "points": 38,
+            "output_bytes": 3286
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9652,
+      "planned_lines": 49,
+      "continuation_dependencies": [],
+      "id": "R3-0121",
+      "predecessor": "R3-0120"
+    }
+  },
+  {
+    "id": "R3-0122",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 34,
+    "source_bytes": 7754,
+    "source_package": "R3-0122",
+    "continuation_dependencies": [],
+    "ordinal": 146,
+    "predecessor": "R3-0121",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 7754,
+        "lines": 34,
+        "points": 78,
+        "output_bytes": 7872
+      },
+      "slices": [
+        {
+          "blob": "98a13b9187fe59c9ca2ee1d9a529f488ef9fd363",
+          "ref": "dev",
+          "path": "docs/adr/0028-bounded-catalog-checkpoint.md",
+          "start": 0,
+          "end": 4661,
+          "blob_bytes": 4661,
+          "first_line": 1,
+          "last_line": 17,
+          "line_count": 17,
+          "workload": {
+            "bytes": 4661,
+            "lines": 17,
+            "points": 42,
+            "output_bytes": 4720
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "ea0c2b488bbe72ec9e1cc3ba644c157f0a2c833f",
+          "ref": "dev",
+          "path": "docs/adr/0029-checkpoint-scope-rotation.md",
+          "start": 0,
+          "end": 3093,
+          "blob_bytes": 3093,
+          "first_line": 1,
+          "last_line": 17,
+          "line_count": 17,
+          "workload": {
+            "bytes": 3093,
+            "lines": 17,
+            "points": 36,
+            "output_bytes": 3152
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 7754,
+      "planned_lines": 34,
+      "continuation_dependencies": [],
+      "id": "R3-0122",
+      "predecessor": "R3-0121"
+    }
+  },
+  {
+    "id": "R3-0123",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 30,
+    "source_bytes": 6711,
+    "source_package": "R3-0123",
+    "continuation_dependencies": [],
+    "ordinal": 147,
+    "predecessor": "R3-0122",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6711,
+        "lines": 30,
+        "points": 69,
+        "output_bytes": 6813
+      },
+      "slices": [
+        {
+          "blob": "fcda246920fbd7b1302fe56434c3ea6e45114ae8",
+          "ref": "dev",
+          "path": "docs/adr/0030-group-run-effect-rendering.md",
+          "start": 0,
+          "end": 2997,
+          "blob_bytes": 2997,
+          "first_line": 1,
+          "last_line": 15,
+          "line_count": 15,
+          "workload": {
+            "bytes": 2997,
+            "lines": 15,
+            "points": 35,
+            "output_bytes": 3048
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "7593bf44f4fc42981edc8974ca0fe355f8f0a436",
+          "ref": "dev",
+          "path": "docs/adr/0031-native-qualification-project.md",
+          "start": 0,
+          "end": 3714,
+          "blob_bytes": 3714,
+          "first_line": 1,
+          "last_line": 15,
+          "line_count": 15,
+          "workload": {
+            "bytes": 3714,
+            "lines": 15,
+            "points": 34,
+            "output_bytes": 3765
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6711,
+      "planned_lines": 30,
+      "continuation_dependencies": [],
+      "id": "R3-0123",
+      "predecessor": "R3-0122"
+    }
+  },
+  {
+    "id": "R3-0124",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 38,
+    "source_bytes": 8921,
+    "source_package": "R3-0124",
+    "continuation_dependencies": [],
+    "ordinal": 148,
+    "predecessor": "R3-0123",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8921,
+        "lines": 38,
+        "points": 85,
+        "output_bytes": 9055
+      },
+      "slices": [
+        {
+          "blob": "42b8453301519136ec4979192214c9d109376560",
+          "ref": "dev",
+          "path": "docs/adr/0032-qualification-output-evidence.md",
+          "start": 0,
+          "end": 4816,
+          "blob_bytes": 4816,
+          "first_line": 1,
+          "last_line": 19,
+          "line_count": 19,
+          "workload": {
+            "bytes": 4816,
+            "lines": 19,
+            "points": 41,
+            "output_bytes": 4883
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "291b9c121d63b9e49fedef3365497a959b2a03a0",
+          "ref": "dev",
+          "path": "docs/adr/0033-tagged-catalog-reference-bridge.md",
+          "start": 0,
+          "end": 4105,
+          "blob_bytes": 4105,
+          "first_line": 1,
+          "last_line": 19,
+          "line_count": 19,
+          "workload": {
+            "bytes": 4105,
+            "lines": 19,
+            "points": 44,
+            "output_bytes": 4172
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8921,
+      "planned_lines": 38,
+      "continuation_dependencies": [],
+      "id": "R3-0124",
+      "predecessor": "R3-0123"
+    }
+  },
+  {
+    "id": "R3-0125",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 30,
+    "source_bytes": 8323,
+    "source_package": "R3-0125",
+    "continuation_dependencies": [],
+    "ordinal": 149,
+    "predecessor": "R3-0124",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8323,
+        "lines": 30,
+        "points": 68,
+        "output_bytes": 8425
+      },
+      "slices": [
+        {
+          "blob": "54aaa9a85f4a9c8d8b1cd56779d4207df090b0f5",
+          "ref": "dev",
+          "path": "docs/adr/0034-applied-scene-preset-association.md",
+          "start": 0,
+          "end": 4682,
+          "blob_bytes": 4682,
+          "first_line": 1,
+          "last_line": 17,
+          "line_count": 17,
+          "workload": {
+            "bytes": 4682,
+            "lines": 17,
+            "points": 39,
+            "output_bytes": 4741
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "5bbf6d153ef6dc060ffc5b46d8174f9580d3a9c6",
+          "ref": "dev",
+          "path": "docs/adr/0035-cold-preset-association-reconciliation.md",
+          "start": 0,
+          "end": 3641,
+          "blob_bytes": 3641,
+          "first_line": 1,
+          "last_line": 13,
+          "line_count": 13,
+          "workload": {
+            "bytes": 3641,
+            "lines": 13,
+            "points": 29,
+            "output_bytes": 3684
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8323,
+      "planned_lines": 30,
+      "continuation_dependencies": [],
+      "id": "R3-0125",
+      "predecessor": "R3-0124"
+    }
+  },
+  {
+    "id": "R3-0126",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 39,
+    "source_bytes": 9302,
+    "source_package": "R3-0126",
+    "continuation_dependencies": [],
+    "ordinal": 150,
+    "predecessor": "R3-0125",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9302,
+        "lines": 39,
+        "points": 95,
+        "output_bytes": 9431
+      },
+      "slices": [
+        {
+          "blob": "f12a545a9d5e2fa85d8f316f17e0208dad76f513",
+          "ref": "dev",
+          "path": "docs/adr/0036-runtime-preset-transaction.md",
+          "start": 0,
+          "end": 3265,
+          "blob_bytes": 3265,
+          "first_line": 1,
+          "last_line": 13,
+          "line_count": 13,
+          "workload": {
+            "bytes": 3265,
+            "lines": 13,
+            "points": 29,
+            "output_bytes": 3308
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "31a003cfcf6d42920cce92ac1e44ca1dcf452c13",
+          "ref": "dev",
+          "path": "docs/adr/0037-runtime-root-preset-association.md",
+          "start": 0,
+          "end": 3476,
+          "blob_bytes": 3476,
+          "first_line": 1,
+          "last_line": 15,
+          "line_count": 15,
+          "workload": {
+            "bytes": 3476,
+            "lines": 15,
+            "points": 35,
+            "output_bytes": 3527
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+          "ref": "dev",
+          "path": "docs/adr/0038-runtime-manual-catalog-observation.md",
+          "start": 0,
+          "end": 2561,
+          "blob_bytes": 2561,
+          "first_line": 1,
+          "last_line": 11,
+          "line_count": 11,
+          "workload": {
+            "bytes": 2561,
+            "lines": 11,
+            "points": 31,
+            "output_bytes": 2596
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9302,
+      "planned_lines": 39,
+      "continuation_dependencies": [],
+      "id": "R3-0126",
+      "predecessor": "R3-0125"
+    }
+  },
+  {
+    "id": "R3-0127",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 27,
+    "source_bytes": 5592,
+    "source_package": "R3-0127",
+    "continuation_dependencies": [],
+    "ordinal": 151,
+    "predecessor": "R3-0126",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5592,
+        "lines": 27,
+        "points": 64,
+        "output_bytes": 5673
+      },
+      "slices": [
+        {
+          "blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+          "ref": "dev",
+          "path": "docs/adr/0039-mqtt-publication-lane.md",
+          "start": 0,
+          "end": 1833,
+          "blob_bytes": 1833,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 1833,
+            "lines": 9,
+            "points": 21,
+            "output_bytes": 1860
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "b81d02b48b9579f0387bdba55cf766886c476926",
+          "ref": "dev",
+          "path": "docs/adr/0040-cold-mqtt-preset-publication.md",
+          "start": 0,
+          "end": 1837,
+          "blob_bytes": 1837,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 1837,
+            "lines": 9,
+            "points": 22,
+            "output_bytes": 1864
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "2d934cb1af63c316f86a992404305cf3c36a43d6",
+          "ref": "dev",
+          "path": "docs/adr/0041-mqtt-identity-topic-boundary.md",
+          "start": 0,
+          "end": 1922,
+          "blob_bytes": 1922,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 1922,
+            "lines": 9,
+            "points": 21,
+            "output_bytes": 1949
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5592,
+      "planned_lines": 27,
+      "continuation_dependencies": [],
+      "id": "R3-0127",
+      "predecessor": "R3-0126"
+    }
+  },
+  {
+    "id": "R3-0128",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 27,
+    "source_bytes": 6023,
+    "source_package": "R3-0128",
+    "continuation_dependencies": [],
+    "ordinal": 152,
+    "predecessor": "R3-0127",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6023,
+        "lines": 27,
+        "points": 65,
+        "output_bytes": 6104
+      },
+      "slices": [
+        {
+          "blob": "c43cbe9f96b6c3706e87fdd364f2e8f49afe2565",
+          "ref": "dev",
+          "path": "docs/adr/0042-bounded-preset-discovery-publication.md",
+          "start": 0,
+          "end": 1631,
+          "blob_bytes": 1631,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 1631,
+            "lines": 9,
+            "points": 20,
+            "output_bytes": 1658
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "1a76111e885fb92bb7de011ad38d62fff319609d",
+          "ref": "dev",
+          "path": "docs/adr/0043-initial-mqtt-availability-sequence.md",
+          "start": 0,
+          "end": 2032,
+          "blob_bytes": 2032,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 2032,
+            "lines": 9,
+            "points": 21,
+            "output_bytes": 2059
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "ae5c8df43531e380dacde088c30aa298c8c73ae3",
+          "ref": "dev",
+          "path": "docs/adr/0044-applied-logical-light-observation.md",
+          "start": 0,
+          "end": 2360,
+          "blob_bytes": 2360,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 2360,
+            "lines": 9,
+            "points": 24,
+            "output_bytes": 2387
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6023,
+      "planned_lines": 27,
+      "continuation_dependencies": [],
+      "id": "R3-0128",
+      "predecessor": "R3-0127"
+    }
+  },
+  {
+    "id": "R3-0129",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 21,
+    "source_bytes": 5362,
+    "source_package": "R3-0129",
+    "continuation_dependencies": [],
+    "ordinal": 153,
+    "predecessor": "R3-0128",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5362,
+        "lines": 21,
+        "points": 53,
+        "output_bytes": 5425
+      },
+      "slices": [
+        {
+          "blob": "e60151d061c5ee883bf06c6e93a228ec36b1d468",
+          "ref": "dev",
+          "path": "docs/adr/0045-coherent-initial-mqtt-publication.md",
+          "start": 0,
+          "end": 2084,
+          "blob_bytes": 2084,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 2084,
+            "lines": 7,
+            "points": 17,
+            "output_bytes": 2105
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "cc17303fbd71b14398f98ec0f96f27995872099a",
+          "ref": "dev",
+          "path": "docs/adr/0046-registry-driven-light-discovery.md",
+          "start": 0,
+          "end": 2092,
+          "blob_bytes": 2092,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 2092,
+            "lines": 9,
+            "points": 25,
+            "output_bytes": 2119
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "76643604428dbbdc5413b84d60d82e3cd8140ff4",
+          "ref": "dev",
+          "path": "docs/adr/0047-shared-immutable-mqtt-request.md",
+          "start": 0,
+          "end": 1186,
+          "blob_bytes": 1186,
+          "first_line": 1,
+          "last_line": 5,
+          "line_count": 5,
+          "workload": {
+            "bytes": 1186,
+            "lines": 5,
+            "points": 11,
+            "output_bytes": 1201
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5362,
+      "planned_lines": 21,
+      "continuation_dependencies": [],
+      "id": "R3-0129",
+      "predecessor": "R3-0128"
+    }
+  },
+  {
+    "id": "R3-0130",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 19,
+    "source_bytes": 5095,
+    "source_package": "R3-0130",
+    "continuation_dependencies": [],
+    "ordinal": 154,
+    "predecessor": "R3-0129",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5095,
+        "lines": 19,
+        "points": 49,
+        "output_bytes": 5152
+      },
+      "slices": [
+        {
+          "blob": "4f9b2c76c605c36432d060eba12b95f07bab2bda",
+          "ref": "dev",
+          "path": "docs/adr/0048-bootstrap-clock-continuity.md",
+          "start": 0,
+          "end": 1156,
+          "blob_bytes": 1156,
+          "first_line": 1,
+          "last_line": 5,
+          "line_count": 5,
+          "workload": {
+            "bytes": 1156,
+            "lines": 5,
+            "points": 12,
+            "output_bytes": 1171
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "fd070ce91febce2911885d7ededd2dc76497c291",
+          "ref": "dev",
+          "path": "docs/adr/0049-bounded-mqtt-light-ingress.md",
+          "start": 0,
+          "end": 2009,
+          "blob_bytes": 2009,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 2009,
+            "lines": 7,
+            "points": 19,
+            "output_bytes": 2030
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "ee20177fa55014ca43f7bb4b0a36b273090b8c02",
+          "ref": "dev",
+          "path": "docs/adr/0050-bounded-fragmented-mqtt-light-admission.md",
+          "start": 0,
+          "end": 1930,
+          "blob_bytes": 1930,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 1930,
+            "lines": 7,
+            "points": 18,
+            "output_bytes": 1951
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5095,
+      "planned_lines": 19,
+      "continuation_dependencies": [],
+      "id": "R3-0130",
+      "predecessor": "R3-0129"
+    }
+  },
+  {
+    "id": "R3-0131",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 23,
+    "source_bytes": 5642,
+    "source_package": "R3-0131",
+    "continuation_dependencies": [],
+    "ordinal": 155,
+    "predecessor": "R3-0130",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5642,
+        "lines": 23,
+        "points": 62,
+        "output_bytes": 5711
+      },
+      "slices": [
+        {
+          "blob": "316582c4f92ac7f95fb2a0b2970ec179e1bbeda3",
+          "ref": "dev",
+          "path": "docs/adr/0051-checked-mqtt-preset-ingress.md",
+          "start": 0,
+          "end": 2128,
+          "blob_bytes": 2128,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 2128,
+            "lines": 9,
+            "points": 25,
+            "output_bytes": 2155
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "a646309eda93ad1642e2e0e11fd8389c3e047050",
+          "ref": "dev",
+          "path": "docs/adr/0052-light-arrival-continuity.md",
+          "start": 0,
+          "end": 1971,
+          "blob_bytes": 1971,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 1971,
+            "lines": 7,
+            "points": 19,
+            "output_bytes": 1992
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "118596ef39a3c975610e701ff53b64a9f5842fea",
+          "ref": "dev",
+          "path": "docs/adr/0053-shared-mqtt-command-assembly.md",
+          "start": 0,
+          "end": 1543,
+          "blob_bytes": 1543,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 1543,
+            "lines": 7,
+            "points": 18,
+            "output_bytes": 1564
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5642,
+      "planned_lines": 23,
+      "continuation_dependencies": [],
+      "id": "R3-0131",
+      "predecessor": "R3-0130"
+    }
+  },
+  {
+    "id": "R3-0132",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 21,
+    "source_bytes": 4718,
+    "source_package": "R3-0132",
+    "continuation_dependencies": [],
+    "ordinal": 156,
+    "predecessor": "R3-0131",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4718,
+        "lines": 21,
+        "points": 49,
+        "output_bytes": 4781
+      },
+      "slices": [
+        {
+          "blob": "895078a6249b9bedd3d1b4183a20afc4814a5d1d",
+          "ref": "dev",
+          "path": "docs/adr/0054-shared-command-clock-floor.md",
+          "start": 0,
+          "end": 1315,
+          "blob_bytes": 1315,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 1315,
+            "lines": 7,
+            "points": 16,
+            "output_bytes": 1336
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "f6be2893cf0d28e3bb3786fbcc66d27b4d26b9d5",
+          "ref": "dev",
+          "path": "docs/adr/0055-root-startup-command-composition.md",
+          "start": 0,
+          "end": 1576,
+          "blob_bytes": 1576,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 1576,
+            "lines": 7,
+            "points": 17,
+            "output_bytes": 1597
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "ca7077536b747b91cfcefce94a6c2106c2317a70",
+          "ref": "dev",
+          "path": "docs/adr/0056-bounded-mqtt-session-refresh.md",
+          "start": 0,
+          "end": 1827,
+          "blob_bytes": 1827,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 1827,
+            "lines": 7,
+            "points": 16,
+            "output_bytes": 1848
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4718,
+      "planned_lines": 21,
+      "continuation_dependencies": [],
+      "id": "R3-0132",
+      "predecessor": "R3-0131"
+    }
+  },
+  {
+    "id": "R3-0133",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 21,
+    "source_bytes": 6775,
+    "source_package": "R3-0133",
+    "continuation_dependencies": [],
+    "ordinal": 157,
+    "predecessor": "R3-0132",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6775,
+        "lines": 21,
+        "points": 53,
+        "output_bytes": 6838
+      },
+      "slices": [
+        {
+          "blob": "09e1c9666da9e38b5354e869c69314fa294581bb",
+          "ref": "dev",
+          "path": "docs/adr/0057-state-only-mqtt-refresh.md",
+          "start": 0,
+          "end": 2203,
+          "blob_bytes": 2203,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 2203,
+            "lines": 7,
+            "points": 18,
+            "output_bytes": 2224
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "b19232d553c4c65dfe48a3e0257f4a91a00761e0",
+          "ref": "dev",
+          "path": "docs/adr/0058-bounded-mqtt-cadence-deadline.md",
+          "start": 0,
+          "end": 2428,
+          "blob_bytes": 2428,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 2428,
+            "lines": 7,
+            "points": 18,
+            "output_bytes": 2449
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "a1ea0810808cded0d98be8496a81143c66b2ea51",
+          "ref": "dev",
+          "path": "docs/adr/0059-unsent-mqtt-state-repair.md",
+          "start": 0,
+          "end": 2144,
+          "blob_bytes": 2144,
+          "first_line": 1,
+          "last_line": 7,
+          "line_count": 7,
+          "workload": {
+            "bytes": 2144,
+            "lines": 7,
+            "points": 17,
+            "output_bytes": 2165
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6775,
+      "planned_lines": 21,
+      "continuation_dependencies": [],
+      "id": "R3-0133",
+      "predecessor": "R3-0132"
+    }
+  },
+  {
+    "id": "R3-0134",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 27,
+    "source_bytes": 7186,
+    "source_package": "R3-0134",
+    "continuation_dependencies": [],
+    "ordinal": 158,
+    "predecessor": "R3-0133",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 7186,
+        "lines": 27,
+        "points": 69,
+        "output_bytes": 7267
+      },
+      "slices": [
+        {
+          "blob": "4e3bf9d2d2963852da1d92e19e0cc86bd5612d41",
+          "ref": "dev",
+          "path": "docs/adr/0060-ack-bound-mqtt-state-repair.md",
+          "start": 0,
+          "end": 2563,
+          "blob_bytes": 2563,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 2563,
+            "lines": 9,
+            "points": 23,
+            "output_bytes": 2590
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "819f6738de39190fa43c7495b1a75045b8f43a51",
+          "ref": "dev",
+          "path": "docs/adr/0061-coalesced-ha-birth.md",
+          "start": 0,
+          "end": 2495,
+          "blob_bytes": 2495,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 2495,
+            "lines": 9,
+            "points": 24,
+            "output_bytes": 2522
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "1e8c22519a6ab51366696b373c79bc3e5c60aad7",
+          "ref": "dev",
+          "path": "docs/adr/0062-mqtt-native-continuation-topic.md",
+          "start": 0,
+          "end": 2128,
+          "blob_bytes": 2128,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 2128,
+            "lines": 9,
+            "points": 22,
+            "output_bytes": 2155
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 7186,
+      "planned_lines": 27,
+      "continuation_dependencies": [],
+      "id": "R3-0134",
+      "predecessor": "R3-0133"
+    }
+  },
+  {
+    "id": "R3-0135",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 26,
+    "source_bytes": 6500,
+    "source_package": "R3-0135",
+    "continuation_dependencies": [],
+    "ordinal": 159,
+    "predecessor": "R3-0134",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6500,
+        "lines": 26,
+        "points": 59,
+        "output_bytes": 6586
+      },
+      "slices": [
+        {
+          "blob": "d24d6688a3bb99b6a99f409ff3a7f1533c12cd7a",
+          "ref": "dev",
+          "path": "docs/adr/0063-mqtt-signed-native-data-boundary.md",
+          "start": 0,
+          "end": 1819,
+          "blob_bytes": 1819,
+          "first_line": 1,
+          "last_line": 9,
+          "line_count": 9,
+          "workload": {
+            "bytes": 1819,
+            "lines": 9,
+            "points": 20,
+            "output_bytes": 1846
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+          "ref": "dev",
+          "path": "docs/adr/0064-mqtt-synchronous-native-capture.md",
+          "start": 0,
+          "end": 4681,
+          "blob_bytes": 4681,
+          "first_line": 1,
+          "last_line": 17,
+          "line_count": 17,
+          "workload": {
+            "bytes": 4681,
+            "lines": 17,
+            "points": 39,
+            "output_bytes": 4740
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6500,
+      "planned_lines": 26,
+      "continuation_dependencies": [],
+      "id": "R3-0135",
+      "predecessor": "R3-0134"
+    }
+  },
+  {
+    "id": "R3-0136",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 35,
+    "source_bytes": 8572,
+    "source_package": "R3-0136",
+    "continuation_dependencies": [],
+    "ordinal": 160,
+    "predecessor": "R3-0135",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8572,
+        "lines": 35,
+        "points": 94,
+        "output_bytes": 8694
+      },
+      "slices": [
+        {
+          "blob": "d5465c69861aac867eb3ddd3cfda306408b707db",
+          "ref": "dev",
+          "path": "docs/adr/0065-complete-native-ha-birth-capture.md",
+          "start": 0,
+          "end": 4230,
+          "blob_bytes": 4230,
+          "first_line": 1,
+          "last_line": 17,
+          "line_count": 17,
+          "workload": {
+            "bytes": 4230,
+            "lines": 17,
+            "points": 45,
+            "output_bytes": 4289
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "e17b8e26deeae4aae57214a096d96fc35a55caea",
+          "ref": "dev",
+          "path": "docs/adr/0066-native-callback-local-retirement.md",
+          "start": 0,
+          "end": 4342,
+          "blob_bytes": 4342,
+          "first_line": 1,
+          "last_line": 18,
+          "line_count": 18,
+          "workload": {
+            "bytes": 4342,
+            "lines": 18,
+            "points": 49,
+            "output_bytes": 4405
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8572,
+      "planned_lines": 35,
+      "continuation_dependencies": [],
+      "id": "R3-0136",
+      "predecessor": "R3-0135"
+    }
+  }
+]

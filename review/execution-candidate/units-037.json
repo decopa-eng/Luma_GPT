@@ -1,0 +1,309 @@
+[
+  {
+    "id": "C-X01-001",
+    "kind": "CROSS",
+    "phase": "05",
+    "inputs": [
+      "R3-0148",
+      "R3-0006",
+      "R3-1022",
+      "R3-0160",
+      "R3-0359"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X01",
+    "question": "Reconcile board identities, target/revision candidates, historical C3 and independent qualification.",
+    "ordinal": 577,
+    "predecessor": "R3-0457",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X02-001",
+    "kind": "CROSS",
+    "phase": "05",
+    "inputs": [
+      "R3-0105",
+      "R3-0004",
+      "R3-0005",
+      "R3-0100",
+      "R3-0362"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X02",
+    "question": "Distinguish binding language rules from SDK candidates and actual resolved build evidence.",
+    "ordinal": 578,
+    "predecessor": "C-X01-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X11-001",
+    "kind": "CROSS",
+    "phase": "05",
+    "inputs": [
+      "R3-0007",
+      "R3-0008",
+      "R3-0305",
+      "R3-0306",
+      "R3-0307",
+      "R3-0309"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X11",
+    "question": "Distinguish portable root, qualification composition, native adapters and P0 product gaps.",
+    "ordinal": 579,
+    "predecessor": "C-X02-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X11-002",
+    "kind": "CROSS",
+    "phase": "05",
+    "inputs": [
+      "R3-0322",
+      "R3-0323",
+      "R3-0324",
+      "R3-0325",
+      "R3-0326",
+      "R3-0327"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X11",
+    "question": "Distinguish portable root, qualification composition, native adapters and P0 product gaps.",
+    "ordinal": 580,
+    "predecessor": "C-X11-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X11-003",
+    "kind": "CROSS",
+    "phase": "05",
+    "inputs": [
+      "C-X11-001",
+      "C-X11-002",
+      "R3-0359"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X11",
+    "question": "Distinguish portable root, qualification composition, native adapters and P0 product gaps.",
+    "ordinal": 581,
+    "predecessor": "C-X11-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X12-001",
+    "kind": "CROSS",
+    "phase": "05",
+    "inputs": [
+      "R3-0103",
+      "R3-0061",
+      "R3-0338",
+      "R3-0339",
+      "R3-0343",
+      "R3-0344"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X12",
+    "question": "Compare design dependency policy, source includes, effective build graph and guard evidence.",
+    "ordinal": 582,
+    "predecessor": "C-X11-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X12-002",
+    "kind": "CROSS",
+    "phase": "05",
+    "inputs": [
+      "R3-0345",
+      "R3-0362"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X12",
+    "question": "Compare design dependency policy, source includes, effective build graph and guard evidence.",
+    "ordinal": 583,
+    "predecessor": "C-X12-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X12-003",
+    "kind": "CROSS",
+    "phase": "05",
+    "inputs": [
+      "C-X12-001",
+      "C-X12-002"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X12",
+    "question": "Compare design dependency policy, source includes, effective build graph and guard evidence.",
+    "ordinal": 584,
+    "predecessor": "C-X12-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A05-001",
+    "kind": "ROLLUP",
+    "phase": "05",
+    "inputs": [
+      "R3-0336",
+      "R3-0337",
+      "R3-0338",
+      "R3-0339",
+      "R3-0340",
+      "R3-0341"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 585,
+    "predecessor": "C-X12-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A05-002",
+    "kind": "ROLLUP",
+    "phase": "05",
+    "inputs": [
+      "R3-0342",
+      "R3-0343",
+      "R3-0344",
+      "R3-0345",
+      "R3-0346",
+      "R3-0347"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 586,
+    "predecessor": "A05-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A05-003",
+    "kind": "ROLLUP",
+    "phase": "05",
+    "inputs": [
+      "R3-0348",
+      "R3-0349",
+      "R3-0350",
+      "R3-0351",
+      "R3-0352",
+      "R3-0353"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 587,
+    "predecessor": "A05-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A05-004",
+    "kind": "ROLLUP",
+    "phase": "05",
+    "inputs": [
+      "R3-0354",
+      "R3-0355",
+      "R3-0356",
+      "R3-0357",
+      "R3-0358",
+      "R3-0359"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 588,
+    "predecessor": "A05-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A05-005",
+    "kind": "ROLLUP",
+    "phase": "05",
+    "inputs": [
+      "R3-0360",
+      "R3-0361",
+      "R3-0362",
+      "R3-0363",
+      "R3-0364",
+      "R3-0365"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 589,
+    "predecessor": "A05-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A05-006",
+    "kind": "ROLLUP",
+    "phase": "05",
+    "inputs": [
+      "R3-0366",
+      "R3-0367",
+      "R3-0368",
+      "R3-0369",
+      "R3-0370",
+      "R3-0371"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 590,
+    "predecessor": "A05-005",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A05-007",
+    "kind": "ROLLUP",
+    "phase": "05",
+    "inputs": [
+      "R3-0372",
+      "R3-0373",
+      "R3-0374",
+      "R3-0375",
+      "R3-0376",
+      "R3-0377"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 591,
+    "predecessor": "A05-006",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A05-008",
+    "kind": "ROLLUP",
+    "phase": "05",
+    "inputs": [
+      "R3-0378",
+      "R3-0379",
+      "R3-0380",
+      "R3-0381",
+      "R3-0382",
+      "R3-0383"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 592,
+    "predecessor": "A05-007",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

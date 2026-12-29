@@ -1,0 +1,987 @@
+[
+  {
+    "id": "R3-0346",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 2589,
+    "source_package": "R3-0346",
+    "continuation_dependencies": [],
+    "ordinal": 465,
+    "predecessor": "R3-0345",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2589,
+        "lines": 70,
+        "points": 78,
+        "output_bytes": 2860
+      },
+      "slices": [
+        {
+          "blob": "73d377081356ba3b125f9d4c940a1b7c708ad066",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_image_content.py",
+          "start": 0,
+          "end": 2589,
+          "blob_bytes": 15525,
+          "first_line": 1,
+          "last_line": 70,
+          "line_count": 70,
+          "workload": {
+            "bytes": 2589,
+            "lines": 70,
+            "points": 78,
+            "output_bytes": 2860
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2589,
+      "planned_lines": 70,
+      "continuation_dependencies": [],
+      "id": "R3-0346",
+      "predecessor": "R3-0345"
+    }
+  },
+  {
+    "id": "R3-0347",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 4438,
+    "source_package": "R3-0347",
+    "continuation_dependencies": [
+      "R3-0346"
+    ],
+    "ordinal": 466,
+    "predecessor": "R3-0346",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4438,
+        "lines": 89,
+        "points": 145,
+        "output_bytes": 4854
+      },
+      "slices": [
+        {
+          "blob": "73d377081356ba3b125f9d4c940a1b7c708ad066",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_image_content.py",
+          "start": 2589,
+          "end": 7027,
+          "blob_bytes": 15525,
+          "first_line": 71,
+          "last_line": 159,
+          "line_count": 89,
+          "workload": {
+            "bytes": 4438,
+            "lines": 89,
+            "points": 145,
+            "output_bytes": 4854
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4438,
+      "planned_lines": 89,
+      "continuation_dependencies": [
+        "R3-0346"
+      ],
+      "id": "R3-0347",
+      "predecessor": "R3-0346"
+    }
+  },
+  {
+    "id": "R3-0348",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 5534,
+    "source_package": "R3-0348",
+    "continuation_dependencies": [
+      "R3-0347"
+    ],
+    "ordinal": 467,
+    "predecessor": "R3-0347",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5534,
+        "lines": 93,
+        "points": 152,
+        "output_bytes": 5999
+      },
+      "slices": [
+        {
+          "blob": "73d377081356ba3b125f9d4c940a1b7c708ad066",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_image_content.py",
+          "start": 7027,
+          "end": 12561,
+          "blob_bytes": 15525,
+          "first_line": 160,
+          "last_line": 252,
+          "line_count": 93,
+          "workload": {
+            "bytes": 5534,
+            "lines": 93,
+            "points": 152,
+            "output_bytes": 5999
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5534,
+      "planned_lines": 93,
+      "continuation_dependencies": [
+        "R3-0347"
+      ],
+      "id": "R3-0348",
+      "predecessor": "R3-0347"
+    }
+  },
+  {
+    "id": "R3-0349",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 47,
+    "source_bytes": 2964,
+    "source_package": "R3-0349",
+    "continuation_dependencies": [
+      "R3-0348"
+    ],
+    "ordinal": 468,
+    "predecessor": "R3-0348",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2964,
+        "lines": 47,
+        "points": 81,
+        "output_bytes": 3199
+      },
+      "slices": [
+        {
+          "blob": "73d377081356ba3b125f9d4c940a1b7c708ad066",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_image_content.py",
+          "start": 12561,
+          "end": 15525,
+          "blob_bytes": 15525,
+          "first_line": 253,
+          "last_line": 299,
+          "line_count": 47,
+          "workload": {
+            "bytes": 2964,
+            "lines": 47,
+            "points": 81,
+            "output_bytes": 3199
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2964,
+      "planned_lines": 47,
+      "continuation_dependencies": [
+        "R3-0348"
+      ],
+      "id": "R3-0349",
+      "predecessor": "R3-0348"
+    }
+  },
+  {
+    "id": "R3-0350",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 84,
+    "source_bytes": 3239,
+    "source_package": "R3-0350",
+    "continuation_dependencies": [],
+    "ordinal": 469,
+    "predecessor": "R3-0349",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3239,
+        "lines": 84,
+        "points": 108,
+        "output_bytes": 3566
+      },
+      "slices": [
+        {
+          "blob": "0985faa3c0d323390d886854badd6fe62d04a96c",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_runtime_archives.py",
+          "start": 0,
+          "end": 3239,
+          "blob_bytes": 17092,
+          "first_line": 1,
+          "last_line": 84,
+          "line_count": 84,
+          "workload": {
+            "bytes": 3239,
+            "lines": 84,
+            "points": 108,
+            "output_bytes": 3566
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3239,
+      "planned_lines": 84,
+      "continuation_dependencies": [],
+      "id": "R3-0350",
+      "predecessor": "R3-0349"
+    }
+  },
+  {
+    "id": "R3-0351",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 5079,
+    "source_package": "R3-0351",
+    "continuation_dependencies": [
+      "R3-0350"
+    ],
+    "ordinal": 470,
+    "predecessor": "R3-0350",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5079,
+        "lines": 93,
+        "points": 147,
+        "output_bytes": 5529
+      },
+      "slices": [
+        {
+          "blob": "0985faa3c0d323390d886854badd6fe62d04a96c",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_runtime_archives.py",
+          "start": 3239,
+          "end": 8318,
+          "blob_bytes": 17092,
+          "first_line": 85,
+          "last_line": 177,
+          "line_count": 93,
+          "workload": {
+            "bytes": 5079,
+            "lines": 93,
+            "points": 147,
+            "output_bytes": 5529
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5079,
+      "planned_lines": 93,
+      "continuation_dependencies": [
+        "R3-0350"
+      ],
+      "id": "R3-0351",
+      "predecessor": "R3-0350"
+    }
+  },
+  {
+    "id": "R3-0352",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 98,
+    "source_bytes": 6702,
+    "source_package": "R3-0352",
+    "continuation_dependencies": [
+      "R3-0351"
+    ],
+    "ordinal": 471,
+    "predecessor": "R3-0351",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6702,
+        "lines": 98,
+        "points": 179,
+        "output_bytes": 7192
+      },
+      "slices": [
+        {
+          "blob": "0985faa3c0d323390d886854badd6fe62d04a96c",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_runtime_archives.py",
+          "start": 8318,
+          "end": 15020,
+          "blob_bytes": 17092,
+          "first_line": 178,
+          "last_line": 275,
+          "line_count": 98,
+          "workload": {
+            "bytes": 6702,
+            "lines": 98,
+            "points": 179,
+            "output_bytes": 7192
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6702,
+      "planned_lines": 98,
+      "continuation_dependencies": [
+        "R3-0351"
+      ],
+      "id": "R3-0352",
+      "predecessor": "R3-0351"
+    }
+  },
+  {
+    "id": "R3-0353",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 34,
+    "source_bytes": 2072,
+    "source_package": "R3-0353",
+    "continuation_dependencies": [
+      "R3-0352"
+    ],
+    "ordinal": 472,
+    "predecessor": "R3-0352",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2072,
+        "lines": 34,
+        "points": 55,
+        "output_bytes": 2242
+      },
+      "slices": [
+        {
+          "blob": "0985faa3c0d323390d886854badd6fe62d04a96c",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_runtime_archives.py",
+          "start": 15020,
+          "end": 17092,
+          "blob_bytes": 17092,
+          "first_line": 276,
+          "last_line": 309,
+          "line_count": 34,
+          "workload": {
+            "bytes": 2072,
+            "lines": 34,
+            "points": 55,
+            "output_bytes": 2242
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2072,
+      "planned_lines": 34,
+      "continuation_dependencies": [
+        "R3-0352"
+      ],
+      "id": "R3-0353",
+      "predecessor": "R3-0352"
+    }
+  },
+  {
+    "id": "R3-0354",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 100,
+    "source_bytes": 3822,
+    "source_package": "R3-0354",
+    "continuation_dependencies": [],
+    "ordinal": 473,
+    "predecessor": "R3-0353",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3822,
+        "lines": 100,
+        "points": 118,
+        "output_bytes": 4214
+      },
+      "slices": [
+        {
+          "blob": "280a59946b4c0979b42ef757077d74734724745a",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_symbols.py",
+          "start": 0,
+          "end": 3822,
+          "blob_bytes": 19344,
+          "first_line": 1,
+          "last_line": 100,
+          "line_count": 100,
+          "workload": {
+            "bytes": 3822,
+            "lines": 100,
+            "points": 118,
+            "output_bytes": 4214
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3822,
+      "planned_lines": 100,
+      "continuation_dependencies": [],
+      "id": "R3-0354",
+      "predecessor": "R3-0353"
+    }
+  },
+  {
+    "id": "R3-0355",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 98,
+    "source_bytes": 5872,
+    "source_package": "R3-0355",
+    "continuation_dependencies": [
+      "R3-0354"
+    ],
+    "ordinal": 474,
+    "predecessor": "R3-0354",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5872,
+        "lines": 98,
+        "points": 178,
+        "output_bytes": 6362
+      },
+      "slices": [
+        {
+          "blob": "280a59946b4c0979b42ef757077d74734724745a",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_symbols.py",
+          "start": 3822,
+          "end": 9694,
+          "blob_bytes": 19344,
+          "first_line": 101,
+          "last_line": 198,
+          "line_count": 98,
+          "workload": {
+            "bytes": 5872,
+            "lines": 98,
+            "points": 178,
+            "output_bytes": 6362
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5872,
+      "planned_lines": 98,
+      "continuation_dependencies": [
+        "R3-0354"
+      ],
+      "id": "R3-0355",
+      "predecessor": "R3-0354"
+    }
+  },
+  {
+    "id": "R3-0356",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 90,
+    "source_bytes": 4948,
+    "source_package": "R3-0356",
+    "continuation_dependencies": [
+      "R3-0355"
+    ],
+    "ordinal": 475,
+    "predecessor": "R3-0355",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4948,
+        "lines": 90,
+        "points": 158,
+        "output_bytes": 5398
+      },
+      "slices": [
+        {
+          "blob": "280a59946b4c0979b42ef757077d74734724745a",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_symbols.py",
+          "start": 9694,
+          "end": 14642,
+          "blob_bytes": 19344,
+          "first_line": 199,
+          "last_line": 288,
+          "line_count": 90,
+          "workload": {
+            "bytes": 4948,
+            "lines": 90,
+            "points": 158,
+            "output_bytes": 5398
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4948,
+      "planned_lines": 90,
+      "continuation_dependencies": [
+        "R3-0355"
+      ],
+      "id": "R3-0356",
+      "predecessor": "R3-0355"
+    }
+  },
+  {
+    "id": "R3-0357",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 4702,
+    "source_package": "R3-0357",
+    "continuation_dependencies": [
+      "R3-0356"
+    ],
+    "ordinal": 476,
+    "predecessor": "R3-0356",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4702,
+        "lines": 70,
+        "points": 122,
+        "output_bytes": 5052
+      },
+      "slices": [
+        {
+          "blob": "280a59946b4c0979b42ef757077d74734724745a",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_symbols.py",
+          "start": 14642,
+          "end": 19344,
+          "blob_bytes": 19344,
+          "first_line": 289,
+          "last_line": 358,
+          "line_count": 70,
+          "workload": {
+            "bytes": 4702,
+            "lines": 70,
+            "points": 122,
+            "output_bytes": 5052
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4702,
+      "planned_lines": 70,
+      "continuation_dependencies": [
+        "R3-0356"
+      ],
+      "id": "R3-0357",
+      "predecessor": "R3-0356"
+    }
+  },
+  {
+    "id": "R3-0358",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 5871,
+    "source_package": "R3-0358",
+    "continuation_dependencies": [],
+    "ordinal": 477,
+    "predecessor": "R3-0357",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5871,
+        "lines": 99,
+        "points": 148,
+        "output_bytes": 6258
+      },
+      "slices": [
+        {
+          "blob": "b253a837d219c8266e1d34a71d7737f61772c5b3",
+          "ref": "dev",
+          "path": "tools/architecture_guard/test_host_includes.py",
+          "start": 0,
+          "end": 5871,
+          "blob_bytes": 5871,
+          "first_line": 1,
+          "last_line": 99,
+          "line_count": 99,
+          "workload": {
+            "bytes": 5871,
+            "lines": 99,
+            "points": 148,
+            "output_bytes": 6258
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5871,
+      "planned_lines": 99,
+      "continuation_dependencies": [],
+      "id": "R3-0358",
+      "predecessor": "R3-0357"
+    }
+  },
+  {
+    "id": "R3-0359",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 67,
+    "source_bytes": 3462,
+    "source_package": "R3-0359",
+    "continuation_dependencies": [],
+    "ordinal": 478,
+    "predecessor": "R3-0358",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3462,
+        "lines": 67,
+        "points": 96,
+        "output_bytes": 3721
+      },
+      "slices": [
+        {
+          "blob": "339eb2a0d1c8c9e86480fb0643df7d216d2759e8",
+          "ref": "dev",
+          "path": "firmware/CMakeLists.txt",
+          "start": 0,
+          "end": 3462,
+          "blob_bytes": 3462,
+          "first_line": 1,
+          "last_line": 67,
+          "line_count": 67,
+          "workload": {
+            "bytes": 3462,
+            "lines": 67,
+            "points": 96,
+            "output_bytes": 3721
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3462,
+      "planned_lines": 67,
+      "continuation_dependencies": [],
+      "id": "R3-0359",
+      "predecessor": "R3-0358"
+    }
+  },
+  {
+    "id": "R3-0360",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 42,
+    "source_bytes": 5653,
+    "source_package": "R3-0360",
+    "continuation_dependencies": [],
+    "ordinal": 479,
+    "predecessor": "R3-0359",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "firmware",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5653,
+        "lines": 42,
+        "points": 74,
+        "output_bytes": 5812
+      },
+      "slices": [
+        {
+          "blob": "40107c0240e75b591f131a8808ee3e0be085eedb",
+          "ref": "dev",
+          "path": "firmware/README.md",
+          "start": 0,
+          "end": 5653,
+          "blob_bytes": 5653,
+          "first_line": 1,
+          "last_line": 42,
+          "line_count": 42,
+          "workload": {
+            "bytes": 5653,
+            "lines": 42,
+            "points": 74,
+            "output_bytes": 5812
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5653,
+      "planned_lines": 42,
+      "continuation_dependencies": [],
+      "id": "R3-0360",
+      "predecessor": "R3-0359"
+    }
+  },
+  {
+    "id": "R3-0361",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 3,
+    "source_bytes": 186,
+    "source_package": "R3-0361",
+    "continuation_dependencies": [],
+    "ordinal": 480,
+    "predecessor": "R3-0360",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 186,
+        "lines": 3,
+        "points": 3,
+        "output_bytes": 195
+      },
+      "slices": [
+        {
+          "blob": "9c4b3e51595aaec66e4b8c15d8bbf2892a4ff756",
+          "ref": "dev",
+          "path": "firmware/components/audio_dsp/CMakeLists.txt",
+          "start": 0,
+          "end": 73,
+          "blob_bytes": 73,
+          "first_line": 1,
+          "last_line": 1,
+          "line_count": 1,
+          "workload": {
+            "bytes": 73,
+            "lines": 1,
+            "points": 1,
+            "output_bytes": 76
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": [
+            "firmware/components/control/CMakeLists.txt",
+            "firmware/components/effects/CMakeLists.txt"
+          ]
+        },
+        {
+          "blob": "671116929c5cb347b09ac045c274be3aae7b68cd",
+          "ref": "dev",
+          "path": "firmware/components/contracts/CMakeLists.txt",
+          "start": 0,
+          "end": 47,
+          "blob_bytes": 47,
+          "first_line": 1,
+          "last_line": 1,
+          "line_count": 1,
+          "workload": {
+            "bytes": 47,
+            "lines": 1,
+            "points": 1,
+            "output_bytes": 50
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "d13c061c250b74e48d60bc90058f49dff43d3f0c",
+          "ref": "dev",
+          "path": "firmware/components/domain/CMakeLists.txt",
+          "start": 0,
+          "end": 66,
+          "blob_bytes": 66,
+          "first_line": 1,
+          "last_line": 1,
+          "line_count": 1,
+          "workload": {
+            "bytes": 66,
+            "lines": 1,
+            "points": 1,
+            "output_bytes": 69
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": [
+            "firmware/components/lifecycle/CMakeLists.txt",
+            "firmware/components/network/CMakeLists.txt",
+            "firmware/components/platform/CMakeLists.txt",
+            "firmware/components/resources/CMakeLists.txt",
+            "firmware/components/storage/CMakeLists.txt"
+          ]
+        }
+      ],
+      "planned_bytes": 186,
+      "planned_lines": 3,
+      "continuation_dependencies": [],
+      "id": "R3-0361",
+      "predecessor": "R3-0360"
+    }
+  }
+]

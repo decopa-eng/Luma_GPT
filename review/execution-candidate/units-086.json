@@ -1,0 +1,962 @@
+[
+  {
+    "id": "R3-1087",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 9,
+    "source_bytes": 10472,
+    "source_package": "R3-1087",
+    "continuation_dependencies": [
+      "R3-1086"
+    ],
+    "ordinal": 1361,
+    "predecessor": "R3-1086",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10472,
+        "lines": 9,
+        "points": 27,
+        "output_bytes": 10526
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 241231,
+          "end": 251703,
+          "blob_bytes": 529553,
+          "first_line": 1235,
+          "last_line": 1243,
+          "line_count": 9,
+          "workload": {
+            "bytes": 10472,
+            "lines": 9,
+            "points": 27,
+            "output_bytes": 10526
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 26,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10472,
+      "planned_lines": 9,
+      "continuation_dependencies": [
+        "R3-1086"
+      ],
+      "id": "R3-1087",
+      "predecessor": "R3-1086"
+    }
+  },
+  {
+    "id": "R3-1088",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 9,
+    "source_bytes": 10376,
+    "source_package": "R3-1088",
+    "continuation_dependencies": [
+      "R3-1087"
+    ],
+    "ordinal": 1362,
+    "predecessor": "R3-1087",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10376,
+        "lines": 9,
+        "points": 28,
+        "output_bytes": 10430
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 251703,
+          "end": 262079,
+          "blob_bytes": 529553,
+          "first_line": 1244,
+          "last_line": 1252,
+          "line_count": 9,
+          "workload": {
+            "bytes": 10376,
+            "lines": 9,
+            "points": 28,
+            "output_bytes": 10430
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 27,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10376,
+      "planned_lines": 9,
+      "continuation_dependencies": [
+        "R3-1087"
+      ],
+      "id": "R3-1088",
+      "predecessor": "R3-1087"
+    }
+  },
+  {
+    "id": "R3-1089",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 9,
+    "source_bytes": 10303,
+    "source_package": "R3-1089",
+    "continuation_dependencies": [
+      "R3-1088"
+    ],
+    "ordinal": 1363,
+    "predecessor": "R3-1088",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10303,
+        "lines": 9,
+        "points": 27,
+        "output_bytes": 10357
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 262079,
+          "end": 272382,
+          "blob_bytes": 529553,
+          "first_line": 1253,
+          "last_line": 1261,
+          "line_count": 9,
+          "workload": {
+            "bytes": 10303,
+            "lines": 9,
+            "points": 27,
+            "output_bytes": 10357
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 28,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10303,
+      "planned_lines": 9,
+      "continuation_dependencies": [
+        "R3-1088"
+      ],
+      "id": "R3-1089",
+      "predecessor": "R3-1088"
+    }
+  },
+  {
+    "id": "R3-1090",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 12,
+    "source_bytes": 11912,
+    "source_package": "R3-1090",
+    "continuation_dependencies": [
+      "R3-1089"
+    ],
+    "ordinal": 1364,
+    "predecessor": "R3-1089",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11912,
+        "lines": 12,
+        "points": 36,
+        "output_bytes": 11984
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 272382,
+          "end": 284294,
+          "blob_bytes": 529553,
+          "first_line": 1262,
+          "last_line": 1273,
+          "line_count": 12,
+          "workload": {
+            "bytes": 11912,
+            "lines": 12,
+            "points": 36,
+            "output_bytes": 11984
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 29,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11912,
+      "planned_lines": 12,
+      "continuation_dependencies": [
+        "R3-1089"
+      ],
+      "id": "R3-1090",
+      "predecessor": "R3-1089"
+    }
+  },
+  {
+    "id": "R3-1091",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 13,
+    "source_bytes": 10913,
+    "source_package": "R3-1091",
+    "continuation_dependencies": [
+      "R3-1090"
+    ],
+    "ordinal": 1365,
+    "predecessor": "R3-1090",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10913,
+        "lines": 13,
+        "points": 47,
+        "output_bytes": 10991
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 284294,
+          "end": 295207,
+          "blob_bytes": 529553,
+          "first_line": 1274,
+          "last_line": 1286,
+          "line_count": 13,
+          "workload": {
+            "bytes": 10913,
+            "lines": 13,
+            "points": 47,
+            "output_bytes": 10991
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 30,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10913,
+      "planned_lines": 13,
+      "continuation_dependencies": [
+        "R3-1090"
+      ],
+      "id": "R3-1091",
+      "predecessor": "R3-1090"
+    }
+  },
+  {
+    "id": "R3-1092",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 10,
+    "source_bytes": 8853,
+    "source_package": "R3-1092",
+    "continuation_dependencies": [
+      "R3-1091"
+    ],
+    "ordinal": 1366,
+    "predecessor": "R3-1091",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8853,
+        "lines": 10,
+        "points": 39,
+        "output_bytes": 8913
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 295207,
+          "end": 304060,
+          "blob_bytes": 529553,
+          "first_line": 1287,
+          "last_line": 1296,
+          "line_count": 10,
+          "workload": {
+            "bytes": 8853,
+            "lines": 10,
+            "points": 39,
+            "output_bytes": 8913
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 31,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8853,
+      "planned_lines": 10,
+      "continuation_dependencies": [
+        "R3-1091"
+      ],
+      "id": "R3-1092",
+      "predecessor": "R3-1091"
+    }
+  },
+  {
+    "id": "R3-1093",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 13,
+    "source_bytes": 11354,
+    "source_package": "R3-1093",
+    "continuation_dependencies": [
+      "R3-1092"
+    ],
+    "ordinal": 1367,
+    "predecessor": "R3-1092",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11354,
+        "lines": 13,
+        "points": 48,
+        "output_bytes": 11432
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 304060,
+          "end": 315414,
+          "blob_bytes": 529553,
+          "first_line": 1297,
+          "last_line": 1309,
+          "line_count": 13,
+          "workload": {
+            "bytes": 11354,
+            "lines": 13,
+            "points": 48,
+            "output_bytes": 11432
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 32,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11354,
+      "planned_lines": 13,
+      "continuation_dependencies": [
+        "R3-1092"
+      ],
+      "id": "R3-1093",
+      "predecessor": "R3-1092"
+    }
+  },
+  {
+    "id": "R3-1094",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 14,
+    "source_bytes": 11272,
+    "source_package": "R3-1094",
+    "continuation_dependencies": [
+      "R3-1093"
+    ],
+    "ordinal": 1368,
+    "predecessor": "R3-1093",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11272,
+        "lines": 14,
+        "points": 54,
+        "output_bytes": 11356
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 315414,
+          "end": 326686,
+          "blob_bytes": 529553,
+          "first_line": 1310,
+          "last_line": 1323,
+          "line_count": 14,
+          "workload": {
+            "bytes": 11272,
+            "lines": 14,
+            "points": 54,
+            "output_bytes": 11356
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 33,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11272,
+      "planned_lines": 14,
+      "continuation_dependencies": [
+        "R3-1093"
+      ],
+      "id": "R3-1094",
+      "predecessor": "R3-1093"
+    }
+  },
+  {
+    "id": "R3-1095",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 12,
+    "source_bytes": 9330,
+    "source_package": "R3-1095",
+    "continuation_dependencies": [
+      "R3-1094"
+    ],
+    "ordinal": 1369,
+    "predecessor": "R3-1094",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9330,
+        "lines": 12,
+        "points": 43,
+        "output_bytes": 9402
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 326686,
+          "end": 336016,
+          "blob_bytes": 529553,
+          "first_line": 1324,
+          "last_line": 1335,
+          "line_count": 12,
+          "workload": {
+            "bytes": 9330,
+            "lines": 12,
+            "points": 43,
+            "output_bytes": 9402
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 34,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9330,
+      "planned_lines": 12,
+      "continuation_dependencies": [
+        "R3-1094"
+      ],
+      "id": "R3-1095",
+      "predecessor": "R3-1094"
+    }
+  },
+  {
+    "id": "R3-1096",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 12,
+    "source_bytes": 10321,
+    "source_package": "R3-1096",
+    "continuation_dependencies": [
+      "R3-1095"
+    ],
+    "ordinal": 1370,
+    "predecessor": "R3-1095",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10321,
+        "lines": 12,
+        "points": 43,
+        "output_bytes": 10393
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 336016,
+          "end": 346337,
+          "blob_bytes": 529553,
+          "first_line": 1336,
+          "last_line": 1347,
+          "line_count": 12,
+          "workload": {
+            "bytes": 10321,
+            "lines": 12,
+            "points": 43,
+            "output_bytes": 10393
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 35,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10321,
+      "planned_lines": 12,
+      "continuation_dependencies": [
+        "R3-1095"
+      ],
+      "id": "R3-1096",
+      "predecessor": "R3-1095"
+    }
+  },
+  {
+    "id": "R3-1097",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 9,
+    "source_bytes": 8551,
+    "source_package": "R3-1097",
+    "continuation_dependencies": [
+      "R3-1096"
+    ],
+    "ordinal": 1371,
+    "predecessor": "R3-1096",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8551,
+        "lines": 9,
+        "points": 35,
+        "output_bytes": 8605
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 346337,
+          "end": 354888,
+          "blob_bytes": 529553,
+          "first_line": 1348,
+          "last_line": 1356,
+          "line_count": 9,
+          "workload": {
+            "bytes": 8551,
+            "lines": 9,
+            "points": 35,
+            "output_bytes": 8605
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 36,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8551,
+      "planned_lines": 9,
+      "continuation_dependencies": [
+        "R3-1096"
+      ],
+      "id": "R3-1097",
+      "predecessor": "R3-1096"
+    }
+  },
+  {
+    "id": "R3-1098",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 10,
+    "source_bytes": 9038,
+    "source_package": "R3-1098",
+    "continuation_dependencies": [
+      "R3-1097"
+    ],
+    "ordinal": 1372,
+    "predecessor": "R3-1097",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9038,
+        "lines": 10,
+        "points": 40,
+        "output_bytes": 9098
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 354888,
+          "end": 363926,
+          "blob_bytes": 529553,
+          "first_line": 1357,
+          "last_line": 1366,
+          "line_count": 10,
+          "workload": {
+            "bytes": 9038,
+            "lines": 10,
+            "points": 40,
+            "output_bytes": 9098
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 37,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9038,
+      "planned_lines": 10,
+      "continuation_dependencies": [
+        "R3-1097"
+      ],
+      "id": "R3-1098",
+      "predecessor": "R3-1097"
+    }
+  },
+  {
+    "id": "R3-1099",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 10,
+    "source_bytes": 9247,
+    "source_package": "R3-1099",
+    "continuation_dependencies": [
+      "R3-1098"
+    ],
+    "ordinal": 1373,
+    "predecessor": "R3-1098",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9247,
+        "lines": 10,
+        "points": 39,
+        "output_bytes": 9307
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 363926,
+          "end": 373173,
+          "blob_bytes": 529553,
+          "first_line": 1367,
+          "last_line": 1376,
+          "line_count": 10,
+          "workload": {
+            "bytes": 9247,
+            "lines": 10,
+            "points": 39,
+            "output_bytes": 9307
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 38,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9247,
+      "planned_lines": 10,
+      "continuation_dependencies": [
+        "R3-1098"
+      ],
+      "id": "R3-1099",
+      "predecessor": "R3-1098"
+    }
+  },
+  {
+    "id": "R3-1100",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 10,
+    "source_bytes": 9854,
+    "source_package": "R3-1100",
+    "continuation_dependencies": [
+      "R3-1099"
+    ],
+    "ordinal": 1374,
+    "predecessor": "R3-1099",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9854,
+        "lines": 10,
+        "points": 39,
+        "output_bytes": 9914
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 373173,
+          "end": 383027,
+          "blob_bytes": 529553,
+          "first_line": 1377,
+          "last_line": 1386,
+          "line_count": 10,
+          "workload": {
+            "bytes": 9854,
+            "lines": 10,
+            "points": 39,
+            "output_bytes": 9914
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 39,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9854,
+      "planned_lines": 10,
+      "continuation_dependencies": [
+        "R3-1099"
+      ],
+      "id": "R3-1100",
+      "predecessor": "R3-1099"
+    }
+  },
+  {
+    "id": "R3-1101",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 15,
+    "source_bytes": 11797,
+    "source_package": "R3-1101",
+    "continuation_dependencies": [
+      "R3-1100"
+    ],
+    "ordinal": 1375,
+    "predecessor": "R3-1100",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11797,
+        "lines": 15,
+        "points": 55,
+        "output_bytes": 11887
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 383027,
+          "end": 394824,
+          "blob_bytes": 529553,
+          "first_line": 1387,
+          "last_line": 1401,
+          "line_count": 15,
+          "workload": {
+            "bytes": 11797,
+            "lines": 15,
+            "points": 55,
+            "output_bytes": 11887
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 40,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11797,
+      "planned_lines": 15,
+      "continuation_dependencies": [
+        "R3-1100"
+      ],
+      "id": "R3-1101",
+      "predecessor": "R3-1100"
+    }
+  },
+  {
+    "id": "R3-1102",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 18,
+    "source_bytes": 11830,
+    "source_package": "R3-1102",
+    "continuation_dependencies": [
+      "R3-1101"
+    ],
+    "ordinal": 1376,
+    "predecessor": "R3-1101",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11830,
+        "lines": 18,
+        "points": 67,
+        "output_bytes": 11938
+      },
+      "slices": [
+        {
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 394824,
+          "end": 406654,
+          "blob_bytes": 529553,
+          "first_line": 1402,
+          "last_line": 1419,
+          "line_count": 18,
+          "workload": {
+            "bytes": 11830,
+            "lines": 18,
+            "points": 67,
+            "output_bytes": 11938
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 41,
+          "parts": 52,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11830,
+      "planned_lines": 18,
+      "continuation_dependencies": [
+        "R3-1101"
+      ],
+      "id": "R3-1102",
+      "predecessor": "R3-1101"
+    }
+  }
+]

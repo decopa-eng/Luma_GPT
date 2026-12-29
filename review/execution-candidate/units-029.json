@@ -1,0 +1,695 @@
+[
+  {
+    "id": "A04-015",
+    "kind": "ROLLUP",
+    "phase": "04",
+    "inputs": [
+      "C-X08-004",
+      "C-X09-006",
+      "C-X19-004"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 449,
+    "predecessor": "A04-014",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A04-016",
+    "kind": "ROLLUP",
+    "phase": "04",
+    "inputs": [
+      "A04-001",
+      "A04-002",
+      "A04-003",
+      "A04-004",
+      "A04-005",
+      "A04-006"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 450,
+    "predecessor": "A04-015",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A04-017",
+    "kind": "ROLLUP",
+    "phase": "04",
+    "inputs": [
+      "A04-007",
+      "A04-008",
+      "A04-009",
+      "A04-010",
+      "A04-011",
+      "A04-012"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 451,
+    "predecessor": "A04-016",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A04-018",
+    "kind": "ROLLUP",
+    "phase": "04",
+    "inputs": [
+      "A04-013",
+      "A04-014",
+      "A04-015"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 452,
+    "predecessor": "A04-017",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A04-019",
+    "kind": "ROLLUP",
+    "phase": "04",
+    "inputs": [
+      "A04-016",
+      "A04-017",
+      "A04-018"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "ordinal": 453,
+    "predecessor": "A04-018",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0335",
+    "kind": "GATE",
+    "phase": "04",
+    "inputs": [
+      "A04-019"
+    ],
+    "source_credit": 0,
+    "phase_read_count": 80,
+    "phase_cross_topics": [
+      "X03",
+      "X04",
+      "X05",
+      "X06",
+      "X08",
+      "X09",
+      "X19"
+    ],
+    "ordinal": 454,
+    "predecessor": "A04-019",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0336",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 3708,
+    "source_package": "R3-0336",
+    "continuation_dependencies": [],
+    "ordinal": 455,
+    "predecessor": "R3-0335",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": ".github",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3708,
+        "lines": 89,
+        "points": 101,
+        "output_bytes": 4055
+      },
+      "slices": [
+        {
+          "blob": "2f3f7b251f84a85bc8909717d46ebe489d7a3e96",
+          "ref": "dev",
+          "path": ".github/workflows/ev135-isolated-research.yml",
+          "start": 0,
+          "end": 3708,
+          "blob_bytes": 6869,
+          "first_line": 1,
+          "last_line": 89,
+          "line_count": 89,
+          "workload": {
+            "bytes": 3708,
+            "lines": 89,
+            "points": 101,
+            "output_bytes": 4055
+          },
+          "end_boundary": "BLANK",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3708,
+      "planned_lines": 89,
+      "continuation_dependencies": [],
+      "id": "R3-0336",
+      "predecessor": "R3-0335"
+    }
+  },
+  {
+    "id": "R3-0337",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 3161,
+    "source_package": "R3-0337",
+    "continuation_dependencies": [
+      "R3-0336"
+    ],
+    "ordinal": 456,
+    "predecessor": "R3-0336",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": ".github",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3161,
+        "lines": 70,
+        "points": 89,
+        "output_bytes": 3501
+      },
+      "slices": [
+        {
+          "blob": "2f3f7b251f84a85bc8909717d46ebe489d7a3e96",
+          "ref": "dev",
+          "path": ".github/workflows/ev135-isolated-research.yml",
+          "start": 3708,
+          "end": 6869,
+          "blob_bytes": 6869,
+          "first_line": 90,
+          "last_line": 159,
+          "line_count": 70,
+          "workload": {
+            "bytes": 3161,
+            "lines": 70,
+            "points": 89,
+            "output_bytes": 3501
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3161,
+      "planned_lines": 70,
+      "continuation_dependencies": [
+        "R3-0336"
+      ],
+      "id": "R3-0337",
+      "predecessor": "R3-0336"
+    }
+  },
+  {
+    "id": "R3-0338",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 86,
+    "source_bytes": 3469,
+    "source_package": "R3-0338",
+    "continuation_dependencies": [],
+    "ordinal": 457,
+    "predecessor": "R3-0337",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3469,
+        "lines": 86,
+        "points": 133,
+        "output_bytes": 3804
+      },
+      "slices": [
+        {
+          "blob": "ec55a1a2f7d3587d16efc979775465169923088d",
+          "ref": "dev",
+          "path": "tools/architecture_guard/host_includes.py",
+          "start": 0,
+          "end": 3469,
+          "blob_bytes": 4482,
+          "first_line": 1,
+          "last_line": 86,
+          "line_count": 86,
+          "workload": {
+            "bytes": 3469,
+            "lines": 86,
+            "points": 133,
+            "output_bytes": 3804
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3469,
+      "planned_lines": 86,
+      "continuation_dependencies": [],
+      "id": "R3-0338",
+      "predecessor": "R3-0337"
+    }
+  },
+  {
+    "id": "R3-0339",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 22,
+    "source_bytes": 1013,
+    "source_package": "R3-0339",
+    "continuation_dependencies": [
+      "R3-0338"
+    ],
+    "ordinal": 458,
+    "predecessor": "R3-0338",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1013,
+        "lines": 22,
+        "points": 30,
+        "output_bytes": 1110
+      },
+      "slices": [
+        {
+          "blob": "ec55a1a2f7d3587d16efc979775465169923088d",
+          "ref": "dev",
+          "path": "tools/architecture_guard/host_includes.py",
+          "start": 3469,
+          "end": 4482,
+          "blob_bytes": 4482,
+          "first_line": 87,
+          "last_line": 108,
+          "line_count": 22,
+          "workload": {
+            "bytes": 1013,
+            "lines": 22,
+            "points": 30,
+            "output_bytes": 1110
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1013,
+      "planned_lines": 22,
+      "continuation_dependencies": [
+        "R3-0338"
+      ],
+      "id": "R3-0339",
+      "predecessor": "R3-0338"
+    }
+  },
+  {
+    "id": "R3-0340",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 97,
+    "source_bytes": 4532,
+    "source_package": "R3-0340",
+    "continuation_dependencies": [],
+    "ordinal": 459,
+    "predecessor": "R3-0339",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4532,
+        "lines": 97,
+        "points": 136,
+        "output_bytes": 4911
+      },
+      "slices": [
+        {
+          "blob": "925aa0bde3be0089f561045a88659c3223e3356d",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_dependencies.py",
+          "start": 0,
+          "end": 4532,
+          "blob_bytes": 14840,
+          "first_line": 1,
+          "last_line": 97,
+          "line_count": 97,
+          "workload": {
+            "bytes": 4532,
+            "lines": 97,
+            "points": 136,
+            "output_bytes": 4911
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4532,
+      "planned_lines": 97,
+      "continuation_dependencies": [],
+      "id": "R3-0340",
+      "predecessor": "R3-0339"
+    }
+  },
+  {
+    "id": "R3-0341",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 90,
+    "source_bytes": 5162,
+    "source_package": "R3-0341",
+    "continuation_dependencies": [
+      "R3-0340"
+    ],
+    "ordinal": 460,
+    "predecessor": "R3-0340",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5162,
+        "lines": 90,
+        "points": 162,
+        "output_bytes": 5610
+      },
+      "slices": [
+        {
+          "blob": "925aa0bde3be0089f561045a88659c3223e3356d",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_dependencies.py",
+          "start": 4532,
+          "end": 9694,
+          "blob_bytes": 14840,
+          "first_line": 98,
+          "last_line": 187,
+          "line_count": 90,
+          "workload": {
+            "bytes": 5162,
+            "lines": 90,
+            "points": 162,
+            "output_bytes": 5610
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5162,
+      "planned_lines": 90,
+      "continuation_dependencies": [
+        "R3-0340"
+      ],
+      "id": "R3-0341",
+      "predecessor": "R3-0340"
+    }
+  },
+  {
+    "id": "R3-0342",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 75,
+    "source_bytes": 5146,
+    "source_package": "R3-0342",
+    "continuation_dependencies": [
+      "R3-0341"
+    ],
+    "ordinal": 461,
+    "predecessor": "R3-0341",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5146,
+        "lines": 75,
+        "points": 121,
+        "output_bytes": 5521
+      },
+      "slices": [
+        {
+          "blob": "925aa0bde3be0089f561045a88659c3223e3356d",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_dependencies.py",
+          "start": 9694,
+          "end": 14840,
+          "blob_bytes": 14840,
+          "first_line": 188,
+          "last_line": 262,
+          "line_count": 75,
+          "workload": {
+            "bytes": 5146,
+            "lines": 75,
+            "points": 121,
+            "output_bytes": 5521
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5146,
+      "planned_lines": 75,
+      "continuation_dependencies": [
+        "R3-0341"
+      ],
+      "id": "R3-0342",
+      "predecessor": "R3-0341"
+    }
+  },
+  {
+    "id": "R3-0343",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 4312,
+    "source_package": "R3-0343",
+    "continuation_dependencies": [],
+    "ordinal": 462,
+    "predecessor": "R3-0342",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4312,
+        "lines": 89,
+        "points": 128,
+        "output_bytes": 4659
+      },
+      "slices": [
+        {
+          "blob": "41cdaa8e406f20b96445e14363d379311205029f",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_direct_edges.py",
+          "start": 0,
+          "end": 4312,
+          "blob_bytes": 14637,
+          "first_line": 1,
+          "last_line": 89,
+          "line_count": 89,
+          "workload": {
+            "bytes": 4312,
+            "lines": 89,
+            "points": 128,
+            "output_bytes": 4659
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4312,
+      "planned_lines": 89,
+      "continuation_dependencies": [],
+      "id": "R3-0343",
+      "predecessor": "R3-0342"
+    }
+  },
+  {
+    "id": "R3-0344",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 100,
+    "source_bytes": 5587,
+    "source_package": "R3-0344",
+    "continuation_dependencies": [
+      "R3-0343"
+    ],
+    "ordinal": 463,
+    "predecessor": "R3-0343",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5587,
+        "lines": 100,
+        "points": 172,
+        "output_bytes": 6077
+      },
+      "slices": [
+        {
+          "blob": "41cdaa8e406f20b96445e14363d379311205029f",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_direct_edges.py",
+          "start": 4312,
+          "end": 9899,
+          "blob_bytes": 14637,
+          "first_line": 90,
+          "last_line": 189,
+          "line_count": 100,
+          "workload": {
+            "bytes": 5587,
+            "lines": 100,
+            "points": 172,
+            "output_bytes": 6077
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5587,
+      "planned_lines": 100,
+      "continuation_dependencies": [
+        "R3-0343"
+      ],
+      "id": "R3-0344",
+      "predecessor": "R3-0343"
+    }
+  },
+  {
+    "id": "R3-0345",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 77,
+    "source_bytes": 4738,
+    "source_package": "R3-0345",
+    "continuation_dependencies": [
+      "R3-0344"
+    ],
+    "ordinal": 464,
+    "predecessor": "R3-0344",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "architecture_guard",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4738,
+        "lines": 77,
+        "points": 117,
+        "output_bytes": 5123
+      },
+      "slices": [
+        {
+          "blob": "41cdaa8e406f20b96445e14363d379311205029f",
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_direct_edges.py",
+          "start": 9899,
+          "end": 14637,
+          "blob_bytes": 14637,
+          "first_line": 190,
+          "last_line": 266,
+          "line_count": 77,
+          "workload": {
+            "bytes": 4738,
+            "lines": 77,
+            "points": 117,
+            "output_bytes": 5123
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4738,
+      "planned_lines": 77,
+      "continuation_dependencies": [
+        "R3-0344"
+      ],
+      "id": "R3-0345",
+      "predecessor": "R3-0344"
+    }
+  }
+]

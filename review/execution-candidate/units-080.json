@@ -1,0 +1,584 @@
+[
+  {
+    "id": "R3-1020",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 100,
+    "source_bytes": 5853,
+    "source_package": "R3-1020",
+    "continuation_dependencies": [],
+    "ordinal": 1265,
+    "predecessor": "R3-1019",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5853,
+        "lines": 100,
+        "points": 114,
+        "output_bytes": 6245
+      },
+      "slices": [
+        {
+          "blob": "1eb13ad146321b272eca2ace578fbe00d0f822e9",
+          "ref": "dev",
+          "path": "docs/research/HW394_RESEARCH_CROSSWALK.md",
+          "start": 0,
+          "end": 5853,
+          "blob_bytes": 7279,
+          "first_line": 1,
+          "last_line": 100,
+          "line_count": 100,
+          "workload": {
+            "bytes": 5853,
+            "lines": 100,
+            "points": 114,
+            "output_bytes": 6245
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5853,
+      "planned_lines": 100,
+      "continuation_dependencies": [],
+      "id": "R3-1020",
+      "predecessor": "R3-1019"
+    }
+  },
+  {
+    "id": "R3-1021",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 14,
+    "source_bytes": 1426,
+    "source_package": "R3-1021",
+    "continuation_dependencies": [
+      "R3-1020"
+    ],
+    "ordinal": 1266,
+    "predecessor": "R3-1020",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1426,
+        "lines": 14,
+        "points": 27,
+        "output_bytes": 1496
+      },
+      "slices": [
+        {
+          "blob": "1eb13ad146321b272eca2ace578fbe00d0f822e9",
+          "ref": "dev",
+          "path": "docs/research/HW394_RESEARCH_CROSSWALK.md",
+          "start": 5853,
+          "end": 7279,
+          "blob_bytes": 7279,
+          "first_line": 101,
+          "last_line": 114,
+          "line_count": 14,
+          "workload": {
+            "bytes": 1426,
+            "lines": 14,
+            "points": 27,
+            "output_bytes": 1496
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1426,
+      "planned_lines": 14,
+      "continuation_dependencies": [
+        "R3-1020"
+      ],
+      "id": "R3-1021",
+      "predecessor": "R3-1020"
+    }
+  },
+  {
+    "id": "R3-1024",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 53,
+    "source_bytes": 10358,
+    "source_package": "R3-1024",
+    "continuation_dependencies": [],
+    "ordinal": 1267,
+    "predecessor": "R3-1021",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10358,
+        "lines": 53,
+        "points": 130,
+        "output_bytes": 10561
+      },
+      "slices": [
+        {
+          "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+          "ref": "dev",
+          "path": "docs/research/archive/DUAL_PLATFORM_BASELINE_ESP32_C3_V5_2026-12-16.md",
+          "start": 0,
+          "end": 10358,
+          "blob_bytes": 19796,
+          "first_line": 1,
+          "last_line": 53,
+          "line_count": 53,
+          "workload": {
+            "bytes": 10358,
+            "lines": 53,
+            "points": 130,
+            "output_bytes": 10561
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10358,
+      "planned_lines": 53,
+      "continuation_dependencies": [],
+      "id": "R3-1024",
+      "predecessor": "R3-1023"
+    }
+  },
+  {
+    "id": "R3-1025",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 27,
+    "source_bytes": 9438,
+    "source_package": "R3-1025",
+    "continuation_dependencies": [
+      "R3-1024"
+    ],
+    "ordinal": 1268,
+    "predecessor": "R3-1024",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9438,
+        "lines": 27,
+        "points": 91,
+        "output_bytes": 9546
+      },
+      "slices": [
+        {
+          "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+          "ref": "dev",
+          "path": "docs/research/archive/DUAL_PLATFORM_BASELINE_ESP32_C3_V5_2026-12-16.md",
+          "start": 10358,
+          "end": 19796,
+          "blob_bytes": 19796,
+          "first_line": 54,
+          "last_line": 80,
+          "line_count": 27,
+          "workload": {
+            "bytes": 9438,
+            "lines": 27,
+            "points": 91,
+            "output_bytes": 9546
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": [
+            "docs/research/DUAL_PLATFORM_BASELINE.md"
+          ]
+        }
+      ],
+      "planned_bytes": 9438,
+      "planned_lines": 27,
+      "continuation_dependencies": [
+        "R3-1024"
+      ],
+      "id": "R3-1025",
+      "predecessor": "R3-1024"
+    }
+  },
+  {
+    "id": "R3-1026",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 49,
+    "source_bytes": 11214,
+    "source_package": "R3-1026",
+    "continuation_dependencies": [],
+    "ordinal": 1269,
+    "predecessor": "R3-1025",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11214,
+        "lines": 49,
+        "points": 143,
+        "output_bytes": 11401
+      },
+      "slices": [
+        {
+          "blob": "cfbba311845a15a32c877075b5a042b75bd7044b",
+          "ref": "dev",
+          "path": "docs/research/archive/DUAL_PLATFORM_TEST_PLAN_ESP32_C3_V5_2026-12-16.md",
+          "start": 0,
+          "end": 11214,
+          "blob_bytes": 11214,
+          "first_line": 1,
+          "last_line": 49,
+          "line_count": 49,
+          "workload": {
+            "bytes": 11214,
+            "lines": 49,
+            "points": 143,
+            "output_bytes": 11401
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": [
+            "docs/research/DUAL_PLATFORM_TEST_PLAN.md"
+          ]
+        }
+      ],
+      "planned_bytes": 11214,
+      "planned_lines": 49,
+      "continuation_dependencies": [],
+      "id": "R3-1026",
+      "predecessor": "R3-1025"
+    }
+  },
+  {
+    "id": "R3-1027",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 57,
+    "source_bytes": 9592,
+    "source_package": "R3-1027",
+    "continuation_dependencies": [],
+    "ordinal": 1270,
+    "predecessor": "R3-1026",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9592,
+        "lines": 57,
+        "points": 151,
+        "output_bytes": 9811
+      },
+      "slices": [
+        {
+          "blob": "c7c7735060575ab7ea4feec5233e260602ca3784",
+          "ref": "dev",
+          "path": "docs/research/archive/DUAL_RESOURCE_BUDGET_ESP32_C3_V5_2026-12-16.md",
+          "start": 0,
+          "end": 9592,
+          "blob_bytes": 20429,
+          "first_line": 1,
+          "last_line": 57,
+          "line_count": 57,
+          "workload": {
+            "bytes": 9592,
+            "lines": 57,
+            "points": 151,
+            "output_bytes": 9811
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9592,
+      "planned_lines": 57,
+      "continuation_dependencies": [],
+      "id": "R3-1027",
+      "predecessor": "R3-1026"
+    }
+  },
+  {
+    "id": "R3-1028",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 56,
+    "source_bytes": 10837,
+    "source_package": "R3-1028",
+    "continuation_dependencies": [
+      "R3-1027"
+    ],
+    "ordinal": 1271,
+    "predecessor": "R3-1027",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10837,
+        "lines": 56,
+        "points": 145,
+        "output_bytes": 11075
+      },
+      "slices": [
+        {
+          "blob": "c7c7735060575ab7ea4feec5233e260602ca3784",
+          "ref": "dev",
+          "path": "docs/research/archive/DUAL_RESOURCE_BUDGET_ESP32_C3_V5_2026-12-16.md",
+          "start": 9592,
+          "end": 20429,
+          "blob_bytes": 20429,
+          "first_line": 58,
+          "last_line": 113,
+          "line_count": 56,
+          "workload": {
+            "bytes": 10837,
+            "lines": 56,
+            "points": 145,
+            "output_bytes": 11075
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": [
+            "docs/research/DUAL_RESOURCE_BUDGET.md"
+          ]
+        }
+      ],
+      "planned_bytes": 10837,
+      "planned_lines": 56,
+      "continuation_dependencies": [
+        "R3-1027"
+      ],
+      "id": "R3-1028",
+      "predecessor": "R3-1027"
+    }
+  },
+  {
+    "id": "C-X16-001",
+    "kind": "CROSS",
+    "phase": "07",
+    "inputs": [
+      "R3-0009",
+      "R3-0010",
+      "R3-0015",
+      "R3-0022",
+      "R3-0023",
+      "R3-0024"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X16",
+    "question": "Distinguish historical research, adopted requirements and actual matched WLED evidence.",
+    "ordinal": 1272,
+    "predecessor": "R3-1028",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X16-002",
+    "kind": "CROSS",
+    "phase": "07",
+    "inputs": [
+      "R3-0025",
+      "R3-0026",
+      "R3-0027",
+      "R3-0028",
+      "R3-0990"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X16",
+    "question": "Distinguish historical research, adopted requirements and actual matched WLED evidence.",
+    "ordinal": 1273,
+    "predecessor": "C-X16-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X16-003",
+    "kind": "CROSS",
+    "phase": "07",
+    "inputs": [
+      "C-X16-001",
+      "C-X16-002"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X16",
+    "question": "Distinguish historical research, adopted requirements and actual matched WLED evidence.",
+    "ordinal": 1274,
+    "predecessor": "C-X16-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-001",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "R3-0889",
+      "R3-0890",
+      "R3-0891",
+      "R3-0892",
+      "R3-0893",
+      "R3-0894"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1275,
+    "predecessor": "C-X16-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-002",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "R3-0895",
+      "R3-0896",
+      "R3-0897",
+      "R3-0898",
+      "R3-0899",
+      "R3-0900"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1276,
+    "predecessor": "A07-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-003",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "R3-0901",
+      "R3-0902",
+      "R3-0903",
+      "R3-0904",
+      "R3-0905",
+      "R3-0906"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1277,
+    "predecessor": "A07-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-004",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "R3-0907",
+      "R3-0908",
+      "R3-0909",
+      "R3-0910",
+      "R3-0911",
+      "R3-0912"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1278,
+    "predecessor": "A07-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-005",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "R3-0913",
+      "R3-0914",
+      "R3-0915",
+      "R3-0916",
+      "R3-0917",
+      "R3-0918"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1279,
+    "predecessor": "A07-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-006",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "R3-0919",
+      "R3-0920",
+      "R3-0921",
+      "R3-0922",
+      "R3-0923",
+      "R3-0924"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1280,
+    "predecessor": "A07-005",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

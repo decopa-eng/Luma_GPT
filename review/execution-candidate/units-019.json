@@ -1,0 +1,661 @@
+[
+  {
+    "id": "R3-0245",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 36,
+    "source_bytes": 2279,
+    "source_package": "R3-0245",
+    "continuation_dependencies": [
+      "R3-0244"
+    ],
+    "ordinal": 289,
+    "predecessor": "R3-0244",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "lifecycle",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2279,
+        "lines": 36,
+        "points": 101,
+        "output_bytes": 2459
+      },
+      "slices": [
+        {
+          "blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_handoff.hpp",
+          "start": 9816,
+          "end": 12095,
+          "blob_bytes": 12095,
+          "first_line": 183,
+          "last_line": 218,
+          "line_count": 36,
+          "workload": {
+            "bytes": 2279,
+            "lines": 36,
+            "points": 101,
+            "output_bytes": 2459
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2279,
+      "planned_lines": 36,
+      "continuation_dependencies": [
+        "R3-0244"
+      ],
+      "id": "R3-0245",
+      "predecessor": "R3-0244"
+    }
+  },
+  {
+    "id": "R3-0246",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 75,
+    "source_bytes": 4760,
+    "source_package": "R3-0246",
+    "continuation_dependencies": [],
+    "ordinal": 290,
+    "predecessor": "R3-0245",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "lifecycle",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4760,
+        "lines": 75,
+        "points": 150,
+        "output_bytes": 5051
+      },
+      "slices": [
+        {
+          "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+          "start": 0,
+          "end": 4760,
+          "blob_bytes": 13195,
+          "first_line": 1,
+          "last_line": 75,
+          "line_count": 75,
+          "workload": {
+            "bytes": 4760,
+            "lines": 75,
+            "points": 150,
+            "output_bytes": 5051
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4760,
+      "planned_lines": 75,
+      "continuation_dependencies": [],
+      "id": "R3-0246",
+      "predecessor": "R3-0245"
+    }
+  },
+  {
+    "id": "R3-0247",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 43,
+    "source_bytes": 3170,
+    "source_package": "R3-0247",
+    "continuation_dependencies": [
+      "R3-0246"
+    ],
+    "ordinal": 291,
+    "predecessor": "R3-0246",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "lifecycle",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3170,
+        "lines": 43,
+        "points": 121,
+        "output_bytes": 3361
+      },
+      "slices": [
+        {
+          "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+          "start": 4760,
+          "end": 7930,
+          "blob_bytes": 13195,
+          "first_line": 76,
+          "last_line": 118,
+          "line_count": 43,
+          "workload": {
+            "bytes": 3170,
+            "lines": 43,
+            "points": 121,
+            "output_bytes": 3361
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3170,
+      "planned_lines": 43,
+      "continuation_dependencies": [
+        "R3-0246"
+      ],
+      "id": "R3-0247",
+      "predecessor": "R3-0246"
+    }
+  },
+  {
+    "id": "R3-0248",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 58,
+    "source_bytes": 4228,
+    "source_package": "R3-0248",
+    "continuation_dependencies": [
+      "R3-0247"
+    ],
+    "ordinal": 292,
+    "predecessor": "R3-0247",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "lifecycle",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4228,
+        "lines": 58,
+        "points": 167,
+        "output_bytes": 4518
+      },
+      "slices": [
+        {
+          "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+          "start": 7930,
+          "end": 12158,
+          "blob_bytes": 13195,
+          "first_line": 119,
+          "last_line": 176,
+          "line_count": 58,
+          "workload": {
+            "bytes": 4228,
+            "lines": 58,
+            "points": 167,
+            "output_bytes": 4518
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4228,
+      "planned_lines": 58,
+      "continuation_dependencies": [
+        "R3-0247"
+      ],
+      "id": "R3-0248",
+      "predecessor": "R3-0247"
+    }
+  },
+  {
+    "id": "R3-0249",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 17,
+    "source_bytes": 1037,
+    "source_package": "R3-0249",
+    "continuation_dependencies": [
+      "R3-0248"
+    ],
+    "ordinal": 293,
+    "predecessor": "R3-0248",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "lifecycle",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1037,
+        "lines": 17,
+        "points": 50,
+        "output_bytes": 1122
+      },
+      "slices": [
+        {
+          "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+          "start": 12158,
+          "end": 13195,
+          "blob_bytes": 13195,
+          "first_line": 177,
+          "last_line": 193,
+          "line_count": 17,
+          "workload": {
+            "bytes": 1037,
+            "lines": 17,
+            "points": 50,
+            "output_bytes": 1122
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1037,
+      "planned_lines": 17,
+      "continuation_dependencies": [
+        "R3-0248"
+      ],
+      "id": "R3-0249",
+      "predecessor": "R3-0248"
+    }
+  },
+  {
+    "id": "R3-0250",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 58,
+    "source_bytes": 3330,
+    "source_package": "R3-0250",
+    "continuation_dependencies": [],
+    "ordinal": 294,
+    "predecessor": "R3-0249",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "lifecycle",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3330,
+        "lines": 58,
+        "points": 116,
+        "output_bytes": 3553
+      },
+      "slices": [
+        {
+          "blob": "6ce77ec2cf3e3ab635f3163c81729d346d8d19f9",
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/release_journal.hpp",
+          "start": 0,
+          "end": 3330,
+          "blob_bytes": 3330,
+          "first_line": 1,
+          "last_line": 58,
+          "line_count": 58,
+          "workload": {
+            "bytes": 3330,
+            "lines": 58,
+            "points": 116,
+            "output_bytes": 3553
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3330,
+      "planned_lines": 58,
+      "continuation_dependencies": [],
+      "id": "R3-0250",
+      "predecessor": "R3-0249"
+    }
+  },
+  {
+    "id": "R3-0251",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 75,
+    "source_bytes": 4561,
+    "source_package": "R3-0251",
+    "continuation_dependencies": [],
+    "ordinal": 295,
+    "predecessor": "R3-0250",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "lifecycle",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4561,
+        "lines": 75,
+        "points": 159,
+        "output_bytes": 4852
+      },
+      "slices": [
+        {
+          "blob": "6a47d039886bacd2366e67068a5dbc945a4039a9",
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+          "start": 0,
+          "end": 4561,
+          "blob_bytes": 6650,
+          "first_line": 1,
+          "last_line": 75,
+          "line_count": 75,
+          "workload": {
+            "bytes": 4561,
+            "lines": 75,
+            "points": 159,
+            "output_bytes": 4852
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4561,
+      "planned_lines": 75,
+      "continuation_dependencies": [],
+      "id": "R3-0251",
+      "predecessor": "R3-0250"
+    }
+  },
+  {
+    "id": "R3-0252",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 32,
+    "source_bytes": 2089,
+    "source_package": "R3-0252",
+    "continuation_dependencies": [
+      "R3-0251"
+    ],
+    "ordinal": 296,
+    "predecessor": "R3-0251",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "lifecycle",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2089,
+        "lines": 32,
+        "points": 98,
+        "output_bytes": 2225
+      },
+      "slices": [
+        {
+          "blob": "6a47d039886bacd2366e67068a5dbc945a4039a9",
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+          "start": 4561,
+          "end": 6650,
+          "blob_bytes": 6650,
+          "first_line": 76,
+          "last_line": 107,
+          "line_count": 32,
+          "workload": {
+            "bytes": 2089,
+            "lines": 32,
+            "points": 98,
+            "output_bytes": 2225
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2089,
+      "planned_lines": 32,
+      "continuation_dependencies": [
+        "R3-0251"
+      ],
+      "id": "R3-0252",
+      "predecessor": "R3-0251"
+    }
+  },
+  {
+    "id": "R3-0253",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 74,
+    "source_bytes": 4515,
+    "source_package": "R3-0253",
+    "continuation_dependencies": [],
+    "ordinal": 297,
+    "predecessor": "R3-0252",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "lifecycle",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4515,
+        "lines": 74,
+        "points": 152,
+        "output_bytes": 4802
+      },
+      "slices": [
+        {
+          "blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+          "start": 0,
+          "end": 4515,
+          "blob_bytes": 4515,
+          "first_line": 1,
+          "last_line": 74,
+          "line_count": 74,
+          "workload": {
+            "bytes": 4515,
+            "lines": 74,
+            "points": 152,
+            "output_bytes": 4802
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4515,
+      "planned_lines": 74,
+      "continuation_dependencies": [],
+      "id": "R3-0253",
+      "predecessor": "R3-0252"
+    }
+  },
+  {
+    "id": "C-X07-001",
+    "kind": "CROSS",
+    "phase": "03",
+    "inputs": [
+      "R3-0012",
+      "R3-0013",
+      "R3-0014",
+      "R3-0168",
+      "R3-0179",
+      "R3-0180"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X07",
+    "question": "Trace registry, geometry mapping, effect preparation, frame pacing, rendering and product limits.",
+    "ordinal": 298,
+    "predecessor": "R3-0253",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X07-002",
+    "kind": "CROSS",
+    "phase": "03",
+    "inputs": [
+      "R3-0181",
+      "R3-0185",
+      "R3-0188",
+      "R3-0189",
+      "R3-0190"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X07",
+    "question": "Trace registry, geometry mapping, effect preparation, frame pacing, rendering and product limits.",
+    "ordinal": 299,
+    "predecessor": "C-X07-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X07-003",
+    "kind": "CROSS",
+    "phase": "03",
+    "inputs": [
+      "C-X07-001",
+      "C-X07-002"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X07",
+    "question": "Trace registry, geometry mapping, effect preparation, frame pacing, rendering and product limits.",
+    "ordinal": 300,
+    "predecessor": "C-X07-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X10-001",
+    "kind": "CROSS",
+    "phase": "03",
+    "inputs": [
+      "R3-0101",
+      "R3-0235",
+      "R3-0236",
+      "R3-0237",
+      "R3-0238",
+      "R3-0239"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X10",
+    "question": "Trace signed intent, admission, inactive image, journal, handoff/rollback and external trust.",
+    "ordinal": 301,
+    "predecessor": "C-X07-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X10-002",
+    "kind": "CROSS",
+    "phase": "03",
+    "inputs": [
+      "R3-0240",
+      "R3-0241",
+      "R3-0242",
+      "R3-0246",
+      "R3-0247",
+      "R3-0248"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X10",
+    "question": "Trace signed intent, admission, inactive image, journal, handoff/rollback and external trust.",
+    "ordinal": 302,
+    "predecessor": "C-X10-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X10-003",
+    "kind": "CROSS",
+    "phase": "03",
+    "inputs": [
+      "R3-0249",
+      "R3-0253"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X10",
+    "question": "Trace signed intent, admission, inactive image, journal, handoff/rollback and external trust.",
+    "ordinal": 303,
+    "predecessor": "C-X10-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X10-004",
+    "kind": "CROSS",
+    "phase": "03",
+    "inputs": [
+      "C-X10-001",
+      "C-X10-002",
+      "C-X10-003"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X10",
+    "question": "Trace signed intent, admission, inactive image, journal, handoff/rollback and external trust.",
+    "ordinal": 304,
+    "predecessor": "C-X10-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

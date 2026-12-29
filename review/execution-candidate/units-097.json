@@ -1,0 +1,946 @@
+[
+  {
+    "id": "R3-1198",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 14,
+    "source_bytes": 7641,
+    "source_package": "R3-1198",
+    "continuation_dependencies": [
+      "R3-1197"
+    ],
+    "ordinal": 1537,
+    "predecessor": "R3-1197",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 7641,
+        "lines": 14,
+        "points": 53,
+        "output_bytes": 7711
+      },
+      "slices": [
+        {
+          "blob": "a0f42a8e52b90235457ee394e87414416510fc9e",
+          "ref": "validation",
+          "path": "docs/architecture/MODULE_CONTRACTS.md",
+          "start": 59270,
+          "end": 66911,
+          "blob_bytes": 109364,
+          "first_line": 156,
+          "last_line": 169,
+          "line_count": 14,
+          "workload": {
+            "bytes": 7641,
+            "lines": 14,
+            "points": 53,
+            "output_bytes": 7711
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 8,
+          "parts": 13,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 7641,
+      "planned_lines": 14,
+      "continuation_dependencies": [
+        "R3-1197"
+      ],
+      "id": "R3-1198",
+      "predecessor": "R3-1197"
+    }
+  },
+  {
+    "id": "R3-1199",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 11,
+    "source_bytes": 6690,
+    "source_package": "R3-1199",
+    "continuation_dependencies": [
+      "R3-1198"
+    ],
+    "ordinal": 1538,
+    "predecessor": "R3-1198",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6690,
+        "lines": 11,
+        "points": 48,
+        "output_bytes": 6745
+      },
+      "slices": [
+        {
+          "blob": "a0f42a8e52b90235457ee394e87414416510fc9e",
+          "ref": "validation",
+          "path": "docs/architecture/MODULE_CONTRACTS.md",
+          "start": 66911,
+          "end": 73601,
+          "blob_bytes": 109364,
+          "first_line": 170,
+          "last_line": 180,
+          "line_count": 11,
+          "workload": {
+            "bytes": 6690,
+            "lines": 11,
+            "points": 48,
+            "output_bytes": 6745
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 9,
+          "parts": 13,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6690,
+      "planned_lines": 11,
+      "continuation_dependencies": [
+        "R3-1198"
+      ],
+      "id": "R3-1199",
+      "predecessor": "R3-1198"
+    }
+  },
+  {
+    "id": "R3-1200",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 17,
+    "source_bytes": 9781,
+    "source_package": "R3-1200",
+    "continuation_dependencies": [
+      "R3-1199"
+    ],
+    "ordinal": 1539,
+    "predecessor": "R3-1199",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9781,
+        "lines": 17,
+        "points": 62,
+        "output_bytes": 9866
+      },
+      "slices": [
+        {
+          "blob": "a0f42a8e52b90235457ee394e87414416510fc9e",
+          "ref": "validation",
+          "path": "docs/architecture/MODULE_CONTRACTS.md",
+          "start": 73601,
+          "end": 83382,
+          "blob_bytes": 109364,
+          "first_line": 181,
+          "last_line": 197,
+          "line_count": 17,
+          "workload": {
+            "bytes": 9781,
+            "lines": 17,
+            "points": 62,
+            "output_bytes": 9866
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 10,
+          "parts": 13,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9781,
+      "planned_lines": 17,
+      "continuation_dependencies": [
+        "R3-1199"
+      ],
+      "id": "R3-1200",
+      "predecessor": "R3-1199"
+    }
+  },
+  {
+    "id": "R3-1201",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 14,
+    "source_bytes": 8254,
+    "source_package": "R3-1201",
+    "continuation_dependencies": [
+      "R3-1200"
+    ],
+    "ordinal": 1540,
+    "predecessor": "R3-1200",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8254,
+        "lines": 14,
+        "points": 49,
+        "output_bytes": 8324
+      },
+      "slices": [
+        {
+          "blob": "a0f42a8e52b90235457ee394e87414416510fc9e",
+          "ref": "validation",
+          "path": "docs/architecture/MODULE_CONTRACTS.md",
+          "start": 83382,
+          "end": 91636,
+          "blob_bytes": 109364,
+          "first_line": 198,
+          "last_line": 211,
+          "line_count": 14,
+          "workload": {
+            "bytes": 8254,
+            "lines": 14,
+            "points": 49,
+            "output_bytes": 8324
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 11,
+          "parts": 13,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8254,
+      "planned_lines": 14,
+      "continuation_dependencies": [
+        "R3-1200"
+      ],
+      "id": "R3-1201",
+      "predecessor": "R3-1200"
+    }
+  },
+  {
+    "id": "R3-1202",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 35,
+    "source_bytes": 9335,
+    "source_package": "R3-1202",
+    "continuation_dependencies": [
+      "R3-1201"
+    ],
+    "ordinal": 1541,
+    "predecessor": "R3-1201",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9335,
+        "lines": 35,
+        "points": 112,
+        "output_bytes": 9510
+      },
+      "slices": [
+        {
+          "blob": "a0f42a8e52b90235457ee394e87414416510fc9e",
+          "ref": "validation",
+          "path": "docs/architecture/MODULE_CONTRACTS.md",
+          "start": 91636,
+          "end": 100971,
+          "blob_bytes": 109364,
+          "first_line": 212,
+          "last_line": 246,
+          "line_count": 35,
+          "workload": {
+            "bytes": 9335,
+            "lines": 35,
+            "points": 112,
+            "output_bytes": 9510
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 12,
+          "parts": 13,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9335,
+      "planned_lines": 35,
+      "continuation_dependencies": [
+        "R3-1201"
+      ],
+      "id": "R3-1202",
+      "predecessor": "R3-1201"
+    }
+  },
+  {
+    "id": "R3-1203",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 23,
+    "source_bytes": 8393,
+    "source_package": "R3-1203",
+    "continuation_dependencies": [
+      "R3-1202"
+    ],
+    "ordinal": 1542,
+    "predecessor": "R3-1202",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8393,
+        "lines": 23,
+        "points": 77,
+        "output_bytes": 8508
+      },
+      "slices": [
+        {
+          "blob": "a0f42a8e52b90235457ee394e87414416510fc9e",
+          "ref": "validation",
+          "path": "docs/architecture/MODULE_CONTRACTS.md",
+          "start": 100971,
+          "end": 109364,
+          "blob_bytes": 109364,
+          "first_line": 247,
+          "last_line": 269,
+          "line_count": 23,
+          "workload": {
+            "bytes": 8393,
+            "lines": 23,
+            "points": 77,
+            "output_bytes": 8508
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 13,
+          "parts": 13,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8393,
+      "planned_lines": 23,
+      "continuation_dependencies": [
+        "R3-1202"
+      ],
+      "id": "R3-1203",
+      "predecessor": "R3-1202"
+    }
+  },
+  {
+    "id": "R3-1204",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 59,
+    "source_bytes": 3855,
+    "source_package": "R3-1204",
+    "continuation_dependencies": [],
+    "ordinal": 1543,
+    "predecessor": "R3-1203",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3855,
+        "lines": 59,
+        "points": 72,
+        "output_bytes": 4082
+      },
+      "slices": [
+        {
+          "blob": "01ff2bb796dc6fcf7d6d36ba4be92e55981e3f55",
+          "ref": "validation",
+          "path": "docs/architecture/MQTT_PROTOCOL.md",
+          "start": 0,
+          "end": 3855,
+          "blob_bytes": 34240,
+          "first_line": 1,
+          "last_line": 59,
+          "line_count": 59,
+          "workload": {
+            "bytes": 3855,
+            "lines": 59,
+            "points": 72,
+            "output_bytes": 4082
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3855,
+      "planned_lines": 59,
+      "continuation_dependencies": [],
+      "id": "R3-1204",
+      "predecessor": "R3-1203"
+    }
+  },
+  {
+    "id": "R3-1205",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 52,
+    "source_bytes": 8929,
+    "source_package": "R3-1205",
+    "continuation_dependencies": [
+      "R3-1204"
+    ],
+    "ordinal": 1544,
+    "predecessor": "R3-1204",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8929,
+        "lines": 52,
+        "points": 94,
+        "output_bytes": 9149
+      },
+      "slices": [
+        {
+          "blob": "01ff2bb796dc6fcf7d6d36ba4be92e55981e3f55",
+          "ref": "validation",
+          "path": "docs/architecture/MQTT_PROTOCOL.md",
+          "start": 3855,
+          "end": 12784,
+          "blob_bytes": 34240,
+          "first_line": 60,
+          "last_line": 111,
+          "line_count": 52,
+          "workload": {
+            "bytes": 8929,
+            "lines": 52,
+            "points": 94,
+            "output_bytes": 9149
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 2,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8929,
+      "planned_lines": 52,
+      "continuation_dependencies": [
+        "R3-1204"
+      ],
+      "id": "R3-1205",
+      "predecessor": "R3-1204"
+    }
+  },
+  {
+    "id": "R3-1206",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 21,
+    "source_bytes": 9125,
+    "source_package": "R3-1206",
+    "continuation_dependencies": [
+      "R3-1205"
+    ],
+    "ordinal": 1545,
+    "predecessor": "R3-1205",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9125,
+        "lines": 21,
+        "points": 58,
+        "output_bytes": 9230
+      },
+      "slices": [
+        {
+          "blob": "01ff2bb796dc6fcf7d6d36ba4be92e55981e3f55",
+          "ref": "validation",
+          "path": "docs/architecture/MQTT_PROTOCOL.md",
+          "start": 12784,
+          "end": 21909,
+          "blob_bytes": 34240,
+          "first_line": 112,
+          "last_line": 132,
+          "line_count": 21,
+          "workload": {
+            "bytes": 9125,
+            "lines": 21,
+            "points": 58,
+            "output_bytes": 9230
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 3,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9125,
+      "planned_lines": 21,
+      "continuation_dependencies": [
+        "R3-1205"
+      ],
+      "id": "R3-1206",
+      "predecessor": "R3-1205"
+    }
+  },
+  {
+    "id": "R3-1207",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 24,
+    "source_bytes": 9702,
+    "source_package": "R3-1207",
+    "continuation_dependencies": [
+      "R3-1206"
+    ],
+    "ordinal": 1546,
+    "predecessor": "R3-1206",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9702,
+        "lines": 24,
+        "points": 65,
+        "output_bytes": 9822
+      },
+      "slices": [
+        {
+          "blob": "01ff2bb796dc6fcf7d6d36ba4be92e55981e3f55",
+          "ref": "validation",
+          "path": "docs/architecture/MQTT_PROTOCOL.md",
+          "start": 21909,
+          "end": 31611,
+          "blob_bytes": 34240,
+          "first_line": 133,
+          "last_line": 156,
+          "line_count": 24,
+          "workload": {
+            "bytes": 9702,
+            "lines": 24,
+            "points": 65,
+            "output_bytes": 9822
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 4,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9702,
+      "planned_lines": 24,
+      "continuation_dependencies": [
+        "R3-1206"
+      ],
+      "id": "R3-1207",
+      "predecessor": "R3-1206"
+    }
+  },
+  {
+    "id": "R3-1208",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 5,
+    "source_bytes": 2629,
+    "source_package": "R3-1208",
+    "continuation_dependencies": [
+      "R3-1207"
+    ],
+    "ordinal": 1547,
+    "predecessor": "R3-1207",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2629,
+        "lines": 5,
+        "points": 15,
+        "output_bytes": 2654
+      },
+      "slices": [
+        {
+          "blob": "01ff2bb796dc6fcf7d6d36ba4be92e55981e3f55",
+          "ref": "validation",
+          "path": "docs/architecture/MQTT_PROTOCOL.md",
+          "start": 31611,
+          "end": 34240,
+          "blob_bytes": 34240,
+          "first_line": 157,
+          "last_line": 161,
+          "line_count": 5,
+          "workload": {
+            "bytes": 2629,
+            "lines": 5,
+            "points": 15,
+            "output_bytes": 2654
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 5,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2629,
+      "planned_lines": 5,
+      "continuation_dependencies": [
+        "R3-1207"
+      ],
+      "id": "R3-1208",
+      "predecessor": "R3-1207"
+    }
+  },
+  {
+    "id": "R3-1209",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 34,
+    "source_bytes": 7416,
+    "source_package": "R3-1209",
+    "continuation_dependencies": [],
+    "ordinal": 1548,
+    "predecessor": "R3-1208",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/architecture",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 7416,
+        "lines": 34,
+        "points": 77,
+        "output_bytes": 7543
+      },
+      "slices": [
+        {
+          "blob": "9df0c081bfd3ad9b9808a931cf86cc0829be7611",
+          "ref": "validation",
+          "path": "docs/architecture/VIRTUAL_DEVICE.md",
+          "start": 0,
+          "end": 7416,
+          "blob_bytes": 7416,
+          "first_line": 1,
+          "last_line": 34,
+          "line_count": 34,
+          "workload": {
+            "bytes": 7416,
+            "lines": 34,
+            "points": 77,
+            "output_bytes": 7543
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 7416,
+      "planned_lines": 34,
+      "continuation_dependencies": [],
+      "id": "R3-1209",
+      "predecessor": "R3-1208"
+    }
+  },
+  {
+    "id": "R3-1210",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 66,
+    "source_bytes": 9920,
+    "source_package": "R3-1210",
+    "continuation_dependencies": [],
+    "ordinal": 1549,
+    "predecessor": "R3-1209",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/planning",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9920,
+        "lines": 66,
+        "points": 158,
+        "output_bytes": 10175
+      },
+      "slices": [
+        {
+          "blob": "8b4e15ca20e7138f801c97b94eec4e0fc691faf9",
+          "ref": "validation",
+          "path": "docs/planning/BLOCKERS.md",
+          "start": 0,
+          "end": 9920,
+          "blob_bytes": 24491,
+          "first_line": 1,
+          "last_line": 66,
+          "line_count": 66,
+          "workload": {
+            "bytes": 9920,
+            "lines": 66,
+            "points": 158,
+            "output_bytes": 10175
+          },
+          "end_boundary": "BLANK",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9920,
+      "planned_lines": 66,
+      "continuation_dependencies": [],
+      "id": "R3-1210",
+      "predecessor": "R3-1209"
+    }
+  },
+  {
+    "id": "R3-1211",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 30,
+    "source_bytes": 9650,
+    "source_package": "R3-1211",
+    "continuation_dependencies": [
+      "R3-1210"
+    ],
+    "ordinal": 1550,
+    "predecessor": "R3-1210",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/planning",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9650,
+        "lines": 30,
+        "points": 94,
+        "output_bytes": 9770
+      },
+      "slices": [
+        {
+          "blob": "8b4e15ca20e7138f801c97b94eec4e0fc691faf9",
+          "ref": "validation",
+          "path": "docs/planning/BLOCKERS.md",
+          "start": 9920,
+          "end": 19570,
+          "blob_bytes": 24491,
+          "first_line": 67,
+          "last_line": 96,
+          "line_count": 30,
+          "workload": {
+            "bytes": 9650,
+            "lines": 30,
+            "points": 94,
+            "output_bytes": 9770
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9650,
+      "planned_lines": 30,
+      "continuation_dependencies": [
+        "R3-1210"
+      ],
+      "id": "R3-1211",
+      "predecessor": "R3-1210"
+    }
+  },
+  {
+    "id": "R3-1212",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 16,
+    "source_bytes": 4921,
+    "source_package": "R3-1212",
+    "continuation_dependencies": [
+      "R3-1211"
+    ],
+    "ordinal": 1551,
+    "predecessor": "R3-1211",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/planning",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4921,
+        "lines": 16,
+        "points": 52,
+        "output_bytes": 4998
+      },
+      "slices": [
+        {
+          "blob": "8b4e15ca20e7138f801c97b94eec4e0fc691faf9",
+          "ref": "validation",
+          "path": "docs/planning/BLOCKERS.md",
+          "start": 19570,
+          "end": 24491,
+          "blob_bytes": 24491,
+          "first_line": 97,
+          "last_line": 112,
+          "line_count": 16,
+          "workload": {
+            "bytes": 4921,
+            "lines": 16,
+            "points": 52,
+            "output_bytes": 4998
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4921,
+      "planned_lines": 16,
+      "continuation_dependencies": [
+        "R3-1211"
+      ],
+      "id": "R3-1212",
+      "predecessor": "R3-1211"
+    }
+  },
+  {
+    "id": "R3-1213",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 7385,
+    "source_package": "R3-1213",
+    "continuation_dependencies": [],
+    "ordinal": 1552,
+    "predecessor": "R3-1212",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/planning",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 7385,
+        "lines": 70,
+        "points": 125,
+        "output_bytes": 7656
+      },
+      "slices": [
+        {
+          "blob": "470325ec95153a56911663e207cdac5963a383e3",
+          "ref": "validation",
+          "path": "docs/planning/MASTER_WORK_PLAN.md",
+          "start": 0,
+          "end": 7385,
+          "blob_bytes": 10047,
+          "first_line": 1,
+          "last_line": 70,
+          "line_count": 70,
+          "workload": {
+            "bytes": 7385,
+            "lines": 70,
+            "points": 125,
+            "output_bytes": 7656
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 7385,
+      "planned_lines": 70,
+      "continuation_dependencies": [],
+      "id": "R3-1213",
+      "predecessor": "R3-1212"
+    }
+  }
+]

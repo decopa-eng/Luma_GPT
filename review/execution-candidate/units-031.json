@@ -1,0 +1,1158 @@
+[
+  {
+    "id": "R3-0362",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 27,
+    "source_bytes": 1659,
+    "source_package": "R3-0362",
+    "continuation_dependencies": [],
+    "ordinal": 481,
+    "predecessor": "R3-0361",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1659,
+        "lines": 27,
+        "points": 36,
+        "output_bytes": 1748
+      },
+      "slices": [
+        {
+          "blob": "f1973a8a8ce73f5da051ddb374d08ae82275b63d",
+          "ref": "dev",
+          "path": "firmware/components/render/CMakeLists.txt",
+          "start": 0,
+          "end": 81,
+          "blob_bytes": 81,
+          "first_line": 1,
+          "last_line": 1,
+          "line_count": 1,
+          "workload": {
+            "bytes": 81,
+            "lines": 1,
+            "points": 1,
+            "output_bytes": 84
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "d8dfe7986932859c0333f0a1cfbbe5b1e3d299fe",
+          "ref": "dev",
+          "path": "firmware/main/CMakeLists.txt",
+          "start": 0,
+          "end": 1144,
+          "blob_bytes": 1144,
+          "first_line": 1,
+          "last_line": 16,
+          "line_count": 16,
+          "workload": {
+            "bytes": 1144,
+            "lines": 16,
+            "points": 24,
+            "output_bytes": 1199
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "3b95b267403e1002372dc174125d8b0b16625393",
+          "ref": "dev",
+          "path": "firmware/sdkconfig.defaults",
+          "start": 0,
+          "end": 434,
+          "blob_bytes": 434,
+          "first_line": 1,
+          "last_line": 10,
+          "line_count": 10,
+          "workload": {
+            "bytes": 434,
+            "lines": 10,
+            "points": 11,
+            "output_bytes": 465
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1659,
+      "planned_lines": 27,
+      "continuation_dependencies": [],
+      "id": "R3-0362",
+      "predecessor": "R3-0361"
+    }
+  },
+  {
+    "id": "R3-0363",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 13,
+    "source_bytes": 628,
+    "source_package": "R3-0363",
+    "continuation_dependencies": [],
+    "ordinal": 482,
+    "predecessor": "R3-0362",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 628,
+        "lines": 13,
+        "points": 16,
+        "output_bytes": 668
+      },
+      "slices": [
+        {
+          "blob": "0f6053f7b52845dfd16feace7784d7c7d03bd219",
+          "ref": "dev",
+          "path": "firmware/sdkconfig.defaults.esp32",
+          "start": 0,
+          "end": 25,
+          "blob_bytes": 25,
+          "first_line": 1,
+          "last_line": 1,
+          "line_count": 1,
+          "workload": {
+            "bytes": 25,
+            "lines": 1,
+            "points": 1,
+            "output_bytes": 28
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": [
+            "firmware/sdkconfig.defaults.newlib.esp32"
+          ]
+        },
+        {
+          "blob": "5b8dd8fa1e1428d44637671313c8ed1d802af311",
+          "ref": "dev",
+          "path": "firmware/sdkconfig.defaults.esp32c3",
+          "start": 0,
+          "end": 171,
+          "blob_bytes": 171,
+          "first_line": 1,
+          "last_line": 2,
+          "line_count": 2,
+          "workload": {
+            "bytes": 171,
+            "lines": 2,
+            "points": 4,
+            "output_bytes": 177
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "8f333eb7ca0f5a090bdf6c9a2ed720b847f2e32c",
+          "ref": "dev",
+          "path": "firmware/sdkconfig.defaults.newlib",
+          "start": 0,
+          "end": 432,
+          "blob_bytes": 432,
+          "first_line": 1,
+          "last_line": 10,
+          "line_count": 10,
+          "workload": {
+            "bytes": 432,
+            "lines": 10,
+            "points": 11,
+            "output_bytes": 463
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 628,
+      "planned_lines": 13,
+      "continuation_dependencies": [],
+      "id": "R3-0363",
+      "predecessor": "R3-0362"
+    }
+  },
+  {
+    "id": "R3-0364",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 5,
+    "source_bytes": 262,
+    "source_package": "R3-0364",
+    "continuation_dependencies": [],
+    "ordinal": 483,
+    "predecessor": "R3-0363",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 262,
+        "lines": 5,
+        "points": 5,
+        "output_bytes": 277
+      },
+      "slices": [
+        {
+          "blob": "8418ee6b6def1cff342d4659e528c1ec8f344724",
+          "ref": "dev",
+          "path": "firmware/sdkconfig.defaults.performance",
+          "start": 0,
+          "end": 150,
+          "blob_bytes": 150,
+          "first_line": 1,
+          "last_line": 3,
+          "line_count": 3,
+          "workload": {
+            "bytes": 150,
+            "lines": 3,
+            "points": 3,
+            "output_bytes": 159
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "4399cfa5f1d40d39c2caa9cc746bcd36cc4e3ca3",
+          "ref": "dev",
+          "path": "firmware/sdkconfig.defaults.reproducible",
+          "start": 0,
+          "end": 112,
+          "blob_bytes": 112,
+          "first_line": 1,
+          "last_line": 2,
+          "line_count": 2,
+          "workload": {
+            "bytes": 112,
+            "lines": 2,
+            "points": 2,
+            "output_bytes": 118
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 262,
+      "planned_lines": 5,
+      "continuation_dependencies": [],
+      "id": "R3-0364",
+      "predecessor": "R3-0363"
+    }
+  },
+  {
+    "id": "R3-0365",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 3853,
+    "source_package": "R3-0365",
+    "continuation_dependencies": [],
+    "ordinal": 484,
+    "predecessor": "R3-0364",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3853,
+        "lines": 93,
+        "points": 145,
+        "output_bytes": 4216
+      },
+      "slices": [
+        {
+          "blob": "5e983da1d17cbba0e03500ac5dcc1773a700814e",
+          "ref": "dev",
+          "path": "qualification/esp-dsp-host/host_ansi.cpp",
+          "start": 0,
+          "end": 3853,
+          "blob_bytes": 10165,
+          "first_line": 1,
+          "last_line": 93,
+          "line_count": 93,
+          "workload": {
+            "bytes": 3853,
+            "lines": 93,
+            "points": 145,
+            "output_bytes": 4216
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3853,
+      "planned_lines": 93,
+      "continuation_dependencies": [],
+      "id": "R3-0365",
+      "predecessor": "R3-0364"
+    }
+  },
+  {
+    "id": "R3-0366",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 97,
+    "source_bytes": 4753,
+    "source_package": "R3-0366",
+    "continuation_dependencies": [
+      "R3-0365"
+    ],
+    "ordinal": 485,
+    "predecessor": "R3-0365",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4753,
+        "lines": 97,
+        "points": 148,
+        "output_bytes": 5232
+      },
+      "slices": [
+        {
+          "blob": "5e983da1d17cbba0e03500ac5dcc1773a700814e",
+          "ref": "dev",
+          "path": "qualification/esp-dsp-host/host_ansi.cpp",
+          "start": 3853,
+          "end": 8606,
+          "blob_bytes": 10165,
+          "first_line": 94,
+          "last_line": 190,
+          "line_count": 97,
+          "workload": {
+            "bytes": 4753,
+            "lines": 97,
+            "points": 148,
+            "output_bytes": 5232
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4753,
+      "planned_lines": 97,
+      "continuation_dependencies": [
+        "R3-0365"
+      ],
+      "id": "R3-0366",
+      "predecessor": "R3-0365"
+    }
+  },
+  {
+    "id": "R3-0367",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 24,
+    "source_bytes": 1559,
+    "source_package": "R3-0367",
+    "continuation_dependencies": [
+      "R3-0366"
+    ],
+    "ordinal": 486,
+    "predecessor": "R3-0366",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1559,
+        "lines": 24,
+        "points": 52,
+        "output_bytes": 1679
+      },
+      "slices": [
+        {
+          "blob": "5e983da1d17cbba0e03500ac5dcc1773a700814e",
+          "ref": "dev",
+          "path": "qualification/esp-dsp-host/host_ansi.cpp",
+          "start": 8606,
+          "end": 10165,
+          "blob_bytes": 10165,
+          "first_line": 191,
+          "last_line": 214,
+          "line_count": 24,
+          "workload": {
+            "bytes": 1559,
+            "lines": 24,
+            "points": 52,
+            "output_bytes": 1679
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1559,
+      "planned_lines": 24,
+      "continuation_dependencies": [
+        "R3-0366"
+      ],
+      "id": "R3-0367",
+      "predecessor": "R3-0366"
+    }
+  },
+  {
+    "id": "R3-0368",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 84,
+    "source_bytes": 3633,
+    "source_package": "R3-0368",
+    "continuation_dependencies": [],
+    "ordinal": 487,
+    "predecessor": "R3-0367",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3633,
+        "lines": 84,
+        "points": 129,
+        "output_bytes": 3960
+      },
+      "slices": [
+        {
+          "blob": "021bcdb26712cab71c5403eb4fcfd316ad6afb7b",
+          "ref": "dev",
+          "path": "qualification/esp-dsp-host/host_spectral_parity.cpp",
+          "start": 0,
+          "end": 3633,
+          "blob_bytes": 14016,
+          "first_line": 1,
+          "last_line": 84,
+          "line_count": 84,
+          "workload": {
+            "bytes": 3633,
+            "lines": 84,
+            "points": 129,
+            "output_bytes": 3960
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3633,
+      "planned_lines": 84,
+      "continuation_dependencies": [],
+      "id": "R3-0368",
+      "predecessor": "R3-0367"
+    }
+  },
+  {
+    "id": "R3-0369",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 98,
+    "source_bytes": 4287,
+    "source_package": "R3-0369",
+    "continuation_dependencies": [
+      "R3-0368"
+    ],
+    "ordinal": 488,
+    "predecessor": "R3-0368",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4287,
+        "lines": 98,
+        "points": 151,
+        "output_bytes": 4762
+      },
+      "slices": [
+        {
+          "blob": "021bcdb26712cab71c5403eb4fcfd316ad6afb7b",
+          "ref": "dev",
+          "path": "qualification/esp-dsp-host/host_spectral_parity.cpp",
+          "start": 3633,
+          "end": 7920,
+          "blob_bytes": 14016,
+          "first_line": 85,
+          "last_line": 182,
+          "line_count": 98,
+          "workload": {
+            "bytes": 4287,
+            "lines": 98,
+            "points": 151,
+            "output_bytes": 4762
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4287,
+      "planned_lines": 98,
+      "continuation_dependencies": [
+        "R3-0368"
+      ],
+      "id": "R3-0369",
+      "predecessor": "R3-0368"
+    }
+  },
+  {
+    "id": "R3-0370",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 78,
+    "source_bytes": 6096,
+    "source_package": "R3-0370",
+    "continuation_dependencies": [
+      "R3-0369"
+    ],
+    "ordinal": 489,
+    "predecessor": "R3-0369",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6096,
+        "lines": 78,
+        "points": 165,
+        "output_bytes": 6486
+      },
+      "slices": [
+        {
+          "blob": "021bcdb26712cab71c5403eb4fcfd316ad6afb7b",
+          "ref": "dev",
+          "path": "qualification/esp-dsp-host/host_spectral_parity.cpp",
+          "start": 7920,
+          "end": 14016,
+          "blob_bytes": 14016,
+          "first_line": 183,
+          "last_line": 260,
+          "line_count": 78,
+          "workload": {
+            "bytes": 6096,
+            "lines": 78,
+            "points": 165,
+            "output_bytes": 6486
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6096,
+      "planned_lines": 78,
+      "continuation_dependencies": [
+        "R3-0369"
+      ],
+      "id": "R3-0370",
+      "predecessor": "R3-0369"
+    }
+  },
+  {
+    "id": "R3-0371",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 46,
+    "source_bytes": 2478,
+    "source_package": "R3-0371",
+    "continuation_dependencies": [],
+    "ordinal": 490,
+    "predecessor": "R3-0370",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2478,
+        "lines": 46,
+        "points": 64,
+        "output_bytes": 2647
+      },
+      "slices": [
+        {
+          "blob": "11fe54309307736f258b56facaa10b3c55cdd662",
+          "ref": "dev",
+          "path": "qualification/esp-dsp/CMakeLists.txt",
+          "start": 0,
+          "end": 2045,
+          "blob_bytes": 2045,
+          "first_line": 1,
+          "last_line": 40,
+          "line_count": 40,
+          "workload": {
+            "bytes": 2045,
+            "lines": 40,
+            "points": 55,
+            "output_bytes": 2196
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "4bf85159b5496aac0ccb5654867f1bf223f25c72",
+          "ref": "dev",
+          "path": "qualification/esp-dsp/main/CMakeLists.txt",
+          "start": 0,
+          "end": 433,
+          "blob_bytes": 433,
+          "first_line": 1,
+          "last_line": 6,
+          "line_count": 6,
+          "workload": {
+            "bytes": 433,
+            "lines": 6,
+            "points": 9,
+            "output_bytes": 451
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2478,
+      "planned_lines": 46,
+      "continuation_dependencies": [],
+      "id": "R3-0371",
+      "predecessor": "R3-0370"
+    }
+  },
+  {
+    "id": "R3-0372",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 69,
+    "source_bytes": 3225,
+    "source_package": "R3-0372",
+    "continuation_dependencies": [],
+    "ordinal": 491,
+    "predecessor": "R3-0371",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3225,
+        "lines": 69,
+        "points": 93,
+        "output_bytes": 3483
+      },
+      "slices": [
+        {
+          "blob": "19620e6db04924c9c3e4cde3ff8d5806f37cc4b2",
+          "ref": "dev",
+          "path": "qualification/esp-dsp/main/dsp_qualification.cpp",
+          "start": 0,
+          "end": 2718,
+          "blob_bytes": 2718,
+          "first_line": 1,
+          "last_line": 56,
+          "line_count": 56,
+          "workload": {
+            "bytes": 2718,
+            "lines": 56,
+            "points": 79,
+            "output_bytes": 2933
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "c050c3c32042aab0c39d234efc86331d030ffb8e",
+          "ref": "dev",
+          "path": "qualification/esp-dsp/sdkconfig.defaults",
+          "start": 0,
+          "end": 507,
+          "blob_bytes": 507,
+          "first_line": 1,
+          "last_line": 13,
+          "line_count": 13,
+          "workload": {
+            "bytes": 507,
+            "lines": 13,
+            "points": 14,
+            "output_bytes": 550
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3225,
+      "planned_lines": 69,
+      "continuation_dependencies": [],
+      "id": "R3-0372",
+      "predecessor": "R3-0371"
+    }
+  },
+  {
+    "id": "R3-0373",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 50,
+    "source_bytes": 2772,
+    "source_package": "R3-0373",
+    "continuation_dependencies": [],
+    "ordinal": 492,
+    "predecessor": "R3-0372",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2772,
+        "lines": 50,
+        "points": 69,
+        "output_bytes": 2957
+      },
+      "slices": [
+        {
+          "blob": "48d3a85ba688c981c1e3d9674ee71e55685e8131",
+          "ref": "dev",
+          "path": "qualification/managed-components/CMakeLists.txt",
+          "start": 0,
+          "end": 2328,
+          "blob_bytes": 2328,
+          "first_line": 1,
+          "last_line": 44,
+          "line_count": 44,
+          "workload": {
+            "bytes": 2328,
+            "lines": 44,
+            "points": 60,
+            "output_bytes": 2495
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "7f459dc7d474dac775bdf1eaaef86090015bfd60",
+          "ref": "dev",
+          "path": "qualification/managed-components/main/CMakeLists.txt",
+          "start": 0,
+          "end": 444,
+          "blob_bytes": 444,
+          "first_line": 1,
+          "last_line": 6,
+          "line_count": 6,
+          "workload": {
+            "bytes": 444,
+            "lines": 6,
+            "points": 9,
+            "output_bytes": 462
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2772,
+      "planned_lines": 50,
+      "continuation_dependencies": [],
+      "id": "R3-0373",
+      "predecessor": "R3-0372"
+    }
+  },
+  {
+    "id": "R3-0374",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 98,
+    "source_bytes": 5288,
+    "source_package": "R3-0374",
+    "continuation_dependencies": [],
+    "ordinal": 493,
+    "predecessor": "R3-0373",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5288,
+        "lines": 98,
+        "points": 136,
+        "output_bytes": 5662
+      },
+      "slices": [
+        {
+          "blob": "e3ac5136b7ca1e16477c8f99dbc40c5f383c3497",
+          "ref": "dev",
+          "path": "qualification/managed-components/main/managed_qualification.cpp",
+          "start": 0,
+          "end": 4570,
+          "blob_bytes": 4570,
+          "first_line": 1,
+          "last_line": 79,
+          "line_count": 79,
+          "workload": {
+            "bytes": 4570,
+            "lines": 79,
+            "points": 116,
+            "output_bytes": 4877
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "49a4c0087b6d09132763f6cb18f108a0ea79c082",
+          "ref": "dev",
+          "path": "qualification/managed-components/sdkconfig.defaults",
+          "start": 0,
+          "end": 718,
+          "blob_bytes": 718,
+          "first_line": 1,
+          "last_line": 19,
+          "line_count": 19,
+          "workload": {
+            "bytes": 718,
+            "lines": 19,
+            "points": 20,
+            "output_bytes": 785
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5288,
+      "planned_lines": 98,
+      "continuation_dependencies": [],
+      "id": "R3-0374",
+      "predecessor": "R3-0373"
+    }
+  },
+  {
+    "id": "R3-0375",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 95,
+    "source_bytes": 5112,
+    "source_package": "R3-0375",
+    "continuation_dependencies": [],
+    "ordinal": 494,
+    "predecessor": "R3-0374",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5112,
+        "lines": 95,
+        "points": 143,
+        "output_bytes": 5468
+      },
+      "slices": [
+        {
+          "blob": "5ac287a5006d9aa70a138e1acf57a9b004f7ae06",
+          "ref": "dev",
+          "path": "qualification/sdk-transport/CMakeLists.txt",
+          "start": 0,
+          "end": 1312,
+          "blob_bytes": 1312,
+          "first_line": 1,
+          "last_line": 26,
+          "line_count": 26,
+          "workload": {
+            "bytes": 1312,
+            "lines": 26,
+            "points": 36,
+            "output_bytes": 1407
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "5769d32817dbe8ee3e22df780386ed54ff067563",
+          "ref": "dev",
+          "path": "qualification/sdk-transport/main/CMakeLists.txt",
+          "start": 0,
+          "end": 494,
+          "blob_bytes": 494,
+          "first_line": 1,
+          "last_line": 6,
+          "line_count": 6,
+          "workload": {
+            "bytes": 494,
+            "lines": 6,
+            "points": 11,
+            "output_bytes": 512
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "a0e84d9ed0f998c4c01c911df93116d2c3ee33a8",
+          "ref": "dev",
+          "path": "qualification/sdk-transport/main/sdk_transport_qualification.cpp",
+          "start": 0,
+          "end": 3306,
+          "blob_bytes": 3306,
+          "first_line": 1,
+          "last_line": 63,
+          "line_count": 63,
+          "workload": {
+            "bytes": 3306,
+            "lines": 63,
+            "points": 96,
+            "output_bytes": 3549
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5112,
+      "planned_lines": 95,
+      "continuation_dependencies": [],
+      "id": "R3-0375",
+      "predecessor": "R3-0374"
+    }
+  },
+  {
+    "id": "R3-0376",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 21,
+    "source_bytes": 815,
+    "source_package": "R3-0376",
+    "continuation_dependencies": [],
+    "ordinal": 495,
+    "predecessor": "R3-0375",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "qualification",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 815,
+        "lines": 21,
+        "points": 22,
+        "output_bytes": 890
+      },
+      "slices": [
+        {
+          "blob": "15af0fd762b57fed558fc3cf13e3899f1458e267",
+          "ref": "dev",
+          "path": "qualification/sdk-transport/sdkconfig.defaults",
+          "start": 0,
+          "end": 815,
+          "blob_bytes": 815,
+          "first_line": 1,
+          "last_line": 21,
+          "line_count": 21,
+          "workload": {
+            "bytes": 815,
+            "lines": 21,
+            "points": 22,
+            "output_bytes": 890
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 815,
+      "planned_lines": 21,
+      "continuation_dependencies": [],
+      "id": "R3-0376",
+      "predecessor": "R3-0375"
+    }
+  },
+  {
+    "id": "R3-0377",
+    "kind": "READ",
+    "phase": "05",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 90,
+    "source_bytes": 4329,
+    "source_package": "R3-0377",
+    "continuation_dependencies": [],
+    "ordinal": 496,
+    "predecessor": "R3-0376",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "05",
+      "group": "tools",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4329,
+        "lines": 90,
+        "points": 127,
+        "output_bytes": 4680
+      },
+      "slices": [
+        {
+          "blob": "1730d3e0ffdb1e20975f1336f89a005440f97b2c",
+          "ref": "dev",
+          "path": "tools/analyze_ev133_reproducibility.py",
+          "start": 0,
+          "end": 4329,
+          "blob_bytes": 20031,
+          "first_line": 1,
+          "last_line": 90,
+          "line_count": 90,
+          "workload": {
+            "bytes": 4329,
+            "lines": 90,
+            "points": 127,
+            "output_bytes": 4680
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4329,
+      "planned_lines": 90,
+      "continuation_dependencies": [],
+      "id": "R3-0377",
+      "predecessor": "R3-0376"
+    }
+  }
+]

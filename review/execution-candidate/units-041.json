@@ -1,0 +1,942 @@
+[
+  {
+    "id": "R3-0488",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 48,
+    "source_bytes": 5215,
+    "source_package": "R3-0488",
+    "continuation_dependencies": [
+      "R3-0487"
+    ],
+    "ordinal": 641,
+    "predecessor": "R3-0487",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5215,
+        "lines": 48,
+        "points": 190,
+        "output_bytes": 5455
+      },
+      "slices": [
+        {
+          "blob": "0ffd89f61234ddbf2192fcdb991b9019a8ed3267",
+          "ref": "dev",
+          "path": "firmware/main/tests/effect_scene_transaction_test.cpp",
+          "start": 10687,
+          "end": 15902,
+          "blob_bytes": 32899,
+          "first_line": 164,
+          "last_line": 211,
+          "line_count": 48,
+          "workload": {
+            "bytes": 5215,
+            "lines": 48,
+            "points": 190,
+            "output_bytes": 5455
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 3,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5215,
+      "planned_lines": 48,
+      "continuation_dependencies": [
+        "R3-0487"
+      ],
+      "id": "R3-0488",
+      "predecessor": "R3-0487"
+    }
+  },
+  {
+    "id": "R3-0489",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 50,
+    "source_bytes": 5776,
+    "source_package": "R3-0489",
+    "continuation_dependencies": [
+      "R3-0488"
+    ],
+    "ordinal": 642,
+    "predecessor": "R3-0488",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5776,
+        "lines": 50,
+        "points": 190,
+        "output_bytes": 6026
+      },
+      "slices": [
+        {
+          "blob": "0ffd89f61234ddbf2192fcdb991b9019a8ed3267",
+          "ref": "dev",
+          "path": "firmware/main/tests/effect_scene_transaction_test.cpp",
+          "start": 15902,
+          "end": 21678,
+          "blob_bytes": 32899,
+          "first_line": 212,
+          "last_line": 261,
+          "line_count": 50,
+          "workload": {
+            "bytes": 5776,
+            "lines": 50,
+            "points": 190,
+            "output_bytes": 6026
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 4,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5776,
+      "planned_lines": 50,
+      "continuation_dependencies": [
+        "R3-0488"
+      ],
+      "id": "R3-0489",
+      "predecessor": "R3-0488"
+    }
+  },
+  {
+    "id": "R3-0490",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 50,
+    "source_bytes": 5897,
+    "source_package": "R3-0490",
+    "continuation_dependencies": [
+      "R3-0489"
+    ],
+    "ordinal": 643,
+    "predecessor": "R3-0489",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5897,
+        "lines": 50,
+        "points": 187,
+        "output_bytes": 6147
+      },
+      "slices": [
+        {
+          "blob": "0ffd89f61234ddbf2192fcdb991b9019a8ed3267",
+          "ref": "dev",
+          "path": "firmware/main/tests/effect_scene_transaction_test.cpp",
+          "start": 21678,
+          "end": 27575,
+          "blob_bytes": 32899,
+          "first_line": 262,
+          "last_line": 311,
+          "line_count": 50,
+          "workload": {
+            "bytes": 5897,
+            "lines": 50,
+            "points": 187,
+            "output_bytes": 6147
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 5,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5897,
+      "planned_lines": 50,
+      "continuation_dependencies": [
+        "R3-0489"
+      ],
+      "id": "R3-0490",
+      "predecessor": "R3-0489"
+    }
+  },
+  {
+    "id": "R3-0491",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 45,
+    "source_bytes": 5324,
+    "source_package": "R3-0491",
+    "continuation_dependencies": [
+      "R3-0490"
+    ],
+    "ordinal": 644,
+    "predecessor": "R3-0490",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5324,
+        "lines": 45,
+        "points": 180,
+        "output_bytes": 5549
+      },
+      "slices": [
+        {
+          "blob": "0ffd89f61234ddbf2192fcdb991b9019a8ed3267",
+          "ref": "dev",
+          "path": "firmware/main/tests/effect_scene_transaction_test.cpp",
+          "start": 27575,
+          "end": 32899,
+          "blob_bytes": 32899,
+          "first_line": 312,
+          "last_line": 356,
+          "line_count": 45,
+          "workload": {
+            "bytes": 5324,
+            "lines": 45,
+            "points": 180,
+            "output_bytes": 5549
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 6,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5324,
+      "planned_lines": 45,
+      "continuation_dependencies": [
+        "R3-0490"
+      ],
+      "id": "R3-0491",
+      "predecessor": "R3-0490"
+    }
+  },
+  {
+    "id": "R3-0492",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 74,
+    "source_bytes": 5100,
+    "source_package": "R3-0492",
+    "continuation_dependencies": [],
+    "ordinal": 645,
+    "predecessor": "R3-0491",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5100,
+        "lines": 74,
+        "points": 190,
+        "output_bytes": 5387
+      },
+      "slices": [
+        {
+          "blob": "b48f4eb53b23e1153eb4ea6a1c32469dc77b69ce",
+          "ref": "dev",
+          "path": "firmware/main/tests/leased_output_port_test.cpp",
+          "start": 0,
+          "end": 5100,
+          "blob_bytes": 10388,
+          "first_line": 1,
+          "last_line": 74,
+          "line_count": 74,
+          "workload": {
+            "bytes": 5100,
+            "lines": 74,
+            "points": 190,
+            "output_bytes": 5387
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5100,
+      "planned_lines": 74,
+      "continuation_dependencies": [],
+      "id": "R3-0492",
+      "predecessor": "R3-0491"
+    }
+  },
+  {
+    "id": "R3-0493",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 67,
+    "source_bytes": 5288,
+    "source_package": "R3-0493",
+    "continuation_dependencies": [
+      "R3-0492"
+    ],
+    "ordinal": 646,
+    "predecessor": "R3-0492",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5288,
+        "lines": 67,
+        "points": 186,
+        "output_bytes": 5598
+      },
+      "slices": [
+        {
+          "blob": "b48f4eb53b23e1153eb4ea6a1c32469dc77b69ce",
+          "ref": "dev",
+          "path": "firmware/main/tests/leased_output_port_test.cpp",
+          "start": 5100,
+          "end": 10388,
+          "blob_bytes": 10388,
+          "first_line": 75,
+          "last_line": 141,
+          "line_count": 67,
+          "workload": {
+            "bytes": 5288,
+            "lines": 67,
+            "points": 186,
+            "output_bytes": 5598
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5288,
+      "planned_lines": 67,
+      "continuation_dependencies": [
+        "R3-0492"
+      ],
+      "id": "R3-0493",
+      "predecessor": "R3-0492"
+    }
+  },
+  {
+    "id": "R3-0494",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 41,
+    "source_bytes": 2049,
+    "source_package": "R3-0494",
+    "continuation_dependencies": [],
+    "ordinal": 647,
+    "predecessor": "R3-0493",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2049,
+        "lines": 41,
+        "points": 69,
+        "output_bytes": 2204
+      },
+      "slices": [
+        {
+          "blob": "78f2e2e6f7d0bc5d69c6278c3ee44e3844463920",
+          "ref": "dev",
+          "path": "firmware/main/tests/local_consent_fixture.hpp",
+          "start": 0,
+          "end": 2049,
+          "blob_bytes": 2049,
+          "first_line": 1,
+          "last_line": 41,
+          "line_count": 41,
+          "workload": {
+            "bytes": 2049,
+            "lines": 41,
+            "points": 69,
+            "output_bytes": 2204
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2049,
+      "planned_lines": 41,
+      "continuation_dependencies": [],
+      "id": "R3-0494",
+      "predecessor": "R3-0493"
+    }
+  },
+  {
+    "id": "R3-0495",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 4765,
+    "source_package": "R3-0495",
+    "continuation_dependencies": [],
+    "ordinal": 648,
+    "predecessor": "R3-0494",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4765,
+        "lines": 70,
+        "points": 146,
+        "output_bytes": 5036
+      },
+      "slices": [
+        {
+          "blob": "66c7f549a067bdfdaa4ad098ffcfa6544e86f8ea",
+          "ref": "dev",
+          "path": "firmware/main/tests/maintenance_interlock_test.cpp",
+          "start": 0,
+          "end": 4765,
+          "blob_bytes": 14820,
+          "first_line": 1,
+          "last_line": 70,
+          "line_count": 70,
+          "workload": {
+            "bytes": 4765,
+            "lines": 70,
+            "points": 146,
+            "output_bytes": 5036
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4765,
+      "planned_lines": 70,
+      "continuation_dependencies": [],
+      "id": "R3-0495",
+      "predecessor": "R3-0494"
+    }
+  },
+  {
+    "id": "R3-0496",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 55,
+    "source_bytes": 4590,
+    "source_package": "R3-0496",
+    "continuation_dependencies": [
+      "R3-0495"
+    ],
+    "ordinal": 649,
+    "predecessor": "R3-0495",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4590,
+        "lines": 55,
+        "points": 188,
+        "output_bytes": 4836
+      },
+      "slices": [
+        {
+          "blob": "66c7f549a067bdfdaa4ad098ffcfa6544e86f8ea",
+          "ref": "dev",
+          "path": "firmware/main/tests/maintenance_interlock_test.cpp",
+          "start": 4765,
+          "end": 9355,
+          "blob_bytes": 14820,
+          "first_line": 71,
+          "last_line": 125,
+          "line_count": 55,
+          "workload": {
+            "bytes": 4590,
+            "lines": 55,
+            "points": 188,
+            "output_bytes": 4836
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4590,
+      "planned_lines": 55,
+      "continuation_dependencies": [
+        "R3-0495"
+      ],
+      "id": "R3-0496",
+      "predecessor": "R3-0495"
+    }
+  },
+  {
+    "id": "R3-0497",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 54,
+    "source_bytes": 5465,
+    "source_package": "R3-0497",
+    "continuation_dependencies": [
+      "R3-0496"
+    ],
+    "ordinal": 650,
+    "predecessor": "R3-0496",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5465,
+        "lines": 54,
+        "points": 187,
+        "output_bytes": 5735
+      },
+      "slices": [
+        {
+          "blob": "66c7f549a067bdfdaa4ad098ffcfa6544e86f8ea",
+          "ref": "dev",
+          "path": "firmware/main/tests/maintenance_interlock_test.cpp",
+          "start": 9355,
+          "end": 14820,
+          "blob_bytes": 14820,
+          "first_line": 126,
+          "last_line": 179,
+          "line_count": 54,
+          "workload": {
+            "bytes": 5465,
+            "lines": 54,
+            "points": 187,
+            "output_bytes": 5735
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5465,
+      "planned_lines": 54,
+      "continuation_dependencies": [
+        "R3-0496"
+      ],
+      "id": "R3-0497",
+      "predecessor": "R3-0496"
+    }
+  },
+  {
+    "id": "R3-0498",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 4904,
+    "source_package": "R3-0498",
+    "continuation_dependencies": [],
+    "ordinal": 651,
+    "predecessor": "R3-0497",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4904,
+        "lines": 89,
+        "points": 172,
+        "output_bytes": 5251
+      },
+      "slices": [
+        {
+          "blob": "f844d018c47ff5a90367bc43b1f44ffd538d8184",
+          "ref": "dev",
+          "path": "firmware/main/tests/mqtt_catalog_startup_test.cpp",
+          "start": 0,
+          "end": 4904,
+          "blob_bytes": 21379,
+          "first_line": 1,
+          "last_line": 89,
+          "line_count": 89,
+          "workload": {
+            "bytes": 4904,
+            "lines": 89,
+            "points": 172,
+            "output_bytes": 5251
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4904,
+      "planned_lines": 89,
+      "continuation_dependencies": [],
+      "id": "R3-0498",
+      "predecessor": "R3-0497"
+    }
+  },
+  {
+    "id": "R3-0499",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 65,
+    "source_bytes": 4724,
+    "source_package": "R3-0499",
+    "continuation_dependencies": [
+      "R3-0498"
+    ],
+    "ordinal": 652,
+    "predecessor": "R3-0498",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4724,
+        "lines": 65,
+        "points": 151,
+        "output_bytes": 5039
+      },
+      "slices": [
+        {
+          "blob": "f844d018c47ff5a90367bc43b1f44ffd538d8184",
+          "ref": "dev",
+          "path": "firmware/main/tests/mqtt_catalog_startup_test.cpp",
+          "start": 4904,
+          "end": 9628,
+          "blob_bytes": 21379,
+          "first_line": 90,
+          "last_line": 154,
+          "line_count": 65,
+          "workload": {
+            "bytes": 4724,
+            "lines": 65,
+            "points": 151,
+            "output_bytes": 5039
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4724,
+      "planned_lines": 65,
+      "continuation_dependencies": [
+        "R3-0498"
+      ],
+      "id": "R3-0499",
+      "predecessor": "R3-0498"
+    }
+  },
+  {
+    "id": "R3-0500",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 51,
+    "source_bytes": 4999,
+    "source_package": "R3-0500",
+    "continuation_dependencies": [
+      "R3-0499"
+    ],
+    "ordinal": 653,
+    "predecessor": "R3-0499",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4999,
+        "lines": 51,
+        "points": 190,
+        "output_bytes": 5254
+      },
+      "slices": [
+        {
+          "blob": "f844d018c47ff5a90367bc43b1f44ffd538d8184",
+          "ref": "dev",
+          "path": "firmware/main/tests/mqtt_catalog_startup_test.cpp",
+          "start": 9628,
+          "end": 14627,
+          "blob_bytes": 21379,
+          "first_line": 155,
+          "last_line": 205,
+          "line_count": 51,
+          "workload": {
+            "bytes": 4999,
+            "lines": 51,
+            "points": 190,
+            "output_bytes": 5254
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 3,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4999,
+      "planned_lines": 51,
+      "continuation_dependencies": [
+        "R3-0499"
+      ],
+      "id": "R3-0500",
+      "predecessor": "R3-0499"
+    }
+  },
+  {
+    "id": "R3-0501",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 61,
+    "source_bytes": 6214,
+    "source_package": "R3-0501",
+    "continuation_dependencies": [
+      "R3-0500"
+    ],
+    "ordinal": 654,
+    "predecessor": "R3-0500",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6214,
+        "lines": 61,
+        "points": 190,
+        "output_bytes": 6519
+      },
+      "slices": [
+        {
+          "blob": "f844d018c47ff5a90367bc43b1f44ffd538d8184",
+          "ref": "dev",
+          "path": "firmware/main/tests/mqtt_catalog_startup_test.cpp",
+          "start": 14627,
+          "end": 20841,
+          "blob_bytes": 21379,
+          "first_line": 206,
+          "last_line": 266,
+          "line_count": 61,
+          "workload": {
+            "bytes": 6214,
+            "lines": 61,
+            "points": 190,
+            "output_bytes": 6519
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 4,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6214,
+      "planned_lines": 61,
+      "continuation_dependencies": [
+        "R3-0500"
+      ],
+      "id": "R3-0501",
+      "predecessor": "R3-0500"
+    }
+  },
+  {
+    "id": "R3-0502",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 6,
+    "source_bytes": 538,
+    "source_package": "R3-0502",
+    "continuation_dependencies": [
+      "R3-0501"
+    ],
+    "ordinal": 655,
+    "predecessor": "R3-0501",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 538,
+        "lines": 6,
+        "points": 13,
+        "output_bytes": 568
+      },
+      "slices": [
+        {
+          "blob": "f844d018c47ff5a90367bc43b1f44ffd538d8184",
+          "ref": "dev",
+          "path": "firmware/main/tests/mqtt_catalog_startup_test.cpp",
+          "start": 20841,
+          "end": 21379,
+          "blob_bytes": 21379,
+          "first_line": 267,
+          "last_line": 272,
+          "line_count": 6,
+          "workload": {
+            "bytes": 538,
+            "lines": 6,
+            "points": 13,
+            "output_bytes": 568
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 5,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 538,
+      "planned_lines": 6,
+      "continuation_dependencies": [
+        "R3-0501"
+      ],
+      "id": "R3-0502",
+      "predecessor": "R3-0501"
+    }
+  },
+  {
+    "id": "R3-0503",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 81,
+    "source_bytes": 5246,
+    "source_package": "R3-0503",
+    "continuation_dependencies": [],
+    "ordinal": 656,
+    "predecessor": "R3-0502",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "firmware/main/tests",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5246,
+        "lines": 81,
+        "points": 163,
+        "output_bytes": 5561
+      },
+      "slices": [
+        {
+          "blob": "7c377471225910a55e54c8f0efb7cf6f5add453c",
+          "ref": "dev",
+          "path": "firmware/main/tests/mqtt_coherent_startup_test.cpp",
+          "start": 0,
+          "end": 5246,
+          "blob_bytes": 14914,
+          "first_line": 1,
+          "last_line": 81,
+          "line_count": 81,
+          "workload": {
+            "bytes": 5246,
+            "lines": 81,
+            "points": 163,
+            "output_bytes": 5561
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5246,
+      "planned_lines": 81,
+      "continuation_dependencies": [],
+      "id": "R3-0503",
+      "predecessor": "R3-0502"
+    }
+  }
+]

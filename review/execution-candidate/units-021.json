@@ -1,0 +1,667 @@
+[
+  {
+    "id": "A03-017",
+    "kind": "ROLLUP",
+    "phase": "03",
+    "inputs": [
+      "R3-0246",
+      "R3-0247",
+      "R3-0248",
+      "R3-0249",
+      "R3-0250",
+      "R3-0251"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 321,
+    "predecessor": "A03-016",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A03-018",
+    "kind": "ROLLUP",
+    "phase": "03",
+    "inputs": [
+      "R3-0252",
+      "R3-0253",
+      "C-X07-003",
+      "C-X10-004"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 322,
+    "predecessor": "A03-017",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A03-019",
+    "kind": "ROLLUP",
+    "phase": "03",
+    "inputs": [
+      "A03-001",
+      "A03-002",
+      "A03-003",
+      "A03-004",
+      "A03-005",
+      "A03-006"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 323,
+    "predecessor": "A03-018",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A03-020",
+    "kind": "ROLLUP",
+    "phase": "03",
+    "inputs": [
+      "A03-007",
+      "A03-008",
+      "A03-009",
+      "A03-010",
+      "A03-011",
+      "A03-012"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 324,
+    "predecessor": "A03-019",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A03-021",
+    "kind": "ROLLUP",
+    "phase": "03",
+    "inputs": [
+      "A03-013",
+      "A03-014",
+      "A03-015",
+      "A03-016",
+      "A03-017",
+      "A03-018"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 325,
+    "predecessor": "A03-020",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A03-022",
+    "kind": "ROLLUP",
+    "phase": "03",
+    "inputs": [
+      "A03-019",
+      "A03-020",
+      "A03-021"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "ordinal": 326,
+    "predecessor": "A03-021",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0254",
+    "kind": "GATE",
+    "phase": "03",
+    "inputs": [
+      "A03-022"
+    ],
+    "source_credit": 0,
+    "phase_read_count": 104,
+    "phase_cross_topics": [
+      "X07",
+      "X10"
+    ],
+    "ordinal": 327,
+    "predecessor": "A03-022",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0255",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 40,
+    "source_bytes": 2316,
+    "source_package": "R3-0255",
+    "continuation_dependencies": [],
+    "ordinal": 328,
+    "predecessor": "R3-0254",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2316,
+        "lines": 40,
+        "points": 84,
+        "output_bytes": 2467
+      },
+      "slices": [
+        {
+          "blob": "d838af0414d4629102a69ccf245cb059e3cfe75f",
+          "ref": "dev",
+          "path": "firmware/main/applied_light_observation.hpp",
+          "start": 0,
+          "end": 2316,
+          "blob_bytes": 2316,
+          "first_line": 1,
+          "last_line": 40,
+          "line_count": 40,
+          "workload": {
+            "bytes": 2316,
+            "lines": 40,
+            "points": 84,
+            "output_bytes": 2467
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2316,
+      "planned_lines": 40,
+      "continuation_dependencies": [],
+      "id": "R3-0255",
+      "predecessor": "R3-0254"
+    }
+  },
+  {
+    "id": "R3-0256",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 4744,
+    "source_package": "R3-0256",
+    "continuation_dependencies": [],
+    "ordinal": 329,
+    "predecessor": "R3-0255",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4744,
+        "lines": 93,
+        "points": 177,
+        "output_bytes": 5107
+      },
+      "slices": [
+        {
+          "blob": "e5b045f2890a15ba34c4532df67fa06d63ca0ca7",
+          "ref": "dev",
+          "path": "firmware/main/audio_feature_consumer.hpp",
+          "start": 0,
+          "end": 4744,
+          "blob_bytes": 4744,
+          "first_line": 1,
+          "last_line": 93,
+          "line_count": 93,
+          "workload": {
+            "bytes": 4744,
+            "lines": 93,
+            "points": 177,
+            "output_bytes": 5107
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4744,
+      "planned_lines": 93,
+      "continuation_dependencies": [],
+      "id": "R3-0256",
+      "predecessor": "R3-0255"
+    }
+  },
+  {
+    "id": "R3-0257",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 48,
+    "source_bytes": 2042,
+    "source_package": "R3-0257",
+    "continuation_dependencies": [],
+    "ordinal": 330,
+    "predecessor": "R3-0256",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2042,
+        "lines": 48,
+        "points": 69,
+        "output_bytes": 2225
+      },
+      "slices": [
+        {
+          "blob": "a76f7dce13f7910f9531d46151d7f0e1e70ea622",
+          "ref": "dev",
+          "path": "firmware/main/audio_feature_mailbox.hpp",
+          "start": 0,
+          "end": 2042,
+          "blob_bytes": 2042,
+          "first_line": 1,
+          "last_line": 48,
+          "line_count": 48,
+          "workload": {
+            "bytes": 2042,
+            "lines": 48,
+            "points": 69,
+            "output_bytes": 2225
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2042,
+      "planned_lines": 48,
+      "continuation_dependencies": [],
+      "id": "R3-0257",
+      "predecessor": "R3-0256"
+    }
+  },
+  {
+    "id": "R3-0258",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 87,
+    "source_bytes": 4585,
+    "source_package": "R3-0258",
+    "continuation_dependencies": [],
+    "ordinal": 331,
+    "predecessor": "R3-0257",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4585,
+        "lines": 87,
+        "points": 154,
+        "output_bytes": 4924
+      },
+      "slices": [
+        {
+          "blob": "4f258bef73bf7c4b4ad142a1ed164fa6a2da9baf",
+          "ref": "dev",
+          "path": "firmware/main/audio_ingress.hpp",
+          "start": 0,
+          "end": 4585,
+          "blob_bytes": 11932,
+          "first_line": 1,
+          "last_line": 87,
+          "line_count": 87,
+          "workload": {
+            "bytes": 4585,
+            "lines": 87,
+            "points": 154,
+            "output_bytes": 4924
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4585,
+      "planned_lines": 87,
+      "continuation_dependencies": [],
+      "id": "R3-0258",
+      "predecessor": "R3-0257"
+    }
+  },
+  {
+    "id": "R3-0259",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 5066,
+    "source_package": "R3-0259",
+    "continuation_dependencies": [
+      "R3-0258"
+    ],
+    "ordinal": 332,
+    "predecessor": "R3-0258",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5066,
+        "lines": 93,
+        "points": 177,
+        "output_bytes": 5519
+      },
+      "slices": [
+        {
+          "blob": "4f258bef73bf7c4b4ad142a1ed164fa6a2da9baf",
+          "ref": "dev",
+          "path": "firmware/main/audio_ingress.hpp",
+          "start": 4585,
+          "end": 9651,
+          "blob_bytes": 11932,
+          "first_line": 88,
+          "last_line": 180,
+          "line_count": 93,
+          "workload": {
+            "bytes": 5066,
+            "lines": 93,
+            "points": 177,
+            "output_bytes": 5519
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5066,
+      "planned_lines": 93,
+      "continuation_dependencies": [
+        "R3-0258"
+      ],
+      "id": "R3-0259",
+      "predecessor": "R3-0258"
+    }
+  },
+  {
+    "id": "R3-0260",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 41,
+    "source_bytes": 2281,
+    "source_package": "R3-0260",
+    "continuation_dependencies": [
+      "R3-0259"
+    ],
+    "ordinal": 333,
+    "predecessor": "R3-0259",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2281,
+        "lines": 41,
+        "points": 85,
+        "output_bytes": 2486
+      },
+      "slices": [
+        {
+          "blob": "4f258bef73bf7c4b4ad142a1ed164fa6a2da9baf",
+          "ref": "dev",
+          "path": "firmware/main/audio_ingress.hpp",
+          "start": 9651,
+          "end": 11932,
+          "blob_bytes": 11932,
+          "first_line": 181,
+          "last_line": 221,
+          "line_count": 41,
+          "workload": {
+            "bytes": 2281,
+            "lines": 41,
+            "points": 85,
+            "output_bytes": 2486
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2281,
+      "planned_lines": 41,
+      "continuation_dependencies": [
+        "R3-0259"
+      ],
+      "id": "R3-0260",
+      "predecessor": "R3-0259"
+    }
+  },
+  {
+    "id": "R3-0261",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 85,
+    "source_bytes": 3879,
+    "source_package": "R3-0261",
+    "continuation_dependencies": [],
+    "ordinal": 334,
+    "predecessor": "R3-0260",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3879,
+        "lines": 85,
+        "points": 129,
+        "output_bytes": 4201
+      },
+      "slices": [
+        {
+          "blob": "2b1c979d9a8cd99b74a1a3405c280fae297f1d27",
+          "ref": "dev",
+          "path": "firmware/main/audio_start_grant.hpp",
+          "start": 0,
+          "end": 2110,
+          "blob_bytes": 2110,
+          "first_line": 1,
+          "last_line": 50,
+          "line_count": 50,
+          "workload": {
+            "bytes": 2110,
+            "lines": 50,
+            "points": 68,
+            "output_bytes": 2301
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "25a53a59f04332e1afe4b69d49eade59447bf709",
+          "ref": "dev",
+          "path": "firmware/main/basic_effect_wire.hpp",
+          "start": 0,
+          "end": 1769,
+          "blob_bytes": 1769,
+          "first_line": 1,
+          "last_line": 35,
+          "line_count": 35,
+          "workload": {
+            "bytes": 1769,
+            "lines": 35,
+            "points": 61,
+            "output_bytes": 1900
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3879,
+      "planned_lines": 85,
+      "continuation_dependencies": [],
+      "id": "R3-0261",
+      "predecessor": "R3-0260"
+    }
+  },
+  {
+    "id": "R3-0262",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 87,
+    "source_bytes": 4794,
+    "source_package": "R3-0262",
+    "continuation_dependencies": [],
+    "ordinal": 335,
+    "predecessor": "R3-0261",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4794,
+        "lines": 87,
+        "points": 173,
+        "output_bytes": 5133
+      },
+      "slices": [
+        {
+          "blob": "2e2abdd4050f0fcbd172ed2ea55d6c67ccb06519",
+          "ref": "dev",
+          "path": "firmware/main/leased_output_port.hpp",
+          "start": 0,
+          "end": 4794,
+          "blob_bytes": 6783,
+          "first_line": 1,
+          "last_line": 87,
+          "line_count": 87,
+          "workload": {
+            "bytes": 4794,
+            "lines": 87,
+            "points": 173,
+            "output_bytes": 5133
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4794,
+      "planned_lines": 87,
+      "continuation_dependencies": [],
+      "id": "R3-0262",
+      "predecessor": "R3-0261"
+    }
+  },
+  {
+    "id": "R3-0263",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 45,
+    "source_bytes": 1989,
+    "source_package": "R3-0263",
+    "continuation_dependencies": [
+      "R3-0262"
+    ],
+    "ordinal": 336,
+    "predecessor": "R3-0262",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "04",
+      "group": "runtime",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1989,
+        "lines": 45,
+        "points": 86,
+        "output_bytes": 2202
+      },
+      "slices": [
+        {
+          "blob": "2e2abdd4050f0fcbd172ed2ea55d6c67ccb06519",
+          "ref": "dev",
+          "path": "firmware/main/leased_output_port.hpp",
+          "start": 4794,
+          "end": 6783,
+          "blob_bytes": 6783,
+          "first_line": 88,
+          "last_line": 132,
+          "line_count": 45,
+          "workload": {
+            "bytes": 1989,
+            "lines": 45,
+            "points": 86,
+            "output_bytes": 2202
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1989,
+      "planned_lines": 45,
+      "continuation_dependencies": [
+        "R3-0262"
+      ],
+      "id": "R3-0263",
+      "predecessor": "R3-0262"
+    }
+  }
+]

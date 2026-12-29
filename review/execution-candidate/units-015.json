@@ -1,0 +1,948 @@
+[
+  {
+    "id": "R3-0181",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 77,
+    "source_bytes": 4751,
+    "source_package": "R3-0181",
+    "continuation_dependencies": [
+      "R3-0180"
+    ],
+    "ordinal": 225,
+    "predecessor": "R3-0180",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "effects",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4751,
+        "lines": 77,
+        "points": 145,
+        "output_bytes": 5136
+      },
+      "slices": [
+        {
+          "blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+          "ref": "dev",
+          "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+          "start": 9085,
+          "end": 13836,
+          "blob_bytes": 13836,
+          "first_line": 156,
+          "last_line": 232,
+          "line_count": 77,
+          "workload": {
+            "bytes": 4751,
+            "lines": 77,
+            "points": 145,
+            "output_bytes": 5136
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4751,
+      "planned_lines": 77,
+      "continuation_dependencies": [
+        "R3-0180"
+      ],
+      "id": "R3-0181",
+      "predecessor": "R3-0180"
+    }
+  },
+  {
+    "id": "R3-0182",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 90,
+    "source_bytes": 4236,
+    "source_package": "R3-0182",
+    "continuation_dependencies": [],
+    "ordinal": 226,
+    "predecessor": "R3-0181",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "effects",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4236,
+        "lines": 90,
+        "points": 172,
+        "output_bytes": 4587
+      },
+      "slices": [
+        {
+          "blob": "58f3f15710c5deb72340c7ef9232d04f6ef5830f",
+          "ref": "dev",
+          "path": "firmware/components/effects/include/luma/effects/registry.hpp",
+          "start": 0,
+          "end": 4236,
+          "blob_bytes": 4236,
+          "first_line": 1,
+          "last_line": 90,
+          "line_count": 90,
+          "workload": {
+            "bytes": 4236,
+            "lines": 90,
+            "points": 172,
+            "output_bytes": 4587
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4236,
+      "planned_lines": 90,
+      "continuation_dependencies": [],
+      "id": "R3-0182",
+      "predecessor": "R3-0181"
+    }
+  },
+  {
+    "id": "R3-0183",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 94,
+    "source_bytes": 5196,
+    "source_package": "R3-0183",
+    "continuation_dependencies": [],
+    "ordinal": 227,
+    "predecessor": "R3-0182",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "render",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5196,
+        "lines": 94,
+        "points": 177,
+        "output_bytes": 5563
+      },
+      "slices": [
+        {
+          "blob": "4130b97f366a0899e80d6f3c181fb5431757cf2b",
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/audio_modulation.hpp",
+          "start": 0,
+          "end": 5196,
+          "blob_bytes": 5712,
+          "first_line": 1,
+          "last_line": 94,
+          "line_count": 94,
+          "workload": {
+            "bytes": 5196,
+            "lines": 94,
+            "points": 177,
+            "output_bytes": 5563
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5196,
+      "planned_lines": 94,
+      "continuation_dependencies": [],
+      "id": "R3-0183",
+      "predecessor": "R3-0182"
+    }
+  },
+  {
+    "id": "R3-0184",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 13,
+    "source_bytes": 516,
+    "source_package": "R3-0184",
+    "continuation_dependencies": [
+      "R3-0183"
+    ],
+    "ordinal": 228,
+    "predecessor": "R3-0183",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "render",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 516,
+        "lines": 13,
+        "points": 20,
+        "output_bytes": 576
+      },
+      "slices": [
+        {
+          "blob": "4130b97f366a0899e80d6f3c181fb5431757cf2b",
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/audio_modulation.hpp",
+          "start": 5196,
+          "end": 5712,
+          "blob_bytes": 5712,
+          "first_line": 95,
+          "last_line": 107,
+          "line_count": 13,
+          "workload": {
+            "bytes": 516,
+            "lines": 13,
+            "points": 20,
+            "output_bytes": 576
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 516,
+      "planned_lines": 13,
+      "continuation_dependencies": [
+        "R3-0183"
+      ],
+      "id": "R3-0184",
+      "predecessor": "R3-0183"
+    }
+  },
+  {
+    "id": "R3-0185",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 4159,
+    "source_package": "R3-0185",
+    "continuation_dependencies": [],
+    "ordinal": 229,
+    "predecessor": "R3-0184",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "render",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4159,
+        "lines": 89,
+        "points": 147,
+        "output_bytes": 4506
+      },
+      "slices": [
+        {
+          "blob": "031664c2159d430290e9837158f9b34c0db20644",
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/frame_pacer.hpp",
+          "start": 0,
+          "end": 4159,
+          "blob_bytes": 4159,
+          "first_line": 1,
+          "last_line": 89,
+          "line_count": 89,
+          "workload": {
+            "bytes": 4159,
+            "lines": 89,
+            "points": 147,
+            "output_bytes": 4506
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4159,
+      "planned_lines": 89,
+      "continuation_dependencies": [],
+      "id": "R3-0185",
+      "predecessor": "R3-0184"
+    }
+  },
+  {
+    "id": "R3-0186",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 97,
+    "source_bytes": 4800,
+    "source_package": "R3-0186",
+    "continuation_dependencies": [],
+    "ordinal": 230,
+    "predecessor": "R3-0185",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "render",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4800,
+        "lines": 97,
+        "points": 174,
+        "output_bytes": 5179
+      },
+      "slices": [
+        {
+          "blob": "13c7f423243981ac9e979f882508982e80fc7dcd",
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/frame_slot.hpp",
+          "start": 0,
+          "end": 4800,
+          "blob_bytes": 5029,
+          "first_line": 1,
+          "last_line": 97,
+          "line_count": 97,
+          "workload": {
+            "bytes": 4800,
+            "lines": 97,
+            "points": 174,
+            "output_bytes": 5179
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4800,
+      "planned_lines": 97,
+      "continuation_dependencies": [],
+      "id": "R3-0186",
+      "predecessor": "R3-0185"
+    }
+  },
+  {
+    "id": "R3-0187",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 8,
+    "source_bytes": 229,
+    "source_package": "R3-0187",
+    "continuation_dependencies": [
+      "R3-0186"
+    ],
+    "ordinal": 231,
+    "predecessor": "R3-0186",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "render",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 229,
+        "lines": 8,
+        "points": 8,
+        "output_bytes": 267
+      },
+      "slices": [
+        {
+          "blob": "13c7f423243981ac9e979f882508982e80fc7dcd",
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/frame_slot.hpp",
+          "start": 4800,
+          "end": 5029,
+          "blob_bytes": 5029,
+          "first_line": 98,
+          "last_line": 105,
+          "line_count": 8,
+          "workload": {
+            "bytes": 229,
+            "lines": 8,
+            "points": 8,
+            "output_bytes": 267
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 229,
+      "planned_lines": 8,
+      "continuation_dependencies": [
+        "R3-0186"
+      ],
+      "id": "R3-0187",
+      "predecessor": "R3-0186"
+    }
+  },
+  {
+    "id": "R3-0188",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 96,
+    "source_bytes": 4576,
+    "source_package": "R3-0188",
+    "continuation_dependencies": [],
+    "ordinal": 232,
+    "predecessor": "R3-0187",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "render",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4576,
+        "lines": 96,
+        "points": 157,
+        "output_bytes": 4951
+      },
+      "slices": [
+        {
+          "blob": "4fa32396555be95a31ecec3fcb93c1ffe15be910",
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/output_coordinator.hpp",
+          "start": 0,
+          "end": 4576,
+          "blob_bytes": 13977,
+          "first_line": 1,
+          "last_line": 96,
+          "line_count": 96,
+          "workload": {
+            "bytes": 4576,
+            "lines": 96,
+            "points": 157,
+            "output_bytes": 4951
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4576,
+      "planned_lines": 96,
+      "continuation_dependencies": [],
+      "id": "R3-0188",
+      "predecessor": "R3-0187"
+    }
+  },
+  {
+    "id": "R3-0189",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 84,
+    "source_bytes": 5060,
+    "source_package": "R3-0189",
+    "continuation_dependencies": [
+      "R3-0188"
+    ],
+    "ordinal": 233,
+    "predecessor": "R3-0188",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "render",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5060,
+        "lines": 84,
+        "points": 175,
+        "output_bytes": 5477
+      },
+      "slices": [
+        {
+          "blob": "4fa32396555be95a31ecec3fcb93c1ffe15be910",
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/output_coordinator.hpp",
+          "start": 4576,
+          "end": 9636,
+          "blob_bytes": 13977,
+          "first_line": 97,
+          "last_line": 180,
+          "line_count": 84,
+          "workload": {
+            "bytes": 5060,
+            "lines": 84,
+            "points": 175,
+            "output_bytes": 5477
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5060,
+      "planned_lines": 84,
+      "continuation_dependencies": [
+        "R3-0188"
+      ],
+      "id": "R3-0189",
+      "predecessor": "R3-0188"
+    }
+  },
+  {
+    "id": "R3-0190",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 88,
+    "source_bytes": 4341,
+    "source_package": "R3-0190",
+    "continuation_dependencies": [
+      "R3-0189"
+    ],
+    "ordinal": 234,
+    "predecessor": "R3-0189",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "render",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4341,
+        "lines": 88,
+        "points": 166,
+        "output_bytes": 4781
+      },
+      "slices": [
+        {
+          "blob": "4fa32396555be95a31ecec3fcb93c1ffe15be910",
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/output_coordinator.hpp",
+          "start": 9636,
+          "end": 13977,
+          "blob_bytes": 13977,
+          "first_line": 181,
+          "last_line": 268,
+          "line_count": 88,
+          "workload": {
+            "bytes": 4341,
+            "lines": 88,
+            "points": 166,
+            "output_bytes": 4781
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4341,
+      "planned_lines": 88,
+      "continuation_dependencies": [
+        "R3-0189"
+      ],
+      "id": "R3-0190",
+      "predecessor": "R3-0189"
+    }
+  },
+  {
+    "id": "R3-0191",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 4393,
+    "source_package": "R3-0191",
+    "continuation_dependencies": [],
+    "ordinal": 235,
+    "predecessor": "R3-0190",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "render",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4393,
+        "lines": 89,
+        "points": 130,
+        "output_bytes": 4740
+      },
+      "slices": [
+        {
+          "blob": "ebc24022e66e216f0eecc9a24678f76ad5e87c59",
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/power_governor.hpp",
+          "start": 0,
+          "end": 4393,
+          "blob_bytes": 6873,
+          "first_line": 1,
+          "last_line": 89,
+          "line_count": 89,
+          "workload": {
+            "bytes": 4393,
+            "lines": 89,
+            "points": 130,
+            "output_bytes": 4740
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4393,
+      "planned_lines": 89,
+      "continuation_dependencies": [],
+      "id": "R3-0191",
+      "predecessor": "R3-0190"
+    }
+  },
+  {
+    "id": "R3-0192",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 42,
+    "source_bytes": 2480,
+    "source_package": "R3-0192",
+    "continuation_dependencies": [
+      "R3-0191"
+    ],
+    "ordinal": 236,
+    "predecessor": "R3-0191",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "render",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2480,
+        "lines": 42,
+        "points": 84,
+        "output_bytes": 2680
+      },
+      "slices": [
+        {
+          "blob": "ebc24022e66e216f0eecc9a24678f76ad5e87c59",
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/power_governor.hpp",
+          "start": 4393,
+          "end": 6873,
+          "blob_bytes": 6873,
+          "first_line": 90,
+          "last_line": 131,
+          "line_count": 42,
+          "workload": {
+            "bytes": 2480,
+            "lines": 42,
+            "points": 84,
+            "output_bytes": 2680
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2480,
+      "planned_lines": 42,
+      "continuation_dependencies": [
+        "R3-0191"
+      ],
+      "id": "R3-0192",
+      "predecessor": "R3-0191"
+    }
+  },
+  {
+    "id": "R3-0193",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 72,
+    "source_bytes": 2827,
+    "source_package": "R3-0193",
+    "continuation_dependencies": [],
+    "ordinal": 237,
+    "predecessor": "R3-0192",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "audio_dsp",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2827,
+        "lines": 72,
+        "points": 92,
+        "output_bytes": 3097
+      },
+      "slices": [
+        {
+          "blob": "ddfaa446367616b91615344090d8c569fad9813b",
+          "ref": "dev",
+          "path": "firmware/components/audio_dsp/include/luma/audio_dsp/audio_levels.hpp",
+          "start": 0,
+          "end": 1301,
+          "blob_bytes": 1301,
+          "first_line": 1,
+          "last_line": 33,
+          "line_count": 33,
+          "workload": {
+            "bytes": 1301,
+            "lines": 33,
+            "points": 43,
+            "output_bytes": 1424
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "e0c4273b94816d00c6f6b29c34266cc61dc77b97",
+          "ref": "dev",
+          "path": "firmware/components/audio_dsp/include/luma/audio_dsp/filter_candidate.hpp",
+          "start": 0,
+          "end": 1526,
+          "blob_bytes": 1526,
+          "first_line": 1,
+          "last_line": 39,
+          "line_count": 39,
+          "workload": {
+            "bytes": 1526,
+            "lines": 39,
+            "points": 49,
+            "output_bytes": 1673
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2827,
+      "planned_lines": 72,
+      "continuation_dependencies": [],
+      "id": "R3-0193",
+      "predecessor": "R3-0192"
+    }
+  },
+  {
+    "id": "R3-0194",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 100,
+    "source_bytes": 4919,
+    "source_package": "R3-0194",
+    "continuation_dependencies": [],
+    "ordinal": 238,
+    "predecessor": "R3-0193",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "audio_dsp",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4919,
+        "lines": 100,
+        "points": 152,
+        "output_bytes": 5311
+      },
+      "slices": [
+        {
+          "blob": "1fa5aa3f6e23e4bed92975936211312f14c46985",
+          "ref": "dev",
+          "path": "firmware/components/audio_dsp/include/luma/audio_dsp/reference_fft.hpp",
+          "start": 0,
+          "end": 4919,
+          "blob_bytes": 6703,
+          "first_line": 1,
+          "last_line": 100,
+          "line_count": 100,
+          "workload": {
+            "bytes": 4919,
+            "lines": 100,
+            "points": 152,
+            "output_bytes": 5311
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4919,
+      "planned_lines": 100,
+      "continuation_dependencies": [],
+      "id": "R3-0194",
+      "predecessor": "R3-0193"
+    }
+  },
+  {
+    "id": "R3-0195",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 35,
+    "source_bytes": 1784,
+    "source_package": "R3-0195",
+    "continuation_dependencies": [
+      "R3-0194"
+    ],
+    "ordinal": 239,
+    "predecessor": "R3-0194",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "audio_dsp",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1784,
+        "lines": 35,
+        "points": 52,
+        "output_bytes": 1959
+      },
+      "slices": [
+        {
+          "blob": "1fa5aa3f6e23e4bed92975936211312f14c46985",
+          "ref": "dev",
+          "path": "firmware/components/audio_dsp/include/luma/audio_dsp/reference_fft.hpp",
+          "start": 4919,
+          "end": 6703,
+          "blob_bytes": 6703,
+          "first_line": 101,
+          "last_line": 135,
+          "line_count": 35,
+          "workload": {
+            "bytes": 1784,
+            "lines": 35,
+            "points": 52,
+            "output_bytes": 1959
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1784,
+      "planned_lines": 35,
+      "continuation_dependencies": [
+        "R3-0194"
+      ],
+      "id": "R3-0195",
+      "predecessor": "R3-0194"
+    }
+  },
+  {
+    "id": "R3-0196",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 5491,
+    "source_package": "R3-0196",
+    "continuation_dependencies": [],
+    "ordinal": 240,
+    "predecessor": "R3-0195",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "audio_dsp",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5491,
+        "lines": 99,
+        "points": 162,
+        "output_bytes": 5878
+      },
+      "slices": [
+        {
+          "blob": "38cb6ea2a04f37e610c52be445fc0a870f82697d",
+          "ref": "dev",
+          "path": "firmware/components/audio_dsp/include/luma/audio_dsp/stream_window.hpp",
+          "start": 0,
+          "end": 5491,
+          "blob_bytes": 5491,
+          "first_line": 1,
+          "last_line": 99,
+          "line_count": 99,
+          "workload": {
+            "bytes": 5491,
+            "lines": 99,
+            "points": 162,
+            "output_bytes": 5878
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5491,
+      "planned_lines": 99,
+      "continuation_dependencies": [],
+      "id": "R3-0196",
+      "predecessor": "R3-0195"
+    }
+  }
+]

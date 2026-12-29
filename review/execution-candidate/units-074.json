@@ -1,0 +1,962 @@
+[
+  {
+    "id": "R3-0922",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 51,
+    "source_bytes": 11349,
+    "source_package": "R3-0922",
+    "continuation_dependencies": [
+      "R3-0921"
+    ],
+    "ordinal": 1169,
+    "predecessor": "R3-0921",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11349,
+        "lines": 51,
+        "points": 196,
+        "output_bytes": 11604
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 41341,
+          "end": 52690,
+          "blob_bytes": 204935,
+          "first_line": 241,
+          "last_line": 291,
+          "line_count": 51,
+          "workload": {
+            "bytes": 11349,
+            "lines": 51,
+            "points": 196,
+            "output_bytes": 11604
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 5,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11349,
+      "planned_lines": 51,
+      "continuation_dependencies": [
+        "R3-0921"
+      ],
+      "id": "R3-0922",
+      "predecessor": "R3-0921"
+    }
+  },
+  {
+    "id": "R3-0923",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 52,
+    "source_bytes": 10688,
+    "source_package": "R3-0923",
+    "continuation_dependencies": [
+      "R3-0922"
+    ],
+    "ordinal": 1170,
+    "predecessor": "R3-0922",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10688,
+        "lines": 52,
+        "points": 184,
+        "output_bytes": 10948
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 52690,
+          "end": 63378,
+          "blob_bytes": 204935,
+          "first_line": 292,
+          "last_line": 343,
+          "line_count": 52,
+          "workload": {
+            "bytes": 10688,
+            "lines": 52,
+            "points": 184,
+            "output_bytes": 10948
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 6,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10688,
+      "planned_lines": 52,
+      "continuation_dependencies": [
+        "R3-0922"
+      ],
+      "id": "R3-0923",
+      "predecessor": "R3-0922"
+    }
+  },
+  {
+    "id": "R3-0924",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 54,
+    "source_bytes": 6936,
+    "source_package": "R3-0924",
+    "continuation_dependencies": [
+      "R3-0923"
+    ],
+    "ordinal": 1171,
+    "predecessor": "R3-0923",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6936,
+        "lines": 54,
+        "points": 152,
+        "output_bytes": 7206
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 63378,
+          "end": 70314,
+          "blob_bytes": 204935,
+          "first_line": 344,
+          "last_line": 397,
+          "line_count": 54,
+          "workload": {
+            "bytes": 6936,
+            "lines": 54,
+            "points": 152,
+            "output_bytes": 7206
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 7,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6936,
+      "planned_lines": 54,
+      "continuation_dependencies": [
+        "R3-0923"
+      ],
+      "id": "R3-0924",
+      "predecessor": "R3-0923"
+    }
+  },
+  {
+    "id": "R3-0925",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 78,
+    "source_bytes": 6670,
+    "source_package": "R3-0925",
+    "continuation_dependencies": [
+      "R3-0924"
+    ],
+    "ordinal": 1172,
+    "predecessor": "R3-0924",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6670,
+        "lines": 78,
+        "points": 199,
+        "output_bytes": 7060
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 70314,
+          "end": 76984,
+          "blob_bytes": 204935,
+          "first_line": 398,
+          "last_line": 475,
+          "line_count": 78,
+          "workload": {
+            "bytes": 6670,
+            "lines": 78,
+            "points": 199,
+            "output_bytes": 7060
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 8,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6670,
+      "planned_lines": 78,
+      "continuation_dependencies": [
+        "R3-0924"
+      ],
+      "id": "R3-0925",
+      "predecessor": "R3-0924"
+    }
+  },
+  {
+    "id": "R3-0926",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 69,
+    "source_bytes": 9023,
+    "source_package": "R3-0926",
+    "continuation_dependencies": [
+      "R3-0925"
+    ],
+    "ordinal": 1173,
+    "predecessor": "R3-0925",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9023,
+        "lines": 69,
+        "points": 198,
+        "output_bytes": 9368
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 76984,
+          "end": 86007,
+          "blob_bytes": 204935,
+          "first_line": 476,
+          "last_line": 544,
+          "line_count": 69,
+          "workload": {
+            "bytes": 9023,
+            "lines": 69,
+            "points": 198,
+            "output_bytes": 9368
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 9,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9023,
+      "planned_lines": 69,
+      "continuation_dependencies": [
+        "R3-0925"
+      ],
+      "id": "R3-0926",
+      "predecessor": "R3-0925"
+    }
+  },
+  {
+    "id": "R3-0927",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 63,
+    "source_bytes": 8416,
+    "source_package": "R3-0927",
+    "continuation_dependencies": [
+      "R3-0926"
+    ],
+    "ordinal": 1174,
+    "predecessor": "R3-0926",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8416,
+        "lines": 63,
+        "points": 197,
+        "output_bytes": 8731
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 86007,
+          "end": 94423,
+          "blob_bytes": 204935,
+          "first_line": 545,
+          "last_line": 607,
+          "line_count": 63,
+          "workload": {
+            "bytes": 8416,
+            "lines": 63,
+            "points": 197,
+            "output_bytes": 8731
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 10,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8416,
+      "planned_lines": 63,
+      "continuation_dependencies": [
+        "R3-0926"
+      ],
+      "id": "R3-0927",
+      "predecessor": "R3-0926"
+    }
+  },
+  {
+    "id": "R3-0928",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 65,
+    "source_bytes": 8915,
+    "source_package": "R3-0928",
+    "continuation_dependencies": [
+      "R3-0927"
+    ],
+    "ordinal": 1175,
+    "predecessor": "R3-0927",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8915,
+        "lines": 65,
+        "points": 200,
+        "output_bytes": 9240
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 94423,
+          "end": 103338,
+          "blob_bytes": 204935,
+          "first_line": 608,
+          "last_line": 672,
+          "line_count": 65,
+          "workload": {
+            "bytes": 8915,
+            "lines": 65,
+            "points": 200,
+            "output_bytes": 9240
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 11,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8915,
+      "planned_lines": 65,
+      "continuation_dependencies": [
+        "R3-0927"
+      ],
+      "id": "R3-0928",
+      "predecessor": "R3-0927"
+    }
+  },
+  {
+    "id": "R3-0929",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 65,
+    "source_bytes": 9179,
+    "source_package": "R3-0929",
+    "continuation_dependencies": [
+      "R3-0928"
+    ],
+    "ordinal": 1176,
+    "predecessor": "R3-0928",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9179,
+        "lines": 65,
+        "points": 156,
+        "output_bytes": 9504
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 103338,
+          "end": 112517,
+          "blob_bytes": 204935,
+          "first_line": 673,
+          "last_line": 737,
+          "line_count": 65,
+          "workload": {
+            "bytes": 9179,
+            "lines": 65,
+            "points": 156,
+            "output_bytes": 9504
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 12,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9179,
+      "planned_lines": 65,
+      "continuation_dependencies": [
+        "R3-0928"
+      ],
+      "id": "R3-0929",
+      "predecessor": "R3-0928"
+    }
+  },
+  {
+    "id": "R3-0930",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 62,
+    "source_bytes": 11329,
+    "source_package": "R3-0930",
+    "continuation_dependencies": [
+      "R3-0929"
+    ],
+    "ordinal": 1177,
+    "predecessor": "R3-0929",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11329,
+        "lines": 62,
+        "points": 188,
+        "output_bytes": 11639
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 112517,
+          "end": 123846,
+          "blob_bytes": 204935,
+          "first_line": 738,
+          "last_line": 799,
+          "line_count": 62,
+          "workload": {
+            "bytes": 11329,
+            "lines": 62,
+            "points": 188,
+            "output_bytes": 11639
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 13,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11329,
+      "planned_lines": 62,
+      "continuation_dependencies": [
+        "R3-0929"
+      ],
+      "id": "R3-0930",
+      "predecessor": "R3-0929"
+    }
+  },
+  {
+    "id": "R3-0931",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 44,
+    "source_bytes": 8001,
+    "source_package": "R3-0931",
+    "continuation_dependencies": [
+      "R3-0930"
+    ],
+    "ordinal": 1178,
+    "predecessor": "R3-0930",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8001,
+        "lines": 44,
+        "points": 138,
+        "output_bytes": 8221
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 123846,
+          "end": 131847,
+          "blob_bytes": 204935,
+          "first_line": 800,
+          "last_line": 843,
+          "line_count": 44,
+          "workload": {
+            "bytes": 8001,
+            "lines": 44,
+            "points": 138,
+            "output_bytes": 8221
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 14,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8001,
+      "planned_lines": 44,
+      "continuation_dependencies": [
+        "R3-0930"
+      ],
+      "id": "R3-0931",
+      "predecessor": "R3-0930"
+    }
+  },
+  {
+    "id": "R3-0932",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 54,
+    "source_bytes": 10922,
+    "source_package": "R3-0932",
+    "continuation_dependencies": [
+      "R3-0931"
+    ],
+    "ordinal": 1179,
+    "predecessor": "R3-0931",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10922,
+        "lines": 54,
+        "points": 157,
+        "output_bytes": 11192
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 131847,
+          "end": 142769,
+          "blob_bytes": 204935,
+          "first_line": 844,
+          "last_line": 897,
+          "line_count": 54,
+          "workload": {
+            "bytes": 10922,
+            "lines": 54,
+            "points": 157,
+            "output_bytes": 11192
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 15,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10922,
+      "planned_lines": 54,
+      "continuation_dependencies": [
+        "R3-0931"
+      ],
+      "id": "R3-0932",
+      "predecessor": "R3-0931"
+    }
+  },
+  {
+    "id": "R3-0933",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 72,
+    "source_bytes": 10888,
+    "source_package": "R3-0933",
+    "continuation_dependencies": [
+      "R3-0932"
+    ],
+    "ordinal": 1180,
+    "predecessor": "R3-0932",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10888,
+        "lines": 72,
+        "points": 195,
+        "output_bytes": 11248
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 142769,
+          "end": 153657,
+          "blob_bytes": 204935,
+          "first_line": 898,
+          "last_line": 969,
+          "line_count": 72,
+          "workload": {
+            "bytes": 10888,
+            "lines": 72,
+            "points": 195,
+            "output_bytes": 11248
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 16,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10888,
+      "planned_lines": 72,
+      "continuation_dependencies": [
+        "R3-0932"
+      ],
+      "id": "R3-0933",
+      "predecessor": "R3-0932"
+    }
+  },
+  {
+    "id": "R3-0934",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 48,
+    "source_bytes": 8401,
+    "source_package": "R3-0934",
+    "continuation_dependencies": [
+      "R3-0933"
+    ],
+    "ordinal": 1181,
+    "predecessor": "R3-0933",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8401,
+        "lines": 48,
+        "points": 138,
+        "output_bytes": 8659
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 153657,
+          "end": 162058,
+          "blob_bytes": 204935,
+          "first_line": 970,
+          "last_line": 1017,
+          "line_count": 48,
+          "workload": {
+            "bytes": 8401,
+            "lines": 48,
+            "points": 138,
+            "output_bytes": 8659
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 17,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8401,
+      "planned_lines": 48,
+      "continuation_dependencies": [
+        "R3-0933"
+      ],
+      "id": "R3-0934",
+      "predecessor": "R3-0933"
+    }
+  },
+  {
+    "id": "R3-0935",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 77,
+    "source_bytes": 6703,
+    "source_package": "R3-0935",
+    "continuation_dependencies": [
+      "R3-0934"
+    ],
+    "ordinal": 1182,
+    "predecessor": "R3-0934",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6703,
+        "lines": 77,
+        "points": 199,
+        "output_bytes": 7165
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 162058,
+          "end": 168761,
+          "blob_bytes": 204935,
+          "first_line": 1018,
+          "last_line": 1094,
+          "line_count": 77,
+          "workload": {
+            "bytes": 6703,
+            "lines": 77,
+            "points": 199,
+            "output_bytes": 7165
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 18,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6703,
+      "planned_lines": 77,
+      "continuation_dependencies": [
+        "R3-0934"
+      ],
+      "id": "R3-0935",
+      "predecessor": "R3-0934"
+    }
+  },
+  {
+    "id": "R3-0936",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 84,
+    "source_bytes": 6348,
+    "source_package": "R3-0936",
+    "continuation_dependencies": [
+      "R3-0935"
+    ],
+    "ordinal": 1183,
+    "predecessor": "R3-0935",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6348,
+        "lines": 84,
+        "points": 199,
+        "output_bytes": 6852
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 168761,
+          "end": 175109,
+          "blob_bytes": 204935,
+          "first_line": 1095,
+          "last_line": 1178,
+          "line_count": 84,
+          "workload": {
+            "bytes": 6348,
+            "lines": 84,
+            "points": 199,
+            "output_bytes": 6852
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 19,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6348,
+      "planned_lines": 84,
+      "continuation_dependencies": [
+        "R3-0935"
+      ],
+      "id": "R3-0936",
+      "predecessor": "R3-0935"
+    }
+  },
+  {
+    "id": "R3-0937",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 81,
+    "source_bytes": 8258,
+    "source_package": "R3-0937",
+    "continuation_dependencies": [
+      "R3-0936"
+    ],
+    "ordinal": 1184,
+    "predecessor": "R3-0936",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8258,
+        "lines": 81,
+        "points": 192,
+        "output_bytes": 8744
+      },
+      "slices": [
+        {
+          "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+          "ref": "dev",
+          "path": "docs/research/28-37-ui-ux-web-application.md",
+          "start": 175109,
+          "end": 183367,
+          "blob_bytes": 204935,
+          "first_line": 1179,
+          "last_line": 1259,
+          "line_count": 81,
+          "workload": {
+            "bytes": 8258,
+            "lines": 81,
+            "points": 192,
+            "output_bytes": 8744
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 20,
+          "parts": 22,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8258,
+      "planned_lines": 81,
+      "continuation_dependencies": [
+        "R3-0936"
+      ],
+      "id": "R3-0937",
+      "predecessor": "R3-0936"
+    }
+  }
+]

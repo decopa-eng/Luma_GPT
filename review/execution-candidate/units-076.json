@@ -1,0 +1,954 @@
+[
+  {
+    "id": "R3-0954",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 52,
+    "source_bytes": 8121,
+    "source_package": "R3-0954",
+    "continuation_dependencies": [
+      "R3-0953"
+    ],
+    "ordinal": 1201,
+    "predecessor": "R3-0953",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8121,
+        "lines": 52,
+        "points": 119,
+        "output_bytes": 8381
+      },
+      "slices": [
+        {
+          "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+          "ref": "dev",
+          "path": "docs/research/48-57-hardware-electronics.md",
+          "start": 54974,
+          "end": 63095,
+          "blob_bytes": 72417,
+          "first_line": 355,
+          "last_line": 406,
+          "line_count": 52,
+          "workload": {
+            "bytes": 8121,
+            "lines": 52,
+            "points": 119,
+            "output_bytes": 8381
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 6,
+          "parts": 7,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8121,
+      "planned_lines": 52,
+      "continuation_dependencies": [
+        "R3-0953"
+      ],
+      "id": "R3-0954",
+      "predecessor": "R3-0953"
+    }
+  },
+  {
+    "id": "R3-0955",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 51,
+    "source_bytes": 9322,
+    "source_package": "R3-0955",
+    "continuation_dependencies": [
+      "R3-0954"
+    ],
+    "ordinal": 1202,
+    "predecessor": "R3-0954",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9322,
+        "lines": 51,
+        "points": 120,
+        "output_bytes": 9577
+      },
+      "slices": [
+        {
+          "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+          "ref": "dev",
+          "path": "docs/research/48-57-hardware-electronics.md",
+          "start": 63095,
+          "end": 72417,
+          "blob_bytes": 72417,
+          "first_line": 407,
+          "last_line": 457,
+          "line_count": 51,
+          "workload": {
+            "bytes": 9322,
+            "lines": 51,
+            "points": 120,
+            "output_bytes": 9577
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 7,
+          "parts": 7,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9322,
+      "planned_lines": 51,
+      "continuation_dependencies": [
+        "R3-0954"
+      ],
+      "id": "R3-0955",
+      "predecessor": "R3-0954"
+    }
+  },
+  {
+    "id": "R3-0956",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 45,
+    "source_bytes": 11868,
+    "source_package": "R3-0956",
+    "continuation_dependencies": [],
+    "ordinal": 1203,
+    "predecessor": "R3-0955",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11868,
+        "lines": 45,
+        "points": 145,
+        "output_bytes": 12039
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 0,
+          "end": 11868,
+          "blob_bytes": 105613,
+          "first_line": 1,
+          "last_line": 45,
+          "line_count": 45,
+          "workload": {
+            "bytes": 11868,
+            "lines": 45,
+            "points": 145,
+            "output_bytes": 12039
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11868,
+      "planned_lines": 45,
+      "continuation_dependencies": [],
+      "id": "R3-0956",
+      "predecessor": "R3-0955"
+    }
+  },
+  {
+    "id": "R3-0957",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 57,
+    "source_bytes": 11656,
+    "source_package": "R3-0957",
+    "continuation_dependencies": [
+      "R3-0956"
+    ],
+    "ordinal": 1204,
+    "predecessor": "R3-0956",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11656,
+        "lines": 57,
+        "points": 141,
+        "output_bytes": 11887
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 11868,
+          "end": 23524,
+          "blob_bytes": 105613,
+          "first_line": 46,
+          "last_line": 102,
+          "line_count": 57,
+          "workload": {
+            "bytes": 11656,
+            "lines": 57,
+            "points": 141,
+            "output_bytes": 11887
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 2,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11656,
+      "planned_lines": 57,
+      "continuation_dependencies": [
+        "R3-0956"
+      ],
+      "id": "R3-0957",
+      "predecessor": "R3-0956"
+    }
+  },
+  {
+    "id": "R3-0958",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 66,
+    "source_bytes": 9972,
+    "source_package": "R3-0958",
+    "continuation_dependencies": [
+      "R3-0957"
+    ],
+    "ordinal": 1205,
+    "predecessor": "R3-0957",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9972,
+        "lines": 66,
+        "points": 186,
+        "output_bytes": 10302
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 23524,
+          "end": 33496,
+          "blob_bytes": 105613,
+          "first_line": 103,
+          "last_line": 168,
+          "line_count": 66,
+          "workload": {
+            "bytes": 9972,
+            "lines": 66,
+            "points": 186,
+            "output_bytes": 10302
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 3,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9972,
+      "planned_lines": 66,
+      "continuation_dependencies": [
+        "R3-0957"
+      ],
+      "id": "R3-0958",
+      "predecessor": "R3-0957"
+    }
+  },
+  {
+    "id": "R3-0959",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 69,
+    "source_bytes": 11760,
+    "source_package": "R3-0959",
+    "continuation_dependencies": [
+      "R3-0958"
+    ],
+    "ordinal": 1206,
+    "predecessor": "R3-0958",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11760,
+        "lines": 69,
+        "points": 177,
+        "output_bytes": 12105
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 33496,
+          "end": 45256,
+          "blob_bytes": 105613,
+          "first_line": 169,
+          "last_line": 237,
+          "line_count": 69,
+          "workload": {
+            "bytes": 11760,
+            "lines": 69,
+            "points": 177,
+            "output_bytes": 12105
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 4,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11760,
+      "planned_lines": 69,
+      "continuation_dependencies": [
+        "R3-0958"
+      ],
+      "id": "R3-0959",
+      "predecessor": "R3-0958"
+    }
+  },
+  {
+    "id": "R3-0960",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 61,
+    "source_bytes": 11391,
+    "source_package": "R3-0960",
+    "continuation_dependencies": [
+      "R3-0959"
+    ],
+    "ordinal": 1207,
+    "predecessor": "R3-0959",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11391,
+        "lines": 61,
+        "points": 153,
+        "output_bytes": 11696
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 45256,
+          "end": 56647,
+          "blob_bytes": 105613,
+          "first_line": 238,
+          "last_line": 298,
+          "line_count": 61,
+          "workload": {
+            "bytes": 11391,
+            "lines": 61,
+            "points": 153,
+            "output_bytes": 11696
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 5,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11391,
+      "planned_lines": 61,
+      "continuation_dependencies": [
+        "R3-0959"
+      ],
+      "id": "R3-0960",
+      "predecessor": "R3-0959"
+    }
+  },
+  {
+    "id": "R3-0961",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 53,
+    "source_bytes": 9089,
+    "source_package": "R3-0961",
+    "continuation_dependencies": [
+      "R3-0960"
+    ],
+    "ordinal": 1208,
+    "predecessor": "R3-0960",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9089,
+        "lines": 53,
+        "points": 155,
+        "output_bytes": 9354
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 56647,
+          "end": 65736,
+          "blob_bytes": 105613,
+          "first_line": 299,
+          "last_line": 351,
+          "line_count": 53,
+          "workload": {
+            "bytes": 9089,
+            "lines": 53,
+            "points": 155,
+            "output_bytes": 9354
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 6,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9089,
+      "planned_lines": 53,
+      "continuation_dependencies": [
+        "R3-0960"
+      ],
+      "id": "R3-0961",
+      "predecessor": "R3-0960"
+    }
+  },
+  {
+    "id": "R3-0962",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 68,
+    "source_bytes": 9510,
+    "source_package": "R3-0962",
+    "continuation_dependencies": [
+      "R3-0961"
+    ],
+    "ordinal": 1209,
+    "predecessor": "R3-0961",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9510,
+        "lines": 68,
+        "points": 138,
+        "output_bytes": 9850
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 65736,
+          "end": 75246,
+          "blob_bytes": 105613,
+          "first_line": 352,
+          "last_line": 419,
+          "line_count": 68,
+          "workload": {
+            "bytes": 9510,
+            "lines": 68,
+            "points": 138,
+            "output_bytes": 9850
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 7,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9510,
+      "planned_lines": 68,
+      "continuation_dependencies": [
+        "R3-0961"
+      ],
+      "id": "R3-0962",
+      "predecessor": "R3-0961"
+    }
+  },
+  {
+    "id": "R3-0963",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 72,
+    "source_bytes": 6877,
+    "source_package": "R3-0963",
+    "continuation_dependencies": [
+      "R3-0962"
+    ],
+    "ordinal": 1210,
+    "predecessor": "R3-0962",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6877,
+        "lines": 72,
+        "points": 127,
+        "output_bytes": 7237
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 75246,
+          "end": 82123,
+          "blob_bytes": 105613,
+          "first_line": 420,
+          "last_line": 491,
+          "line_count": 72,
+          "workload": {
+            "bytes": 6877,
+            "lines": 72,
+            "points": 127,
+            "output_bytes": 7237
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 8,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6877,
+      "planned_lines": 72,
+      "continuation_dependencies": [
+        "R3-0962"
+      ],
+      "id": "R3-0963",
+      "predecessor": "R3-0962"
+    }
+  },
+  {
+    "id": "R3-0964",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 80,
+    "source_bytes": 11480,
+    "source_package": "R3-0964",
+    "continuation_dependencies": [
+      "R3-0963"
+    ],
+    "ordinal": 1211,
+    "predecessor": "R3-0963",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11480,
+        "lines": 80,
+        "points": 163,
+        "output_bytes": 11880
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 82123,
+          "end": 93603,
+          "blob_bytes": 105613,
+          "first_line": 492,
+          "last_line": 571,
+          "line_count": 80,
+          "workload": {
+            "bytes": 11480,
+            "lines": 80,
+            "points": 163,
+            "output_bytes": 11880
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 9,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11480,
+      "planned_lines": 80,
+      "continuation_dependencies": [
+        "R3-0963"
+      ],
+      "id": "R3-0964",
+      "predecessor": "R3-0963"
+    }
+  },
+  {
+    "id": "R3-0965",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 71,
+    "source_bytes": 10115,
+    "source_package": "R3-0965",
+    "continuation_dependencies": [
+      "R3-0964"
+    ],
+    "ordinal": 1212,
+    "predecessor": "R3-0964",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10115,
+        "lines": 71,
+        "points": 158,
+        "output_bytes": 10470
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 93603,
+          "end": 103718,
+          "blob_bytes": 105613,
+          "first_line": 572,
+          "last_line": 642,
+          "line_count": 71,
+          "workload": {
+            "bytes": 10115,
+            "lines": 71,
+            "points": 158,
+            "output_bytes": 10470
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 10,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10115,
+      "planned_lines": 71,
+      "continuation_dependencies": [
+        "R3-0964"
+      ],
+      "id": "R3-0965",
+      "predecessor": "R3-0964"
+    }
+  },
+  {
+    "id": "R3-0966",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 18,
+    "source_bytes": 1895,
+    "source_package": "R3-0966",
+    "continuation_dependencies": [
+      "R3-0965"
+    ],
+    "ordinal": 1213,
+    "predecessor": "R3-0965",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1895,
+        "lines": 18,
+        "points": 43,
+        "output_bytes": 1985
+      },
+      "slices": [
+        {
+          "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+          "ref": "dev",
+          "path": "docs/research/58-67-security-reliability-quality.md",
+          "start": 103718,
+          "end": 105613,
+          "blob_bytes": 105613,
+          "first_line": 643,
+          "last_line": 660,
+          "line_count": 18,
+          "workload": {
+            "bytes": 1895,
+            "lines": 18,
+            "points": 43,
+            "output_bytes": 1985
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 11,
+          "parts": 11,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1895,
+      "planned_lines": 18,
+      "continuation_dependencies": [
+        "R3-0965"
+      ],
+      "id": "R3-0966",
+      "predecessor": "R3-0965"
+    }
+  },
+  {
+    "id": "R3-0967",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 56,
+    "source_bytes": 12146,
+    "source_package": "R3-0967",
+    "continuation_dependencies": [],
+    "ordinal": 1214,
+    "predecessor": "R3-0966",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 12146,
+        "lines": 56,
+        "points": 145,
+        "output_bytes": 12361
+      },
+      "slices": [
+        {
+          "blob": "5c1fa8c65e02abad6122aa9518355b1cd0d9b437",
+          "ref": "dev",
+          "path": "docs/research/68-75-product-strategy-innovation.md",
+          "start": 0,
+          "end": 12146,
+          "blob_bytes": 209797,
+          "first_line": 1,
+          "last_line": 56,
+          "line_count": 56,
+          "workload": {
+            "bytes": 12146,
+            "lines": 56,
+            "points": 145,
+            "output_bytes": 12361
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 21,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 12146,
+      "planned_lines": 56,
+      "continuation_dependencies": [],
+      "id": "R3-0967",
+      "predecessor": "R3-0966"
+    }
+  },
+  {
+    "id": "R3-0968",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 53,
+    "source_bytes": 10657,
+    "source_package": "R3-0968",
+    "continuation_dependencies": [
+      "R3-0967"
+    ],
+    "ordinal": 1215,
+    "predecessor": "R3-0967",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10657,
+        "lines": 53,
+        "points": 144,
+        "output_bytes": 10879
+      },
+      "slices": [
+        {
+          "blob": "5c1fa8c65e02abad6122aa9518355b1cd0d9b437",
+          "ref": "dev",
+          "path": "docs/research/68-75-product-strategy-innovation.md",
+          "start": 12146,
+          "end": 22803,
+          "blob_bytes": 209797,
+          "first_line": 57,
+          "last_line": 109,
+          "line_count": 53,
+          "workload": {
+            "bytes": 10657,
+            "lines": 53,
+            "points": 144,
+            "output_bytes": 10879
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 2,
+          "parts": 21,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10657,
+      "planned_lines": 53,
+      "continuation_dependencies": [
+        "R3-0967"
+      ],
+      "id": "R3-0968",
+      "predecessor": "R3-0967"
+    }
+  },
+  {
+    "id": "R3-0969",
+    "kind": "READ",
+    "phase": "07",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 69,
+    "source_bytes": 8669,
+    "source_package": "R3-0969",
+    "continuation_dependencies": [
+      "R3-0968"
+    ],
+    "ordinal": 1216,
+    "predecessor": "R3-0968",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "07",
+      "group": "research",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8669,
+        "lines": 69,
+        "points": 173,
+        "output_bytes": 9014
+      },
+      "slices": [
+        {
+          "blob": "5c1fa8c65e02abad6122aa9518355b1cd0d9b437",
+          "ref": "dev",
+          "path": "docs/research/68-75-product-strategy-innovation.md",
+          "start": 22803,
+          "end": 31472,
+          "blob_bytes": 209797,
+          "first_line": 110,
+          "last_line": 178,
+          "line_count": 69,
+          "workload": {
+            "bytes": 8669,
+            "lines": 69,
+            "points": 173,
+            "output_bytes": 9014
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 3,
+          "parts": 21,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8669,
+      "planned_lines": 69,
+      "continuation_dependencies": [
+        "R3-0968"
+      ],
+      "id": "R3-0969",
+      "predecessor": "R3-0968"
+    }
+  }
+]

@@ -1,0 +1,942 @@
+[
+  {
+    "id": "R3-0776",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 38,
+    "source_bytes": 3413,
+    "source_package": "R3-0776",
+    "continuation_dependencies": [
+      "R3-0775"
+    ],
+    "ordinal": 929,
+    "predecessor": "R3-0775",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3413,
+        "lines": 38,
+        "points": 105,
+        "output_bytes": 3571
+      },
+      "slices": [
+        {
+          "blob": "6649a7aa0f5e80a0902f4c8a7c8bb0bb3fac34bb",
+          "ref": "dev",
+          "path": "tests/unit/preset_catalog_test.cpp",
+          "start": 4674,
+          "end": 8087,
+          "blob_bytes": 8087,
+          "first_line": 68,
+          "last_line": 105,
+          "line_count": 38,
+          "workload": {
+            "bytes": 3413,
+            "lines": 38,
+            "points": 105,
+            "output_bytes": 3571
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3413,
+      "planned_lines": 38,
+      "continuation_dependencies": [
+        "R3-0775"
+      ],
+      "id": "R3-0776",
+      "predecessor": "R3-0775"
+    }
+  },
+  {
+    "id": "R3-0777",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 95,
+    "source_bytes": 5421,
+    "source_package": "R3-0777",
+    "continuation_dependencies": [],
+    "ordinal": 930,
+    "predecessor": "R3-0776",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5421,
+        "lines": 95,
+        "points": 189,
+        "output_bytes": 5792
+      },
+      "slices": [
+        {
+          "blob": "afac233085971d7381a54435ea93681a18294aaa",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_continuity_fixture.hpp",
+          "start": 0,
+          "end": 5421,
+          "blob_bytes": 16357,
+          "first_line": 1,
+          "last_line": 95,
+          "line_count": 95,
+          "workload": {
+            "bytes": 5421,
+            "lines": 95,
+            "points": 189,
+            "output_bytes": 5792
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5421,
+      "planned_lines": 95,
+      "continuation_dependencies": [],
+      "id": "R3-0777",
+      "predecessor": "R3-0776"
+    }
+  },
+  {
+    "id": "R3-0778",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 66,
+    "source_bytes": 4296,
+    "source_package": "R3-0778",
+    "continuation_dependencies": [
+      "R3-0777"
+    ],
+    "ordinal": 931,
+    "predecessor": "R3-0777",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4296,
+        "lines": 66,
+        "points": 160,
+        "output_bytes": 4622
+      },
+      "slices": [
+        {
+          "blob": "afac233085971d7381a54435ea93681a18294aaa",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_continuity_fixture.hpp",
+          "start": 5421,
+          "end": 9717,
+          "blob_bytes": 16357,
+          "first_line": 96,
+          "last_line": 161,
+          "line_count": 66,
+          "workload": {
+            "bytes": 4296,
+            "lines": 66,
+            "points": 160,
+            "output_bytes": 4622
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4296,
+      "planned_lines": 66,
+      "continuation_dependencies": [
+        "R3-0777"
+      ],
+      "id": "R3-0778",
+      "predecessor": "R3-0777"
+    }
+  },
+  {
+    "id": "R3-0779",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 65,
+    "source_bytes": 4869,
+    "source_package": "R3-0779",
+    "continuation_dependencies": [
+      "R3-0778"
+    ],
+    "ordinal": 932,
+    "predecessor": "R3-0778",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4869,
+        "lines": 65,
+        "points": 178,
+        "output_bytes": 5194
+      },
+      "slices": [
+        {
+          "blob": "afac233085971d7381a54435ea93681a18294aaa",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_continuity_fixture.hpp",
+          "start": 9717,
+          "end": 14586,
+          "blob_bytes": 16357,
+          "first_line": 162,
+          "last_line": 226,
+          "line_count": 65,
+          "workload": {
+            "bytes": 4869,
+            "lines": 65,
+            "points": 178,
+            "output_bytes": 5194
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4869,
+      "planned_lines": 65,
+      "continuation_dependencies": [
+        "R3-0778"
+      ],
+      "id": "R3-0779",
+      "predecessor": "R3-0778"
+    }
+  },
+  {
+    "id": "R3-0780",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 25,
+    "source_bytes": 1771,
+    "source_package": "R3-0780",
+    "continuation_dependencies": [
+      "R3-0779"
+    ],
+    "ordinal": 933,
+    "predecessor": "R3-0779",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1771,
+        "lines": 25,
+        "points": 58,
+        "output_bytes": 1896
+      },
+      "slices": [
+        {
+          "blob": "afac233085971d7381a54435ea93681a18294aaa",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_continuity_fixture.hpp",
+          "start": 14586,
+          "end": 16357,
+          "blob_bytes": 16357,
+          "first_line": 227,
+          "last_line": 251,
+          "line_count": 25,
+          "workload": {
+            "bytes": 1771,
+            "lines": 25,
+            "points": 58,
+            "output_bytes": 1896
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1771,
+      "planned_lines": 25,
+      "continuation_dependencies": [
+        "R3-0779"
+      ],
+      "id": "R3-0780",
+      "predecessor": "R3-0779"
+    }
+  },
+  {
+    "id": "R3-0781",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 5701,
+    "source_package": "R3-0781",
+    "continuation_dependencies": [],
+    "ordinal": 934,
+    "predecessor": "R3-0780",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5701,
+        "lines": 70,
+        "points": 189,
+        "output_bytes": 5972
+      },
+      "slices": [
+        {
+          "blob": "427587a3ec9927613462049d69345a600d17089f",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_continuity_test.cpp",
+          "start": 0,
+          "end": 5701,
+          "blob_bytes": 12250,
+          "first_line": 1,
+          "last_line": 70,
+          "line_count": 70,
+          "workload": {
+            "bytes": 5701,
+            "lines": 70,
+            "points": 189,
+            "output_bytes": 5972
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5701,
+      "planned_lines": 70,
+      "continuation_dependencies": [],
+      "id": "R3-0781",
+      "predecessor": "R3-0780"
+    }
+  },
+  {
+    "id": "R3-0782",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 56,
+    "source_bytes": 4561,
+    "source_package": "R3-0782",
+    "continuation_dependencies": [
+      "R3-0781"
+    ],
+    "ordinal": 935,
+    "predecessor": "R3-0781",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4561,
+        "lines": 56,
+        "points": 144,
+        "output_bytes": 4812
+      },
+      "slices": [
+        {
+          "blob": "427587a3ec9927613462049d69345a600d17089f",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_continuity_test.cpp",
+          "start": 5701,
+          "end": 10262,
+          "blob_bytes": 12250,
+          "first_line": 71,
+          "last_line": 126,
+          "line_count": 56,
+          "workload": {
+            "bytes": 4561,
+            "lines": 56,
+            "points": 144,
+            "output_bytes": 4812
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4561,
+      "planned_lines": 56,
+      "continuation_dependencies": [
+        "R3-0781"
+      ],
+      "id": "R3-0782",
+      "predecessor": "R3-0781"
+    }
+  },
+  {
+    "id": "R3-0783",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 23,
+    "source_bytes": 1988,
+    "source_package": "R3-0783",
+    "continuation_dependencies": [
+      "R3-0782"
+    ],
+    "ordinal": 936,
+    "predecessor": "R3-0782",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1988,
+        "lines": 23,
+        "points": 67,
+        "output_bytes": 2103
+      },
+      "slices": [
+        {
+          "blob": "427587a3ec9927613462049d69345a600d17089f",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_continuity_test.cpp",
+          "start": 10262,
+          "end": 12250,
+          "blob_bytes": 12250,
+          "first_line": 127,
+          "last_line": 149,
+          "line_count": 23,
+          "workload": {
+            "bytes": 1988,
+            "lines": 23,
+            "points": 67,
+            "output_bytes": 2103
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1988,
+      "planned_lines": 23,
+      "continuation_dependencies": [
+        "R3-0782"
+      ],
+      "id": "R3-0783",
+      "predecessor": "R3-0782"
+    }
+  },
+  {
+    "id": "R3-0784",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 88,
+    "source_bytes": 4815,
+    "source_package": "R3-0784",
+    "continuation_dependencies": [],
+    "ordinal": 937,
+    "predecessor": "R3-0783",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4815,
+        "lines": 88,
+        "points": 186,
+        "output_bytes": 5158
+      },
+      "slices": [
+        {
+          "blob": "b09055a07307bc6a1df02f8e0dc45565793b5424",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_port_test.cpp",
+          "start": 0,
+          "end": 4815,
+          "blob_bytes": 19865,
+          "first_line": 1,
+          "last_line": 88,
+          "line_count": 88,
+          "workload": {
+            "bytes": 4815,
+            "lines": 88,
+            "points": 186,
+            "output_bytes": 5158
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4815,
+      "planned_lines": 88,
+      "continuation_dependencies": [],
+      "id": "R3-0784",
+      "predecessor": "R3-0783"
+    }
+  },
+  {
+    "id": "R3-0785",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 74,
+    "source_bytes": 5887,
+    "source_package": "R3-0785",
+    "continuation_dependencies": [
+      "R3-0784"
+    ],
+    "ordinal": 938,
+    "predecessor": "R3-0784",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5887,
+        "lines": 74,
+        "points": 188,
+        "output_bytes": 6246
+      },
+      "slices": [
+        {
+          "blob": "b09055a07307bc6a1df02f8e0dc45565793b5424",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_port_test.cpp",
+          "start": 4815,
+          "end": 10702,
+          "blob_bytes": 19865,
+          "first_line": 89,
+          "last_line": 162,
+          "line_count": 74,
+          "workload": {
+            "bytes": 5887,
+            "lines": 74,
+            "points": 188,
+            "output_bytes": 6246
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5887,
+      "planned_lines": 74,
+      "continuation_dependencies": [
+        "R3-0784"
+      ],
+      "id": "R3-0785",
+      "predecessor": "R3-0784"
+    }
+  },
+  {
+    "id": "R3-0786",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 78,
+    "source_bytes": 5476,
+    "source_package": "R3-0786",
+    "continuation_dependencies": [
+      "R3-0785"
+    ],
+    "ordinal": 939,
+    "predecessor": "R3-0785",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5476,
+        "lines": 78,
+        "points": 181,
+        "output_bytes": 5866
+      },
+      "slices": [
+        {
+          "blob": "b09055a07307bc6a1df02f8e0dc45565793b5424",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_port_test.cpp",
+          "start": 10702,
+          "end": 16178,
+          "blob_bytes": 19865,
+          "first_line": 163,
+          "last_line": 240,
+          "line_count": 78,
+          "workload": {
+            "bytes": 5476,
+            "lines": 78,
+            "points": 181,
+            "output_bytes": 5866
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5476,
+      "planned_lines": 78,
+      "continuation_dependencies": [
+        "R3-0785"
+      ],
+      "id": "R3-0786",
+      "predecessor": "R3-0785"
+    }
+  },
+  {
+    "id": "R3-0787",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 48,
+    "source_bytes": 3687,
+    "source_package": "R3-0787",
+    "continuation_dependencies": [
+      "R3-0786"
+    ],
+    "ordinal": 940,
+    "predecessor": "R3-0786",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3687,
+        "lines": 48,
+        "points": 118,
+        "output_bytes": 3927
+      },
+      "slices": [
+        {
+          "blob": "b09055a07307bc6a1df02f8e0dc45565793b5424",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_port_test.cpp",
+          "start": 16178,
+          "end": 19865,
+          "blob_bytes": 19865,
+          "first_line": 241,
+          "last_line": 288,
+          "line_count": 48,
+          "workload": {
+            "bytes": 3687,
+            "lines": 48,
+            "points": 118,
+            "output_bytes": 3927
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 4,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3687,
+      "planned_lines": 48,
+      "continuation_dependencies": [
+        "R3-0786"
+      ],
+      "id": "R3-0787",
+      "predecessor": "R3-0786"
+    }
+  },
+  {
+    "id": "R3-0788",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 71,
+    "source_bytes": 4268,
+    "source_package": "R3-0788",
+    "continuation_dependencies": [],
+    "ordinal": 941,
+    "predecessor": "R3-0787",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4268,
+        "lines": 71,
+        "points": 174,
+        "output_bytes": 4543
+      },
+      "slices": [
+        {
+          "blob": "69d4167ffdad08fc06a040c776067e3d55ea93b3",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_test.cpp",
+          "start": 0,
+          "end": 4268,
+          "blob_bytes": 11645,
+          "first_line": 1,
+          "last_line": 71,
+          "line_count": 71,
+          "workload": {
+            "bytes": 4268,
+            "lines": 71,
+            "points": 174,
+            "output_bytes": 4543
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4268,
+      "planned_lines": 71,
+      "continuation_dependencies": [],
+      "id": "R3-0788",
+      "predecessor": "R3-0787"
+    }
+  },
+  {
+    "id": "R3-0789",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 52,
+    "source_bytes": 4206,
+    "source_package": "R3-0789",
+    "continuation_dependencies": [
+      "R3-0788"
+    ],
+    "ordinal": 942,
+    "predecessor": "R3-0788",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4206,
+        "lines": 52,
+        "points": 140,
+        "output_bytes": 4438
+      },
+      "slices": [
+        {
+          "blob": "69d4167ffdad08fc06a040c776067e3d55ea93b3",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_test.cpp",
+          "start": 4268,
+          "end": 8474,
+          "blob_bytes": 11645,
+          "first_line": 72,
+          "last_line": 123,
+          "line_count": 52,
+          "workload": {
+            "bytes": 4206,
+            "lines": 52,
+            "points": 140,
+            "output_bytes": 4438
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4206,
+      "planned_lines": 52,
+      "continuation_dependencies": [
+        "R3-0788"
+      ],
+      "id": "R3-0789",
+      "predecessor": "R3-0788"
+    }
+  },
+  {
+    "id": "R3-0790",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 40,
+    "source_bytes": 3171,
+    "source_package": "R3-0790",
+    "continuation_dependencies": [
+      "R3-0789"
+    ],
+    "ordinal": 943,
+    "predecessor": "R3-0789",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3171,
+        "lines": 40,
+        "points": 90,
+        "output_bytes": 3371
+      },
+      "slices": [
+        {
+          "blob": "69d4167ffdad08fc06a040c776067e3d55ea93b3",
+          "ref": "dev",
+          "path": "tests/unit/preset_history_test.cpp",
+          "start": 8474,
+          "end": 11645,
+          "blob_bytes": 11645,
+          "first_line": 124,
+          "last_line": 163,
+          "line_count": 40,
+          "workload": {
+            "bytes": 3171,
+            "lines": 40,
+            "points": 90,
+            "output_bytes": 3371
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3171,
+      "planned_lines": 40,
+      "continuation_dependencies": [
+        "R3-0789"
+      ],
+      "id": "R3-0790",
+      "predecessor": "R3-0789"
+    }
+  },
+  {
+    "id": "R3-0791",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 48,
+    "source_bytes": 3229,
+    "source_package": "R3-0791",
+    "continuation_dependencies": [],
+    "ordinal": 944,
+    "predecessor": "R3-0790",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3229,
+        "lines": 48,
+        "points": 102,
+        "output_bytes": 3412
+      },
+      "slices": [
+        {
+          "blob": "2b2611a370f13e8a25a7f14ed3eaaaaa63620efe",
+          "ref": "dev",
+          "path": "tests/unit/preset_storage_test.cpp",
+          "start": 0,
+          "end": 3229,
+          "blob_bytes": 3229,
+          "first_line": 1,
+          "last_line": 48,
+          "line_count": 48,
+          "workload": {
+            "bytes": 3229,
+            "lines": 48,
+            "points": 102,
+            "output_bytes": 3412
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3229,
+      "planned_lines": 48,
+      "continuation_dependencies": [],
+      "id": "R3-0791",
+      "predecessor": "R3-0790"
+    }
+  }
+]

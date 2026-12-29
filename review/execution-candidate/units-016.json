@@ -1,0 +1,926 @@
+[
+  {
+    "id": "R3-0197",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 43,
+    "source_bytes": 1927,
+    "source_package": "R3-0197",
+    "continuation_dependencies": [],
+    "ordinal": 241,
+    "predecessor": "R3-0196",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "platform",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1927,
+        "lines": 43,
+        "points": 62,
+        "output_bytes": 2090
+      },
+      "slices": [
+        {
+          "blob": "9dc30533365b8eb1a472cf1a8365e3133135569b",
+          "ref": "dev",
+          "path": "firmware/components/platform/include/luma/platform/callback_fence.hpp",
+          "start": 0,
+          "end": 1927,
+          "blob_bytes": 1927,
+          "first_line": 1,
+          "last_line": 43,
+          "line_count": 43,
+          "workload": {
+            "bytes": 1927,
+            "lines": 43,
+            "points": 62,
+            "output_bytes": 2090
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1927,
+      "planned_lines": 43,
+      "continuation_dependencies": [],
+      "id": "R3-0197",
+      "predecessor": "R3-0196"
+    }
+  },
+  {
+    "id": "R3-0198",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 78,
+    "source_bytes": 3796,
+    "source_package": "R3-0198",
+    "continuation_dependencies": [],
+    "ordinal": 242,
+    "predecessor": "R3-0197",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "platform",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3796,
+        "lines": 78,
+        "points": 130,
+        "output_bytes": 4099
+      },
+      "slices": [
+        {
+          "blob": "688afa7f3d25924128f2215eae47daaae647d73a",
+          "ref": "dev",
+          "path": "firmware/components/platform/include/luma/platform/native_output_inbox.hpp",
+          "start": 0,
+          "end": 3796,
+          "blob_bytes": 3796,
+          "first_line": 1,
+          "last_line": 78,
+          "line_count": 78,
+          "workload": {
+            "bytes": 3796,
+            "lines": 78,
+            "points": 130,
+            "output_bytes": 4099
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3796,
+      "planned_lines": 78,
+      "continuation_dependencies": [],
+      "id": "R3-0198",
+      "predecessor": "R3-0197"
+    }
+  },
+  {
+    "id": "R3-0199",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 83,
+    "source_bytes": 4694,
+    "source_package": "R3-0199",
+    "continuation_dependencies": [],
+    "ordinal": 243,
+    "predecessor": "R3-0198",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "platform",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4694,
+        "lines": 83,
+        "points": 151,
+        "output_bytes": 5017
+      },
+      "slices": [
+        {
+          "blob": "d82572e41b68a64f5013e3f549ad29bb6bcb801e",
+          "ref": "dev",
+          "path": "firmware/components/platform/include/luma/platform/output_wire_driver.hpp",
+          "start": 0,
+          "end": 4694,
+          "blob_bytes": 8069,
+          "first_line": 1,
+          "last_line": 83,
+          "line_count": 83,
+          "workload": {
+            "bytes": 4694,
+            "lines": 83,
+            "points": 151,
+            "output_bytes": 5017
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4694,
+      "planned_lines": 83,
+      "continuation_dependencies": [],
+      "id": "R3-0199",
+      "predecessor": "R3-0198"
+    }
+  },
+  {
+    "id": "R3-0200",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 62,
+    "source_bytes": 3375,
+    "source_package": "R3-0200",
+    "continuation_dependencies": [
+      "R3-0199"
+    ],
+    "ordinal": 244,
+    "predecessor": "R3-0199",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "platform",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3375,
+        "lines": 62,
+        "points": 139,
+        "output_bytes": 3669
+      },
+      "slices": [
+        {
+          "blob": "d82572e41b68a64f5013e3f549ad29bb6bcb801e",
+          "ref": "dev",
+          "path": "firmware/components/platform/include/luma/platform/output_wire_driver.hpp",
+          "start": 4694,
+          "end": 8069,
+          "blob_bytes": 8069,
+          "first_line": 84,
+          "last_line": 145,
+          "line_count": 62,
+          "workload": {
+            "bytes": 3375,
+            "lines": 62,
+            "points": 139,
+            "output_bytes": 3669
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3375,
+      "planned_lines": 62,
+      "continuation_dependencies": [
+        "R3-0199"
+      ],
+      "id": "R3-0200",
+      "predecessor": "R3-0199"
+    }
+  },
+  {
+    "id": "R3-0201",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 5240,
+    "source_package": "R3-0201",
+    "continuation_dependencies": [],
+    "ordinal": 245,
+    "predecessor": "R3-0200",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "platform",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5240,
+        "lines": 99,
+        "points": 168,
+        "output_bytes": 5627
+      },
+      "slices": [
+        {
+          "blob": "eb2ed8634193f80658ce53b274d893f568bff0a7",
+          "ref": "dev",
+          "path": "firmware/components/platform/include/luma/platform/ws2812_wire.hpp",
+          "start": 0,
+          "end": 5240,
+          "blob_bytes": 5696,
+          "first_line": 1,
+          "last_line": 99,
+          "line_count": 99,
+          "workload": {
+            "bytes": 5240,
+            "lines": 99,
+            "points": 168,
+            "output_bytes": 5627
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5240,
+      "planned_lines": 99,
+      "continuation_dependencies": [],
+      "id": "R3-0201",
+      "predecessor": "R3-0200"
+    }
+  },
+  {
+    "id": "R3-0202",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 14,
+    "source_bytes": 456,
+    "source_package": "R3-0202",
+    "continuation_dependencies": [
+      "R3-0201"
+    ],
+    "ordinal": 246,
+    "predecessor": "R3-0201",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "platform",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 456,
+        "lines": 14,
+        "points": 18,
+        "output_bytes": 526
+      },
+      "slices": [
+        {
+          "blob": "eb2ed8634193f80658ce53b274d893f568bff0a7",
+          "ref": "dev",
+          "path": "firmware/components/platform/include/luma/platform/ws2812_wire.hpp",
+          "start": 5240,
+          "end": 5696,
+          "blob_bytes": 5696,
+          "first_line": 100,
+          "last_line": 113,
+          "line_count": 14,
+          "workload": {
+            "bytes": 456,
+            "lines": 14,
+            "points": 18,
+            "output_bytes": 526
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 456,
+      "planned_lines": 14,
+      "continuation_dependencies": [
+        "R3-0201"
+      ],
+      "id": "R3-0202",
+      "predecessor": "R3-0201"
+    }
+  },
+  {
+    "id": "R3-0203",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 88,
+    "source_bytes": 5174,
+    "source_package": "R3-0203",
+    "continuation_dependencies": [],
+    "ordinal": 247,
+    "predecessor": "R3-0202",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5174,
+        "lines": 88,
+        "points": 165,
+        "output_bytes": 5517
+      },
+      "slices": [
+        {
+          "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 0,
+          "end": 5174,
+          "blob_bytes": 23656,
+          "first_line": 1,
+          "last_line": 88,
+          "line_count": 88,
+          "workload": {
+            "bytes": 5174,
+            "lines": 88,
+            "points": 165,
+            "output_bytes": 5517
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5174,
+      "planned_lines": 88,
+      "continuation_dependencies": [],
+      "id": "R3-0203",
+      "predecessor": "R3-0202"
+    }
+  },
+  {
+    "id": "R3-0204",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 68,
+    "source_bytes": 4869,
+    "source_package": "R3-0204",
+    "continuation_dependencies": [
+      "R3-0203"
+    ],
+    "ordinal": 248,
+    "predecessor": "R3-0203",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4869,
+        "lines": 68,
+        "points": 178,
+        "output_bytes": 5198
+      },
+      "slices": [
+        {
+          "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 5174,
+          "end": 10043,
+          "blob_bytes": 23656,
+          "first_line": 89,
+          "last_line": 156,
+          "line_count": 68,
+          "workload": {
+            "bytes": 4869,
+            "lines": 68,
+            "points": 178,
+            "output_bytes": 5198
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 2,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4869,
+      "planned_lines": 68,
+      "continuation_dependencies": [
+        "R3-0203"
+      ],
+      "id": "R3-0204",
+      "predecessor": "R3-0203"
+    }
+  },
+  {
+    "id": "R3-0205",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 60,
+    "source_bytes": 3653,
+    "source_package": "R3-0205",
+    "continuation_dependencies": [
+      "R3-0204"
+    ],
+    "ordinal": 249,
+    "predecessor": "R3-0204",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3653,
+        "lines": 60,
+        "points": 146,
+        "output_bytes": 3953
+      },
+      "slices": [
+        {
+          "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 10043,
+          "end": 13696,
+          "blob_bytes": 23656,
+          "first_line": 157,
+          "last_line": 216,
+          "line_count": 60,
+          "workload": {
+            "bytes": 3653,
+            "lines": 60,
+            "points": 146,
+            "output_bytes": 3953
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3653,
+      "planned_lines": 60,
+      "continuation_dependencies": [
+        "R3-0204"
+      ],
+      "id": "R3-0205",
+      "predecessor": "R3-0204"
+    }
+  },
+  {
+    "id": "R3-0206",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 72,
+    "source_bytes": 4536,
+    "source_package": "R3-0206",
+    "continuation_dependencies": [
+      "R3-0205"
+    ],
+    "ordinal": 250,
+    "predecessor": "R3-0205",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4536,
+        "lines": 72,
+        "points": 179,
+        "output_bytes": 4896
+      },
+      "slices": [
+        {
+          "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 13696,
+          "end": 18232,
+          "blob_bytes": 23656,
+          "first_line": 217,
+          "last_line": 288,
+          "line_count": 72,
+          "workload": {
+            "bytes": 4536,
+            "lines": 72,
+            "points": 179,
+            "output_bytes": 4896
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 4,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4536,
+      "planned_lines": 72,
+      "continuation_dependencies": [
+        "R3-0205"
+      ],
+      "id": "R3-0206",
+      "predecessor": "R3-0205"
+    }
+  },
+  {
+    "id": "R3-0207",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 69,
+    "source_bytes": 3870,
+    "source_package": "R3-0207",
+    "continuation_dependencies": [
+      "R3-0206"
+    ],
+    "ordinal": 251,
+    "predecessor": "R3-0206",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3870,
+        "lines": 69,
+        "points": 172,
+        "output_bytes": 4215
+      },
+      "slices": [
+        {
+          "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 18232,
+          "end": 22102,
+          "blob_bytes": 23656,
+          "first_line": 289,
+          "last_line": 357,
+          "line_count": 69,
+          "workload": {
+            "bytes": 3870,
+            "lines": 69,
+            "points": 172,
+            "output_bytes": 4215
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 5,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3870,
+      "planned_lines": 69,
+      "continuation_dependencies": [
+        "R3-0206"
+      ],
+      "id": "R3-0207",
+      "predecessor": "R3-0206"
+    }
+  },
+  {
+    "id": "R3-0208",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 31,
+    "source_bytes": 1554,
+    "source_package": "R3-0208",
+    "continuation_dependencies": [
+      "R3-0207"
+    ],
+    "ordinal": 252,
+    "predecessor": "R3-0207",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1554,
+        "lines": 31,
+        "points": 60,
+        "output_bytes": 1709
+      },
+      "slices": [
+        {
+          "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 22102,
+          "end": 23656,
+          "blob_bytes": 23656,
+          "first_line": 358,
+          "last_line": 388,
+          "line_count": 31,
+          "workload": {
+            "bytes": 1554,
+            "lines": 31,
+            "points": 60,
+            "output_bytes": 1709
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 6,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1554,
+      "planned_lines": 31,
+      "continuation_dependencies": [
+        "R3-0207"
+      ],
+      "id": "R3-0208",
+      "predecessor": "R3-0207"
+    }
+  },
+  {
+    "id": "R3-0209",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 68,
+    "source_bytes": 3636,
+    "source_package": "R3-0209",
+    "continuation_dependencies": [],
+    "ordinal": 253,
+    "predecessor": "R3-0208",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3636,
+        "lines": 68,
+        "points": 141,
+        "output_bytes": 3899
+      },
+      "slices": [
+        {
+          "blob": "f673808105d49d69deed3690a1a225941bb73d9e",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_light_discovery.hpp",
+          "start": 0,
+          "end": 3636,
+          "blob_bytes": 3636,
+          "first_line": 1,
+          "last_line": 68,
+          "line_count": 68,
+          "workload": {
+            "bytes": 3636,
+            "lines": 68,
+            "points": 141,
+            "output_bytes": 3899
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3636,
+      "planned_lines": 68,
+      "continuation_dependencies": [],
+      "id": "R3-0209",
+      "predecessor": "R3-0208"
+    }
+  },
+  {
+    "id": "R3-0210",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 67,
+    "source_bytes": 3373,
+    "source_package": "R3-0210",
+    "continuation_dependencies": [],
+    "ordinal": 254,
+    "predecessor": "R3-0209",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3373,
+        "lines": 67,
+        "points": 126,
+        "output_bytes": 3632
+      },
+      "slices": [
+        {
+          "blob": "b2c305447628ac4185c47dabd5151ab6ca220d8c",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_light_state.hpp",
+          "start": 0,
+          "end": 3373,
+          "blob_bytes": 3373,
+          "first_line": 1,
+          "last_line": 67,
+          "line_count": 67,
+          "workload": {
+            "bytes": 3373,
+            "lines": 67,
+            "points": 126,
+            "output_bytes": 3632
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3373,
+      "planned_lines": 67,
+      "continuation_dependencies": [],
+      "id": "R3-0210",
+      "predecessor": "R3-0209"
+    }
+  },
+  {
+    "id": "R3-0211",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 88,
+    "source_bytes": 4439,
+    "source_package": "R3-0211",
+    "continuation_dependencies": [],
+    "ordinal": 255,
+    "predecessor": "R3-0210",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4439,
+        "lines": 88,
+        "points": 167,
+        "output_bytes": 4782
+      },
+      "slices": [
+        {
+          "blob": "8b47fd6603cf066499b043b7c24e758eadcd0c58",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_preset_discovery.hpp",
+          "start": 0,
+          "end": 4439,
+          "blob_bytes": 4439,
+          "first_line": 1,
+          "last_line": 88,
+          "line_count": 88,
+          "workload": {
+            "bytes": 4439,
+            "lines": 88,
+            "points": 167,
+            "output_bytes": 4782
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4439,
+      "planned_lines": 88,
+      "continuation_dependencies": [],
+      "id": "R3-0211",
+      "predecessor": "R3-0210"
+    }
+  },
+  {
+    "id": "R3-0212",
+    "kind": "READ",
+    "phase": "03",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 4785,
+    "source_package": "R3-0212",
+    "continuation_dependencies": [],
+    "ordinal": 256,
+    "predecessor": "R3-0211",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "03",
+      "group": "network",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4785,
+        "lines": 93,
+        "points": 153,
+        "output_bytes": 5148
+      },
+      "slices": [
+        {
+          "blob": "db48ac6b060215f1016e2b9f721f5635cbfa50ee",
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_publication.hpp",
+          "start": 0,
+          "end": 4785,
+          "blob_bytes": 7797,
+          "first_line": 1,
+          "last_line": 93,
+          "line_count": 93,
+          "workload": {
+            "bytes": 4785,
+            "lines": 93,
+            "points": 153,
+            "output_bytes": 5148
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4785,
+      "planned_lines": 93,
+      "continuation_dependencies": [],
+      "id": "R3-0212",
+      "predecessor": "R3-0211"
+    }
+  }
+]

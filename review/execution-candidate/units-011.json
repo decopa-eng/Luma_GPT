@@ -1,0 +1,735 @@
+[
+  {
+    "id": "R3-0137",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 29,
+    "source_bytes": 7005,
+    "source_package": "R3-0137",
+    "continuation_dependencies": [],
+    "ordinal": 161,
+    "predecessor": "R3-0136",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 7005,
+        "lines": 29,
+        "points": 74,
+        "output_bytes": 7112
+      },
+      "slices": [
+        {
+          "blob": "14bc632875883b631596f0d3739e05b6d72a147f",
+          "ref": "dev",
+          "path": "docs/adr/0067-native-callback-reentry-guard.md",
+          "start": 0,
+          "end": 7005,
+          "blob_bytes": 7005,
+          "first_line": 1,
+          "last_line": 29,
+          "line_count": 29,
+          "workload": {
+            "bytes": 7005,
+            "lines": 29,
+            "points": 74,
+            "output_bytes": 7112
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 7005,
+      "planned_lines": 29,
+      "continuation_dependencies": [],
+      "id": "R3-0137",
+      "predecessor": "R3-0136"
+    }
+  },
+  {
+    "id": "R3-0138",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 23,
+    "source_bytes": 5897,
+    "source_package": "R3-0138",
+    "continuation_dependencies": [],
+    "ordinal": 162,
+    "predecessor": "R3-0137",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5897,
+        "lines": 23,
+        "points": 62,
+        "output_bytes": 5980
+      },
+      "slices": [
+        {
+          "blob": "4716e987d7cb1dd53221c63ba9004782706acd14",
+          "ref": "dev",
+          "path": "docs/adr/0068-native-command-floor-postcondition.md",
+          "start": 0,
+          "end": 5897,
+          "blob_bytes": 5897,
+          "first_line": 1,
+          "last_line": 23,
+          "line_count": 23,
+          "workload": {
+            "bytes": 5897,
+            "lines": 23,
+            "points": 62,
+            "output_bytes": 5980
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5897,
+      "planned_lines": 23,
+      "continuation_dependencies": [],
+      "id": "R3-0138",
+      "predecessor": "R3-0137"
+    }
+  },
+  {
+    "id": "R3-0139",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 23,
+    "source_bytes": 6276,
+    "source_package": "R3-0139",
+    "continuation_dependencies": [],
+    "ordinal": 163,
+    "predecessor": "R3-0138",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6276,
+        "lines": 23,
+        "points": 63,
+        "output_bytes": 6359
+      },
+      "slices": [
+        {
+          "blob": "94889cd33c2d0abddd3ce416eb182c82127676ce",
+          "ref": "dev",
+          "path": "docs/adr/0069-native-discard-lease-exact-floor.md",
+          "start": 0,
+          "end": 6276,
+          "blob_bytes": 6276,
+          "first_line": 1,
+          "last_line": 23,
+          "line_count": 23,
+          "workload": {
+            "bytes": 6276,
+            "lines": 23,
+            "points": 63,
+            "output_bytes": 6359
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6276,
+      "planned_lines": 23,
+      "continuation_dependencies": [],
+      "id": "R3-0139",
+      "predecessor": "R3-0138"
+    }
+  },
+  {
+    "id": "R3-0140",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 39,
+    "source_bytes": 6816,
+    "source_package": "R3-0140",
+    "continuation_dependencies": [],
+    "ordinal": 164,
+    "predecessor": "R3-0139",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6816,
+        "lines": 39,
+        "points": 91,
+        "output_bytes": 6963
+      },
+      "slices": [
+        {
+          "blob": "3ee45fa7eedef20542e5ea14391f80851b134228",
+          "ref": "dev",
+          "path": "docs/adr/0070-native-receipt-assembly-coherence.md",
+          "start": 0,
+          "end": 6816,
+          "blob_bytes": 6816,
+          "first_line": 1,
+          "last_line": 39,
+          "line_count": 39,
+          "workload": {
+            "bytes": 6816,
+            "lines": 39,
+            "points": 91,
+            "output_bytes": 6963
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6816,
+      "planned_lines": 39,
+      "continuation_dependencies": [],
+      "id": "R3-0140",
+      "predecessor": "R3-0139"
+    }
+  },
+  {
+    "id": "R3-0141",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 30,
+    "source_bytes": 7395,
+    "source_package": "R3-0141",
+    "continuation_dependencies": [],
+    "ordinal": 165,
+    "predecessor": "R3-0140",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 7395,
+        "lines": 30,
+        "points": 75,
+        "output_bytes": 7506
+      },
+      "slices": [
+        {
+          "blob": "ba2add5750c2dc6e01296cadd913acc962b5bc22",
+          "ref": "dev",
+          "path": "docs/adr/0071-immutable-native-arrival-capture.md",
+          "start": 0,
+          "end": 7395,
+          "blob_bytes": 7395,
+          "first_line": 1,
+          "last_line": 30,
+          "line_count": 30,
+          "workload": {
+            "bytes": 7395,
+            "lines": 30,
+            "points": 75,
+            "output_bytes": 7506
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 7395,
+      "planned_lines": 30,
+      "continuation_dependencies": [],
+      "id": "R3-0141",
+      "predecessor": "R3-0140"
+    }
+  },
+  {
+    "id": "R3-0142",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 25,
+    "source_bytes": 5839,
+    "source_package": "R3-0142",
+    "continuation_dependencies": [],
+    "ordinal": 166,
+    "predecessor": "R3-0141",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5839,
+        "lines": 25,
+        "points": 60,
+        "output_bytes": 5930
+      },
+      "slices": [
+        {
+          "blob": "ba8f05afdd86abec498629e5bf7c1c613f04be13",
+          "ref": "dev",
+          "path": "docs/adr/0072-native-arrival-observation-assembly-lease.md",
+          "start": 0,
+          "end": 5839,
+          "blob_bytes": 5839,
+          "first_line": 1,
+          "last_line": 25,
+          "line_count": 25,
+          "workload": {
+            "bytes": 5839,
+            "lines": 25,
+            "points": 60,
+            "output_bytes": 5930
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5839,
+      "planned_lines": 25,
+      "continuation_dependencies": [],
+      "id": "R3-0142",
+      "predecessor": "R3-0141"
+    }
+  },
+  {
+    "id": "R3-0143",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 22,
+    "source_bytes": 5243,
+    "source_package": "R3-0143",
+    "continuation_dependencies": [],
+    "ordinal": 167,
+    "predecessor": "R3-0142",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5243,
+        "lines": 22,
+        "points": 54,
+        "output_bytes": 5322
+      },
+      "slices": [
+        {
+          "blob": "1b93e155812d30ee68fe53658db0dfefde98fecd",
+          "ref": "dev",
+          "path": "docs/adr/0073-native-birth-failure-ownership-veto.md",
+          "start": 0,
+          "end": 5243,
+          "blob_bytes": 5243,
+          "first_line": 1,
+          "last_line": 22,
+          "line_count": 22,
+          "workload": {
+            "bytes": 5243,
+            "lines": 22,
+            "points": 54,
+            "output_bytes": 5322
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5243,
+      "planned_lines": 22,
+      "continuation_dependencies": [],
+      "id": "R3-0143",
+      "predecessor": "R3-0142"
+    }
+  },
+  {
+    "id": "R3-0144",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 41,
+    "source_bytes": 8983,
+    "source_package": "R3-0144",
+    "continuation_dependencies": [],
+    "ordinal": 168,
+    "predecessor": "R3-0143",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8983,
+        "lines": 41,
+        "points": 94,
+        "output_bytes": 9129
+      },
+      "slices": [
+        {
+          "blob": "49568fcd2e6dc5ed0a816a2eaa0ca179a2505562",
+          "ref": "dev",
+          "path": "docs/adr/0074-native-birth-retry-root-regression-oracle.md",
+          "start": 0,
+          "end": 5479,
+          "blob_bytes": 5479,
+          "first_line": 1,
+          "last_line": 27,
+          "line_count": 27,
+          "workload": {
+            "bytes": 5479,
+            "lines": 27,
+            "points": 59,
+            "output_bytes": 5578
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        },
+        {
+          "blob": "a638fb08ffd7aa4e20cae9e39c7f7bbe1d735171",
+          "ref": "dev",
+          "path": "docs/adr/0075-native-callback-adversarial-host-regression.md",
+          "start": 0,
+          "end": 3504,
+          "blob_bytes": 3504,
+          "first_line": 1,
+          "last_line": 14,
+          "line_count": 14,
+          "workload": {
+            "bytes": 3504,
+            "lines": 14,
+            "points": 35,
+            "output_bytes": 3551
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8983,
+      "planned_lines": 41,
+      "continuation_dependencies": [],
+      "id": "R3-0144",
+      "predecessor": "R3-0143"
+    }
+  },
+  {
+    "id": "R3-0145",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 27,
+    "source_bytes": 5639,
+    "source_package": "R3-0145",
+    "continuation_dependencies": [],
+    "ordinal": 169,
+    "predecessor": "R3-0144",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5639,
+        "lines": 27,
+        "points": 65,
+        "output_bytes": 5738
+      },
+      "slices": [
+        {
+          "blob": "ccea7e8454647d73febc058bf38ec16717b5ec4d",
+          "ref": "dev",
+          "path": "docs/adr/0076-native-receive-terminal-self-retirement.md",
+          "start": 0,
+          "end": 5639,
+          "blob_bytes": 5639,
+          "first_line": 1,
+          "last_line": 27,
+          "line_count": 27,
+          "workload": {
+            "bytes": 5639,
+            "lines": 27,
+            "points": 65,
+            "output_bytes": 5738
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5639,
+      "planned_lines": 27,
+      "continuation_dependencies": [],
+      "id": "R3-0145",
+      "predecessor": "R3-0144"
+    }
+  },
+  {
+    "id": "R3-0146",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 24,
+    "source_bytes": 5232,
+    "source_package": "R3-0146",
+    "continuation_dependencies": [],
+    "ordinal": 170,
+    "predecessor": "R3-0145",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5232,
+        "lines": 24,
+        "points": 60,
+        "output_bytes": 5319
+      },
+      "slices": [
+        {
+          "blob": "1b3f5d7165d93bcb550bdc47b8fddae884f62ff3",
+          "ref": "dev",
+          "path": "docs/adr/0077-fragment-owner-closure-native-capture.md",
+          "start": 0,
+          "end": 5232,
+          "blob_bytes": 5232,
+          "first_line": 1,
+          "last_line": 24,
+          "line_count": 24,
+          "workload": {
+            "bytes": 5232,
+            "lines": 24,
+            "points": 60,
+            "output_bytes": 5319
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5232,
+      "planned_lines": 24,
+      "continuation_dependencies": [],
+      "id": "R3-0146",
+      "predecessor": "R3-0145"
+    }
+  },
+  {
+    "id": "R3-0147",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 23,
+    "source_bytes": 5233,
+    "source_package": "R3-0147",
+    "continuation_dependencies": [],
+    "ordinal": 171,
+    "predecessor": "R3-0146",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "02",
+      "group": "docs/adr",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5233,
+        "lines": 23,
+        "points": 62,
+        "output_bytes": 5316
+      },
+      "slices": [
+        {
+          "blob": "cd7274fbe82363159e9a321cebe5a90344040fcb",
+          "ref": "dev",
+          "path": "docs/adr/0078-native-owner-test-boundary-full-host-qualification.md",
+          "start": 0,
+          "end": 5233,
+          "blob_bytes": 5233,
+          "first_line": 1,
+          "last_line": 23,
+          "line_count": 23,
+          "workload": {
+            "bytes": 5233,
+            "lines": 23,
+            "points": 62,
+            "output_bytes": 5316
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5233,
+      "planned_lines": 23,
+      "continuation_dependencies": [],
+      "id": "R3-0147",
+      "predecessor": "R3-0146"
+    }
+  },
+  {
+    "id": "C-X17-001",
+    "kind": "CROSS",
+    "phase": "02",
+    "inputs": [
+      "R3-0001",
+      "R3-0052",
+      "R3-0053",
+      "R3-0054",
+      "R3-0055",
+      "R3-0056"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X17",
+    "question": "Trace security/privacy, provenance/license, consent, physical and release authorization gates.",
+    "ordinal": 172,
+    "predecessor": "R3-0147",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X17-002",
+    "kind": "CROSS",
+    "phase": "02",
+    "inputs": [
+      "R3-0059",
+      "R3-0066",
+      "R3-0096",
+      "R3-0097"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X17",
+    "question": "Trace security/privacy, provenance/license, consent, physical and release authorization gates.",
+    "ordinal": 173,
+    "predecessor": "C-X17-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X17-003",
+    "kind": "CROSS",
+    "phase": "02",
+    "inputs": [
+      "C-X17-001",
+      "C-X17-002"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X17",
+    "question": "Trace security/privacy, provenance/license, consent, physical and release authorization gates.",
+    "ordinal": 174,
+    "predecessor": "C-X17-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A02-001",
+    "kind": "ROLLUP",
+    "phase": "02",
+    "inputs": [
+      "R3-0061",
+      "R3-0062",
+      "R3-0063",
+      "R3-0064",
+      "R3-0065",
+      "R3-0066"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 175,
+    "predecessor": "C-X17-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A02-002",
+    "kind": "ROLLUP",
+    "phase": "02",
+    "inputs": [
+      "R3-0067",
+      "R3-0068",
+      "R3-0069",
+      "R3-0070",
+      "R3-0071",
+      "R3-0072"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 176,
+    "predecessor": "A02-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

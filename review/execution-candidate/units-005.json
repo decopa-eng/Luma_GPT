@@ -1,0 +1,463 @@
+[
+  {
+    "id": "R3-0056",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 19,
+    "source_bytes": 3998,
+    "source_package": "R3-0056",
+    "continuation_dependencies": [
+      "R3-0055"
+    ],
+    "ordinal": 65,
+    "predecessor": "R3-0055",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "foundation",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3998,
+        "lines": 19,
+        "points": 49,
+        "output_bytes": 4093
+      },
+      "slices": [
+        {
+          "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+          "ref": "dev",
+          "path": "docs/planning/BLOCKERS.md",
+          "start": 37998,
+          "end": 41996,
+          "blob_bytes": 41996,
+          "first_line": 160,
+          "last_line": 178,
+          "line_count": 19,
+          "workload": {
+            "bytes": 3998,
+            "lines": 19,
+            "points": 49,
+            "output_bytes": 4093
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 5,
+          "parts": 5,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3998,
+      "planned_lines": 19,
+      "continuation_dependencies": [
+        "R3-0055"
+      ],
+      "id": "R3-0056",
+      "predecessor": "R3-0055"
+    }
+  },
+  {
+    "id": "R3-0057",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 25,
+    "source_bytes": 9414,
+    "source_package": "R3-0057",
+    "continuation_dependencies": [],
+    "ordinal": 66,
+    "predecessor": "R3-0056",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "planning",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9414,
+        "lines": 25,
+        "points": 85,
+        "output_bytes": 9505
+      },
+      "slices": [
+        {
+          "blob": "829cd962b5b043d6e9f720ac0e4871d9b40d7857",
+          "ref": "dev",
+          "path": "docs/planning/DEPENDENCY_PROVENANCE_CANDIDATE.md",
+          "start": 0,
+          "end": 9414,
+          "blob_bytes": 18735,
+          "first_line": 1,
+          "last_line": 25,
+          "line_count": 25,
+          "workload": {
+            "bytes": 9414,
+            "lines": 25,
+            "points": 85,
+            "output_bytes": 9505
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9414,
+      "planned_lines": 25,
+      "continuation_dependencies": [],
+      "id": "R3-0057",
+      "predecessor": "R3-0056"
+    }
+  },
+  {
+    "id": "R3-0058",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 41,
+    "source_bytes": 9321,
+    "source_package": "R3-0058",
+    "continuation_dependencies": [
+      "R3-0057"
+    ],
+    "ordinal": 67,
+    "predecessor": "R3-0057",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "planning",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9321,
+        "lines": 41,
+        "points": 107,
+        "output_bytes": 9485
+      },
+      "slices": [
+        {
+          "blob": "829cd962b5b043d6e9f720ac0e4871d9b40d7857",
+          "ref": "dev",
+          "path": "docs/planning/DEPENDENCY_PROVENANCE_CANDIDATE.md",
+          "start": 9414,
+          "end": 18735,
+          "blob_bytes": 18735,
+          "first_line": 26,
+          "last_line": 66,
+          "line_count": 41,
+          "workload": {
+            "bytes": 9321,
+            "lines": 41,
+            "points": 107,
+            "output_bytes": 9485
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9321,
+      "planned_lines": 41,
+      "continuation_dependencies": [
+        "R3-0057"
+      ],
+      "id": "R3-0058",
+      "predecessor": "R3-0057"
+    }
+  },
+  {
+    "id": "R3-0059",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 50,
+    "source_bytes": 6396,
+    "source_package": "R3-0059",
+    "continuation_dependencies": [],
+    "ordinal": 68,
+    "predecessor": "R3-0058",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "01",
+      "group": "planning",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 6396,
+        "lines": 50,
+        "points": 100,
+        "output_bytes": 6587
+      },
+      "slices": [
+        {
+          "blob": "c09cf3195f15b5e8aeda63c3c8b137271f35d0a3",
+          "ref": "dev",
+          "path": "docs/planning/PROVENANCE.md",
+          "start": 0,
+          "end": 6396,
+          "blob_bytes": 6396,
+          "first_line": 1,
+          "last_line": 50,
+          "line_count": 50,
+          "workload": {
+            "bytes": 6396,
+            "lines": 50,
+            "points": 100,
+            "output_bytes": 6587
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 6396,
+      "planned_lines": 50,
+      "continuation_dependencies": [],
+      "id": "R3-0059",
+      "predecessor": "R3-0058"
+    }
+  },
+  {
+    "id": "C-X21-001",
+    "kind": "CROSS",
+    "phase": "01",
+    "inputs": [
+      "R3-0007",
+      "R3-0008",
+      "R3-0015",
+      "R3-0016",
+      "R3-0038",
+      "R3-0039"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X21",
+    "question": "Map feature priority, parity, deferred/rejected scope and work-package ownership.",
+    "ordinal": 69,
+    "predecessor": "R3-0059",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X21-002",
+    "kind": "CROSS",
+    "phase": "01",
+    "inputs": [
+      "R3-0040",
+      "R3-0041",
+      "R3-0042",
+      "R3-0043",
+      "R3-0044",
+      "R3-0045"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X21",
+    "question": "Map feature priority, parity, deferred/rejected scope and work-package ownership.",
+    "ordinal": 70,
+    "predecessor": "C-X21-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X21-003",
+    "kind": "CROSS",
+    "phase": "01",
+    "inputs": [
+      "R3-0046",
+      "R3-0047"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X21",
+    "question": "Map feature priority, parity, deferred/rejected scope and work-package ownership.",
+    "ordinal": 71,
+    "predecessor": "C-X21-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X21-004",
+    "kind": "CROSS",
+    "phase": "01",
+    "inputs": [
+      "C-X21-001",
+      "C-X21-002",
+      "C-X21-003"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X21",
+    "question": "Map feature priority, parity, deferred/rejected scope and work-package ownership.",
+    "ordinal": 72,
+    "predecessor": "C-X21-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-001",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0001",
+      "R3-0002",
+      "R3-0003",
+      "R3-0105",
+      "R3-0107",
+      "R3-0148"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 73,
+    "predecessor": "C-X21-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-002",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0004",
+      "R3-0005",
+      "R3-0100",
+      "R3-0006",
+      "R3-1022",
+      "R3-1014"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 74,
+    "predecessor": "A01-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-003",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-1015",
+      "R3-0103",
+      "R3-1023",
+      "R3-0007",
+      "R3-0008",
+      "R3-0009"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 75,
+    "predecessor": "A01-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-004",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0010",
+      "R3-0011",
+      "R3-0012",
+      "R3-0013",
+      "R3-0014",
+      "R3-0015"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 76,
+    "predecessor": "A01-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-005",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0016",
+      "R3-0017",
+      "R3-0018",
+      "R3-0019",
+      "R3-0020",
+      "R3-0021"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 77,
+    "predecessor": "A01-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-006",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0022",
+      "R3-0023",
+      "R3-0024",
+      "R3-0025",
+      "R3-0026",
+      "R3-0027"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 78,
+    "predecessor": "A01-005",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-007",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0028",
+      "R3-0029",
+      "R3-0030",
+      "R3-0031",
+      "R3-0032",
+      "R3-0033"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 79,
+    "predecessor": "A01-006",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-008",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0034",
+      "R3-0035",
+      "R3-0036",
+      "R3-0037",
+      "R3-0038",
+      "R3-0039"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 80,
+    "predecessor": "A01-007",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

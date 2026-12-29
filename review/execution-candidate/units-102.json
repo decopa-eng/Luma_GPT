@@ -1,0 +1,942 @@
+[
+  {
+    "id": "R3-1278",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 10,
+    "source_bytes": 9247,
+    "source_package": "R3-1278",
+    "continuation_dependencies": [
+      "R3-1277"
+    ],
+    "ordinal": 1617,
+    "predecessor": "R3-1277",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9247,
+        "lines": 10,
+        "points": 39,
+        "output_bytes": 9307
+      },
+      "slices": [
+        {
+          "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+          "ref": "validation",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 363926,
+          "end": 373173,
+          "blob_bytes": 426199,
+          "first_line": 1367,
+          "last_line": 1376,
+          "line_count": 10,
+          "workload": {
+            "bytes": 9247,
+            "lines": 10,
+            "points": 39,
+            "output_bytes": 9307
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 38,
+          "parts": 43,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9247,
+      "planned_lines": 10,
+      "continuation_dependencies": [
+        "R3-1277"
+      ],
+      "id": "R3-1278",
+      "predecessor": "R3-1277"
+    }
+  },
+  {
+    "id": "R3-1279",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 10,
+    "source_bytes": 9854,
+    "source_package": "R3-1279",
+    "continuation_dependencies": [
+      "R3-1278"
+    ],
+    "ordinal": 1618,
+    "predecessor": "R3-1278",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 9854,
+        "lines": 10,
+        "points": 39,
+        "output_bytes": 9914
+      },
+      "slices": [
+        {
+          "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+          "ref": "validation",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 373173,
+          "end": 383027,
+          "blob_bytes": 426199,
+          "first_line": 1377,
+          "last_line": 1386,
+          "line_count": 10,
+          "workload": {
+            "bytes": 9854,
+            "lines": 10,
+            "points": 39,
+            "output_bytes": 9914
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 39,
+          "parts": 43,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 9854,
+      "planned_lines": 10,
+      "continuation_dependencies": [
+        "R3-1278"
+      ],
+      "id": "R3-1279",
+      "predecessor": "R3-1278"
+    }
+  },
+  {
+    "id": "R3-1280",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 15,
+    "source_bytes": 11797,
+    "source_package": "R3-1280",
+    "continuation_dependencies": [
+      "R3-1279"
+    ],
+    "ordinal": 1619,
+    "predecessor": "R3-1279",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11797,
+        "lines": 15,
+        "points": 55,
+        "output_bytes": 11887
+      },
+      "slices": [
+        {
+          "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+          "ref": "validation",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 383027,
+          "end": 394824,
+          "blob_bytes": 426199,
+          "first_line": 1387,
+          "last_line": 1401,
+          "line_count": 15,
+          "workload": {
+            "bytes": 11797,
+            "lines": 15,
+            "points": 55,
+            "output_bytes": 11887
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 40,
+          "parts": 43,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11797,
+      "planned_lines": 15,
+      "continuation_dependencies": [
+        "R3-1279"
+      ],
+      "id": "R3-1280",
+      "predecessor": "R3-1279"
+    }
+  },
+  {
+    "id": "R3-1281",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 18,
+    "source_bytes": 11830,
+    "source_package": "R3-1281",
+    "continuation_dependencies": [
+      "R3-1280"
+    ],
+    "ordinal": 1620,
+    "predecessor": "R3-1280",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11830,
+        "lines": 18,
+        "points": 67,
+        "output_bytes": 11938
+      },
+      "slices": [
+        {
+          "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+          "ref": "validation",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 394824,
+          "end": 406654,
+          "blob_bytes": 426199,
+          "first_line": 1402,
+          "last_line": 1419,
+          "line_count": 18,
+          "workload": {
+            "bytes": 11830,
+            "lines": 18,
+            "points": 67,
+            "output_bytes": 11938
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 41,
+          "parts": 43,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11830,
+      "planned_lines": 18,
+      "continuation_dependencies": [
+        "R3-1280"
+      ],
+      "id": "R3-1281",
+      "predecessor": "R3-1280"
+    }
+  },
+  {
+    "id": "R3-1282",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 15,
+    "source_bytes": 11031,
+    "source_package": "R3-1282",
+    "continuation_dependencies": [
+      "R3-1281"
+    ],
+    "ordinal": 1621,
+    "predecessor": "R3-1281",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11031,
+        "lines": 15,
+        "points": 56,
+        "output_bytes": 11121
+      },
+      "slices": [
+        {
+          "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+          "ref": "validation",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 406654,
+          "end": 417685,
+          "blob_bytes": 426199,
+          "first_line": 1420,
+          "last_line": 1434,
+          "line_count": 15,
+          "workload": {
+            "bytes": 11031,
+            "lines": 15,
+            "points": 56,
+            "output_bytes": 11121
+          },
+          "end_boundary": "BEFORE_HEADING",
+          "continuation": true,
+          "part": 42,
+          "parts": 43,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11031,
+      "planned_lines": 15,
+      "continuation_dependencies": [
+        "R3-1281"
+      ],
+      "id": "R3-1282",
+      "predecessor": "R3-1281"
+    }
+  },
+  {
+    "id": "R3-1283",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 11,
+    "source_bytes": 8514,
+    "source_package": "R3-1283",
+    "continuation_dependencies": [
+      "R3-1282"
+    ],
+    "ordinal": 1622,
+    "predecessor": "R3-1282",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-docs/validation",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 8514,
+        "lines": 11,
+        "points": 45,
+        "output_bytes": 8580
+      },
+      "slices": [
+        {
+          "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+          "ref": "validation",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "start": 417685,
+          "end": 426199,
+          "blob_bytes": 426199,
+          "first_line": 1435,
+          "last_line": 1445,
+          "line_count": 11,
+          "workload": {
+            "bytes": 8514,
+            "lines": 11,
+            "points": 45,
+            "output_bytes": 8580
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 43,
+          "parts": 43,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 8514,
+      "planned_lines": 11,
+      "continuation_dependencies": [
+        "R3-1282"
+      ],
+      "id": "R3-1283",
+      "predecessor": "R3-1282"
+    }
+  },
+  {
+    "id": "R3-1284",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 30,
+    "source_bytes": 1481,
+    "source_package": "R3-1284",
+    "continuation_dependencies": [],
+    "ordinal": 1623,
+    "predecessor": "R3-1283",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 1481,
+        "lines": 30,
+        "points": 40,
+        "output_bytes": 1592
+      },
+      "slices": [
+        {
+          "blob": "7d191673be388a6f47320e138820a85af14b3d74",
+          "ref": "validation",
+          "path": "firmware/CMakeLists.txt",
+          "start": 0,
+          "end": 1481,
+          "blob_bytes": 1481,
+          "first_line": 1,
+          "last_line": 30,
+          "line_count": 30,
+          "workload": {
+            "bytes": 1481,
+            "lines": 30,
+            "points": 40,
+            "output_bytes": 1592
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 1481,
+      "planned_lines": 30,
+      "continuation_dependencies": [],
+      "id": "R3-1284",
+      "predecessor": "R3-1283"
+    }
+  },
+  {
+    "id": "R3-1285",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 40,
+    "source_bytes": 5186,
+    "source_package": "R3-1285",
+    "continuation_dependencies": [],
+    "ordinal": 1624,
+    "predecessor": "R3-1284",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-firmware",
+      "profile": "decision",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5186,
+        "lines": 40,
+        "points": 70,
+        "output_bytes": 5337
+      },
+      "slices": [
+        {
+          "blob": "6cb34dca145cbfaea72ee7ae985362c9e3e01f62",
+          "ref": "validation",
+          "path": "firmware/README.md",
+          "start": 0,
+          "end": 5186,
+          "blob_bytes": 5186,
+          "first_line": 1,
+          "last_line": 40,
+          "line_count": 40,
+          "workload": {
+            "bytes": 5186,
+            "lines": 40,
+            "points": 70,
+            "output_bytes": 5337
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5186,
+      "planned_lines": 40,
+      "continuation_dependencies": [],
+      "id": "R3-1285",
+      "predecessor": "R3-1284"
+    }
+  },
+  {
+    "id": "R3-1286",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 74,
+    "source_bytes": 3190,
+    "source_package": "R3-1286",
+    "continuation_dependencies": [],
+    "ordinal": 1625,
+    "predecessor": "R3-1285",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3190,
+        "lines": 74,
+        "points": 111,
+        "output_bytes": 3477
+      },
+      "slices": [
+        {
+          "blob": "9e225e39b63400197f8a2d00a6b62e1f9bb6d4e9",
+          "ref": "validation",
+          "path": "firmware/components/contracts/include/luma/contracts/device_capabilities.hpp",
+          "start": 0,
+          "end": 3190,
+          "blob_bytes": 3190,
+          "first_line": 1,
+          "last_line": 74,
+          "line_count": 74,
+          "workload": {
+            "bytes": 3190,
+            "lines": 74,
+            "points": 111,
+            "output_bytes": 3477
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3190,
+      "planned_lines": 74,
+      "continuation_dependencies": [],
+      "id": "R3-1286",
+      "predecessor": "R3-1285"
+    }
+  },
+  {
+    "id": "R3-1287",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 88,
+    "source_bytes": 5174,
+    "source_package": "R3-1287",
+    "continuation_dependencies": [],
+    "ordinal": 1626,
+    "predecessor": "R3-1286",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5174,
+        "lines": 88,
+        "points": 165,
+        "output_bytes": 5517
+      },
+      "slices": [
+        {
+          "blob": "79ce0d5ace16e03d35d3b456f511ff4f69c6c7d2",
+          "ref": "validation",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 0,
+          "end": 5174,
+          "blob_bytes": 23248,
+          "first_line": 1,
+          "last_line": 88,
+          "line_count": 88,
+          "workload": {
+            "bytes": 5174,
+            "lines": 88,
+            "points": 165,
+            "output_bytes": 5517
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5174,
+      "planned_lines": 88,
+      "continuation_dependencies": [],
+      "id": "R3-1287",
+      "predecessor": "R3-1286"
+    }
+  },
+  {
+    "id": "R3-1288",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 43,
+    "source_bytes": 2998,
+    "source_package": "R3-1288",
+    "continuation_dependencies": [
+      "R3-1287"
+    ],
+    "ordinal": 1627,
+    "predecessor": "R3-1287",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2998,
+        "lines": 43,
+        "points": 114,
+        "output_bytes": 3202
+      },
+      "slices": [
+        {
+          "blob": "79ce0d5ace16e03d35d3b456f511ff4f69c6c7d2",
+          "ref": "validation",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 5174,
+          "end": 8172,
+          "blob_bytes": 23248,
+          "first_line": 89,
+          "last_line": 131,
+          "line_count": 43,
+          "workload": {
+            "bytes": 2998,
+            "lines": 43,
+            "points": 114,
+            "output_bytes": 3202
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2998,
+      "planned_lines": 43,
+      "continuation_dependencies": [
+        "R3-1287"
+      ],
+      "id": "R3-1288",
+      "predecessor": "R3-1287"
+    }
+  },
+  {
+    "id": "R3-1289",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 64,
+    "source_bytes": 4177,
+    "source_package": "R3-1289",
+    "continuation_dependencies": [
+      "R3-1288"
+    ],
+    "ordinal": 1628,
+    "predecessor": "R3-1288",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4177,
+        "lines": 64,
+        "points": 177,
+        "output_bytes": 4497
+      },
+      "slices": [
+        {
+          "blob": "79ce0d5ace16e03d35d3b456f511ff4f69c6c7d2",
+          "ref": "validation",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 8172,
+          "end": 12349,
+          "blob_bytes": 23248,
+          "first_line": 132,
+          "last_line": 195,
+          "line_count": 64,
+          "workload": {
+            "bytes": 4177,
+            "lines": 64,
+            "points": 177,
+            "output_bytes": 4497
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 3,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4177,
+      "planned_lines": 64,
+      "continuation_dependencies": [
+        "R3-1288"
+      ],
+      "id": "R3-1289",
+      "predecessor": "R3-1288"
+    }
+  },
+  {
+    "id": "R3-1290",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 77,
+    "source_bytes": 4767,
+    "source_package": "R3-1290",
+    "continuation_dependencies": [
+      "R3-1289"
+    ],
+    "ordinal": 1629,
+    "predecessor": "R3-1289",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4767,
+        "lines": 77,
+        "points": 178,
+        "output_bytes": 5152
+      },
+      "slices": [
+        {
+          "blob": "79ce0d5ace16e03d35d3b456f511ff4f69c6c7d2",
+          "ref": "validation",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 12349,
+          "end": 17116,
+          "blob_bytes": 23248,
+          "first_line": 196,
+          "last_line": 272,
+          "line_count": 77,
+          "workload": {
+            "bytes": 4767,
+            "lines": 77,
+            "points": 178,
+            "output_bytes": 5152
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 4,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4767,
+      "planned_lines": 77,
+      "continuation_dependencies": [
+        "R3-1289"
+      ],
+      "id": "R3-1290",
+      "predecessor": "R3-1289"
+    }
+  },
+  {
+    "id": "R3-1291",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 57,
+    "source_bytes": 3009,
+    "source_package": "R3-1291",
+    "continuation_dependencies": [
+      "R3-1290"
+    ],
+    "ordinal": 1630,
+    "predecessor": "R3-1290",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3009,
+        "lines": 57,
+        "points": 135,
+        "output_bytes": 3294
+      },
+      "slices": [
+        {
+          "blob": "79ce0d5ace16e03d35d3b456f511ff4f69c6c7d2",
+          "ref": "validation",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 17116,
+          "end": 20125,
+          "blob_bytes": 23248,
+          "first_line": 273,
+          "last_line": 329,
+          "line_count": 57,
+          "workload": {
+            "bytes": 3009,
+            "lines": 57,
+            "points": 135,
+            "output_bytes": 3294
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 5,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3009,
+      "planned_lines": 57,
+      "continuation_dependencies": [
+        "R3-1290"
+      ],
+      "id": "R3-1291",
+      "predecessor": "R3-1290"
+    }
+  },
+  {
+    "id": "R3-1292",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 53,
+    "source_bytes": 3123,
+    "source_package": "R3-1292",
+    "continuation_dependencies": [
+      "R3-1291"
+    ],
+    "ordinal": 1631,
+    "predecessor": "R3-1291",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3123,
+        "lines": 53,
+        "points": 128,
+        "output_bytes": 3388
+      },
+      "slices": [
+        {
+          "blob": "79ce0d5ace16e03d35d3b456f511ff4f69c6c7d2",
+          "ref": "validation",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "start": 20125,
+          "end": 23248,
+          "blob_bytes": 23248,
+          "first_line": 330,
+          "last_line": 382,
+          "line_count": 53,
+          "workload": {
+            "bytes": 3123,
+            "lines": 53,
+            "points": 128,
+            "output_bytes": 3388
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 6,
+          "parts": 6,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3123,
+      "planned_lines": 53,
+      "continuation_dependencies": [
+        "R3-1291"
+      ],
+      "id": "R3-1292",
+      "predecessor": "R3-1291"
+    }
+  },
+  {
+    "id": "R3-1293",
+    "kind": "READ",
+    "phase": "09",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 91,
+    "source_bytes": 4636,
+    "source_package": "R3-1293",
+    "continuation_dependencies": [],
+    "ordinal": 1632,
+    "predecessor": "R3-1292",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "09",
+      "group": "validation-firmware",
+      "profile": "code",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4636,
+        "lines": 91,
+        "points": 151,
+        "output_bytes": 4991
+      },
+      "slices": [
+        {
+          "blob": "4db243e0883f7364a94c1ab9f01aa06542ca2396",
+          "ref": "validation",
+          "path": "firmware/components/network/include/luma/network/mqtt_publication.hpp",
+          "start": 0,
+          "end": 4636,
+          "blob_bytes": 7648,
+          "first_line": 1,
+          "last_line": 91,
+          "line_count": 91,
+          "workload": {
+            "bytes": 4636,
+            "lines": 91,
+            "points": 151,
+            "output_bytes": 4991
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4636,
+      "planned_lines": 91,
+      "continuation_dependencies": [],
+      "id": "R3-1293",
+      "predecessor": "R3-1292"
+    }
+  }
+]

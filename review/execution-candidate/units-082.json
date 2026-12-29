@@ -1,0 +1,665 @@
+[
+  {
+    "id": "A07-023",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "R3-1025",
+      "R3-1026",
+      "R3-1027",
+      "R3-1028",
+      "C-X16-003"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1297,
+    "predecessor": "A07-022",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-024",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "A07-001",
+      "A07-002",
+      "A07-003",
+      "A07-004",
+      "A07-005",
+      "A07-006"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1298,
+    "predecessor": "A07-023",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-025",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "A07-007",
+      "A07-008",
+      "A07-009",
+      "A07-010",
+      "A07-011",
+      "A07-012"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1299,
+    "predecessor": "A07-024",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-026",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "A07-013",
+      "A07-014",
+      "A07-015",
+      "A07-016",
+      "A07-017",
+      "A07-018"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1300,
+    "predecessor": "A07-025",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-027",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "A07-019",
+      "A07-020",
+      "A07-021",
+      "A07-022",
+      "A07-023"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1301,
+    "predecessor": "A07-026",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A07-028",
+    "kind": "ROLLUP",
+    "phase": "07",
+    "inputs": [
+      "A07-024",
+      "A07-025",
+      "A07-026",
+      "A07-027"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "ordinal": 1302,
+    "predecessor": "A07-027",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1029",
+    "kind": "GATE",
+    "phase": "07",
+    "inputs": [
+      "A07-028"
+    ],
+    "source_credit": 0,
+    "phase_read_count": 136,
+    "phase_cross_topics": [
+      "X16"
+    ],
+    "ordinal": 1303,
+    "predecessor": "A07-028",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1030",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 80,
+    "source_bytes": 12001,
+    "source_package": "R3-1030",
+    "continuation_dependencies": [],
+    "ordinal": 1304,
+    "predecessor": "R3-1029",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/planning",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 12001,
+        "lines": 80,
+        "points": 193,
+        "output_bytes": 12312
+      },
+      "slices": [
+        {
+          "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "ref": "dev",
+          "path": "docs/planning/PROGRESS.md",
+          "start": 0,
+          "end": 12001,
+          "blob_bytes": 158697,
+          "first_line": 1,
+          "last_line": 80,
+          "line_count": 80,
+          "workload": {
+            "bytes": 12001,
+            "lines": 80,
+            "points": 193,
+            "output_bytes": 12312
+          },
+          "end_boundary": "BLANK",
+          "continuation": false,
+          "part": 1,
+          "parts": 14,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 12001,
+      "planned_lines": 80,
+      "continuation_dependencies": [],
+      "id": "R3-1030",
+      "predecessor": "R3-1029"
+    }
+  },
+  {
+    "id": "R3-1031",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 25,
+    "source_bytes": 11240,
+    "source_package": "R3-1031",
+    "continuation_dependencies": [
+      "R3-1030"
+    ],
+    "ordinal": 1305,
+    "predecessor": "R3-1030",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/planning",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11240,
+        "lines": 25,
+        "points": 82,
+        "output_bytes": 11346
+      },
+      "slices": [
+        {
+          "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "ref": "dev",
+          "path": "docs/planning/PROGRESS.md",
+          "start": 12001,
+          "end": 23241,
+          "blob_bytes": 158697,
+          "first_line": 81,
+          "last_line": 105,
+          "line_count": 25,
+          "workload": {
+            "bytes": 11240,
+            "lines": 25,
+            "points": 82,
+            "output_bytes": 11346
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 2,
+          "parts": 14,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11240,
+      "planned_lines": 25,
+      "continuation_dependencies": [
+        "R3-1030"
+      ],
+      "id": "R3-1031",
+      "predecessor": "R3-1030"
+    }
+  },
+  {
+    "id": "R3-1032",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 42,
+    "source_bytes": 11711,
+    "source_package": "R3-1032",
+    "continuation_dependencies": [
+      "R3-1031"
+    ],
+    "ordinal": 1306,
+    "predecessor": "R3-1031",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/planning",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11711,
+        "lines": 42,
+        "points": 91,
+        "output_bytes": 11921
+      },
+      "slices": [
+        {
+          "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "ref": "dev",
+          "path": "docs/planning/PROGRESS.md",
+          "start": 23241,
+          "end": 34952,
+          "blob_bytes": 158697,
+          "first_line": 106,
+          "last_line": 147,
+          "line_count": 42,
+          "workload": {
+            "bytes": 11711,
+            "lines": 42,
+            "points": 91,
+            "output_bytes": 11921
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 3,
+          "parts": 14,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11711,
+      "planned_lines": 42,
+      "continuation_dependencies": [
+        "R3-1031"
+      ],
+      "id": "R3-1032",
+      "predecessor": "R3-1031"
+    }
+  },
+  {
+    "id": "R3-1033",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 29,
+    "source_bytes": 10894,
+    "source_package": "R3-1033",
+    "continuation_dependencies": [
+      "R3-1032"
+    ],
+    "ordinal": 1307,
+    "predecessor": "R3-1032",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/planning",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 10894,
+        "lines": 29,
+        "points": 69,
+        "output_bytes": 11039
+      },
+      "slices": [
+        {
+          "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "ref": "dev",
+          "path": "docs/planning/PROGRESS.md",
+          "start": 34952,
+          "end": 45846,
+          "blob_bytes": 158697,
+          "first_line": 148,
+          "last_line": 176,
+          "line_count": 29,
+          "workload": {
+            "bytes": 10894,
+            "lines": 29,
+            "points": 69,
+            "output_bytes": 11039
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 4,
+          "parts": 14,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 10894,
+      "planned_lines": 29,
+      "continuation_dependencies": [
+        "R3-1032"
+      ],
+      "id": "R3-1033",
+      "predecessor": "R3-1032"
+    }
+  },
+  {
+    "id": "R3-1034",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 24,
+    "source_bytes": 11683,
+    "source_package": "R3-1034",
+    "continuation_dependencies": [
+      "R3-1033"
+    ],
+    "ordinal": 1308,
+    "predecessor": "R3-1033",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/planning",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11683,
+        "lines": 24,
+        "points": 78,
+        "output_bytes": 11803
+      },
+      "slices": [
+        {
+          "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "ref": "dev",
+          "path": "docs/planning/PROGRESS.md",
+          "start": 45846,
+          "end": 57529,
+          "blob_bytes": 158697,
+          "first_line": 177,
+          "last_line": 200,
+          "line_count": 24,
+          "workload": {
+            "bytes": 11683,
+            "lines": 24,
+            "points": 78,
+            "output_bytes": 11803
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 5,
+          "parts": 14,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11683,
+      "planned_lines": 24,
+      "continuation_dependencies": [
+        "R3-1033"
+      ],
+      "id": "R3-1034",
+      "predecessor": "R3-1033"
+    }
+  },
+  {
+    "id": "R3-1035",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 30,
+    "source_bytes": 11690,
+    "source_package": "R3-1035",
+    "continuation_dependencies": [
+      "R3-1034"
+    ],
+    "ordinal": 1309,
+    "predecessor": "R3-1034",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/planning",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11690,
+        "lines": 30,
+        "points": 99,
+        "output_bytes": 11840
+      },
+      "slices": [
+        {
+          "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "ref": "dev",
+          "path": "docs/planning/PROGRESS.md",
+          "start": 57529,
+          "end": 69219,
+          "blob_bytes": 158697,
+          "first_line": 201,
+          "last_line": 230,
+          "line_count": 30,
+          "workload": {
+            "bytes": 11690,
+            "lines": 30,
+            "points": 99,
+            "output_bytes": 11840
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 6,
+          "parts": 14,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11690,
+      "planned_lines": 30,
+      "continuation_dependencies": [
+        "R3-1034"
+      ],
+      "id": "R3-1035",
+      "predecessor": "R3-1034"
+    }
+  },
+  {
+    "id": "R3-1036",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 26,
+    "source_bytes": 11298,
+    "source_package": "R3-1036",
+    "continuation_dependencies": [
+      "R3-1035"
+    ],
+    "ordinal": 1310,
+    "predecessor": "R3-1035",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/planning",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 11298,
+        "lines": 26,
+        "points": 84,
+        "output_bytes": 11428
+      },
+      "slices": [
+        {
+          "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "ref": "dev",
+          "path": "docs/planning/PROGRESS.md",
+          "start": 69219,
+          "end": 80517,
+          "blob_bytes": 158697,
+          "first_line": 231,
+          "last_line": 256,
+          "line_count": 26,
+          "workload": {
+            "bytes": 11298,
+            "lines": 26,
+            "points": 84,
+            "output_bytes": 11428
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 7,
+          "parts": 14,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 11298,
+      "planned_lines": 26,
+      "continuation_dependencies": [
+        "R3-1035"
+      ],
+      "id": "R3-1036",
+      "predecessor": "R3-1035"
+    }
+  },
+  {
+    "id": "R3-1037",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 28,
+    "source_bytes": 12101,
+    "source_package": "R3-1037",
+    "continuation_dependencies": [
+      "R3-1036"
+    ],
+    "ordinal": 1311,
+    "predecessor": "R3-1036",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/planning",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 12101,
+        "lines": 28,
+        "points": 93,
+        "output_bytes": 12241
+      },
+      "slices": [
+        {
+          "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "ref": "dev",
+          "path": "docs/planning/PROGRESS.md",
+          "start": 80517,
+          "end": 92618,
+          "blob_bytes": 158697,
+          "first_line": 257,
+          "last_line": 284,
+          "line_count": 28,
+          "workload": {
+            "bytes": 12101,
+            "lines": 28,
+            "points": 93,
+            "output_bytes": 12241
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 8,
+          "parts": 14,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 12101,
+      "planned_lines": 28,
+      "continuation_dependencies": [
+        "R3-1036"
+      ],
+      "id": "R3-1037",
+      "predecessor": "R3-1036"
+    }
+  },
+  {
+    "id": "R3-1038",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 31,
+    "source_bytes": 12216,
+    "source_package": "R3-1038",
+    "continuation_dependencies": [
+      "R3-1037"
+    ],
+    "ordinal": 1312,
+    "predecessor": "R3-1037",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "08",
+      "group": "docs/planning",
+      "profile": "history",
+      "kind": "READ",
+      "workload": {
+        "bytes": 12216,
+        "lines": 31,
+        "points": 93,
+        "output_bytes": 12371
+      },
+      "slices": [
+        {
+          "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "ref": "dev",
+          "path": "docs/planning/PROGRESS.md",
+          "start": 92618,
+          "end": 104834,
+          "blob_bytes": 158697,
+          "first_line": 285,
+          "last_line": 315,
+          "line_count": 31,
+          "workload": {
+            "bytes": 12216,
+            "lines": 31,
+            "points": 93,
+            "output_bytes": 12371
+          },
+          "end_boundary": "BLANK",
+          "continuation": true,
+          "part": 9,
+          "parts": 14,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 12216,
+      "planned_lines": 31,
+      "continuation_dependencies": [
+        "R3-1037"
+      ],
+      "id": "R3-1038",
+      "predecessor": "R3-1037"
+    }
+  }
+]

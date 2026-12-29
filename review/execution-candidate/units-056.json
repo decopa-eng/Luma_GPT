@@ -1,0 +1,930 @@
+[
+  {
+    "id": "R3-0728",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 68,
+    "source_bytes": 4724,
+    "source_package": "R3-0728",
+    "continuation_dependencies": [],
+    "ordinal": 881,
+    "predecessor": "R3-0727",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4724,
+        "lines": 68,
+        "points": 140,
+        "output_bytes": 4987
+      },
+      "slices": [
+        {
+          "blob": "29140e6c6fb92634349cbb201482c2a0e91c9b05",
+          "ref": "dev",
+          "path": "tests/unit/independent_segments_test.cpp",
+          "start": 0,
+          "end": 4724,
+          "blob_bytes": 4724,
+          "first_line": 1,
+          "last_line": 68,
+          "line_count": 68,
+          "workload": {
+            "bytes": 4724,
+            "lines": 68,
+            "points": 140,
+            "output_bytes": 4987
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4724,
+      "planned_lines": 68,
+      "continuation_dependencies": [],
+      "id": "R3-0728",
+      "predecessor": "R3-0727"
+    }
+  },
+  {
+    "id": "R3-0729",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 86,
+    "source_bytes": 5349,
+    "source_package": "R3-0729",
+    "continuation_dependencies": [],
+    "ordinal": 882,
+    "predecessor": "R3-0728",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5349,
+        "lines": 86,
+        "points": 180,
+        "output_bytes": 5684
+      },
+      "slices": [
+        {
+          "blob": "e673f09e7bef5b9b39c955730705aca046a532ef",
+          "ref": "dev",
+          "path": "tests/unit/intent_journal_fixture.hpp",
+          "start": 0,
+          "end": 5349,
+          "blob_bytes": 9321,
+          "first_line": 1,
+          "last_line": 86,
+          "line_count": 86,
+          "workload": {
+            "bytes": 5349,
+            "lines": 86,
+            "points": 180,
+            "output_bytes": 5684
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5349,
+      "planned_lines": 86,
+      "continuation_dependencies": [],
+      "id": "R3-0729",
+      "predecessor": "R3-0728"
+    }
+  },
+  {
+    "id": "R3-0730",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 51,
+    "source_bytes": 3972,
+    "source_package": "R3-0730",
+    "continuation_dependencies": [
+      "R3-0729"
+    ],
+    "ordinal": 883,
+    "predecessor": "R3-0729",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3972,
+        "lines": 51,
+        "points": 132,
+        "output_bytes": 4214
+      },
+      "slices": [
+        {
+          "blob": "e673f09e7bef5b9b39c955730705aca046a532ef",
+          "ref": "dev",
+          "path": "tests/unit/intent_journal_fixture.hpp",
+          "start": 5349,
+          "end": 9321,
+          "blob_bytes": 9321,
+          "first_line": 87,
+          "last_line": 137,
+          "line_count": 51,
+          "workload": {
+            "bytes": 3972,
+            "lines": 51,
+            "points": 132,
+            "output_bytes": 4214
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3972,
+      "planned_lines": 51,
+      "continuation_dependencies": [
+        "R3-0729"
+      ],
+      "id": "R3-0730",
+      "predecessor": "R3-0729"
+    }
+  },
+  {
+    "id": "R3-0731",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 83,
+    "source_bytes": 5286,
+    "source_package": "R3-0731",
+    "continuation_dependencies": [],
+    "ordinal": 884,
+    "predecessor": "R3-0730",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5286,
+        "lines": 83,
+        "points": 177,
+        "output_bytes": 5609
+      },
+      "slices": [
+        {
+          "blob": "9ddf473566825004b322719ebbcc803c172461ed",
+          "ref": "dev",
+          "path": "tests/unit/intent_journal_ota_fixture.hpp",
+          "start": 0,
+          "end": 5286,
+          "blob_bytes": 13439,
+          "first_line": 1,
+          "last_line": 83,
+          "line_count": 83,
+          "workload": {
+            "bytes": 5286,
+            "lines": 83,
+            "points": 177,
+            "output_bytes": 5609
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5286,
+      "planned_lines": 83,
+      "continuation_dependencies": [],
+      "id": "R3-0731",
+      "predecessor": "R3-0730"
+    }
+  },
+  {
+    "id": "R3-0732",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 64,
+    "source_bytes": 4829,
+    "source_package": "R3-0732",
+    "continuation_dependencies": [
+      "R3-0731"
+    ],
+    "ordinal": 885,
+    "predecessor": "R3-0731",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4829,
+        "lines": 64,
+        "points": 175,
+        "output_bytes": 5133
+      },
+      "slices": [
+        {
+          "blob": "9ddf473566825004b322719ebbcc803c172461ed",
+          "ref": "dev",
+          "path": "tests/unit/intent_journal_ota_fixture.hpp",
+          "start": 5286,
+          "end": 10115,
+          "blob_bytes": 13439,
+          "first_line": 84,
+          "last_line": 147,
+          "line_count": 64,
+          "workload": {
+            "bytes": 4829,
+            "lines": 64,
+            "points": 175,
+            "output_bytes": 5133
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4829,
+      "planned_lines": 64,
+      "continuation_dependencies": [
+        "R3-0731"
+      ],
+      "id": "R3-0732",
+      "predecessor": "R3-0731"
+    }
+  },
+  {
+    "id": "R3-0733",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 47,
+    "source_bytes": 3324,
+    "source_package": "R3-0733",
+    "continuation_dependencies": [
+      "R3-0732"
+    ],
+    "ordinal": 886,
+    "predecessor": "R3-0732",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3324,
+        "lines": 47,
+        "points": 129,
+        "output_bytes": 3559
+      },
+      "slices": [
+        {
+          "blob": "9ddf473566825004b322719ebbcc803c172461ed",
+          "ref": "dev",
+          "path": "tests/unit/intent_journal_ota_fixture.hpp",
+          "start": 10115,
+          "end": 13439,
+          "blob_bytes": 13439,
+          "first_line": 148,
+          "last_line": 194,
+          "line_count": 47,
+          "workload": {
+            "bytes": 3324,
+            "lines": 47,
+            "points": 129,
+            "output_bytes": 3559
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3324,
+      "planned_lines": 47,
+      "continuation_dependencies": [
+        "R3-0732"
+      ],
+      "id": "R3-0733",
+      "predecessor": "R3-0732"
+    }
+  },
+  {
+    "id": "R3-0734",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 60,
+    "source_bytes": 5013,
+    "source_package": "R3-0734",
+    "continuation_dependencies": [],
+    "ordinal": 887,
+    "predecessor": "R3-0733",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5013,
+        "lines": 60,
+        "points": 170,
+        "output_bytes": 5244
+      },
+      "slices": [
+        {
+          "blob": "93690fcca812babdac6d02eded6c6c542450c6ed",
+          "ref": "dev",
+          "path": "tests/unit/intent_journal_ota_test.cpp",
+          "start": 0,
+          "end": 5013,
+          "blob_bytes": 5013,
+          "first_line": 1,
+          "last_line": 60,
+          "line_count": 60,
+          "workload": {
+            "bytes": 5013,
+            "lines": 60,
+            "points": 170,
+            "output_bytes": 5244
+          },
+          "end_boundary": "FILE_END",
+          "continuation": false,
+          "part": 1,
+          "parts": 1,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5013,
+      "planned_lines": 60,
+      "continuation_dependencies": [],
+      "id": "R3-0734",
+      "predecessor": "R3-0733"
+    }
+  },
+  {
+    "id": "R3-0735",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 40,
+    "source_bytes": 3367,
+    "source_package": "R3-0735",
+    "continuation_dependencies": [],
+    "ordinal": 888,
+    "predecessor": "R3-0734",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3367,
+        "lines": 40,
+        "points": 132,
+        "output_bytes": 3518
+      },
+      "slices": [
+        {
+          "blob": "ee66108f7a28ed69cb405cec7bd10eb246ed3ca8",
+          "ref": "dev",
+          "path": "tests/unit/intent_journal_test.cpp",
+          "start": 0,
+          "end": 3367,
+          "blob_bytes": 12044,
+          "first_line": 1,
+          "last_line": 40,
+          "line_count": 40,
+          "workload": {
+            "bytes": 3367,
+            "lines": 40,
+            "points": 132,
+            "output_bytes": 3518
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3367,
+      "planned_lines": 40,
+      "continuation_dependencies": [],
+      "id": "R3-0735",
+      "predecessor": "R3-0734"
+    }
+  },
+  {
+    "id": "R3-0736",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 69,
+    "source_bytes": 5698,
+    "source_package": "R3-0736",
+    "continuation_dependencies": [
+      "R3-0735"
+    ],
+    "ordinal": 889,
+    "predecessor": "R3-0735",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5698,
+        "lines": 69,
+        "points": 190,
+        "output_bytes": 5984
+      },
+      "slices": [
+        {
+          "blob": "ee66108f7a28ed69cb405cec7bd10eb246ed3ca8",
+          "ref": "dev",
+          "path": "tests/unit/intent_journal_test.cpp",
+          "start": 3367,
+          "end": 9065,
+          "blob_bytes": 12044,
+          "first_line": 41,
+          "last_line": 109,
+          "line_count": 69,
+          "workload": {
+            "bytes": 5698,
+            "lines": 69,
+            "points": 190,
+            "output_bytes": 5984
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 2,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5698,
+      "planned_lines": 69,
+      "continuation_dependencies": [
+        "R3-0735"
+      ],
+      "id": "R3-0736",
+      "predecessor": "R3-0735"
+    }
+  },
+  {
+    "id": "R3-0737",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 32,
+    "source_bytes": 2979,
+    "source_package": "R3-0737",
+    "continuation_dependencies": [
+      "R3-0736"
+    ],
+    "ordinal": 890,
+    "predecessor": "R3-0736",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2979,
+        "lines": 32,
+        "points": 92,
+        "output_bytes": 3139
+      },
+      "slices": [
+        {
+          "blob": "ee66108f7a28ed69cb405cec7bd10eb246ed3ca8",
+          "ref": "dev",
+          "path": "tests/unit/intent_journal_test.cpp",
+          "start": 9065,
+          "end": 12044,
+          "blob_bytes": 12044,
+          "first_line": 110,
+          "last_line": 141,
+          "line_count": 32,
+          "workload": {
+            "bytes": 2979,
+            "lines": 32,
+            "points": 92,
+            "output_bytes": 3139
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 3,
+          "parts": 3,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2979,
+      "planned_lines": 32,
+      "continuation_dependencies": [
+        "R3-0736"
+      ],
+      "id": "R3-0737",
+      "predecessor": "R3-0736"
+    }
+  },
+  {
+    "id": "R3-0738",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 66,
+    "source_bytes": 4335,
+    "source_package": "R3-0738",
+    "continuation_dependencies": [],
+    "ordinal": 891,
+    "predecessor": "R3-0737",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4335,
+        "lines": 66,
+        "points": 188,
+        "output_bytes": 4590
+      },
+      "slices": [
+        {
+          "blob": "e9328436db416f6b5f7044665577a65c5f87da83",
+          "ref": "dev",
+          "path": "tests/unit/light_intent_owner_test.cpp",
+          "start": 0,
+          "end": 4335,
+          "blob_bytes": 6410,
+          "first_line": 1,
+          "last_line": 66,
+          "line_count": 66,
+          "workload": {
+            "bytes": 4335,
+            "lines": 66,
+            "points": 188,
+            "output_bytes": 4590
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4335,
+      "planned_lines": 66,
+      "continuation_dependencies": [],
+      "id": "R3-0738",
+      "predecessor": "R3-0737"
+    }
+  },
+  {
+    "id": "R3-0739",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 31,
+    "source_bytes": 2075,
+    "source_package": "R3-0739",
+    "continuation_dependencies": [
+      "R3-0738"
+    ],
+    "ordinal": 892,
+    "predecessor": "R3-0738",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 2075,
+        "lines": 31,
+        "points": 92,
+        "output_bytes": 2199
+      },
+      "slices": [
+        {
+          "blob": "e9328436db416f6b5f7044665577a65c5f87da83",
+          "ref": "dev",
+          "path": "tests/unit/light_intent_owner_test.cpp",
+          "start": 4335,
+          "end": 6410,
+          "blob_bytes": 6410,
+          "first_line": 67,
+          "last_line": 97,
+          "line_count": 31,
+          "workload": {
+            "bytes": 2075,
+            "lines": 31,
+            "points": 92,
+            "output_bytes": 2199
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 2075,
+      "planned_lines": 31,
+      "continuation_dependencies": [
+        "R3-0738"
+      ],
+      "id": "R3-0739",
+      "predecessor": "R3-0738"
+    }
+  },
+  {
+    "id": "R3-0740",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 76,
+    "source_bytes": 4919,
+    "source_package": "R3-0740",
+    "continuation_dependencies": [],
+    "ordinal": 893,
+    "predecessor": "R3-0739",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 4919,
+        "lines": 76,
+        "points": 188,
+        "output_bytes": 5214
+      },
+      "slices": [
+        {
+          "blob": "42d4770f1633c25840b48f98b17422796d94ef8a",
+          "ref": "dev",
+          "path": "tests/unit/light_scene_owner_test.cpp",
+          "start": 0,
+          "end": 4919,
+          "blob_bytes": 5793,
+          "first_line": 1,
+          "last_line": 76,
+          "line_count": 76,
+          "workload": {
+            "bytes": 4919,
+            "lines": 76,
+            "points": 188,
+            "output_bytes": 5214
+          },
+          "end_boundary": "CLOSING_BRACE_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 4919,
+      "planned_lines": 76,
+      "continuation_dependencies": [],
+      "id": "R3-0740",
+      "predecessor": "R3-0739"
+    }
+  },
+  {
+    "id": "R3-0741",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 11,
+    "source_bytes": 874,
+    "source_package": "R3-0741",
+    "continuation_dependencies": [
+      "R3-0740"
+    ],
+    "ordinal": 894,
+    "predecessor": "R3-0740",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 874,
+        "lines": 11,
+        "points": 29,
+        "output_bytes": 918
+      },
+      "slices": [
+        {
+          "blob": "42d4770f1633c25840b48f98b17422796d94ef8a",
+          "ref": "dev",
+          "path": "tests/unit/light_scene_owner_test.cpp",
+          "start": 4919,
+          "end": 5793,
+          "blob_bytes": 5793,
+          "first_line": 77,
+          "last_line": 87,
+          "line_count": 11,
+          "workload": {
+            "bytes": 874,
+            "lines": 11,
+            "points": 29,
+            "output_bytes": 918
+          },
+          "end_boundary": "FILE_END",
+          "continuation": true,
+          "part": 2,
+          "parts": 2,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 874,
+      "planned_lines": 11,
+      "continuation_dependencies": [
+        "R3-0740"
+      ],
+      "id": "R3-0741",
+      "predecessor": "R3-0740"
+    }
+  },
+  {
+    "id": "R3-0742",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 55,
+    "source_bytes": 3100,
+    "source_package": "R3-0742",
+    "continuation_dependencies": [],
+    "ordinal": 895,
+    "predecessor": "R3-0741",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 3100,
+        "lines": 55,
+        "points": 103,
+        "output_bytes": 3311
+      },
+      "slices": [
+        {
+          "blob": "b0794cdb035e377ab487394c3b9c2ff493dadd01",
+          "ref": "dev",
+          "path": "tests/unit/mqtt_bootstrap_test.cpp",
+          "start": 0,
+          "end": 3100,
+          "blob_bytes": 16560,
+          "first_line": 1,
+          "last_line": 55,
+          "line_count": 55,
+          "workload": {
+            "bytes": 3100,
+            "lines": 55,
+            "points": 103,
+            "output_bytes": 3311
+          },
+          "end_boundary": "DECLARATION_HINT",
+          "continuation": false,
+          "part": 1,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 3100,
+      "planned_lines": 55,
+      "continuation_dependencies": [],
+      "id": "R3-0742",
+      "predecessor": "R3-0741"
+    }
+  },
+  {
+    "id": "R3-0743",
+    "kind": "READ",
+    "phase": "06",
+    "profile": "test",
+    "inputs": [],
+    "source_credit": 51,
+    "source_bytes": 5741,
+    "source_package": "R3-0743",
+    "continuation_dependencies": [
+      "R3-0742"
+    ],
+    "ordinal": 896,
+    "predecessor": "R3-0742",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096,
+    "source": {
+      "phase": "06",
+      "group": "tests/unit",
+      "profile": "test",
+      "kind": "READ",
+      "workload": {
+        "bytes": 5741,
+        "lines": 51,
+        "points": 188,
+        "output_bytes": 5952
+      },
+      "slices": [
+        {
+          "blob": "b0794cdb035e377ab487394c3b9c2ff493dadd01",
+          "ref": "dev",
+          "path": "tests/unit/mqtt_bootstrap_test.cpp",
+          "start": 3100,
+          "end": 8841,
+          "blob_bytes": 16560,
+          "first_line": 56,
+          "last_line": 106,
+          "line_count": 51,
+          "workload": {
+            "bytes": 5741,
+            "lines": 51,
+            "points": 188,
+            "output_bytes": 5952
+          },
+          "end_boundary": "EXACT_LINE_CONTINUATION",
+          "continuation": true,
+          "part": 2,
+          "parts": 4,
+          "alias_paths": []
+        }
+      ],
+      "planned_bytes": 5741,
+      "planned_lines": 51,
+      "continuation_dependencies": [
+        "R3-0742"
+      ],
+      "id": "R3-0743",
+      "predecessor": "R3-0742"
+    }
+  }
+]

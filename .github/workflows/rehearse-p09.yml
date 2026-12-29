@@ -1,0 +1,32 @@
+name: LUMA isolated full workflow rehearsal P09
+on:
+  push:
+    branches: [main]
+    paths: ['review/preparation/requests/P09.json']
+permissions:
+  contents: read
+concurrency:
+  group: luma-gpt-p09
+  cancel-in-progress: false
+jobs:
+  rehearse:
+    if: github.repository == 'decopa-eng/Luma_GPT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Run isolated real-source workflow and affected regression only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init work
+          cd work
+          git remote add origin https://github.com/decopa-eng/Luma_GPT.git
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git fetch --no-tags --depth=1 origin bb2d661833d1017ec67851d3490223ba887fccfc
+          export PYTHONDONTWRITEBYTECODE=1
+          unset PYTHONOPTIMIZE
+          python3 tools/test_review_progress.py
+          python3 tools/rehearse_review.py .
+          python3 tools/review_gateway.py . status --forecast 100

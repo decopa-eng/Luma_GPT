@@ -166,7 +166,13 @@ def transaction(root,base_head,request):
             ev['reason']=request['reason'];attempt(action,ev['reason'])
             s['claim']=None;s['status']=action
         else:
-            r=request['record'];notes=request['notes'].encode('utf-8');raw=encoded(r)
+            r=copy.deepcopy(request['record']);notes=request['notes'].encode('utf-8')
+            if request.get('derive_mechanical_fields') is True:
+                from review_progress import completion_fields
+                for k,v in completion_fields(schedule,rows,entries,read_record,r).items():
+                    require(k not in r or r[k]==v,'provided mechanical field differs: '+k)
+                    r[k]=v
+            raw=encoded(r)
             require(r.get('claim_id')==cl['id'] and r.get('agent')==cl['owner'],'record claim mismatch')
             e=dict(unit_id=uid,ordinal=u['ordinal'],status='DONE',record_sha256=sha(raw),notes_sha256=sha(notes))
             e['prefix_chain']=digest(dict(previous=s['prefix_chain'],unit_id=uid,record_sha256=e['record_sha256'],notes_sha256=e['notes_sha256']))

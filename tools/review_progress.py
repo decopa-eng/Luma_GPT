@@ -147,7 +147,8 @@ def verify_records(schedule,rows,entries,read_record,require_complete=False):
             require(isinstance(f.get('related_ids'),list),'related ids missing')
             locator_ok(f.get('source_locator'),covered,schedule)
             facts[fid]=f;local_f.add(fid)
-        for fid in r.get('fact_refs',[]):
+        require(isinstance(r.get('fact_refs'),list) and isinstance(r.get('legacy_dispositions'),list),'missing fact_refs or legacy_dispositions')
+        for fid in r['fact_refs']:
             require(fid in facts,'unknown fact reference');local_f.add(fid)
         for kind,store,ids,prefix in [('questions',questions,local_q,'Q'),('findings',findings,local_l,'LG')]:
             events=r.get(kind)
@@ -168,7 +169,7 @@ def verify_records(schedule,rows,entries,read_record,require_complete=False):
                     store[id]['status']=e['status']
                 else:raise ValueError('unknown issue event')
                 ids.add(id)
-        for e in r.get('legacy_dispositions',[]):
+        for e in r['legacy_dispositions']:
             id=e.get('id')
             require(uid in schedule['legacy'].get(id,[]) and (id,uid) not in legacy_seen and e.get('status') in TERMINAL and nonempty(e.get('analysis')),'bad legacy disposition')
             locator_ok(e.get('source_locator'),covered,schedule)
@@ -198,6 +199,32 @@ def verify_records(schedule,rows,entries,read_record,require_complete=False):
         require(entry.get('prefix_chain')==chain,'prefix chain mismatch')
     if require_complete:require(len(entries)==len(rows),'incomplete ledger')
     return dict(progress=counters(schedule,rows,len(entries)),prefix_chain=chain,facts=id_digest(facts),questions=id_digest(questions),findings=id_digest(set(findings)|set(schedule['legacy'])),open_required=sum(x['status']==OPEN for st in (questions,findings) for x in st.values()),legacy_dispositions=len(legacy_seen),semantic_certified=False)
+
+
+def completion_fields(schedule,rows,entries,read_record,record):
+    """Derive mechanical fields only, after the caller verified the prefix.
+    The normal verifier independently recomputes and checks the result."""
+    require(len(entries)<len(rows),'no next unit')
+    unit=rows[len(entries)]
+    require(record.get('unit_id')==unit['id'],'draft identity')
+    aggregates={};hashes={}
+    def sets(u,r):
+        local=[{f['fact_id'] for f in r['facts']}|set(r['fact_refs']),set(r['question_ids']),set(r['finding_ids'])]
+        for i in u['inputs']:
+            for dst,src in zip(local,aggregates[i]):dst.update(src)
+        return local
+    for u,e in zip(rows,entries):
+        raw,_=read_record(u['id'])
+        require(sha(raw)==e['record_sha256'],'input changed during derivation')
+        hashes[u['id']]=e['record_sha256']
+        aggregates[u['id']]=sets(u,json.loads(raw))
+    values=sets(unit,record)
+    inputs=[dict(unit_id=i,record_sha256=hashes[i]) for i in unit['inputs']]
+    cumulative=dict(zip(('facts','questions','findings'),map(id_digest,values)))
+    fields=dict(input_record_hashes=inputs,cumulative_ids=cumulative)
+    if unit['kind'] in ('GATE','RECONCILE'):
+        fields['mechanical_receipt']=dict(prefix_count=len(entries),prefix_chain=entries[-1]['prefix_chain'] if entries else '0'*64,inputs=inputs,cumulative_ids=cumulative,product_accepted=False)
+    return fields
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('workspace',type=Path);ap.add_argument('--write',action='store_true');ap.add_argument('--forecast',type=int);args=ap.parse_args()

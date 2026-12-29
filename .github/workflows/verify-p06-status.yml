@@ -1,0 +1,28 @@
+name: Verify LUMA candidate status P06
+on:
+  push:
+    branches: [main]
+    paths: ['review/preparation/requests/P06-status.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'decopa-eng/Luma_GPT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify exact status and attempts accounting
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init work
+          cd work
+          git remote add origin https://github.com/decopa-eng/Luma_GPT.git
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          export PYTHONDONTWRITEBYTECODE=1
+          python3 tools/test_execution_status.py
+          python3 tools/execution_status.py . --forecast 500 --index-file /tmp/p06-index.json
+          python3 -c 'import json; x=json.load(open("/tmp/p06-index.json")); assert all(not v for v in x.values())'

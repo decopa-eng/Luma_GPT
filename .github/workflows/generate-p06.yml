@@ -1,43 +1,24 @@
-name: Generate exact LUMA progress candidate P06
+name: Verify recorded LUMA progress candidate P06
 on:
-  push:
-    branches: [main]
-    paths: ['review/preparation/requests/P06.json']
+  workflow_dispatch:
 permissions:
-  contents: write
-concurrency:
-  group: luma-gpt-p06-progress
-  cancel-in-progress: false
+  contents: read
 jobs:
-  plan:
+  verify:
     if: github.repository == 'decopa-eng/Luma_GPT' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 6
+    timeout-minutes: 5
     steps:
-      - name: Verify prefix ledger and generate schedule only
+      - name: Verify recorded schedule and prefix tests
         shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git init work
           cd work
           git remote add origin https://github.com/decopa-eng/Luma_GPT.git
-          git fetch --no-tags --depth=1 origin main
+          git fetch --no-tags --depth=1 origin 3390ddece70fa4ba6c359b2d26de4d1c919a7ec6
           git checkout --detach FETCH_HEAD
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD)" = "3390ddece70fa4ba6c359b2d26de4d1c919a7ec6"
           export PYTHONDONTWRITEBYTECODE=1
           python3 tools/test_review_progress.py
-          python3 tools/review_progress.py . --write
-          python3 tools/review_progress.py . > /tmp/p06-verify.json
-          echo 'Deterministic P06 regeneration PASS'
-          git add -- review/execution-candidate
-          test -n "$(git diff --cached --name-only)"
-          if git diff --cached --name-only | grep -v '^review/execution-candidate/'; then exit 1; fi
-          git config user.name 'Luma_GPT progress planner'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Materialize exact candidate execution order and progress forecast'
-          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
-          echo "::add-mask::$auth"
-          git -c "http.extraHeader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/main
-          echo "P06_CANDIDATE_COMMIT=$(git rev-parse HEAD)"
+          python3 tools/review_progress.py .

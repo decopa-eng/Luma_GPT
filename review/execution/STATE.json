@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "plan_version": "LGRP-004-CANDIDATE",
+  "schedule_index": "review/execution-candidate/INDEX.json",
+  "schedule_index_blob": "37e4fcd6eb985e3af39869222c01d724b7b639fc",
+  "schedule_sha256": "24b0d5f778152b534b60ad3c2078e6e1784709892d230faf56858da2a39674b6",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "status": "PAUSED",
+  "execution_paused": true,
+  "revision": 0,
+  "claim": null,
+  "checkpoint": null,
+  "progress": {
+    "completed_units": 0,
+    "remaining_units": 1761,
+    "counts": {
+      "READ": 0,
+      "CROSS": 0,
+      "ROLLUP": 0,
+      "GATE": 0,
+      "RECONCILE": 0
+    },
+    "remaining_counts": {
+      "READ": 1356,
+      "CROSS": 107,
+      "ROLLUP": 288,
+      "GATE": 9,
+      "RECONCILE": 1
+    },
+    "source_lines": 0,
+    "source_bytes": 0,
+    "source_slices": 0,
+    "completed_blobs": 0,
+    "completed_topics": 0,
+    "last_unit": null,
+    "next_unit": "R3-0001",
+    "next_ordinal": 1,
+    "next_phase": "01"
+  },
+  "prefix_chain": "0000000000000000000000000000000000000000000000000000000000000000",
+  "attempts": {
+    "total": 0,
+    "DONE": 0,
+    "PARTIAL": 0,
+    "BLOCKED": 0
+  },
+  "next_shard": "review/execution-candidate/units-001.json",
+  "tests": "NOT_RUN",
+  "product_accepted": false
+}

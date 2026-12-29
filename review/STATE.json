@@ -2,7 +2,7 @@
   "schema": 2,
   "plan_version": "LGRP-002",
   "plan_index": "review/plan-v2/INDEX.json",
-  "revision": 6,
+  "revision": 7,
   "status": "READY",
   "claim": null,
   "active_package": null,
@@ -45,6 +45,21 @@
     "status": "PROVISIONAL_PAUSED",
     "authority_overlay": "review/dependencies/ORDERING.json",
     "cross_review": "review/dependencies/CROSS-REVIEW-ASSIGNMENTS.json",
-    "cross_review_topics": 22
+    "cross_review_topics": 22,
+    "acceptance": {
+      "version": "LGRP-P05-ACCEPTANCE",
+      "index": "review/acceptance/INDEX.json",
+      "commit": "d3afe878f01b5194e6702e75765b3e0ffd9df0c5",
+      "total_units": 1761,
+      "counts": {
+        "READ": 1356,
+        "CROSS": 107,
+        "ROLLUP": 288,
+        "GATE": 9,
+        "RECONCILE": 1
+      },
+      "ordered_sha256": "d28f5c8abc82739834ed66532fd1510ca970a1d1556136c7b3d31e4b07c751be",
+      "status": "PROVISIONAL_PAUSED"
+    }
   }
 }

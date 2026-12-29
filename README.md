@@ -26,9 +26,10 @@ Her bulgu sabit kaynak revizyonu, dosya/konum, kanıt sınıfı, açık belirsiz
 ## Aktif çalışma: LGRP-PREP-10 (hazırlık)
 
 - [Hazırlık planı](review/preparation/README.md), [STATE](review/preparation/STATE.json), [devir](review/preparation/HANDOFF.md)
-- [P01 kaynak](review/preparation/rounds/P01.md), [P02 kapsam](review/preparation/rounds/P02.md), [P03 iş yükü](review/preparation/rounds/P03.md), [P04 otorite ve bağımlılık](review/preparation/rounds/P04.md)
+- [P01](review/preparation/rounds/P01.md), [P02](review/preparation/rounds/P02.md), [P03](review/preparation/rounds/P03.md), [P04](review/preparation/rounds/P04.md), [P05](review/preparation/rounds/P05.md)
 - [Immutable baseline](review/baseline/manifest.json), [sabit kapsam](review/baseline/SCOPE.json), [dev](sources/LB-2026-12-29-01/dev/), [main](sources/LB-2026-12-29-01/main/), [validation](sources/LB-2026-12-29-01/validation/)
-- [LGRP-003 aday plan](review/plan-v3/INDEX.json), [authority](review/dependencies/AUTHORITY.md), [navigation](review/dependencies/INDEX.json), [ordering](review/dependencies/ORDERING.json), [22 cross-review](review/dependencies/CROSS-REVIEW-ASSIGNMENTS.json)
+- [Aday source plan](review/plan-v3/INDEX.json), [authority](review/dependencies/AUTHORITY.md), [navigation](review/dependencies/INDEX.json), [ordering](review/dependencies/ORDERING.json), [22 cross topics](review/dependencies/CROSS-REVIEW-ASSIGNMENTS.json)
+- [P05 acceptance assignments](review/acceptance/INDEX.json), [contract](review/acceptance/CONTRACT.md), [deliverables](review/acceptance/DELIVERABLES.json)
 - [Upstream delta](review/delta/STATE.json), [anlamsal STATE](review/STATE.json) — PAUSED, P10 öncesi yürütme yok.
 
-P04 tamamlandı (4/10), P05 sıradaki. 1366 aday paket; final total P10. 13 bulgu korunuyor.
+P05 tamamlandı (5/10), P06 sıradaki. 1761 aday görev; final count P10. 13 bulgu korunuyor.

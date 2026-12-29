@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "status": "PLANNED_NOT_EXECUTED",
+  "rules": "Each READ record produces source-grounded structured facts and full notes; CROSS roots conclude scoped comparison; ROLLUP/GATE retain evidence IDs and coverage, not product acceptance. P06/P07 implement exact append-only fact/question/finding indexing, lineage and ledger verification. P08 enforces access and transport budget; P09 calibrates. No unassigned manual final report after freeze.",
+  "facts": {
+    "identity": [
+      "baseline_commit",
+      "ref",
+      "path",
+      "blob",
+      "line_start",
+      "line_end",
+      "unit_id"
+    ],
+    "class": [
+      "AUTHORITY",
+      "REQUIREMENT",
+      "CONTRACT",
+      "IMPLEMENTATION",
+      "TEST_ORACLE",
+      "EVIDENCE",
+      "RESOURCE",
+      "RISK",
+      "GAP",
+      "DEPENDENCY",
+      "HISTORICAL_CONTEXT"
+    ],
+    "fields": [
+      "fact_id",
+      "class",
+      "subject_id",
+      "statement",
+      "source_locator",
+      "authority_or_evidence_class",
+      "limitations",
+      "related_ids"
+    ],
+    "coverage_rule": "All applicable items encountered in assigned lines are represented or linked to existing fact; each omitted nonapplicable category has rationale. Facts are source observations, not inferred completion. P06 defines schema/checker for stable IDs and index."
+  },
+  "outputs": [
+    {
+      "id": "D01",
+      "title": "Karar ve ürün kapsamı haritası",
+      "inputs": [
+        "READ decision/history/data",
+        "X01",
+        "X02",
+        "X16",
+        "X21"
+      ],
+      "expected": "Approved vs candidate vs historical decisions; supersession and conflicts; F01-F51 disposition, P0/P1/P2/P3/X where authoritative."
+    },
+    {
+      "id": "D02",
+      "title": "Mimari, sözleşme ve uygulama rehberi",
+      "inputs": [
+        "READ code/decision",
+        "X03",
+        "X04",
+        "X05",
+        "X06",
+        "X07",
+        "X08",
+        "X09",
+        "X10",
+        "X12",
+        "X22"
+      ],
+      "expected": "Component/interface ownership, lifetime, algorithm, bounds, failure behavior, dependencies, integration and safe limits; 15 design roles vs actual paths."
+    },
+    {
+      "id": "D03",
+      "title": "Derleme ve nitelendirme rehberi",
+      "inputs": [
+        "READ code/test/history",
+        "X01",
+        "X02",
+        "X11",
+        "X12",
+        "X15"
+      ],
+      "expected": "Exact historical commands, versions, configurations and artifacts where present; target qualification vs product build; not newly executed."
+    },
+    {
+      "id": "D04",
+      "title": "Test ve kanıt izlenebilirliği",
+      "inputs": [
+        "READ test/history/data",
+        "X13",
+        "X14",
+        "X20"
+      ],
+      "expected": "Test target, registration, oracle, negative cases, execution evidence class and limitations; gate and task links with missing evidence explicit."
+    },
+    {
+      "id": "D05",
+      "title": "Ürün yeterlilik ve gerçek geliştirme açıkları",
+      "inputs": [
+        "X11",
+        "X14",
+        "X17",
+        "X19",
+        "X20",
+        "X21",
+        "X22"
+      ],
+      "expected": "F/A/E/HA/R/WP references where in scope, current source capability vs historical evidence vs missing integration, no invented qualification or task closure."
+    },
+    {
+      "id": "D06",
+      "title": "Dal farkları ve mevcut bulgu mutabakatı",
+      "inputs": [
+        "READ alternate snapshots",
+        "X18",
+        "all linked LG roots"
+      ],
+      "expected": "Same blob role vs differing same-path version; compare actual supported differences, preserve 13 legacy findings and record source-based disposition."
+    },
+    {
+      "id": "D07",
+      "title": "Bağımsız ajan devir paketi",
+      "inputs": [
+        "All READ/CROSS/ROLLUP/GATE records",
+        "RECONCILE"
+      ],
+      "expected": "Exact completed coverage, indexed technical records, open findings/questions and next actionable development proposals with permission boundaries; no new hidden manual deliverable."
+    }
+  ],
+  "legacy_findings": [
+    {
+      "id": "LG-001",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X11"
+      ],
+      "root_units": [
+        "C-X11-003"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-002",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X15"
+      ],
+      "root_units": [
+        "C-X15-013"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-003",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X15"
+      ],
+      "root_units": [
+        "C-X15-013"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-004",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X01",
+        "X16"
+      ],
+      "root_units": [
+        "C-X01-001",
+        "C-X16-003"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-005",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X01",
+        "X20"
+      ],
+      "root_units": [
+        "C-X01-001",
+        "C-X20-013"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-006",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X01",
+        "X16"
+      ],
+      "root_units": [
+        "C-X01-001",
+        "C-X16-003"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-007",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X14"
+      ],
+      "root_units": [
+        "C-X14-019"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-008",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X13"
+      ],
+      "root_units": [
+        "C-X13-004"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-009",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X13"
+      ],
+      "root_units": [
+        "C-X13-004"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-010",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X13"
+      ],
+      "root_units": [
+        "C-X13-004"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-011",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X18"
+      ],
+      "root_units": [
+        "C-X18-003"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-012",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X06",
+        "X11"
+      ],
+      "root_units": [
+        "C-X06-003",
+        "C-X11-003"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    },
+    {
+      "id": "LG-013",
+      "source": "docs/FINDINGS.md",
+      "topics": [
+        "X13",
+        "X22"
+      ],
+      "root_units": [
+        "C-X13-004",
+        "C-X22-003"
+      ],
+      "status": "REVIEW_REQUIRED_NOT_RESOLVED"
+    }
+  ],
+  "question_policy": {
+    "identity": "Q-ID, source locator, target locator/package when known, specific question, severity, owner unit, status and rationale",
+    "forward": "Owner later source package or assigned CROSS unit; do not block reading only because a future target is not yet read.",
+    "backward": "Resolve within assigned budget; otherwise checkpoint same unit or register explicit evidence limitation with owner and rationale. Never silently drop.",
+    "dispositions": [
+      "RESOLVED_SOURCE_SUPPORTED",
+      "CONTRADICTION_DOCUMENTED",
+      "MISSING_EVIDENCE_DOCUMENTED",
+      "OUT_OF_SCOPE_EXPLICIT",
+      "OPEN_REQUIRED_REVIEW"
+    ],
+    "completion": "A required within-scope review left unread or unaccounted is not DONE. Missing product evidence or recorded contradiction may be a valid completed review result, not product acceptance. All OPEN_REQUIRED_REVIEW obligations block final reconciliation; P06 implements accounting and P09 validates it. No new implicit tasks: retries keep unit ID; structural changes require versioned plan revision."
+  },
+  "rollup_policy": {
+    "input_capsules_max": 6,
+    "bytes_per_capsule": 1000,
+    "source_context_max_bytes": 4096,
+    "full_notes_target_bytes": 6000,
+    "rule": "Capsules are UTF-8 bounded navigation summaries, never the only evidence. Keep full technical notes, structured facts, exact source links, record hashes and every finding/question ID separately. Child record identities and cumulative ID sets must be verified mechanically in P06; do not copy unbounded raw note or ID lists into agent context. A summary may not erase conflict or missing evidence. Budget overflow: PARTIAL with exact checkpoint; never truncate source/required technical notes to obtain DONE."
+  }
+}

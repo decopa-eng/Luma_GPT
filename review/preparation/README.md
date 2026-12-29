@@ -13,3 +13,5 @@ P02 DONE: [kanıt](rounds/P02.md), [sabit kapsam](../baseline/SCOPE.json), [runn
 P03 DONE: [kanıt](rounds/P03.md), [LGRP-003 candidate](../plan-v3/INDEX.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52511543612). 1366 aday paket; 12 fixture ve exact source workload/coverage + deterministic regeneration PASS. P04 sıradaki, 7 tur kaldı. P10 öncesi yürütme yok.
 
 P04 DONE: [kanıt](rounds/P04.md), [authority](../dependencies/AUTHORITY.md), [ordering overlay](../dependencies/ORDERING.json), [22 cross-review topics](../dependencies/CROSS-REVIEW-ASSIGNMENTS.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52512764915). 11 fixture and deterministic index PASS. P05 next; 6 prep turns remain. All execution paused.
+
+P05 DONE: [kanıt](rounds/P05.md), [acceptance assignments](../acceptance/INDEX.json), [contract](../acceptance/CONTRACT.md), [deliverables](../acceptance/DELIVERABLES.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52514603564). 1761 provisional units, 14 fixtures and deterministic regeneration PASS. P06 next, 5 prep turns remain. All execution paused.

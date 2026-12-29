@@ -1,0 +1,12 @@
+# Frozen baseline and upstream delta policy
+
+The scope of preparation and the eventual frozen execution schedule is LB-2026-12-29-01, stored inside Luma_GPT at import commit `bb2d661833d1017ec67851d3490223ba887fccfc`. No upstream change silently modifies its file count, blob identities, planned intervals or denominator.
+
+## Observation and queue
+- Use [STATE.json](STATE.json) only for the delta queue, separate from preparation and execution states. Each observation is append-only `observations/Dxxxx.json` with observation ID, actual UTC/date precision, exact compared baseline and observed upstream commits, complete branch collection and tree status, and explicit path/mode/blob/size changes. An unchanged commit needs no file-by-file fetch; changed commits require complete non-truncated Git tree inventory (paginate/descend as needed). For an inaccessible/incomplete observation, record UNKNOWN/BLOCKED, not zero changes.
+- New branch: record full branch identity and tree; queue scope decision, not automatic admission. Deleted branch: record removal/absence, retain old frozen files. Changed branch: compare against the frozen baseline, not only previous observation. Renames are remove/add; same blob at a different path still requires role/authority review. Mode/type changes and non-blob entries are explicit blockers for automatic import. Keep observation history; current queue can supersede a prior observation without deleting its receipt.
+- Never merge upstream main into this repository's main. If authorized later, import a separately named baseline or delta subtree, verify tree and SHA256 content manifest before any new review plan. Do not re-read identical blobs unless context/authority changes. Existing verified review records and fixed denominator remain intact; new scope gets its own explicit ordered schedule and completion counts.
+- Upstream access failure does not block reading the already imported baseline. Record freshness UNKNOWN and continue the frozen scope when otherwise authorized. Upstream-only findings require actual evidence. At P10 and final review, observe current upstream and report outstanding delta independently.
+- No automated recurring jobs, upstream write, force-push, or firmware execution. Use standard free hosted runner only when necessary.
+
+Initial observation [D0001](observations/D0001.json): all three branches unchanged; queue empty at observation time. This is not a promise that Luma will remain unchanged.

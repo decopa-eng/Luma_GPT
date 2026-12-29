@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "baseline_id": "LB-2026-12-29-01",
+  "observation_id": "D0001",
+  "observed_date": "2026-12-29",
+  "source_repository": "decopa-eng/Luma",
+  "baseline_import_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "method": "Complete live branch listing (one page, per_page=100, 3 results); all baseline branch HEADs exactly equal frozen upstream commits; no new/deleted branch. Exact frozen subtrees checked at Luma_GPT starting HEAD.",
+  "workspace_checked_commit": "ad8aebe31fab7dbc77e3a35bd031c7b46b2b5f1a",
+  "branches": [
+    {
+      "key": "dev",
+      "branch": "docs/wp01-execution-readiness",
+      "baseline": "c58c97656f242bb959449073ae957992fd2adf31",
+      "observed": "c58c97656f242bb959449073ae957992fd2adf31",
+      "status": "UNCHANGED",
+      "added": [],
+      "removed": [],
+      "modified": []
+    },
+    {
+      "key": "main",
+      "branch": "main",
+      "baseline": "788281d82736f1366e82716bc2c2ded674fb725a",
+      "observed": "788281d82736f1366e82716bc2c2ded674fb725a",
+      "status": "UNCHANGED",
+      "added": [],
+      "removed": [],
+      "modified": []
+    },
+    {
+      "key": "validation",
+      "branch": "validation/ev103-independent-ack-repair",
+      "baseline": "7c18c0d3d34b9cc0cfd217d7f6e8f60876510c7a",
+      "observed": "7c18c0d3d34b9cc0cfd217d7f6e8f60876510c7a",
+      "status": "UNCHANGED",
+      "added": [],
+      "removed": [],
+      "modified": []
+    }
+  ],
+  "new_branches": [],
+  "missing_branches": [],
+  "pending_path_changes": 0,
+  "changes_included_in_active_baseline": false
+}

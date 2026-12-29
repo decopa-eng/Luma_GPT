@@ -1,0 +1,482 @@
+[
+  {
+    "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+    "blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+    "bytes": 6100,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/contracts/include/luma/contracts/storage_record.hpp",
+    "blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+    "bytes": 3543,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/contracts/include/luma/contracts/tx_lease.hpp",
+    "blob": "73b903fe2123da11c364241018ff8722a29b6291",
+    "bytes": 3548,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/control/include/luma/control/light_intent_owner.hpp",
+    "blob": "601df23c4fb8a6148ed1fbf60ec1fb0871b3b01c",
+    "bytes": 5346,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/control/include/luma/control/light_scene_owner.hpp",
+    "blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+    "bytes": 13047,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/domain/CMakeLists.txt",
+    "blob": "d13c061c250b74e48d60bc90058f49dff43d3f0c",
+    "bytes": 66,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/domain/include/luma/domain/linear_color.hpp",
+    "blob": "aea4661b664ed5b7e2815f460735429603368f7b",
+    "bytes": 3438,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/domain/include/luma/domain/palette.hpp",
+    "blob": "156b856942e46106aff063272574aff037d31f22",
+    "bytes": 2178,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/domain/include/luma/domain/strip_mapping.hpp",
+    "blob": "7e208cc8fe54f76fa51be3e3f62605f8c1110165",
+    "bytes": 3538,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/effects/CMakeLists.txt",
+    "blob": "9c4b3e51595aaec66e4b8c15d8bbf2892a4ff756",
+    "bytes": 73,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+    "blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+    "bytes": 13836,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/effects/include/luma/effects/registry.hpp",
+    "blob": "58f3f15710c5deb72340c7ef9232d04f6ef5830f",
+    "bytes": 4236,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+    "blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+    "bytes": 8940,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent_record.hpp",
+    "blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+    "bytes": 4351,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+    "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+    "bytes": 21165,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+    "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+    "bytes": 12548,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_handoff.hpp",
+    "blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+    "bytes": 12095,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+    "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+    "bytes": 13195,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/release_journal.hpp",
+    "blob": "6ce77ec2cf3e3ab635f3163c81729d346d8d19f9",
+    "bytes": 3330,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+    "blob": "6a47d039886bacd2366e67068a5dbc945a4039a9",
+    "bytes": 6650,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+    "blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+    "bytes": 4515,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+    "blob": "79ce0d5ace16e03d35d3b456f511ff4f69c6c7d2",
+    "bytes": 23248,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/network/include/luma/network/mqtt_light_discovery.hpp",
+    "blob": "f673808105d49d69deed3690a1a225941bb73d9e",
+    "bytes": 3636,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/network/include/luma/network/mqtt_light_state.hpp",
+    "blob": "b2c305447628ac4185c47dabd5151ab6ca220d8c",
+    "bytes": 3373,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/network/include/luma/network/mqtt_preset_discovery.hpp",
+    "blob": "8b47fd6603cf066499b043b7c24e758eadcd0c58",
+    "bytes": 4439,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/network/include/luma/network/mqtt_publication.hpp",
+    "blob": "4db243e0883f7364a94c1ab9f01aa06542ca2396",
+    "bytes": 7648,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/network/include/luma/network/mqtt_topics.hpp",
+    "blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+    "bytes": 8806,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/platform/include/luma/platform/callback_fence.hpp",
+    "blob": "9dc30533365b8eb1a472cf1a8365e3133135569b",
+    "bytes": 1927,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/platform/include/luma/platform/native_output_inbox.hpp",
+    "blob": "688afa7f3d25924128f2215eae47daaae647d73a",
+    "bytes": 3796,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/platform/include/luma/platform/output_wire_driver.hpp",
+    "blob": "d82572e41b68a64f5013e3f549ad29bb6bcb801e",
+    "bytes": 8069,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/platform/include/luma/platform/ws2812_wire.hpp",
+    "blob": "eb2ed8634193f80658ce53b274d893f568bff0a7",
+    "bytes": 5696,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/render/CMakeLists.txt",
+    "blob": "f1973a8a8ce73f5da051ddb374d08ae82275b63d",
+    "bytes": 81,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/render/include/luma/render/audio_modulation.hpp",
+    "blob": "4130b97f366a0899e80d6f3c181fb5431757cf2b",
+    "bytes": 5712,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/render/include/luma/render/frame_pacer.hpp",
+    "blob": "031664c2159d430290e9837158f9b34c0db20644",
+    "bytes": 4159,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/render/include/luma/render/frame_slot.hpp",
+    "blob": "13c7f423243981ac9e979f882508982e80fc7dcd",
+    "bytes": 5029,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/render/include/luma/render/output_coordinator.hpp",
+    "blob": "4fa32396555be95a31ecec3fcb93c1ffe15be910",
+    "bytes": 13977,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/render/include/luma/render/power_governor.hpp",
+    "blob": "ebc24022e66e216f0eecc9a24678f76ad5e87c59",
+    "bytes": 6873,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/resources/include/luma/resources/exclusive_lease.hpp",
+    "blob": "7181a6a57a8d733bb3620199add8b42e6509725a",
+    "bytes": 6185,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/resources/include/luma/resources/fixed_byte_pool.hpp",
+    "blob": "07e01013ff7b663fdf9a8581c2d7cbb616a444c7",
+    "bytes": 4160,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/resources/include/luma/resources/reservation_ledger.hpp",
+    "blob": "4dbb67748680ea42f738694c4dd0647fcadcd87e",
+    "bytes": 5825,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/storage/include/luma/storage/history_checkpoint.hpp",
+    "blob": "5996623517e2987eada762d7bbadccbf1ba2389c",
+    "bytes": 19008,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/storage/include/luma/storage/history_floor.hpp",
+    "blob": "0840c286dac570536d164411aa3fd987eeecf3a1",
+    "bytes": 4280,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/storage/include/luma/storage/preset_history.hpp",
+    "blob": "053f9dce2c0f26118f0a3c5710e07aeabb2d1d31",
+    "bytes": 11787,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+    "blob": "ac4f367c67c879ec7583bb00907884e195439588",
+    "bytes": 18396,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/components/storage/include/luma/storage/preset_store.hpp",
+    "blob": "37be70fdafdc9e16d62f4067c4d814a922f4228c",
+    "bytes": 10921,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/CMakeLists.txt",
+    "blob": "b35634e6569801dc8315aa71195b1c6b7d61624e",
+    "bytes": 448,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/applied_light_observation.hpp",
+    "blob": "d838af0414d4629102a69ccf245cb059e3cfe75f",
+    "bytes": 2316,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/audio_feature_consumer.hpp",
+    "blob": "e5b045f2890a15ba34c4532df67fa06d63ca0ca7",
+    "bytes": 4744,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/audio_feature_mailbox.hpp",
+    "blob": "a76f7dce13f7910f9531d46151d7f0e1e70ea622",
+    "bytes": 2042,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/audio_ingress.hpp",
+    "blob": "4f258bef73bf7c4b4ad142a1ed164fa6a2da9baf",
+    "bytes": 11932,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/audio_start_grant.hpp",
+    "blob": "2b1c979d9a8cd99b74a1a3405c280fae297f1d27",
+    "bytes": 2110,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/basic_effect_wire.hpp",
+    "blob": "25a53a59f04332e1afe4b69d49eade59447bf709",
+    "bytes": 1769,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/leased_output_port.hpp",
+    "blob": "2e2abdd4050f0fcbd172ed2ea55d6c67ccb06519",
+    "bytes": 6783,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/ledger_light_commit.hpp",
+    "blob": "615b295424615dcc454f22de4ad8c050a7cb6984",
+    "bytes": 4399,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/local_consent_authority.hpp",
+    "blob": "125cb83b79a2c2d83129d2a51ff3f18eab5abff0",
+    "bytes": 8322,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/maintenance_interlock.hpp",
+    "blob": "9391ddb9ecec4bb4eceab0b459897e1bde404116",
+    "bytes": 9930,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/mqtt_coherent_startup.hpp",
+    "blob": "3e0c11ce00d16b387b3b57630107decdb15710a7",
+    "bytes": 17980,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/mqtt_command_fragments.hpp",
+    "blob": "c26db42063777ea81b63c0e4d7c838284f0950da",
+    "bytes": 1325,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/mqtt_initial_publication.hpp",
+    "blob": "ebe39c02a342bb1e6818a2f6f0d572274186ad18",
+    "bytes": 7270,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/mqtt_light_fragments.hpp",
+    "blob": "c3eab3bb1bd123754d36c2e606b4fcd039ea1123",
+    "bytes": 9084,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/mqtt_light_ingress.hpp",
+    "blob": "5f320aa110f1540a517021f678b074d50935242d",
+    "bytes": 12125,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/mqtt_preset_ingress.hpp",
+    "blob": "43e0a7f54d0a7559f382f55dc15bd455c42e65fc",
+    "bytes": 2870,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/mqtt_preset_publication.hpp",
+    "blob": "8dce870cb19332aadb02e9706ff5e98c6c12b94f",
+    "bytes": 9585,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/mqtt_startup_commands.hpp",
+    "blob": "aa5dbd0fcfefdbcfd72ae850454f96c8226eaddc",
+    "bytes": 11021,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/output_owner.hpp",
+    "blob": "7dee4ea76437c570d1522b22371eeb55c6f32252",
+    "bytes": 11943,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/owner_command_admission.hpp",
+    "blob": "794ff1bc6ad29228620ed484ee2108b9d6fbf4df",
+    "bytes": 10582,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/preset_catalog_access.hpp",
+    "blob": "5173a522cdab66ec713dce543156f12f78119772",
+    "bytes": 22866,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/qualification_core.cpp",
+    "blob": "83cda4c4d218488548a81d5769a1b656926a469e",
+    "bytes": 3276,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/qualification_core.hpp",
+    "blob": "fb9a4d74ef0568df6b65d1fbfddc78a406d82849",
+    "bytes": 1055,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/qualification_main.cpp",
+    "blob": "4ca26796949a3564b6bd461a67b48a24f5f35c0c",
+    "bytes": 2396,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/restartable_audio_port.hpp",
+    "blob": "92e224195526510aad8eab8161655b3db5386f38",
+    "bytes": 5061,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/runtime_control.hpp",
+    "blob": "ac82ad2df6140feef81ba9405485d265dae95d53",
+    "bytes": 20210,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/runtime_root.hpp",
+    "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+    "bytes": 28603,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/runtime_scheduler.hpp",
+    "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+    "bytes": 16823,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/scene_reference_commit.hpp",
+    "blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+    "bytes": 2139,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/scoped_request_admission.hpp",
+    "blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+    "bytes": 6450,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/applied_light_observation_test.cpp",
+    "blob": "f6e104c36d9278a047d2f26ac61353effa6ba673",
+    "bytes": 11009,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/applied_light_root_cases.hpp",
+    "blob": "9a2a303d5df781a76dd5715d647ea00707071d1a",
+    "bytes": 3231,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/audio_consumer_test.cpp",
+    "blob": "8073f28a4a8a4a3ad56f139f5b2baa71cb0388f5",
+    "bytes": 11168,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/audio_dispatch_test.cpp",
+    "blob": "21b47cbc4a87344211b84be0595b7f39897a1e67",
+    "bytes": 13508,
+    "mode": "100644"
+  }
+]

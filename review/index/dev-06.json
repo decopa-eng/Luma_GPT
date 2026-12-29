@@ -1,0 +1,482 @@
+[
+  {
+    "path": "tests/reference/dual_platform_models.js",
+    "blob": "961e58eb55cd29d380653a9d30c81d8e20be7523",
+    "bytes": 3552,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/reference/operational_contract_models.js",
+    "blob": "b9b56ad30b50131b605d7c3b4e6f32d6ee073538",
+    "bytes": 4838,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/reference/work_plan_consistency.js",
+    "blob": "76ddea7f9c2ed562abdeae82ef99a0f6400815b6",
+    "bytes": 5042,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/CMakeLists.txt",
+    "blob": "f2beef6c90b258b058befa59a9558cd2be8b2a97",
+    "bytes": 45607,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/animated_effects_test.cpp",
+    "blob": "f68ccb94656f1d3e5eee59cfc6b164089fc16eaa",
+    "bytes": 5438,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/audio_modulation_timing_test.cpp",
+    "blob": "1db283e3ceb6b86c3cef4c0812e8439369c96141",
+    "bytes": 4104,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/basic_effects_test.cpp",
+    "blob": "4d41555b64d7cdabe0e91b3673eff5692637ba9a",
+    "bytes": 5062,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/bounded_queue_test.cpp",
+    "blob": "cfc73781c1345e55ae19bfb9d96a91ed688ff008",
+    "bytes": 1706,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/checked_arithmetic_test.cpp",
+    "blob": "d0ffcb5e3770c3c36d58693a07906b9bdac60364",
+    "bytes": 2017,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/color_mapping_test.cpp",
+    "blob": "961fbca501604b0fe1c93dda923a34ca5dacc09f",
+    "bytes": 3733,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/control_stamp_test.cpp",
+    "blob": "73bddc80e6f0015235a1da82b2f7575672ca01e9",
+    "bytes": 1828,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/device_capabilities_test.cpp",
+    "blob": "1d27a161925c52fc16b36bc1ccbe01325d28df69",
+    "bytes": 3200,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/fixed_byte_pool_test.cpp",
+    "blob": "d259b2d822efca281f3189d66f19c6f05a5cfa50",
+    "bytes": 4603,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/frame_pacer_test.cpp",
+    "blob": "5c85400d020ff5d2d7d21977485c22d008fe6bcd",
+    "bytes": 9356,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/frame_slot_test.cpp",
+    "blob": "3ea4025138ebf3eab044f36a9c108572ec9fdd29",
+    "bytes": 5384,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/generated_render_test.cpp",
+    "blob": "bdbf694c36976ba079b84e51308aee71804aa4de",
+    "bytes": 5240,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/grouped_render_test.cpp",
+    "blob": "b5c22cfb132bba8915f57eae25db7262e26b8748",
+    "bytes": 9132,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/history_checkpoint_test.cpp",
+    "blob": "e7283e9e058f0bdbdaf9cd10308589f5e2641c03",
+    "bytes": 28328,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/independent_segments_test.cpp",
+    "blob": "29140e6c6fb92634349cbb201482c2a0e91c9b05",
+    "bytes": 4724,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/intent_journal_fixture.hpp",
+    "blob": "e673f09e7bef5b9b39c955730705aca046a532ef",
+    "bytes": 9321,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/intent_journal_ota_fixture.hpp",
+    "blob": "9ddf473566825004b322719ebbcc803c172461ed",
+    "bytes": 13439,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/intent_journal_ota_test.cpp",
+    "blob": "93690fcca812babdac6d02eded6c6c542450c6ed",
+    "bytes": 5013,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/intent_journal_test.cpp",
+    "blob": "ee66108f7a28ed69cb405cec7bd10eb246ed3ca8",
+    "bytes": 12044,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/light_intent_owner_test.cpp",
+    "blob": "e9328436db416f6b5f7044665577a65c5f87da83",
+    "bytes": 6410,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/light_scene_owner_test.cpp",
+    "blob": "42d4770f1633c25840b48f98b17422796d94ef8a",
+    "bytes": 5793,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/mqtt_bootstrap_test.cpp",
+    "blob": "b0794cdb035e377ab487394c3b9c2ff493dadd01",
+    "bytes": 16560,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/mqtt_publication_test.cpp",
+    "blob": "fe55c5ffa171fafd4095ecf3c8aa026b8d7c7063",
+    "bytes": 8233,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/mqtt_topics_test.cpp",
+    "blob": "d39fff0cf6052adbdf4ee5eb4681ea1d7c80ee95",
+    "bytes": 9687,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/native_output_inbox_test.cpp",
+    "blob": "0f63cbd2a835afa5ff19d5519cc4efbdebe912ef",
+    "bytes": 6134,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/ota_admission_test.cpp",
+    "blob": "2c196d4e13c336c82c72427c9152d226ac0d3422",
+    "bytes": 8895,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/ota_handoff_fixture.hpp",
+    "blob": "0333938227d0e4fc6aa93592ad65efd4dac7c105",
+    "bytes": 6911,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/ota_handoff_test.cpp",
+    "blob": "53ef1ff7c26258e8cd46708b8873f1b9e8eb16d5",
+    "bytes": 10216,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/ota_install_handoff_fixture.hpp",
+    "blob": "f5dc18e4068303ab4010f577561f643f1134122b",
+    "bytes": 5013,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/ota_install_handoff_test.cpp",
+    "blob": "e0b67e14df917349977b6b0d862d4029b56257ad",
+    "bytes": 4051,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/ota_install_test.cpp",
+    "blob": "f956716f0d0381922b005623605ff1dfa2b6ff06",
+    "bytes": 12830,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/ota_intent_test.cpp",
+    "blob": "98d8c04e7a7bcd6b68569809a318de8ded636c79",
+    "bytes": 9222,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/output_coordinator_test.cpp",
+    "blob": "c8aff27d7a5cd074e3635ca13a4c069573e2fc56",
+    "bytes": 10790,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/output_driver_test.cpp",
+    "blob": "4578e04dcec77a47d00255e21155dffa8b4fdd35",
+    "bytes": 20297,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/power_governor_test.cpp",
+    "blob": "ff390e0a24fbbf077098d5afbd2b7263ff1b5f91",
+    "bytes": 8486,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_catalog_test.cpp",
+    "blob": "6649a7aa0f5e80a0902f4c8a7c8bb0bb3fac34bb",
+    "bytes": 8087,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_history_continuity_fixture.hpp",
+    "blob": "afac233085971d7381a54435ea93681a18294aaa",
+    "bytes": 16357,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_history_continuity_test.cpp",
+    "blob": "427587a3ec9927613462049d69345a600d17089f",
+    "bytes": 12250,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_history_port_test.cpp",
+    "blob": "b09055a07307bc6a1df02f8e0dc45565793b5424",
+    "bytes": 19865,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_history_test.cpp",
+    "blob": "69d4167ffdad08fc06a040c776067e3d55ea93b3",
+    "bytes": 11645,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_storage_test.cpp",
+    "blob": "2b2611a370f13e8a25a7f14ed3eaaaaa63620efe",
+    "bytes": 3229,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_store_test.cpp",
+    "blob": "669a28b085055f127957531c8acce014e1447c44",
+    "bytes": 12006,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/reference_board_profile_test.cpp",
+    "blob": "9d188b5b7d187ce3bae096ef17c3b0c5df4fc9ae",
+    "bytes": 3713,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/registry_test.cpp",
+    "blob": "4360b049a7da93fa53207e6659088fc72f248349",
+    "bytes": 4665,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/reservation_ledger_test.cpp",
+    "blob": "253f12d612061f05154ff15eab3b9a714263baf4",
+    "bytes": 3107,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/result_test.cpp",
+    "blob": "84156e0f1cb57e47c53a2a0109e8c646b2ccdb14",
+    "bytes": 2251,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/retired_ready_test.cpp",
+    "blob": "e88e243baf477c599330042ee6b346f4873de4ae",
+    "bytes": 8576,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/scene_preset_test.cpp",
+    "blob": "f80722efb550c320dae1845fd27d55cdac9e08b3",
+    "bytes": 5609,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/segmented_effects_test.cpp",
+    "blob": "9dd793846e0bc081f8e3f46c26ce4129d809431e",
+    "bytes": 5718,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/signed_ota_handoff_fixture.hpp",
+    "blob": "f539db62f5c390396bc85693add66fff589a55cc",
+    "bytes": 4644,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/signed_ota_handoff_test.cpp",
+    "blob": "417cefb4c94452cfdeec62c4b09dcc6f81954776",
+    "bytes": 10933,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_animated_effects_mutants.py",
+    "blob": "e54097a3aa0c0e3a0fa309ec2a5da09abc8fd0d4",
+    "bytes": 3625,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_applied_light_observation_mutants.py",
+    "blob": "6d7ad29e858d11936c492411b36afaa7310f9632",
+    "bytes": 3206,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_consumer_mutants.py",
+    "blob": "c037013721d77663e8b3ab1bf3eb1d84b1851ffa",
+    "bytes": 4302,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_ingress_mutants.py",
+    "blob": "7e6dee3eef09c44c6506cccbb997cc984e80904f",
+    "bytes": 3151,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_modulation_timing_mutants.py",
+    "blob": "92e9e3b7283fe8522bd30e133dbd260e8bdae309",
+    "bytes": 1780,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_restart_mutants.py",
+    "blob": "2ccd020ed998997ebac9a3c23d124ad58b64c569",
+    "bytes": 3622,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_spectral_mutants.py",
+    "blob": "f730e640e171128ef31da10803f088cab81d6e34",
+    "bytes": 2147,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_stream_mutants.py",
+    "blob": "ab6d50d7b17e917336c362f86caedbc899cc207e",
+    "bytes": 2302,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_basic_effects_mutants.py",
+    "blob": "a19dac07e872c766bdb7b5108b3e132dd5f11bf5",
+    "bytes": 2526,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_color_mapping_mutants.py",
+    "blob": "a2fbf4b42ac6eca388ba20eee23b7929ac92d201",
+    "bytes": 2517,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_compact_command_mutants.py",
+    "blob": "7ca416a0130ffa03e373e460a3056b34f8493f39",
+    "bytes": 4088,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_consent_admission_mutants.py",
+    "blob": "13649891c2db8c038aaf201c20cdccb3c5df8906",
+    "bytes": 5390,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_effect_scene_transaction_mutants.py",
+    "blob": "9164a6c91bcfc96307332c915e34c071d0c49c09",
+    "bytes": 3989,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_fixed_byte_pool_mutants.py",
+    "blob": "38fe4887093cfc885ab74ab3035e6db4fc657c72",
+    "bytes": 2697,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_frame_pacer_mutants.py",
+    "blob": "b147bce92908e58f98d25f40c9132d7384186242",
+    "bytes": 2527,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_frame_slot_mutants.py",
+    "blob": "21f7c13cba73b6bc0a87f3f83a47e05ea7dec0f2",
+    "bytes": 2475,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_generated_render_mutants.py",
+    "blob": "a75dea81a4e6018ab624af7667c1876551b4d9e3",
+    "bytes": 3682,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_grouped_render_mutants.py",
+    "blob": "78385d48d7d02743a591a70347d169e343ac5527",
+    "bytes": 2652,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_history_checkpoint_mutants.py",
+    "blob": "cd84a625785895f387f944315109363edf0be5e8",
+    "bytes": 4376,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_independent_segments_mutants.py",
+    "blob": "929d1db9be03bebf3e53fbc8ec4c84220ebb4256",
+    "bytes": 3986,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_intent_journal_mutants.py",
+    "blob": "bc37083d377fc89cf98484e611c9d5762bccacd3",
+    "bytes": 3776,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_leased_output_port_mutants.py",
+    "blob": "4e50ba0dba493a53be7bf16a3fbd82c68a845555",
+    "bytes": 2765,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_light_scene_mutants.py",
+    "blob": "be3c428fb5e01d28274512190871e55a4bc3c16f",
+    "bytes": 2219,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_maintenance_interlock_mutants.py",
+    "blob": "962e0098b730aacd84c5aede108df18c977997c8",
+    "bytes": 4041,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_ack_repair_root_mutants.py",
+    "blob": "25f0d7508de2fca9c5e8d812e7be8a4b18ff8b23",
+    "bytes": 3138,
+    "mode": "100644"
+  }
+]

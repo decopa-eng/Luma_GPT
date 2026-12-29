@@ -1,0 +1,1077 @@
+[
+  {
+    "blob": "1b3f5d7165d93bcb550bdc47b8fddae884f62ff3",
+    "bytes": 5232,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "docs/adr/0077-fragment-owner-closure-native-capture.md",
+        "mode": "100644"
+      }
+    ],
+    "phase": "02",
+    "group": "docs/adr"
+  },
+  {
+    "blob": "cd7274fbe82363159e9a321cebe5a90344040fcb",
+    "bytes": 5233,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "docs/adr/0078-native-owner-test-boundary-full-host-qualification.md",
+        "mode": "100644"
+      }
+    ],
+    "phase": "02",
+    "group": "docs/adr"
+  },
+  {
+    "blob": "99e6a676800a0088f3ca259cf467fecf166a7a0d",
+    "bytes": 5859,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "docs/adr/0079-bounded-host-mutation-regression.md",
+        "mode": "100644"
+      }
+    ],
+    "phase": "02",
+    "group": "docs/adr"
+  },
+  {
+    "blob": "be1d979d5a07cff6bf5615aad4bf32f5d5e22928",
+    "bytes": 2961,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "docs/adr/0080-corrected-two-esp32-reference-boards.md",
+        "mode": "100644"
+      }
+    ],
+    "phase": "02",
+    "group": "docs/adr"
+  },
+  {
+    "blob": "671116929c5cb347b09ac045c274be3aae7b68cd",
+    "bytes": 47,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/CMakeLists.txt",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "deb925175bc24e84464645abba1d6e3285a36a2c",
+    "bytes": 928,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/applied_light_report.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/applied_light_report.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "aabefeea02534b70c2ddd6a25de24f8e37ee21b0",
+    "bytes": 1510,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/audio_block.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/audio_block.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "3277004d5ee90e8f8c9aa749b979e323b19b2d80",
+    "bytes": 1591,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/bounded_queue.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/bounded_queue.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+    "bytes": 1225,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/checked_arithmetic.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/checked_arithmetic.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "9a88e020d62f07be2fc7e1b2416cfdd27947aed3",
+    "bytes": 4050,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/compact_light_patch.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/compact_light_patch.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "93064b47d911446b11615c55d887839c7a273c1d",
+    "bytes": 1159,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/control_stamp.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/control_stamp.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "7c412aec13173f49de12e57c7f9e77e151109042",
+    "bytes": 3679,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/device_capabilities.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "75fc5be62f945a590491de3ccc10d5e47aa3722a",
+    "bytes": 292,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/final_rgb8.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/final_rgb8.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "9ead96c9fbafaf09bb4fdeac6f1aae0f7f7e3826",
+    "bytes": 696,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/geometry.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/geometry.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "25c56c97228447fc5ecd94cc3ee320227dc87784",
+    "bytes": 6079,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/light_patch.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/light_patch.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "dd8f6045f80961a9025436066531960976b69aa7",
+    "bytes": 9568,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/preset_catalog.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/preset_catalog.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "133bd3248dd4c636e03f8ad3cfde580dd29557fd",
+    "bytes": 531,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/preset_reference.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/preset_reference.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "3ca27063713da332f25302277f29bcd1fe1fa043",
+    "bytes": 2784,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/reference_board_profile.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+    "bytes": 2493,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/result.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/result.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+    "bytes": 6100,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+    "bytes": 3543,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/storage_record.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/storage_record.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "73b903fe2123da11c364241018ff8722a29b6291",
+    "bytes": 3548,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/tx_lease.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/contracts/include/luma/contracts/tx_lease.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "contracts"
+  },
+  {
+    "blob": "d13c061c250b74e48d60bc90058f49dff43d3f0c",
+    "bytes": 66,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/domain/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "dev",
+        "path": "firmware/components/network/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "dev",
+        "path": "firmware/components/platform/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "dev",
+        "path": "firmware/components/resources/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "dev",
+        "path": "firmware/components/storage/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/domain/CMakeLists.txt",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "domain"
+  },
+  {
+    "blob": "aea4661b664ed5b7e2815f460735429603368f7b",
+    "bytes": 3438,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/domain/include/luma/domain/linear_color.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/domain/include/luma/domain/linear_color.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "domain"
+  },
+  {
+    "blob": "156b856942e46106aff063272574aff037d31f22",
+    "bytes": 2178,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/domain/include/luma/domain/palette.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/domain/include/luma/domain/palette.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "domain"
+  },
+  {
+    "blob": "7e208cc8fe54f76fa51be3e3f62605f8c1110165",
+    "bytes": 3538,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/domain/include/luma/domain/strip_mapping.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/domain/include/luma/domain/strip_mapping.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "domain"
+  },
+  {
+    "blob": "7181a6a57a8d733bb3620199add8b42e6509725a",
+    "bytes": 6185,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/resources/include/luma/resources/exclusive_lease.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/resources/include/luma/resources/exclusive_lease.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "resources"
+  },
+  {
+    "blob": "07e01013ff7b663fdf9a8581c2d7cbb616a444c7",
+    "bytes": 4160,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/resources/include/luma/resources/fixed_byte_pool.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/resources/include/luma/resources/fixed_byte_pool.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "resources"
+  },
+  {
+    "blob": "4dbb67748680ea42f738694c4dd0647fcadcd87e",
+    "bytes": 5825,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/resources/include/luma/resources/reservation_ledger.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/resources/include/luma/resources/reservation_ledger.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "resources"
+  },
+  {
+    "blob": "601df23c4fb8a6148ed1fbf60ec1fb0871b3b01c",
+    "bytes": 5346,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/control/include/luma/control/light_intent_owner.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/control/include/luma/control/light_intent_owner.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "control"
+  },
+  {
+    "blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+    "bytes": 13047,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/control/include/luma/control/light_scene_owner.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/control/include/luma/control/light_scene_owner.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "control"
+  },
+  {
+    "blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+    "bytes": 13836,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "effects"
+  },
+  {
+    "blob": "58f3f15710c5deb72340c7ef9232d04f6ef5830f",
+    "bytes": 4236,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/effects/include/luma/effects/registry.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/effects/include/luma/effects/registry.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "effects"
+  },
+  {
+    "blob": "f1973a8a8ce73f5da051ddb374d08ae82275b63d",
+    "bytes": 81,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/render/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/render/CMakeLists.txt",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "render"
+  },
+  {
+    "blob": "4130b97f366a0899e80d6f3c181fb5431757cf2b",
+    "bytes": 5712,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/render/include/luma/render/audio_modulation.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/render/include/luma/render/audio_modulation.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "render"
+  },
+  {
+    "blob": "031664c2159d430290e9837158f9b34c0db20644",
+    "bytes": 4159,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/render/include/luma/render/frame_pacer.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/render/include/luma/render/frame_pacer.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "render"
+  },
+  {
+    "blob": "13c7f423243981ac9e979f882508982e80fc7dcd",
+    "bytes": 5029,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/render/include/luma/render/frame_slot.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/render/include/luma/render/frame_slot.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "render"
+  },
+  {
+    "blob": "4fa32396555be95a31ecec3fcb93c1ffe15be910",
+    "bytes": 13977,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/render/include/luma/render/output_coordinator.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/render/include/luma/render/output_coordinator.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "render"
+  },
+  {
+    "blob": "ebc24022e66e216f0eecc9a24678f76ad5e87c59",
+    "bytes": 6873,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/render/include/luma/render/power_governor.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/render/include/luma/render/power_governor.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "render"
+  },
+  {
+    "blob": "9c4b3e51595aaec66e4b8c15d8bbf2892a4ff756",
+    "bytes": 73,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "dev",
+        "path": "firmware/components/control/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "dev",
+        "path": "firmware/components/effects/CMakeLists.txt",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/effects/CMakeLists.txt",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "audio_dsp"
+  },
+  {
+    "blob": "ddfaa446367616b91615344090d8c569fad9813b",
+    "bytes": 1301,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/audio_levels.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/audio_levels.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "audio_dsp"
+  },
+  {
+    "blob": "e0c4273b94816d00c6f6b29c34266cc61dc77b97",
+    "bytes": 1526,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/filter_candidate.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/filter_candidate.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "audio_dsp"
+  },
+  {
+    "blob": "1fa5aa3f6e23e4bed92975936211312f14c46985",
+    "bytes": 6703,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/reference_fft.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/reference_fft.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "audio_dsp"
+  },
+  {
+    "blob": "38cb6ea2a04f37e610c52be445fc0a870f82697d",
+    "bytes": 5491,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/stream_window.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/stream_window.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "audio_dsp"
+  },
+  {
+    "blob": "9dc30533365b8eb1a472cf1a8365e3133135569b",
+    "bytes": 1927,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/platform/include/luma/platform/callback_fence.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/platform/include/luma/platform/callback_fence.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "platform"
+  },
+  {
+    "blob": "688afa7f3d25924128f2215eae47daaae647d73a",
+    "bytes": 3796,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/platform/include/luma/platform/native_output_inbox.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/platform/include/luma/platform/native_output_inbox.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "platform"
+  },
+  {
+    "blob": "d82572e41b68a64f5013e3f549ad29bb6bcb801e",
+    "bytes": 8069,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/platform/include/luma/platform/output_wire_driver.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/platform/include/luma/platform/output_wire_driver.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "platform"
+  },
+  {
+    "blob": "eb2ed8634193f80658ce53b274d893f568bff0a7",
+    "bytes": 5696,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/platform/include/luma/platform/ws2812_wire.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/platform/include/luma/platform/ws2812_wire.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "platform"
+  },
+  {
+    "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+    "bytes": 23656,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "network"
+  },
+  {
+    "blob": "f673808105d49d69deed3690a1a225941bb73d9e",
+    "bytes": 3636,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_light_discovery.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/network/include/luma/network/mqtt_light_discovery.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "network"
+  },
+  {
+    "blob": "b2c305447628ac4185c47dabd5151ab6ca220d8c",
+    "bytes": 3373,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_light_state.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/network/include/luma/network/mqtt_light_state.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "network"
+  },
+  {
+    "blob": "8b47fd6603cf066499b043b7c24e758eadcd0c58",
+    "bytes": 4439,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_preset_discovery.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/network/include/luma/network/mqtt_preset_discovery.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "network"
+  },
+  {
+    "blob": "db48ac6b060215f1016e2b9f721f5635cbfa50ee",
+    "bytes": 7797,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_publication.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "network"
+  },
+  {
+    "blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+    "bytes": 8806,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_topics.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/network/include/luma/network/mqtt_topics.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "network"
+  },
+  {
+    "blob": "5996623517e2987eada762d7bbadccbf1ba2389c",
+    "bytes": 19008,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/history_checkpoint.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/storage/include/luma/storage/history_checkpoint.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "storage"
+  },
+  {
+    "blob": "0840c286dac570536d164411aa3fd987eeecf3a1",
+    "bytes": 4280,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/history_floor.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/storage/include/luma/storage/history_floor.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "storage"
+  },
+  {
+    "blob": "053f9dce2c0f26118f0a3c5710e07aeabb2d1d31",
+    "bytes": 11787,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/preset_history.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/storage/include/luma/storage/preset_history.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "storage"
+  },
+  {
+    "blob": "ac4f367c67c879ec7583bb00907884e195439588",
+    "bytes": 18396,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "storage"
+  },
+  {
+    "blob": "37be70fdafdc9e16d62f4067c4d814a922f4228c",
+    "bytes": 10921,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/preset_store.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/storage/include/luma/storage/preset_store.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "storage"
+  },
+  {
+    "blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+    "bytes": 8940,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "lifecycle"
+  }
+]

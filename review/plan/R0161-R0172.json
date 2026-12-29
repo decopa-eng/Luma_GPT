@@ -1,0 +1,380 @@
+[
+  {
+    "id": "R0161",
+    "phase": "06",
+    "group": "simulator/include",
+    "kind": "READ",
+    "planned_bytes": 22832,
+    "slices": [
+      {
+        "blob": "cc14ac44fbcb2c9ee08c06e99364f0aee0c57ee8",
+        "ref": "dev",
+        "path": "simulator/include/luma/simulator/allocation_fault.hpp",
+        "start": 0,
+        "end": 796,
+        "blob_bytes": 796,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "de7d9b1bb3e9aeaf99353fb9801ff87e69cb1fcc",
+        "ref": "dev",
+        "path": "simulator/include/luma/simulator/virtual_board.hpp",
+        "start": 0,
+        "end": 3144,
+        "blob_bytes": 3144,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+        "ref": "dev",
+        "path": "simulator/include/luma/simulator/virtual_clock.hpp",
+        "start": 0,
+        "end": 1427,
+        "blob_bytes": 1427,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "3118a644c72902816ca27810d576053bf959a949",
+        "ref": "dev",
+        "path": "simulator/include/luma/simulator/virtual_led.hpp",
+        "start": 0,
+        "end": 4769,
+        "blob_bytes": 4769,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "ed12414735b21add64510255a48e88f3d856c3e0",
+        "ref": "dev",
+        "path": "simulator/include/luma/simulator/virtual_microphone.hpp",
+        "start": 0,
+        "end": 3649,
+        "blob_bytes": 3649,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "44e993e4eecaf45c59ef64cd0f0b5ad113943b14",
+        "ref": "dev",
+        "path": "simulator/include/luma/simulator/virtual_network.hpp",
+        "start": 0,
+        "end": 5258,
+        "blob_bytes": 5258,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "d3ba742ca84dbb4854212b75687d5a1eea17fffc",
+        "ref": "dev",
+        "path": "simulator/include/luma/simulator/virtual_storage.hpp",
+        "start": 0,
+        "end": 3789,
+        "blob_bytes": 3789,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0162",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 20573,
+    "slices": [
+      {
+        "blob": "e9efacce27b98a11eecbbbee403cea076394233d",
+        "ref": "dev",
+        "path": "tests/qualification/CMakeLists.txt",
+        "start": 0,
+        "end": 3686,
+        "blob_bytes": 3686,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "75ffa4b2298f301c24e44fc08562607afcaeae76",
+        "ref": "dev",
+        "path": "tests/qualification/reference_oracle.py",
+        "start": 0,
+        "end": 1694,
+        "blob_bytes": 1694,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "62f26afa6ea2fc5d9a0a355bad69c7948751453d",
+        "ref": "dev",
+        "path": "tests/qualification/test_analyze_ev133_reproducibility.py",
+        "start": 0,
+        "end": 11034,
+        "blob_bytes": 11034,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "3dffdb2d1f9ebfe9e4b981d81ad21dc1cfd9d9c1",
+        "ref": "dev",
+        "path": "tests/qualification/test_audit_mutants.py",
+        "start": 0,
+        "end": 4159,
+        "blob_bytes": 4159,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0163",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 7907,
+    "slices": [
+      {
+        "blob": "99f9ffbf49081cc7f6ae22cc710648b76f661871",
+        "ref": "dev",
+        "path": "tests/qualification/test_build_boundary.py",
+        "start": 0,
+        "end": 5379,
+        "blob_bytes": 5379,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "97090d01c40e527ccf2545ff5ed962cb9ae27585",
+        "ref": "dev",
+        "path": "tests/qualification/test_core_mutants.py",
+        "start": 0,
+        "end": 2528,
+        "blob_bytes": 2528,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0164",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 17325,
+    "slices": [
+      {
+        "blob": "9cea1450c56733dafb64ff893d003fff34cb072b",
+        "ref": "dev",
+        "path": "tests/qualification/test_dsp_optimization_research_batch.py",
+        "start": 0,
+        "end": 17325,
+        "blob_bytes": 17325,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0165",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 21872,
+    "slices": [
+      {
+        "blob": "ca10306d06966b7341d41959d8e65aeec8f42bbf",
+        "ref": "dev",
+        "path": "tests/qualification/test_dsp_recheck_batch.py",
+        "start": 0,
+        "end": 12891,
+        "blob_bytes": 12891,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "27b368806ff2c908beaa49bf32899eb482acaf62",
+        "ref": "dev",
+        "path": "tests/qualification/test_esp_dsp_host.py",
+        "start": 0,
+        "end": 8981,
+        "blob_bytes": 8981,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0166",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 16273,
+    "slices": [
+      {
+        "blob": "cf83e58847414c21b4f93051895e1123243ebf84",
+        "ref": "dev",
+        "path": "tests/qualification/test_esp_dsp_qualification.py",
+        "start": 0,
+        "end": 8966,
+        "blob_bytes": 8966,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "056827cfa7721f086ed6266bd9df17464c6cf40f",
+        "ref": "dev",
+        "path": "tests/qualification/test_esp_dsp_spectral.py",
+        "start": 0,
+        "end": 7307,
+        "blob_bytes": 7307,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0167",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 23718,
+    "slices": [
+      {
+        "blob": "d9fee698f8bd0080aae141c572179ba49ce2409f",
+        "ref": "dev",
+        "path": "tests/qualification/test_evidence_batch.py",
+        "start": 0,
+        "end": 11423,
+        "blob_bytes": 11423,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "fd4fe02c01171e7abe2fff8aa4acdb9481bf826e",
+        "ref": "dev",
+        "path": "tests/qualification/test_libc_comparison.py",
+        "start": 0,
+        "end": 12295,
+        "blob_bytes": 12295,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0168",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 8536,
+    "slices": [
+      {
+        "blob": "17492856cbb9967e0067042d7188871619eb734e",
+        "ref": "dev",
+        "path": "tests/qualification/test_managed_components_qualification.py",
+        "start": 0,
+        "end": 8536,
+        "blob_bytes": 8536,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0169",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 17345,
+    "slices": [
+      {
+        "blob": "bd8c51066f69d4d79935a996f18e4f39b8539c53",
+        "ref": "dev",
+        "path": "tests/qualification/test_native_dependencies.py",
+        "start": 0,
+        "end": 17345,
+        "blob_bytes": 17345,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0170",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 15688,
+    "slices": [
+      {
+        "blob": "c86ddfc636a926fadcaacee56305a5e4cd2b24a2",
+        "ref": "dev",
+        "path": "tests/qualification/test_native_direct_edges.py",
+        "start": 0,
+        "end": 9886,
+        "blob_bytes": 9886,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "1cff482771845d89a9a106b121f32230e8795ec0",
+        "ref": "dev",
+        "path": "tests/qualification/test_native_header_manifest.py",
+        "start": 0,
+        "end": 5802,
+        "blob_bytes": 5802,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0171",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 22621,
+    "slices": [
+      {
+        "blob": "2a8485af07bc333c07f23aaf5717e01c7dbf3668",
+        "ref": "dev",
+        "path": "tests/qualification/test_native_image_content.py",
+        "start": 0,
+        "end": 10037,
+        "blob_bytes": 10037,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "5faa975f3f9d99c6476a53ff5c7dd0c4172b5305",
+        "ref": "dev",
+        "path": "tests/qualification/test_native_research_batch.py",
+        "start": 0,
+        "end": 12584,
+        "blob_bytes": 12584,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0172",
+    "phase": "06",
+    "group": "tests/qualification",
+    "kind": "READ",
+    "planned_bytes": 14211,
+    "slices": [
+      {
+        "blob": "9046976c9d46fe2c7d650c235387e28b7f931a24",
+        "ref": "dev",
+        "path": "tests/qualification/test_native_runtime_archives.py",
+        "start": 0,
+        "end": 14211,
+        "blob_bytes": 14211,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  }
+]

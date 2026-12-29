@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "plan_version": "LGRP-001",
+  "revision": 1,
+  "status": "READY",
+  "active_package": null,
+  "next_package": "R0001",
+  "next_plan_shard": "review/plan/R0001-R0012.json",
+  "completed_packages": 0,
+  "total_packages": 401,
+  "read_completed_blobs": 0,
+  "total_unique_blobs": 669,
+  "reviewed_bytes": 0,
+  "total_unique_bytes": 7559471,
+  "blocked_packages": [],
+  "last_completed": null,
+  "last_checkpoint": null,
+  "source_heads": {
+    "docs/wp01-execution-readiness": "c58c97656f242bb959449073ae957992fd2adf31",
+    "main": "788281d82736f1366e82716bc2c2ded674fb725a",
+    "validation/ev103-independent-ack-repair": "7c18c0d3d34b9cc0cfd217d7f6e8f60876510c7a"
+  },
+  "historical_work": "Prior findings retained; no baseline completion credit without per-slice record",
+  "tests": "NOT_RUN",
+  "upstream_modified": false
+}

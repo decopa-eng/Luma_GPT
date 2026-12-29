@@ -1,0 +1,320 @@
+[
+  {
+    "id": "R0380",
+    "phase": "09",
+    "group": "firmware",
+    "kind": "READ",
+    "planned_bytes": 8096,
+    "slices": [
+      {
+        "blob": "4db243e0883f7364a94c1ab9f01aa06542ca2396",
+        "ref": "validation",
+        "path": "firmware/components/network/include/luma/network/mqtt_publication.hpp",
+        "start": 0,
+        "end": 7648,
+        "blob_bytes": 7648,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "b35634e6569801dc8315aa71195b1c6b7d61624e",
+        "ref": "validation",
+        "path": "firmware/main/CMakeLists.txt",
+        "start": 0,
+        "end": 448,
+        "blob_bytes": 448,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0381",
+    "phase": "09",
+    "group": "firmware",
+    "kind": "READ",
+    "planned_bytes": 17980,
+    "slices": [
+      {
+        "blob": "3e0c11ce00d16b387b3b57630107decdb15710a7",
+        "ref": "validation",
+        "path": "firmware/main/mqtt_coherent_startup.hpp",
+        "start": 0,
+        "end": 17980,
+        "blob_bytes": 17980,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0382",
+    "phase": "09",
+    "group": "firmware",
+    "kind": "READ",
+    "planned_bytes": 16354,
+    "slices": [
+      {
+        "blob": "ebe39c02a342bb1e6818a2f6f0d572274186ad18",
+        "ref": "validation",
+        "path": "firmware/main/mqtt_initial_publication.hpp",
+        "start": 0,
+        "end": 7270,
+        "blob_bytes": 7270,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "c3eab3bb1bd123754d36c2e606b4fcd039ea1123",
+        "ref": "validation",
+        "path": "firmware/main/mqtt_light_fragments.hpp",
+        "start": 0,
+        "end": 9084,
+        "blob_bytes": 9084,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0383",
+    "phase": "09",
+    "group": "firmware",
+    "kind": "READ",
+    "planned_bytes": 17748,
+    "slices": [
+      {
+        "blob": "aa5dbd0fcfefdbcfd72ae850454f96c8226eaddc",
+        "ref": "validation",
+        "path": "firmware/main/mqtt_startup_commands.hpp",
+        "start": 0,
+        "end": 11021,
+        "blob_bytes": 11021,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "83cda4c4d218488548a81d5769a1b656926a469e",
+        "ref": "validation",
+        "path": "firmware/main/qualification_core.cpp",
+        "start": 0,
+        "end": 3276,
+        "blob_bytes": 3276,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "fb9a4d74ef0568df6b65d1fbfddc78a406d82849",
+        "ref": "validation",
+        "path": "firmware/main/qualification_core.hpp",
+        "start": 0,
+        "end": 1055,
+        "blob_bytes": 1055,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "4ca26796949a3564b6bd461a67b48a24f5f35c0c",
+        "ref": "validation",
+        "path": "firmware/main/qualification_main.cpp",
+        "start": 0,
+        "end": 2396,
+        "blob_bytes": 2396,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0384",
+    "phase": "09",
+    "group": "firmware",
+    "kind": "READ",
+    "planned_bytes": 14914,
+    "slices": [
+      {
+        "blob": "7bdfaead12e49fc42c222366cca7a228610033d8",
+        "ref": "validation",
+        "path": "firmware/main/tests/mqtt_coherent_startup_test.cpp",
+        "start": 0,
+        "end": 14914,
+        "blob_bytes": 14914,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0385",
+    "phase": "09",
+    "group": "firmware",
+    "kind": "READ",
+    "planned_bytes": 24576,
+    "slices": [
+      {
+        "blob": "42ad8387f96e9805fda8edc4ef42f4afb1e391fb",
+        "ref": "validation",
+        "path": "firmware/main/tests/mqtt_startup_root_cases.hpp",
+        "start": 0,
+        "end": 24576,
+        "blob_bytes": 36666,
+        "part": 1,
+        "parts": 2
+      }
+    ]
+  },
+  {
+    "id": "R0386",
+    "phase": "09",
+    "group": "firmware",
+    "kind": "READ",
+    "planned_bytes": 12090,
+    "slices": [
+      {
+        "blob": "42ad8387f96e9805fda8edc4ef42f4afb1e391fb",
+        "ref": "validation",
+        "path": "firmware/main/tests/mqtt_startup_root_cases.hpp",
+        "start": 24576,
+        "end": 36666,
+        "blob_bytes": 36666,
+        "part": 2,
+        "parts": 2
+      }
+    ]
+  },
+  {
+    "id": "R0387",
+    "phase": "09",
+    "group": "firmware",
+    "kind": "READ",
+    "planned_bytes": 2098,
+    "slices": [
+      {
+        "blob": "243e6d08707a58094a3c9d1d7d3d86af4d43a6ff",
+        "ref": "validation",
+        "path": "firmware/main/tests/qualification_core_test.cpp",
+        "start": 0,
+        "end": 2069,
+        "blob_bytes": 2069,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "0d19c34620c43bb627c7509a4fd2e05de105f937",
+        "ref": "validation",
+        "path": "firmware/sdkconfig.defaults.esp32c3",
+        "start": 0,
+        "end": 29,
+        "blob_bytes": 29,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0388",
+    "phase": "09",
+    "group": "simulator",
+    "kind": "READ",
+    "planned_bytes": 3576,
+    "slices": [
+      {
+        "blob": "dc2dc5b40a1fe686616db7a3755129813a7b593e",
+        "ref": "validation",
+        "path": "simulator/include/luma/simulator/virtual_board.hpp",
+        "start": 0,
+        "end": 3576,
+        "blob_bytes": 3576,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0389",
+    "phase": "09",
+    "group": "tests",
+    "kind": "READ",
+    "planned_bytes": 8977,
+    "slices": [
+      {
+        "blob": "a693e4f2a5422d174b79d47b4e2d40e98fcf1078",
+        "ref": "validation",
+        "path": "tests/qualification/CMakeLists.txt",
+        "start": 0,
+        "end": 1816,
+        "blob_bytes": 1816,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "3fa791c4526b0a43a25c0f1de80a69a68627375b",
+        "ref": "validation",
+        "path": "tests/qualification/test_audit_mutants.py",
+        "start": 0,
+        "end": 2853,
+        "blob_bytes": 2853,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "ba76b793b48f42a7cc5e89603cd598b107c14cb5",
+        "ref": "validation",
+        "path": "tests/qualification/test_build_boundary.py",
+        "start": 0,
+        "end": 2327,
+        "blob_bytes": 2327,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "5f3a2ca8ca01c9084ccc76070e6256959cd1e912",
+        "ref": "validation",
+        "path": "tests/qualification/test_core_mutants.py",
+        "start": 0,
+        "end": 1981,
+        "blob_bytes": 1981,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0390",
+    "phase": "09",
+    "group": "tests",
+    "kind": "READ",
+    "planned_bytes": 24576,
+    "slices": [
+      {
+        "blob": "662c06dae5875beecabec118e90fada619797098",
+        "ref": "validation",
+        "path": "tests/qualification/test_output_audit.py",
+        "start": 0,
+        "end": 24576,
+        "blob_bytes": 24773,
+        "part": 1,
+        "parts": 2
+      }
+    ]
+  },
+  {
+    "id": "R0391",
+    "phase": "09",
+    "group": "tests",
+    "kind": "READ",
+    "planned_bytes": 197,
+    "slices": [
+      {
+        "blob": "662c06dae5875beecabec118e90fada619797098",
+        "ref": "validation",
+        "path": "tests/qualification/test_output_audit.py",
+        "start": 24576,
+        "end": 24773,
+        "blob_bytes": 24773,
+        "part": 2,
+        "parts": 2
+      }
+    ]
+  }
+]

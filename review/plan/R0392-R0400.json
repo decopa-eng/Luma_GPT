@@ -1,0 +1,333 @@
+[
+  {
+    "id": "R0392",
+    "phase": "09",
+    "group": "tests",
+    "kind": "READ",
+    "planned_bytes": 24381,
+    "slices": [
+      {
+        "blob": "3b7adc30f43a99fcd3df6720378995f748e03569",
+        "ref": "main",
+        "path": "tests/reference/decision_consistency.js",
+        "start": 0,
+        "end": 7583,
+        "blob_bytes": 7583,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "9c39fb5f2448efd8e2c52b0403e060467c14191d",
+        "ref": "validation",
+        "path": "tests/reference/decision_consistency.js",
+        "start": 0,
+        "end": 7895,
+        "blob_bytes": 7895,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "e5c608425d8647419345127248435f7a056ea58b",
+        "ref": "main",
+        "path": "tests/reference/operational_contract_models.js",
+        "start": 0,
+        "end": 3911,
+        "blob_bytes": 3911,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "4622bc3c60cbed266e9614ab0d431be6eff13213",
+        "ref": "validation",
+        "path": "tests/reference/work_plan_consistency.js",
+        "start": 0,
+        "end": 4992,
+        "blob_bytes": 4992,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0393",
+    "phase": "09",
+    "group": "tests",
+    "kind": "READ",
+    "planned_bytes": 4572,
+    "slices": [
+      {
+        "blob": "e6afea2d4c8d05790b16de81d593e2e1efa49d7d",
+        "ref": "main",
+        "path": "tests/reference/work_plan_consistency.js",
+        "start": 0,
+        "end": 4572,
+        "blob_bytes": 4572,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0394",
+    "phase": "09",
+    "group": "tests",
+    "kind": "READ",
+    "planned_bytes": 24576,
+    "slices": [
+      {
+        "blob": "4c1786f2533536a7f0992c24bf398fbaea0f1b41",
+        "ref": "validation",
+        "path": "tests/unit/CMakeLists.txt",
+        "start": 0,
+        "end": 24576,
+        "blob_bytes": 41636,
+        "part": 1,
+        "parts": 2
+      }
+    ]
+  },
+  {
+    "id": "R0395",
+    "phase": "09",
+    "group": "tests",
+    "kind": "READ",
+    "planned_bytes": 17060,
+    "slices": [
+      {
+        "blob": "4c1786f2533536a7f0992c24bf398fbaea0f1b41",
+        "ref": "validation",
+        "path": "tests/unit/CMakeLists.txt",
+        "start": 24576,
+        "end": 41636,
+        "blob_bytes": 41636,
+        "part": 2,
+        "parts": 2
+      }
+    ]
+  },
+  {
+    "id": "R0396",
+    "phase": "09",
+    "group": "tests",
+    "kind": "READ",
+    "planned_bytes": 21484,
+    "slices": [
+      {
+        "blob": "65742eaa072c837e1a1e8718ec5e1c71f5c2954a",
+        "ref": "validation",
+        "path": "tests/unit/device_capabilities_test.cpp",
+        "start": 0,
+        "end": 2403,
+        "blob_bytes": 2403,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "d4b0b16646c35c5831dd4a770727a2b73dd30db5",
+        "ref": "validation",
+        "path": "tests/unit/mqtt_bootstrap_test.cpp",
+        "start": 0,
+        "end": 16093,
+        "blob_bytes": 16093,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "16d987700723bb96d9b8ad7087da29c02407f9db",
+        "ref": "validation",
+        "path": "tests/unit/test_audio_ingress_mutants.py",
+        "start": 0,
+        "end": 2988,
+        "blob_bytes": 2988,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0397",
+    "phase": "09",
+    "group": "tests",
+    "kind": "READ",
+    "planned_bytes": 24020,
+    "slices": [
+      {
+        "blob": "766d7650e2a8a7ea0f627f976a152ecb4ebb6a68",
+        "ref": "validation",
+        "path": "tests/unit/test_generated_render_mutants.py",
+        "start": 0,
+        "end": 3672,
+        "blob_bytes": 3672,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "78778734e735fb5a635c1326e3af49fc752b93ec",
+        "ref": "validation",
+        "path": "tests/unit/test_mqtt_ack_repair_root_mutants.py",
+        "start": 0,
+        "end": 3230,
+        "blob_bytes": 3230,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "bd7774c6d120337ab5511376a35fc16c7bfb5b8f",
+        "ref": "validation",
+        "path": "tests/unit/test_mqtt_bootstrap_mutants.py",
+        "start": 0,
+        "end": 3658,
+        "blob_bytes": 3658,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "eb29ca51c35c02c7026472a2c5e52a6c93c98ec2",
+        "ref": "validation",
+        "path": "tests/unit/test_mqtt_cadence_root_mutants.py",
+        "start": 0,
+        "end": 3431,
+        "blob_bytes": 3431,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "d997a04207bf7fd05f4c9832b519979c68dcdb16",
+        "ref": "validation",
+        "path": "tests/unit/test_mqtt_light_fragments_mutants.py",
+        "start": 0,
+        "end": 3362,
+        "blob_bytes": 3362,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "078d1684b239e801836b6b5a4f22fe245747173d",
+        "ref": "validation",
+        "path": "tests/unit/test_mqtt_refresh_root_mutants.py",
+        "start": 0,
+        "end": 3531,
+        "blob_bytes": 3531,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "e16b630f25ef597e6465d2dac84833ba8979431e",
+        "ref": "validation",
+        "path": "tests/unit/test_mqtt_repair_root_mutants.py",
+        "start": 0,
+        "end": 3136,
+        "blob_bytes": 3136,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0398",
+    "phase": "09",
+    "group": "tests",
+    "kind": "READ",
+    "planned_bytes": 15709,
+    "slices": [
+      {
+        "blob": "03a041a9af7c742ec4c2bb08771b7ba6122f13f4",
+        "ref": "validation",
+        "path": "tests/unit/test_mqtt_startup_root_mutants.py",
+        "start": 0,
+        "end": 2691,
+        "blob_bytes": 2691,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "68b3414f40919efd56124617d8db4d371c469d6d",
+        "ref": "validation",
+        "path": "tests/unit/test_output_coordinator_mutants.py",
+        "start": 0,
+        "end": 2556,
+        "blob_bytes": 2556,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "64151fe78a04a74fe6a53ff6c05411c7240ffcc3",
+        "ref": "validation",
+        "path": "tests/unit/test_runtime_root_mutants.py",
+        "start": 0,
+        "end": 4696,
+        "blob_bytes": 4696,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "a8c3595cd918c5b9e20a3a520215515e9ff52429",
+        "ref": "validation",
+        "path": "tests/unit/test_virtual_board_mutants.py",
+        "start": 0,
+        "end": 2316,
+        "blob_bytes": 2316,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "9e21459d861707ca7ab6b30fbce1f186ce7aec9e",
+        "ref": "validation",
+        "path": "tests/unit/virtual_board_test.cpp",
+        "start": 0,
+        "end": 3450,
+        "blob_bytes": 3450,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0399",
+    "phase": "09",
+    "group": "tools",
+    "kind": "READ",
+    "planned_bytes": 24073,
+    "slices": [
+      {
+        "blob": "081a8c204c3abab90ad2af07c175503c77e5712f",
+        "ref": "validation",
+        "path": "tools/architecture_guard/test_host_includes.py",
+        "start": 0,
+        "end": 3720,
+        "blob_bytes": 3720,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+        "ref": "validation",
+        "path": "tools/audit_qualification.py",
+        "start": 0,
+        "end": 20353,
+        "blob_bytes": 20353,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0400",
+    "phase": "09",
+    "group": "tools",
+    "kind": "READ",
+    "planned_bytes": 5148,
+    "slices": [
+      {
+        "blob": "32ad0337132be7a6dc5e9f0ed096e4099e1dacb7",
+        "ref": "validation",
+        "path": "tools/build_qualification.py",
+        "start": 0,
+        "end": 5148,
+        "blob_bytes": 5148,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  }
+]

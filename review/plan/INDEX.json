@@ -1,0 +1,353 @@
+{
+  "schema": 1,
+  "version": "LGRP-001",
+  "source_index": "review/index/INDEX.json",
+  "max_nominal_bytes": 24576,
+  "max_slices": 8,
+  "ownership": "zero-based half-open byte intervals; full LF-delimited line belongs to the interval containing its first byte; no duplicate or missing line; empty file still requires record",
+  "total_packages": 401,
+  "read_packages": 400,
+  "final_packages": 1,
+  "unique_blobs": 669,
+  "total_bytes": 7559471,
+  "phases": [
+    {
+      "phase": "01",
+      "title": "Yönetim, ürün hedefleri ve güncel referans belgeleri",
+      "first": "R0001",
+      "last": "R0015",
+      "packages": 15,
+      "unique_blobs": 19,
+      "planned_bytes": 276476,
+      "shards": [
+        {
+          "path": "review/plan/R0001-R0012.json",
+          "first": "R0001",
+          "last": "R0012",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0013-R0015.json",
+          "first": "R0013",
+          "last": "R0015",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "phase": "02",
+      "title": "Mimari sözleşmeler ve ADR kararları",
+      "first": "R0016",
+      "last": "R0048",
+      "packages": 33,
+      "unique_blobs": 105,
+      "planned_bytes": 632428,
+      "shards": [
+        {
+          "path": "review/plan/R0016-R0027.json",
+          "first": "R0016",
+          "last": "R0027",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0028-R0039.json",
+          "first": "R0028",
+          "last": "R0039",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0040-R0048.json",
+          "first": "R0040",
+          "last": "R0048",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "phase": "03",
+      "title": "Firmware bileşenleri: contracts, domain, resources, control, effects, render, audio, platform, network, storage, lifecycle",
+      "first": "R0049",
+      "last": "R0072",
+      "packages": 24,
+      "unique_blobs": 64,
+      "planned_bytes": 384979,
+      "shards": [
+        {
+          "path": "review/plan/R0049-R0060.json",
+          "first": "R0049",
+          "last": "R0060",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0061-R0072.json",
+          "first": "R0061",
+          "last": "R0072",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "phase": "04",
+      "title": "Uygulama çekirdeği ve çalışma zamanı entegrasyonu",
+      "first": "R0073",
+      "last": "R0091",
+      "packages": 19,
+      "unique_blobs": 35,
+      "planned_bytes": 319489,
+      "shards": [
+        {
+          "path": "review/plan/R0073-R0084.json",
+          "first": "R0073",
+          "last": "R0084",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0085-R0091.json",
+          "first": "R0085",
+          "last": "R0091",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "phase": "05",
+      "title": "Derleme, SDK, yeterlilik araçları ve CI",
+      "first": "R0092",
+      "last": "R0124",
+      "packages": 33,
+      "unique_blobs": 51,
+      "planned_bytes": 526045,
+      "shards": [
+        {
+          "path": "review/plan/R0092-R0103.json",
+          "first": "R0092",
+          "last": "R0103",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0104-R0115.json",
+          "first": "R0104",
+          "last": "R0115",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0116-R0124.json",
+          "first": "R0116",
+          "last": "R0124",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "phase": "06",
+      "title": "Birim, entegrasyon, mutant ve referans test kaynakları",
+      "first": "R0125",
+      "last": "R0222",
+      "packages": 98,
+      "unique_blobs": 223,
+      "planned_bytes": 1787436,
+      "shards": [
+        {
+          "path": "review/plan/R0125-R0136.json",
+          "first": "R0125",
+          "last": "R0136",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0137-R0148.json",
+          "first": "R0137",
+          "last": "R0148",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0149-R0160.json",
+          "first": "R0149",
+          "last": "R0160",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0161-R0172.json",
+          "first": "R0161",
+          "last": "R0172",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0173-R0184.json",
+          "first": "R0173",
+          "last": "R0184",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0185-R0196.json",
+          "first": "R0185",
+          "last": "R0196",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0197-R0208.json",
+          "first": "R0197",
+          "last": "R0208",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0209-R0220.json",
+          "first": "R0209",
+          "last": "R0220",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0221-R0222.json",
+          "first": "R0221",
+          "last": "R0222",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "phase": "07",
+      "title": "Araştırma arşivleri ve tarihsel tasarım gerekçeleri",
+      "first": "R0223",
+      "last": "R0280",
+      "packages": 58,
+      "unique_blobs": 31,
+      "planned_bytes": 1277846,
+      "shards": [
+        {
+          "path": "review/plan/R0223-R0234.json",
+          "first": "R0223",
+          "last": "R0234",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0235-R0246.json",
+          "first": "R0235",
+          "last": "R0246",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0247-R0258.json",
+          "first": "R0247",
+          "last": "R0258",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0259-R0270.json",
+          "first": "R0259",
+          "last": "R0270",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0271-R0280.json",
+          "first": "R0271",
+          "last": "R0280",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "phase": "08",
+      "title": "Kanıt kayıtları, ilerleme ve açık kapılar",
+      "first": "R0281",
+      "last": "R0319",
+      "packages": 39,
+      "unique_blobs": 37,
+      "planned_bytes": 886489,
+      "shards": [
+        {
+          "path": "review/plan/R0281-R0292.json",
+          "first": "R0281",
+          "last": "R0292",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0293-R0304.json",
+          "first": "R0293",
+          "last": "R0304",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0305-R0316.json",
+          "first": "R0305",
+          "last": "R0316",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0317-R0319.json",
+          "first": "R0317",
+          "last": "R0319",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "phase": "09",
+      "title": "Main ve bağımsız doğrulama dalındaki farklı içerikler",
+      "first": "R0320",
+      "last": "R0400",
+      "packages": 81,
+      "unique_blobs": 104,
+      "planned_bytes": 1468283,
+      "shards": [
+        {
+          "path": "review/plan/R0320-R0331.json",
+          "first": "R0320",
+          "last": "R0331",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0332-R0343.json",
+          "first": "R0332",
+          "last": "R0343",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0344-R0355.json",
+          "first": "R0344",
+          "last": "R0355",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0356-R0367.json",
+          "first": "R0356",
+          "last": "R0367",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0368-R0379.json",
+          "first": "R0368",
+          "last": "R0379",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0380-R0391.json",
+          "first": "R0380",
+          "last": "R0391",
+          "count": 12
+        },
+        {
+          "path": "review/plan/R0392-R0400.json",
+          "first": "R0392",
+          "last": "R0400",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "phase": "10",
+      "title": "Nihai kapsam mutabakatı ve devir",
+      "first": "R0401",
+      "last": "R0401",
+      "packages": 1,
+      "unique_blobs": 0,
+      "planned_bytes": 0,
+      "shards": [
+        {
+          "path": "review/plan/R0401-R0401.json",
+          "first": "R0401",
+          "last": "R0401",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

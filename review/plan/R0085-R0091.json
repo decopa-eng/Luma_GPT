@@ -1,0 +1,165 @@
+[
+  {
+    "id": "R0085",
+    "phase": "04",
+    "group": "runtime",
+    "kind": "READ",
+    "planned_bytes": 19831,
+    "slices": [
+      {
+        "blob": "82411187779d86d7aa122ccc4552aafcde1cb2cd",
+        "ref": "dev",
+        "path": "firmware/main/qualification_sdk_abi.inc",
+        "start": 0,
+        "end": 6719,
+        "blob_bytes": 6719,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "a55b8092677e1d2760f243a233733c6af0030514",
+        "ref": "dev",
+        "path": "firmware/main/qualification_sdk_abi_newlib.inc",
+        "start": 0,
+        "end": 6710,
+        "blob_bytes": 6710,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "015050394e70d42ae27629d92f9e5adca7bd0271",
+        "ref": "dev",
+        "path": "firmware/main/qualification_sdk_apis.inc",
+        "start": 0,
+        "end": 6402,
+        "blob_bytes": 6402,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0086",
+    "phase": "04",
+    "group": "runtime",
+    "kind": "READ",
+    "planned_bytes": 5061,
+    "slices": [
+      {
+        "blob": "92e224195526510aad8eab8161655b3db5386f38",
+        "ref": "dev",
+        "path": "firmware/main/restartable_audio_port.hpp",
+        "start": 0,
+        "end": 5061,
+        "blob_bytes": 5061,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0087",
+    "phase": "04",
+    "group": "runtime",
+    "kind": "READ",
+    "planned_bytes": 20210,
+    "slices": [
+      {
+        "blob": "ac82ad2df6140feef81ba9405485d265dae95d53",
+        "ref": "dev",
+        "path": "firmware/main/runtime_control.hpp",
+        "start": 0,
+        "end": 20210,
+        "blob_bytes": 20210,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0088",
+    "phase": "04",
+    "group": "runtime",
+    "kind": "READ",
+    "planned_bytes": 24576,
+    "slices": [
+      {
+        "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+        "ref": "dev",
+        "path": "firmware/main/runtime_root.hpp",
+        "start": 0,
+        "end": 24576,
+        "blob_bytes": 28603,
+        "part": 1,
+        "parts": 2
+      }
+    ]
+  },
+  {
+    "id": "R0089",
+    "phase": "04",
+    "group": "runtime",
+    "kind": "READ",
+    "planned_bytes": 4027,
+    "slices": [
+      {
+        "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+        "ref": "dev",
+        "path": "firmware/main/runtime_root.hpp",
+        "start": 24576,
+        "end": 28603,
+        "blob_bytes": 28603,
+        "part": 2,
+        "parts": 2
+      }
+    ]
+  },
+  {
+    "id": "R0090",
+    "phase": "04",
+    "group": "runtime",
+    "kind": "READ",
+    "planned_bytes": 18962,
+    "slices": [
+      {
+        "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+        "ref": "dev",
+        "path": "firmware/main/runtime_scheduler.hpp",
+        "start": 0,
+        "end": 16823,
+        "blob_bytes": 16823,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+        "ref": "dev",
+        "path": "firmware/main/scene_reference_commit.hpp",
+        "start": 0,
+        "end": 2139,
+        "blob_bytes": 2139,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0091",
+    "phase": "04",
+    "group": "runtime",
+    "kind": "READ",
+    "planned_bytes": 6450,
+    "slices": [
+      {
+        "blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+        "ref": "dev",
+        "path": "firmware/main/scoped_request_admission.hpp",
+        "start": 0,
+        "end": 6450,
+        "blob_bytes": 6450,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "R0401",
+    "phase": "10",
+    "group": "coverage",
+    "kind": "RECONCILE",
+    "planned_bytes": 0,
+    "slices": [],
+    "checks": [
+      "All active READ package records exist, match plan version, and pass exact blob/range coverage check",
+      "Every branch/path/commit maps to reviewed blob or explicit gap; no unreviewed content claimed",
+      "Phase rollups and finding status agree; unresolved conflicts and blocked items listed",
+      "Handoff pointer, upstream HEAD comparison, and remaining development gates recorded; learning review not product PASS"
+    ]
+  }
+]

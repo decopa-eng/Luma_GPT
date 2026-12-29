@@ -1,0 +1,482 @@
+[
+  {
+    "path": "firmware/main/tests/mqtt_native_birth_failure_test.cpp",
+    "blob": "c61b65712d7b91df5fd1ecb06e5ebddf3d0e408e",
+    "bytes": 6045,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/mqtt_native_callback_reentrancy_test.cpp",
+    "blob": "626a2252ded753fa5db80b8023ced32ac0a12090",
+    "bytes": 19423,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/mqtt_native_observation_test.cpp",
+    "blob": "38f266c32964c36a697ea994668f2352bf9a1b9d",
+    "bytes": 4834,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/mqtt_native_receive_test.cpp",
+    "blob": "fdcb9e93033675ac5b1069a5545c75561ed94da7",
+    "bytes": 40822,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/mqtt_preset_ingress_test.cpp",
+    "blob": "a3d6b46bacddd391d14fdf510a736c439081f033",
+    "bytes": 13979,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/mqtt_preset_publication_test.cpp",
+    "blob": "5391c4acb74d135dda1b413ce7324e47d7efeda0",
+    "bytes": 23289,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/mqtt_preset_root_cases.hpp",
+    "blob": "65d86729462422ab2ebdd2d1562d4c57bc909822",
+    "bytes": 5849,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/mqtt_startup_root_cases.hpp",
+    "blob": "10e6459bc84a5a8fec21dbdca4d31ca2dfcddf32",
+    "bytes": 69702,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/output_owner_test.cpp",
+    "blob": "64ff90b10071c77443efd358909d7bf6f0300fa4",
+    "bytes": 8589,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/preset_catalog_access_test.cpp",
+    "blob": "5d8fba9d21de4c6c55024a630ffa352aac0e67d3",
+    "bytes": 15904,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/preset_reference_bridge_test.cpp",
+    "blob": "f5f5c837a8b717379c792a08d88c9dab225ca37d",
+    "bytes": 12052,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/preset_reference_test.cpp",
+    "blob": "65f79d2431a631622cd010cd9bd218699d0e2a36",
+    "bytes": 7600,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/qualification_core_test.cpp",
+    "blob": "51a286c1b65459aec83cbec8763f64ad486af778",
+    "bytes": 3343,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/runtime_control_test.cpp",
+    "blob": "a2448f36f9635837fc9403cb83ec1e0dd5b15178",
+    "bytes": 38529,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/runtime_root_test.cpp",
+    "blob": "1d23685cab1f1a83529b27a416fd78051d47791e",
+    "bytes": 50286,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/runtime_scheduler_test.cpp",
+    "blob": "8ac4b187efe85059a8392ec9f3c55c21d779b367",
+    "bytes": 12315,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/scene_reference_commit_test.cpp",
+    "blob": "7acc56386e6f3c3b056169101c99bdadda4297ab",
+    "bytes": 25777,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/main/tests/scoped_transaction_test.cpp",
+    "blob": "79d4a157558faf6a0caf18a7cd5d227eac22e06d",
+    "bytes": 11980,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/sdkconfig.defaults",
+    "blob": "3b95b267403e1002372dc174125d8b0b16625393",
+    "bytes": 434,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/sdkconfig.defaults.esp32",
+    "blob": "0f6053f7b52845dfd16feace7784d7c7d03bd219",
+    "bytes": 25,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/sdkconfig.defaults.esp32c3",
+    "blob": "5b8dd8fa1e1428d44637671313c8ed1d802af311",
+    "bytes": 171,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/sdkconfig.defaults.newlib",
+    "blob": "8f333eb7ca0f5a090bdf6c9a2ed720b847f2e32c",
+    "bytes": 432,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/sdkconfig.defaults.newlib.esp32",
+    "blob": "0f6053f7b52845dfd16feace7784d7c7d03bd219",
+    "bytes": 25,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/sdkconfig.defaults.performance",
+    "blob": "8418ee6b6def1cff342d4659e528c1ec8f344724",
+    "bytes": 150,
+    "mode": "100644"
+  },
+  {
+    "path": "firmware/sdkconfig.defaults.reproducible",
+    "blob": "4399cfa5f1d40d39c2caa9cc746bcd36cc4e3ca3",
+    "bytes": 112,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/esp-dsp-host/host_ansi.cpp",
+    "blob": "5e983da1d17cbba0e03500ac5dcc1773a700814e",
+    "bytes": 10165,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/esp-dsp-host/host_spectral_parity.cpp",
+    "blob": "021bcdb26712cab71c5403eb4fcfd316ad6afb7b",
+    "bytes": 14016,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/esp-dsp/CMakeLists.txt",
+    "blob": "11fe54309307736f258b56facaa10b3c55cdd662",
+    "bytes": 2045,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/esp-dsp/main/CMakeLists.txt",
+    "blob": "4bf85159b5496aac0ccb5654867f1bf223f25c72",
+    "bytes": 433,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/esp-dsp/main/dsp_qualification.cpp",
+    "blob": "19620e6db04924c9c3e4cde3ff8d5806f37cc4b2",
+    "bytes": 2718,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/esp-dsp/sdkconfig.defaults",
+    "blob": "c050c3c32042aab0c39d234efc86331d030ffb8e",
+    "bytes": 507,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/managed-components/CMakeLists.txt",
+    "blob": "48d3a85ba688c981c1e3d9674ee71e55685e8131",
+    "bytes": 2328,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/managed-components/main/CMakeLists.txt",
+    "blob": "7f459dc7d474dac775bdf1eaaef86090015bfd60",
+    "bytes": 444,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/managed-components/main/managed_qualification.cpp",
+    "blob": "e3ac5136b7ca1e16477c8f99dbc40c5f383c3497",
+    "bytes": 4570,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/managed-components/sdkconfig.defaults",
+    "blob": "49a4c0087b6d09132763f6cb18f108a0ea79c082",
+    "bytes": 718,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/sdk-transport/CMakeLists.txt",
+    "blob": "5ac287a5006d9aa70a138e1acf57a9b004f7ae06",
+    "bytes": 1312,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/sdk-transport/main/CMakeLists.txt",
+    "blob": "5769d32817dbe8ee3e22df780386ed54ff067563",
+    "bytes": 494,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/sdk-transport/main/sdk_transport_qualification.cpp",
+    "blob": "a0e84d9ed0f998c4c01c911df93116d2c3ee33a8",
+    "bytes": 3306,
+    "mode": "100644"
+  },
+  {
+    "path": "qualification/sdk-transport/sdkconfig.defaults",
+    "blob": "15af0fd762b57fed558fc3cf13e3899f1458e267",
+    "bytes": 815,
+    "mode": "100644"
+  },
+  {
+    "path": "research/README.md",
+    "blob": "3159c0105c002bfd68eb02898098d4abaac8ea0b",
+    "bytes": 167,
+    "mode": "100644"
+  },
+  {
+    "path": "simulator/include/luma/simulator/allocation_fault.hpp",
+    "blob": "cc14ac44fbcb2c9ee08c06e99364f0aee0c57ee8",
+    "bytes": 796,
+    "mode": "100644"
+  },
+  {
+    "path": "simulator/include/luma/simulator/virtual_board.hpp",
+    "blob": "de7d9b1bb3e9aeaf99353fb9801ff87e69cb1fcc",
+    "bytes": 3144,
+    "mode": "100644"
+  },
+  {
+    "path": "simulator/include/luma/simulator/virtual_clock.hpp",
+    "blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+    "bytes": 1427,
+    "mode": "100644"
+  },
+  {
+    "path": "simulator/include/luma/simulator/virtual_led.hpp",
+    "blob": "3118a644c72902816ca27810d576053bf959a949",
+    "bytes": 4769,
+    "mode": "100644"
+  },
+  {
+    "path": "simulator/include/luma/simulator/virtual_microphone.hpp",
+    "blob": "ed12414735b21add64510255a48e88f3d856c3e0",
+    "bytes": 3649,
+    "mode": "100644"
+  },
+  {
+    "path": "simulator/include/luma/simulator/virtual_network.hpp",
+    "blob": "44e993e4eecaf45c59ef64cd0f0b5ad113943b14",
+    "bytes": 5258,
+    "mode": "100644"
+  },
+  {
+    "path": "simulator/include/luma/simulator/virtual_storage.hpp",
+    "blob": "d3ba742ca84dbb4854212b75687d5a1eea17fffc",
+    "bytes": 3789,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/CMakeLists.txt",
+    "blob": "e9efacce27b98a11eecbbbee403cea076394233d",
+    "bytes": 3686,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/reference_oracle.py",
+    "blob": "75ffa4b2298f301c24e44fc08562607afcaeae76",
+    "bytes": 1694,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_analyze_ev133_reproducibility.py",
+    "blob": "62f26afa6ea2fc5d9a0a355bad69c7948751453d",
+    "bytes": 11034,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_audit_mutants.py",
+    "blob": "3dffdb2d1f9ebfe9e4b981d81ad21dc1cfd9d9c1",
+    "bytes": 4159,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_build_boundary.py",
+    "blob": "99f9ffbf49081cc7f6ae22cc710648b76f661871",
+    "bytes": 5379,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_core_mutants.py",
+    "blob": "97090d01c40e527ccf2545ff5ed962cb9ae27585",
+    "bytes": 2528,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_dsp_optimization_research_batch.py",
+    "blob": "9cea1450c56733dafb64ff893d003fff34cb072b",
+    "bytes": 17325,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_dsp_recheck_batch.py",
+    "blob": "ca10306d06966b7341d41959d8e65aeec8f42bbf",
+    "bytes": 12891,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_esp_dsp_host.py",
+    "blob": "27b368806ff2c908beaa49bf32899eb482acaf62",
+    "bytes": 8981,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_esp_dsp_qualification.py",
+    "blob": "cf83e58847414c21b4f93051895e1123243ebf84",
+    "bytes": 8966,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_esp_dsp_spectral.py",
+    "blob": "056827cfa7721f086ed6266bd9df17464c6cf40f",
+    "bytes": 7307,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_evidence_batch.py",
+    "blob": "d9fee698f8bd0080aae141c572179ba49ce2409f",
+    "bytes": 11423,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_libc_comparison.py",
+    "blob": "fd4fe02c01171e7abe2fff8aa4acdb9481bf826e",
+    "bytes": 12295,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_managed_components_qualification.py",
+    "blob": "17492856cbb9967e0067042d7188871619eb734e",
+    "bytes": 8536,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_native_dependencies.py",
+    "blob": "bd8c51066f69d4d79935a996f18e4f39b8539c53",
+    "bytes": 17345,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_native_direct_edges.py",
+    "blob": "c86ddfc636a926fadcaacee56305a5e4cd2b24a2",
+    "bytes": 9886,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_native_header_manifest.py",
+    "blob": "1cff482771845d89a9a106b121f32230e8795ec0",
+    "bytes": 5802,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_native_image_content.py",
+    "blob": "2a8485af07bc333c07f23aaf5717e01c7dbf3668",
+    "bytes": 10037,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_native_research_batch.py",
+    "blob": "5faa975f3f9d99c6476a53ff5c7dd0c4172b5305",
+    "bytes": 12584,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_native_runtime_archives.py",
+    "blob": "9046976c9d46fe2c7d650c235387e28b7f931a24",
+    "bytes": 14211,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_native_symbols.py",
+    "blob": "dce7a2ff6993057409524b9fc4ae5edfbb71e888",
+    "bytes": 15758,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_optimization_comparison.py",
+    "blob": "e8fdc1bfc0b4b78c6e009398c9a50aaeaa749e34",
+    "bytes": 14701,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_output_audit.py",
+    "blob": "44eccdaaf8e199488e38f38ea711b91ed076af63",
+    "bytes": 32205,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_recover_host_checkout.py",
+    "blob": "4ac72933085ed9f30508383e35130e9ccd0c860e",
+    "bytes": 5827,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_reproducibility_comparison.py",
+    "blob": "ce8f621bc83207aeec8365c66f7a131523b20cf1",
+    "bytes": 10108,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_reproducibility_research_batch.py",
+    "blob": "ab3c2c33e5274a26936c2c0c32611d4b9238a427",
+    "bytes": 14491,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_reproducible_profile.py",
+    "blob": "0c5aa5ea07eb9e41b2b6bb15e611941b82dc2e26",
+    "bytes": 15256,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_run_host_qualification.py",
+    "blob": "9fab5d66a19f7849758a254a77305575f4089fde",
+    "bytes": 5648,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_sdk_abi_probe.py",
+    "blob": "81157e87d97035bd0b46cad27f135cfcd786242f",
+    "bytes": 5986,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_sdk_transport_qualification.py",
+    "blob": "5c7fc8693d996882159ffa729747f5a8fb92d805",
+    "bytes": 9804,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_toolchain_packages.py",
+    "blob": "691c7aa78107cec184fd06862cc1297ffffe146f",
+    "bytes": 19892,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/qualification/test_transport_research_batch.py",
+    "blob": "18f31ac5e7955be859f0600f6587c1e006e1c4f9",
+    "bytes": 15809,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/reference/decision_consistency.js",
+    "blob": "11f26eaad2c63e297bb582917df05cf2b04f4ddb",
+    "bytes": 8503,
+    "mode": "100644"
+  }
+]

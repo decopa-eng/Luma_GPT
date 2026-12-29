@@ -1,0 +1,490 @@
+[
+  {
+    "id": "R0028",
+    "phase": "02",
+    "group": "docs/architecture",
+    "kind": "READ",
+    "planned_bytes": 24576,
+    "slices": [
+      {
+        "blob": "3ccaa550040684486ab8c79425ad9fc0850c1567",
+        "ref": "dev",
+        "path": "docs/architecture/RESOURCE_MANAGEMENT.md",
+        "start": 0,
+        "end": 24576,
+        "blob_bytes": 25225,
+        "part": 1,
+        "parts": 2
+      }
+    ]
+  },
+  {
+    "id": "R0029",
+    "phase": "02",
+    "group": "docs/architecture",
+    "kind": "READ",
+    "planned_bytes": 649,
+    "slices": [
+      {
+        "blob": "3ccaa550040684486ab8c79425ad9fc0850c1567",
+        "ref": "dev",
+        "path": "docs/architecture/RESOURCE_MANAGEMENT.md",
+        "start": 24576,
+        "end": 25225,
+        "blob_bytes": 25225,
+        "part": 2,
+        "parts": 2
+      }
+    ]
+  },
+  {
+    "id": "R0030",
+    "phase": "02",
+    "group": "docs/architecture",
+    "kind": "READ",
+    "planned_bytes": 16616,
+    "slices": [
+      {
+        "blob": "5fb09c9fda7d1d1d27da29abde07aa3ffa01661e",
+        "ref": "dev",
+        "path": "docs/architecture/RUNTIME_MODEL.md",
+        "start": 0,
+        "end": 16616,
+        "blob_bytes": 16616,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0031",
+    "phase": "02",
+    "group": "docs/architecture",
+    "kind": "READ",
+    "planned_bytes": 12243,
+    "slices": [
+      {
+        "blob": "d1ff3f5b1cfd2f9db68b4f9d78ba776afcb043b2",
+        "ref": "dev",
+        "path": "docs/architecture/SECURITY_MODEL.md",
+        "start": 0,
+        "end": 12243,
+        "blob_bytes": 12243,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0032",
+    "phase": "02",
+    "group": "docs/architecture",
+    "kind": "READ",
+    "planned_bytes": 12533,
+    "slices": [
+      {
+        "blob": "c8e92ffbbaeae3af844a72f05543af494dba6884",
+        "ref": "dev",
+        "path": "docs/architecture/TECHNOLOGY_STACK.md",
+        "start": 0,
+        "end": 12533,
+        "blob_bytes": 12533,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0033",
+    "phase": "02",
+    "group": "docs/architecture",
+    "kind": "READ",
+    "planned_bytes": 22132,
+    "slices": [
+      {
+        "blob": "e7cc099f9ab42bcb186acc525db402faeaa08eb1",
+        "ref": "dev",
+        "path": "docs/architecture/TEST_STRATEGY.md",
+        "start": 0,
+        "end": 13900,
+        "blob_bytes": 13900,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "0cfe18f7404d11ecf591df1a9661c46241469a9b",
+        "ref": "dev",
+        "path": "docs/architecture/TOOLCHAIN_QUALIFICATION.md",
+        "start": 0,
+        "end": 8232,
+        "blob_bytes": 8232,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0034",
+    "phase": "02",
+    "group": "docs/architecture",
+    "kind": "READ",
+    "planned_bytes": 17331,
+    "slices": [
+      {
+        "blob": "4188517392d9a8df62606af272cc3feedb413cc3",
+        "ref": "dev",
+        "path": "docs/architecture/VERSIONING_MIGRATION.md",
+        "start": 0,
+        "end": 6072,
+        "blob_bytes": 6072,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "0d74e20b2d2dc16aecbf4c8f9cad42e96e2150f3",
+        "ref": "dev",
+        "path": "docs/architecture/VIRTUAL_DEVICE.md",
+        "start": 0,
+        "end": 7995,
+        "blob_bytes": 7995,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "d29ade0e61c0cd529bccd2f512cd7dc9aff81be4",
+        "ref": "dev",
+        "path": "docs/architecture/dependency-policy.json",
+        "start": 0,
+        "end": 1798,
+        "blob_bytes": 1798,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "f5f44ec28e5a4527d7e9ce574d55c01a8b39dce1",
+        "ref": "dev",
+        "path": "docs/architecture/toolchain-candidates.json",
+        "start": 0,
+        "end": 1466,
+        "blob_bytes": 1466,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0035",
+    "phase": "02",
+    "group": "docs/adr",
+    "kind": "READ",
+    "planned_bytes": 24084,
+    "slices": [
+      {
+        "blob": "97ae16657095956e386615bd582831aedf15698e",
+        "ref": "dev",
+        "path": "docs/adr/0001-lma2-modular-architecture-ha-p0.md",
+        "start": 0,
+        "end": 887,
+        "blob_bytes": 887,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "3514b4ef5d9f834330f40eeaed5eb2dc52285e5d",
+        "ref": "dev",
+        "path": "docs/adr/0002-cpp20-native-esp-idf.md",
+        "start": 0,
+        "end": 2715,
+        "blob_bytes": 2715,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "136d434c3a3a19c58a56f949288c2153284443ed",
+        "ref": "dev",
+        "path": "docs/adr/0003-sdk6-toolchain-qualification.md",
+        "start": 0,
+        "end": 2896,
+        "blob_bytes": 2896,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "ff286441ae1a6a13908db468b4e2425d07656eac",
+        "ref": "dev",
+        "path": "docs/adr/0004-compact-owned-command-storage.md",
+        "start": 0,
+        "end": 3898,
+        "blob_bytes": 3898,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "299824c02b4b7287872498c81ed0d0679153d7bb",
+        "ref": "dev",
+        "path": "docs/adr/0005-independent-segment-style.md",
+        "start": 0,
+        "end": 3405,
+        "blob_bytes": 3405,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+        "ref": "dev",
+        "path": "docs/adr/0006-focused-development-execution.md",
+        "start": 0,
+        "end": 6569,
+        "blob_bytes": 6569,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "c050fb57d4317c98407ae4c5890b6e5cacedb110",
+        "ref": "dev",
+        "path": "docs/adr/0007-scene-preset-codec-candidate.md",
+        "start": 0,
+        "end": 3714,
+        "blob_bytes": 3714,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0036",
+    "phase": "02",
+    "group": "docs/adr",
+    "kind": "READ",
+    "planned_bytes": 23177,
+    "slices": [
+      {
+        "blob": "eb4eb417f1abb9abb0b5aa966b3d6b9ec8fa48e1",
+        "ref": "dev",
+        "path": "docs/adr/0008-preset-catalog-candidate.md",
+        "start": 0,
+        "end": 3457,
+        "blob_bytes": 3457,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+        "ref": "dev",
+        "path": "docs/adr/0009-preset-store-owner-port.md",
+        "start": 0,
+        "end": 5350,
+        "blob_bytes": 5350,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "811b38e60d4ed5e625096cdce47bf022ef34921b",
+        "ref": "dev",
+        "path": "docs/adr/0010-preset-noop-and-encoded-lookup.md",
+        "start": 0,
+        "end": 3245,
+        "blob_bytes": 3245,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+        "ref": "dev",
+        "path": "docs/adr/0011-authorized-preset-catalog-access.md",
+        "start": 0,
+        "end": 3146,
+        "blob_bytes": 3146,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "9e79375e3607267f63e037919234c1bb53e510cc",
+        "ref": "dev",
+        "path": "docs/adr/0012-owned-preset-reference.md",
+        "start": 0,
+        "end": 4278,
+        "blob_bytes": 4278,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "770e421f58c18e0831385570359722cf4e9a7148",
+        "ref": "dev",
+        "path": "docs/adr/0013-aligned-compact-command-storage.md",
+        "start": 0,
+        "end": 3701,
+        "blob_bytes": 3701,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0037",
+    "phase": "02",
+    "group": "docs/adr",
+    "kind": "READ",
+    "planned_bytes": 22929,
+    "slices": [
+      {
+        "blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+        "ref": "dev",
+        "path": "docs/adr/0014-preset-history-selector.md",
+        "start": 0,
+        "end": 6137,
+        "blob_bytes": 6137,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+        "ref": "dev",
+        "path": "docs/adr/0015-preset-history-port-floor-journal.md",
+        "start": 0,
+        "end": 6074,
+        "blob_bytes": 6074,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+        "ref": "dev",
+        "path": "docs/adr/0016-preset-history-admitted-scratch.md",
+        "start": 0,
+        "end": 4290,
+        "blob_bytes": 4290,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+        "ref": "dev",
+        "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+        "start": 0,
+        "end": 6428,
+        "blob_bytes": 6428,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0038",
+    "phase": "02",
+    "group": "docs/adr",
+    "kind": "READ",
+    "planned_bytes": 23711,
+    "slices": [
+      {
+        "blob": "c3fe5be1c3a48654eeed0dccec5af25b18a6b108",
+        "ref": "dev",
+        "path": "docs/adr/0018-portable-ota-manifest-admission.md",
+        "start": 0,
+        "end": 5260,
+        "blob_bytes": 5260,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+        "ref": "dev",
+        "path": "docs/adr/0019-same-lease-signed-ota-handoff.md",
+        "start": 0,
+        "end": 6521,
+        "blob_bytes": 6521,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+        "ref": "dev",
+        "path": "docs/adr/0020-independent-release-journal.md",
+        "start": 0,
+        "end": 5540,
+        "blob_bytes": 5540,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "1eab093f636844d37e5dbdcf53d19769c18d99f1",
+        "ref": "dev",
+        "path": "docs/adr/0021-bounded-inactive-slot-installer.md",
+        "start": 0,
+        "end": 6390,
+        "blob_bytes": 6390,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0039",
+    "phase": "02",
+    "group": "docs/adr",
+    "kind": "READ",
+    "planned_bytes": 23707,
+    "slices": [
+      {
+        "blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+        "ref": "dev",
+        "path": "docs/adr/0022-selected-boot-reconciliation.md",
+        "start": 0,
+        "end": 5042,
+        "blob_bytes": 5042,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+        "ref": "dev",
+        "path": "docs/adr/0023-durable-original-install-intent.md",
+        "start": 0,
+        "end": 6805,
+        "blob_bytes": 6805,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "e9ede6e9d9fd06633b70c3dd95e85251f3c2b144",
+        "ref": "dev",
+        "path": "docs/adr/0024-retired-ready-observation.md",
+        "start": 0,
+        "end": 2208,
+        "blob_bytes": 2208,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "d3183ec32df5898fff84dd774c3702a938097bd8",
+        "ref": "dev",
+        "path": "docs/adr/0025-rotating-intent-journal.md",
+        "start": 0,
+        "end": 3165,
+        "blob_bytes": 3165,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "4d8da137983d4061f5bd74bd5683b51bccbbbb2c",
+        "ref": "dev",
+        "path": "docs/adr/0026-forward-catalog-continuity.md",
+        "start": 0,
+        "end": 3260,
+        "blob_bytes": 3260,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "a329e1e86930186c4d459bf1ba1e13b4a5982511",
+        "ref": "dev",
+        "path": "docs/adr/0027-committed-catalog-owner-continuity.md",
+        "start": 0,
+        "end": 3227,
+        "blob_bytes": 3227,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  }
+]

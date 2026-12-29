@@ -22,3 +22,12 @@ Her bulgu sabit kaynak revizyonu, dosya/konum, kanıt sınıfı, açık belirsiz
 - [13 açık bulgu](docs/FINDINGS.md)
 - [Devam planı](docs/NEXT-STEPS.md)
 - [Makine okunabilir snapshot](records/snapshot-2026-12-29.json)
+
+## Kademeli öğrenme ve ajan devri
+
+- [Çalışma planı (LGRP-001)](review/WORK-PLAN.md)
+- [Tüm kaynak envanteri](review/index/INDEX.json)
+- [Tur bazında kesin iş atamaları](review/plan/INDEX.json)
+- [Güncel makine durumu](review/STATE.json)
+- [Ajan devir kaydı](review/HANDOFF.md)
+- [Tur kayıt şablonu](review/RECORD-TEMPLATE.md)

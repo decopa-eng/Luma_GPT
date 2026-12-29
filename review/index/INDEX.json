@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "plan_version": "LGRP-001",
+  "created": "2026-12-29",
+  "source_repository": "decopa-eng/Luma",
+  "refs": [
+    {
+      "key": "dev",
+      "branch": "docs/wp01-execution-readiness",
+      "commit": "c58c97656f242bb959449073ae957992fd2adf31",
+      "zip": "Luma-docs-wp01-execution-readiness.zip",
+      "fingerprint": "b8e2c1fd5a255aed",
+      "entries": 573,
+      "bytes": 6091689,
+      "inventory": [
+        "review/index/dev-01.json",
+        "review/index/dev-02.json",
+        "review/index/dev-03.json",
+        "review/index/dev-04.json",
+        "review/index/dev-05.json",
+        "review/index/dev-06.json",
+        "review/index/dev-07.json",
+        "review/index/dev-08.json"
+      ]
+    },
+    {
+      "key": "main",
+      "branch": "main",
+      "commit": "788281d82736f1366e82716bc2c2ded674fb725a",
+      "zip": "Luma-main.zip",
+      "fingerprint": "0b7f3cadf5295d2d",
+      "entries": 79,
+      "bytes": 1588950,
+      "inventory": [
+        "review/index/main-01.json"
+      ]
+    },
+    {
+      "key": "validation",
+      "branch": "validation/ev103-independent-ack-repair",
+      "commit": "7c18c0d3d34b9cc0cfd217d7f6e8f60876510c7a",
+      "zip": "Luma-validation-ev103-independent-ack-repair.zip",
+      "fingerprint": "c081deb4bd613d56",
+      "entries": 434,
+      "bytes": 4616909,
+      "inventory": [
+        "review/index/validation-01.json",
+        "review/index/validation-02.json",
+        "review/index/validation-03.json",
+        "review/index/validation-04.json",
+        "review/index/validation-05.json",
+        "review/index/validation-06.json"
+      ]
+    }
+  ],
+  "branch_entries": 1086,
+  "unique_blobs": 669,
+  "unique_bytes": 7559471,
+  "duplicate_entries": 417,
+  "inventory_crosscheck": "FNV-1a64 over sorted path, Git blob SHA1, bytes, mode rows; matches local ZIP computed rows on all three branches; individual slice verifies Git blob hash",
+  "blob_shards": [
+    "review/index/blobs-01.json",
+    "review/index/blobs-02.json",
+    "review/index/blobs-03.json",
+    "review/index/blobs-04.json",
+    "review/index/blobs-05.json",
+    "review/index/blobs-06.json",
+    "review/index/blobs-07.json",
+    "review/index/blobs-08.json",
+    "review/index/blobs-09.json",
+    "review/index/blobs-10.json",
+    "review/index/blobs-11.json",
+    "review/index/blobs-12.json"
+  ]
+}

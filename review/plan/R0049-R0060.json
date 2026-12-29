@@ -1,0 +1,560 @@
+[
+  {
+    "id": "R0049",
+    "phase": "03",
+    "group": "contracts",
+    "kind": "READ",
+    "planned_bytes": 14189,
+    "slices": [
+      {
+        "blob": "671116929c5cb347b09ac045c274be3aae7b68cd",
+        "ref": "dev",
+        "path": "firmware/components/contracts/CMakeLists.txt",
+        "start": 0,
+        "end": 47,
+        "blob_bytes": 47,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "deb925175bc24e84464645abba1d6e3285a36a2c",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/applied_light_report.hpp",
+        "start": 0,
+        "end": 928,
+        "blob_bytes": 928,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "aabefeea02534b70c2ddd6a25de24f8e37ee21b0",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/audio_block.hpp",
+        "start": 0,
+        "end": 1510,
+        "blob_bytes": 1510,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "3277004d5ee90e8f8c9aa749b979e323b19b2d80",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/bounded_queue.hpp",
+        "start": 0,
+        "end": 1591,
+        "blob_bytes": 1591,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/checked_arithmetic.hpp",
+        "start": 0,
+        "end": 1225,
+        "blob_bytes": 1225,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "9a88e020d62f07be2fc7e1b2416cfdd27947aed3",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/compact_light_patch.hpp",
+        "start": 0,
+        "end": 4050,
+        "blob_bytes": 4050,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "93064b47d911446b11615c55d887839c7a273c1d",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/control_stamp.hpp",
+        "start": 0,
+        "end": 1159,
+        "blob_bytes": 1159,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "7c412aec13173f49de12e57c7f9e77e151109042",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/device_capabilities.hpp",
+        "start": 0,
+        "end": 3679,
+        "blob_bytes": 3679,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0050",
+    "phase": "03",
+    "group": "contracts",
+    "kind": "READ",
+    "planned_bytes": 22443,
+    "slices": [
+      {
+        "blob": "75fc5be62f945a590491de3ccc10d5e47aa3722a",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/final_rgb8.hpp",
+        "start": 0,
+        "end": 292,
+        "blob_bytes": 292,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "9ead96c9fbafaf09bb4fdeac6f1aae0f7f7e3826",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/geometry.hpp",
+        "start": 0,
+        "end": 696,
+        "blob_bytes": 696,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "25c56c97228447fc5ecd94cc3ee320227dc87784",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/light_patch.hpp",
+        "start": 0,
+        "end": 6079,
+        "blob_bytes": 6079,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "dd8f6045f80961a9025436066531960976b69aa7",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/preset_catalog.hpp",
+        "start": 0,
+        "end": 9568,
+        "blob_bytes": 9568,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "133bd3248dd4c636e03f8ad3cfde580dd29557fd",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/preset_reference.hpp",
+        "start": 0,
+        "end": 531,
+        "blob_bytes": 531,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "3ca27063713da332f25302277f29bcd1fe1fa043",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/reference_board_profile.hpp",
+        "start": 0,
+        "end": 2784,
+        "blob_bytes": 2784,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/result.hpp",
+        "start": 0,
+        "end": 2493,
+        "blob_bytes": 2493,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0051",
+    "phase": "03",
+    "group": "contracts",
+    "kind": "READ",
+    "planned_bytes": 13191,
+    "slices": [
+      {
+        "blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+        "start": 0,
+        "end": 6100,
+        "blob_bytes": 6100,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/storage_record.hpp",
+        "start": 0,
+        "end": 3543,
+        "blob_bytes": 3543,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "73b903fe2123da11c364241018ff8722a29b6291",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/tx_lease.hpp",
+        "start": 0,
+        "end": 3548,
+        "blob_bytes": 3548,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0052",
+    "phase": "03",
+    "group": "domain",
+    "kind": "READ",
+    "planned_bytes": 9220,
+    "slices": [
+      {
+        "blob": "d13c061c250b74e48d60bc90058f49dff43d3f0c",
+        "ref": "dev",
+        "path": "firmware/components/domain/CMakeLists.txt",
+        "start": 0,
+        "end": 66,
+        "blob_bytes": 66,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "aea4661b664ed5b7e2815f460735429603368f7b",
+        "ref": "dev",
+        "path": "firmware/components/domain/include/luma/domain/linear_color.hpp",
+        "start": 0,
+        "end": 3438,
+        "blob_bytes": 3438,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "156b856942e46106aff063272574aff037d31f22",
+        "ref": "dev",
+        "path": "firmware/components/domain/include/luma/domain/palette.hpp",
+        "start": 0,
+        "end": 2178,
+        "blob_bytes": 2178,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "7e208cc8fe54f76fa51be3e3f62605f8c1110165",
+        "ref": "dev",
+        "path": "firmware/components/domain/include/luma/domain/strip_mapping.hpp",
+        "start": 0,
+        "end": 3538,
+        "blob_bytes": 3538,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0053",
+    "phase": "03",
+    "group": "resources",
+    "kind": "READ",
+    "planned_bytes": 16170,
+    "slices": [
+      {
+        "blob": "7181a6a57a8d733bb3620199add8b42e6509725a",
+        "ref": "dev",
+        "path": "firmware/components/resources/include/luma/resources/exclusive_lease.hpp",
+        "start": 0,
+        "end": 6185,
+        "blob_bytes": 6185,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "07e01013ff7b663fdf9a8581c2d7cbb616a444c7",
+        "ref": "dev",
+        "path": "firmware/components/resources/include/luma/resources/fixed_byte_pool.hpp",
+        "start": 0,
+        "end": 4160,
+        "blob_bytes": 4160,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "4dbb67748680ea42f738694c4dd0647fcadcd87e",
+        "ref": "dev",
+        "path": "firmware/components/resources/include/luma/resources/reservation_ledger.hpp",
+        "start": 0,
+        "end": 5825,
+        "blob_bytes": 5825,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0054",
+    "phase": "03",
+    "group": "control",
+    "kind": "READ",
+    "planned_bytes": 18393,
+    "slices": [
+      {
+        "blob": "601df23c4fb8a6148ed1fbf60ec1fb0871b3b01c",
+        "ref": "dev",
+        "path": "firmware/components/control/include/luma/control/light_intent_owner.hpp",
+        "start": 0,
+        "end": 5346,
+        "blob_bytes": 5346,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+        "ref": "dev",
+        "path": "firmware/components/control/include/luma/control/light_scene_owner.hpp",
+        "start": 0,
+        "end": 13047,
+        "blob_bytes": 13047,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0055",
+    "phase": "03",
+    "group": "effects",
+    "kind": "READ",
+    "planned_bytes": 18072,
+    "slices": [
+      {
+        "blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+        "ref": "dev",
+        "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+        "start": 0,
+        "end": 13836,
+        "blob_bytes": 13836,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "58f3f15710c5deb72340c7ef9232d04f6ef5830f",
+        "ref": "dev",
+        "path": "firmware/components/effects/include/luma/effects/registry.hpp",
+        "start": 0,
+        "end": 4236,
+        "blob_bytes": 4236,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0056",
+    "phase": "03",
+    "group": "render",
+    "kind": "READ",
+    "planned_bytes": 14981,
+    "slices": [
+      {
+        "blob": "f1973a8a8ce73f5da051ddb374d08ae82275b63d",
+        "ref": "dev",
+        "path": "firmware/components/render/CMakeLists.txt",
+        "start": 0,
+        "end": 81,
+        "blob_bytes": 81,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "4130b97f366a0899e80d6f3c181fb5431757cf2b",
+        "ref": "dev",
+        "path": "firmware/components/render/include/luma/render/audio_modulation.hpp",
+        "start": 0,
+        "end": 5712,
+        "blob_bytes": 5712,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "031664c2159d430290e9837158f9b34c0db20644",
+        "ref": "dev",
+        "path": "firmware/components/render/include/luma/render/frame_pacer.hpp",
+        "start": 0,
+        "end": 4159,
+        "blob_bytes": 4159,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "13c7f423243981ac9e979f882508982e80fc7dcd",
+        "ref": "dev",
+        "path": "firmware/components/render/include/luma/render/frame_slot.hpp",
+        "start": 0,
+        "end": 5029,
+        "blob_bytes": 5029,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0057",
+    "phase": "03",
+    "group": "render",
+    "kind": "READ",
+    "planned_bytes": 20850,
+    "slices": [
+      {
+        "blob": "4fa32396555be95a31ecec3fcb93c1ffe15be910",
+        "ref": "dev",
+        "path": "firmware/components/render/include/luma/render/output_coordinator.hpp",
+        "start": 0,
+        "end": 13977,
+        "blob_bytes": 13977,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "ebc24022e66e216f0eecc9a24678f76ad5e87c59",
+        "ref": "dev",
+        "path": "firmware/components/render/include/luma/render/power_governor.hpp",
+        "start": 0,
+        "end": 6873,
+        "blob_bytes": 6873,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0058",
+    "phase": "03",
+    "group": "audio_dsp",
+    "kind": "READ",
+    "planned_bytes": 15094,
+    "slices": [
+      {
+        "blob": "9c4b3e51595aaec66e4b8c15d8bbf2892a4ff756",
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/CMakeLists.txt",
+        "start": 0,
+        "end": 73,
+        "blob_bytes": 73,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "ddfaa446367616b91615344090d8c569fad9813b",
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/audio_levels.hpp",
+        "start": 0,
+        "end": 1301,
+        "blob_bytes": 1301,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "e0c4273b94816d00c6f6b29c34266cc61dc77b97",
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/filter_candidate.hpp",
+        "start": 0,
+        "end": 1526,
+        "blob_bytes": 1526,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "1fa5aa3f6e23e4bed92975936211312f14c46985",
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/reference_fft.hpp",
+        "start": 0,
+        "end": 6703,
+        "blob_bytes": 6703,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "38cb6ea2a04f37e610c52be445fc0a870f82697d",
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/stream_window.hpp",
+        "start": 0,
+        "end": 5491,
+        "blob_bytes": 5491,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0059",
+    "phase": "03",
+    "group": "platform",
+    "kind": "READ",
+    "planned_bytes": 19488,
+    "slices": [
+      {
+        "blob": "9dc30533365b8eb1a472cf1a8365e3133135569b",
+        "ref": "dev",
+        "path": "firmware/components/platform/include/luma/platform/callback_fence.hpp",
+        "start": 0,
+        "end": 1927,
+        "blob_bytes": 1927,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "688afa7f3d25924128f2215eae47daaae647d73a",
+        "ref": "dev",
+        "path": "firmware/components/platform/include/luma/platform/native_output_inbox.hpp",
+        "start": 0,
+        "end": 3796,
+        "blob_bytes": 3796,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "d82572e41b68a64f5013e3f549ad29bb6bcb801e",
+        "ref": "dev",
+        "path": "firmware/components/platform/include/luma/platform/output_wire_driver.hpp",
+        "start": 0,
+        "end": 8069,
+        "blob_bytes": 8069,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "eb2ed8634193f80658ce53b274d893f568bff0a7",
+        "ref": "dev",
+        "path": "firmware/components/platform/include/luma/platform/ws2812_wire.hpp",
+        "start": 0,
+        "end": 5696,
+        "blob_bytes": 5696,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0060",
+    "phase": "03",
+    "group": "network",
+    "kind": "READ",
+    "planned_bytes": 23656,
+    "slices": [
+      {
+        "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+        "ref": "dev",
+        "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+        "start": 0,
+        "end": 23656,
+        "blob_bytes": 23656,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  }
+]

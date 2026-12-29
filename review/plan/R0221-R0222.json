@@ -1,0 +1,70 @@
+[
+  {
+    "id": "R0221",
+    "phase": "06",
+    "group": "tests/unit",
+    "kind": "READ",
+    "planned_bytes": 18307,
+    "slices": [
+      {
+        "blob": "4c70a50309b2442422082a5b8f7a0993503c50bc",
+        "ref": "dev",
+        "path": "tests/unit/virtual_led_test.cpp",
+        "start": 0,
+        "end": 4854,
+        "blob_bytes": 4854,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "21f850b15548360d9a8361c7b28f1e0e4d1fde66",
+        "ref": "dev",
+        "path": "tests/unit/virtual_microphone_test.cpp",
+        "start": 0,
+        "end": 4205,
+        "blob_bytes": 4205,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "e6c92074b8fdc917d74d2d1ca8474323030f34ee",
+        "ref": "dev",
+        "path": "tests/unit/virtual_network_test.cpp",
+        "start": 0,
+        "end": 5418,
+        "blob_bytes": 5418,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "74d573bb3dc07d9890fbcf1dbb3cbc8742f3769c",
+        "ref": "dev",
+        "path": "tests/unit/virtual_storage_test.cpp",
+        "start": 0,
+        "end": 3830,
+        "blob_bytes": 3830,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0222",
+    "phase": "06",
+    "group": "tests/unit",
+    "kind": "READ",
+    "planned_bytes": 6879,
+    "slices": [
+      {
+        "blob": "8e4e64e7c5ec30ad63660e9ca15e951dbdafa1c6",
+        "ref": "dev",
+        "path": "tests/unit/ws2812_wire_test.cpp",
+        "start": 0,
+        "end": 6879,
+        "blob_bytes": 6879,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  }
+]

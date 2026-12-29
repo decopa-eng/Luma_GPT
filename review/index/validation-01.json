@@ -1,0 +1,482 @@
+[
+  {
+    "path": "AGENTS.md",
+    "blob": "59cccd3f37cca653535dc82bb5b4c960d2ee4107",
+    "bytes": 5636,
+    "mode": "100644"
+  },
+  {
+    "path": "README.md",
+    "blob": "1b0cc4a37969e3091d6cc08c36b2d819dac1864b",
+    "bytes": 3224,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0001-lma2-modular-architecture-ha-p0.md",
+    "blob": "97ae16657095956e386615bd582831aedf15698e",
+    "bytes": 887,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0002-cpp20-native-esp-idf.md",
+    "blob": "3514b4ef5d9f834330f40eeaed5eb2dc52285e5d",
+    "bytes": 2715,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0003-sdk6-toolchain-qualification.md",
+    "blob": "136d434c3a3a19c58a56f949288c2153284443ed",
+    "bytes": 2896,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0004-compact-owned-command-storage.md",
+    "blob": "ff286441ae1a6a13908db468b4e2425d07656eac",
+    "bytes": 3898,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0005-independent-segment-style.md",
+    "blob": "299824c02b4b7287872498c81ed0d0679153d7bb",
+    "bytes": 3405,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0006-focused-development-execution.md",
+    "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+    "bytes": 6569,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0007-scene-preset-codec-candidate.md",
+    "blob": "c050fb57d4317c98407ae4c5890b6e5cacedb110",
+    "bytes": 3714,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0008-preset-catalog-candidate.md",
+    "blob": "eb4eb417f1abb9abb0b5aa966b3d6b9ec8fa48e1",
+    "bytes": 3457,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0009-preset-store-owner-port.md",
+    "blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+    "bytes": 5350,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0010-preset-noop-and-encoded-lookup.md",
+    "blob": "811b38e60d4ed5e625096cdce47bf022ef34921b",
+    "bytes": 3245,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0011-authorized-preset-catalog-access.md",
+    "blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+    "bytes": 3146,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0012-owned-preset-reference.md",
+    "blob": "9e79375e3607267f63e037919234c1bb53e510cc",
+    "bytes": 4278,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0013-aligned-compact-command-storage.md",
+    "blob": "770e421f58c18e0831385570359722cf4e9a7148",
+    "bytes": 3701,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0014-preset-history-selector.md",
+    "blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+    "bytes": 6137,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0015-preset-history-port-floor-journal.md",
+    "blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+    "bytes": 6074,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0016-preset-history-admitted-scratch.md",
+    "blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+    "bytes": 4290,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+    "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+    "bytes": 6428,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0018-portable-ota-manifest-admission.md",
+    "blob": "c3fe5be1c3a48654eeed0dccec5af25b18a6b108",
+    "bytes": 5260,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0019-same-lease-signed-ota-handoff.md",
+    "blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+    "bytes": 6521,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0020-independent-release-journal.md",
+    "blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+    "bytes": 5540,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0021-bounded-inactive-slot-installer.md",
+    "blob": "1eab093f636844d37e5dbdcf53d19769c18d99f1",
+    "bytes": 6390,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0022-selected-boot-reconciliation.md",
+    "blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+    "bytes": 5042,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0023-durable-original-install-intent.md",
+    "blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+    "bytes": 6805,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0024-retired-ready-observation.md",
+    "blob": "e9ede6e9d9fd06633b70c3dd95e85251f3c2b144",
+    "bytes": 2208,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0025-rotating-intent-journal.md",
+    "blob": "d3183ec32df5898fff84dd774c3702a938097bd8",
+    "bytes": 3165,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0026-forward-catalog-continuity.md",
+    "blob": "4d8da137983d4061f5bd74bd5683b51bccbbbb2c",
+    "bytes": 3260,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0027-committed-catalog-owner-continuity.md",
+    "blob": "a329e1e86930186c4d459bf1ba1e13b4a5982511",
+    "bytes": 3227,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0028-bounded-catalog-checkpoint.md",
+    "blob": "98a13b9187fe59c9ca2ee1d9a529f488ef9fd363",
+    "bytes": 4661,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0029-checkpoint-scope-rotation.md",
+    "blob": "ea0c2b488bbe72ec9e1cc3ba644c157f0a2c833f",
+    "bytes": 3093,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0030-group-run-effect-rendering.md",
+    "blob": "fcda246920fbd7b1302fe56434c3ea6e45114ae8",
+    "bytes": 2997,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0031-native-qualification-project.md",
+    "blob": "7593bf44f4fc42981edc8974ca0fe355f8f0a436",
+    "bytes": 3714,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0032-qualification-output-evidence.md",
+    "blob": "42b8453301519136ec4979192214c9d109376560",
+    "bytes": 4816,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0033-tagged-catalog-reference-bridge.md",
+    "blob": "291b9c121d63b9e49fedef3365497a959b2a03a0",
+    "bytes": 4105,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0034-applied-scene-preset-association.md",
+    "blob": "54aaa9a85f4a9c8d8b1cd56779d4207df090b0f5",
+    "bytes": 4682,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0035-cold-preset-association-reconciliation.md",
+    "blob": "5bbf6d153ef6dc060ffc5b46d8174f9580d3a9c6",
+    "bytes": 3641,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0036-runtime-preset-transaction.md",
+    "blob": "f12a545a9d5e2fa85d8f316f17e0208dad76f513",
+    "bytes": 3265,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0037-runtime-root-preset-association.md",
+    "blob": "31a003cfcf6d42920cce92ac1e44ca1dcf452c13",
+    "bytes": 3476,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0038-runtime-manual-catalog-observation.md",
+    "blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+    "bytes": 2561,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0039-mqtt-publication-lane.md",
+    "blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+    "bytes": 1833,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0040-cold-mqtt-preset-publication.md",
+    "blob": "b81d02b48b9579f0387bdba55cf766886c476926",
+    "bytes": 1837,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0041-mqtt-identity-topic-boundary.md",
+    "blob": "2d934cb1af63c316f86a992404305cf3c36a43d6",
+    "bytes": 1922,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0042-bounded-preset-discovery-publication.md",
+    "blob": "c43cbe9f96b6c3706e87fdd364f2e8f49afe2565",
+    "bytes": 1631,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0043-initial-mqtt-availability-sequence.md",
+    "blob": "1a76111e885fb92bb7de011ad38d62fff319609d",
+    "bytes": 2032,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0044-applied-logical-light-observation.md",
+    "blob": "ae5c8df43531e380dacde088c30aa298c8c73ae3",
+    "bytes": 2360,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0045-coherent-initial-mqtt-publication.md",
+    "blob": "e60151d061c5ee883bf06c6e93a228ec36b1d468",
+    "bytes": 2084,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0046-registry-driven-light-discovery.md",
+    "blob": "cc17303fbd71b14398f98ec0f96f27995872099a",
+    "bytes": 2092,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0047-shared-immutable-mqtt-request.md",
+    "blob": "76643604428dbbdc5413b84d60d82e3cd8140ff4",
+    "bytes": 1186,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0048-bootstrap-clock-continuity.md",
+    "blob": "4f9b2c76c605c36432d060eba12b95f07bab2bda",
+    "bytes": 1156,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0049-bounded-mqtt-light-ingress.md",
+    "blob": "fd070ce91febce2911885d7ededd2dc76497c291",
+    "bytes": 2009,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0050-bounded-fragmented-mqtt-light-admission.md",
+    "blob": "ee20177fa55014ca43f7bb4b0a36b273090b8c02",
+    "bytes": 1930,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0051-checked-mqtt-preset-ingress.md",
+    "blob": "316582c4f92ac7f95fb2a0b2970ec179e1bbeda3",
+    "bytes": 2128,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0052-light-arrival-continuity.md",
+    "blob": "a646309eda93ad1642e2e0e11fd8389c3e047050",
+    "bytes": 1971,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0053-shared-mqtt-command-assembly.md",
+    "blob": "118596ef39a3c975610e701ff53b64a9f5842fea",
+    "bytes": 1543,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0054-shared-command-clock-floor.md",
+    "blob": "895078a6249b9bedd3d1b4183a20afc4814a5d1d",
+    "bytes": 1315,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0055-root-startup-command-composition.md",
+    "blob": "f6be2893cf0d28e3bb3786fbcc66d27b4d26b9d5",
+    "bytes": 1576,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0056-bounded-mqtt-session-refresh.md",
+    "blob": "ca7077536b747b91cfcefce94a6c2106c2317a70",
+    "bytes": 1827,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0057-state-only-mqtt-refresh.md",
+    "blob": "09e1c9666da9e38b5354e869c69314fa294581bb",
+    "bytes": 2203,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0058-bounded-mqtt-cadence-deadline.md",
+    "blob": "b19232d553c4c65dfe48a3e0257f4a91a00761e0",
+    "bytes": 2428,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0059-unsent-mqtt-state-repair.md",
+    "blob": "a1ea0810808cded0d98be8496a81143c66b2ea51",
+    "bytes": 2144,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/adr/0060-ack-bound-mqtt-state-repair.md",
+    "blob": "73bb9acfcf3308ec71e08de4cef67c96458ad75f",
+    "bytes": 2470,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/ARCHITECTURE_CONSTITUTION.md",
+    "blob": "913313e5610adbc02c02cba0b4a0f6ffa7869b58",
+    "bytes": 2887,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/ARCHITECTURE_GUARD.md",
+    "blob": "49c53cd7c7a94010d897f9f04f29f7903eba40ad",
+    "bytes": 4090,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/DECISION_AUDIT_2026-12-13.md",
+    "blob": "fd9e031040dbdd19b3efbd7456647504835002d1",
+    "bytes": 5619,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/DECISION_AUTHORITY.md",
+    "blob": "e303d853f66d67a86288fcfd923a17ea62c8bde1",
+    "bytes": 4431,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/DECISION_CHECK_RESULTS.md",
+    "blob": "7629e6d1f6b1da5ba1095c883bb1d86518ffb14d",
+    "bytes": 12975,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/DEFINITION_OF_DONE.md",
+    "blob": "1b17a0c9deed60f56bb7a4127dab78ec0570b777",
+    "bytes": 2589,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/DEPENDENCY_MATRIX.md",
+    "blob": "ad7ddd6f52dcffacc2f07cd8306651c3dcdf1392",
+    "bytes": 1188,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/FAULT_ISOLATION.md",
+    "blob": "a14264b02007419ac9ff2b51f4c7bd83ad330f01",
+    "bytes": 1613,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/HOME_ASSISTANT_INTEGRATION.md",
+    "blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+    "bytes": 3250,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/MODULAR_ARCHITECTURE.md",
+    "blob": "50896f50d771428ecbee765c72cb77331b72b260",
+    "bytes": 2691,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/MODULE_CATALOG.md",
+    "blob": "ffe04dd10aaffd033b6ea62fe9a6b18c079dd1d3",
+    "bytes": 2033,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/MODULE_CONTRACTS.md",
+    "blob": "a0f42a8e52b90235457ee394e87414416510fc9e",
+    "bytes": 109364,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/MQTT_PROTOCOL.md",
+    "blob": "01ff2bb796dc6fcf7d6d36ba4be92e55981e3f55",
+    "bytes": 34240,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/OPERATIONAL_CONTRACTS.md",
+    "blob": "55743fd0368a0530a49a4f546626164ac3ac284a",
+    "bytes": 16227,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/README.md",
+    "blob": "1dfe899f0cf8d39bce800badf9325e1b4d4650c1",
+    "bytes": 3865,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/RESOURCE_MANAGEMENT.md",
+    "blob": "3ccaa550040684486ab8c79425ad9fc0850c1567",
+    "bytes": 25225,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/RUNTIME_MODEL.md",
+    "blob": "5fb09c9fda7d1d1d27da29abde07aa3ffa01661e",
+    "bytes": 16616,
+    "mode": "100644"
+  },
+  {
+    "path": "docs/architecture/SECURITY_MODEL.md",
+    "blob": "d1ff3f5b1cfd2f9db68b4f9d78ba776afcb043b2",
+    "bytes": 12243,
+    "mode": "100644"
+  }
+]

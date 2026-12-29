@@ -1,0 +1,482 @@
+[
+  {
+    "path": "tests/unit/ota_install_handoff_fixture.hpp",
+    "blob": "f5dc18e4068303ab4010f577561f643f1134122b",
+    "bytes": 5013,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/ota_install_handoff_test.cpp",
+    "blob": "e0b67e14df917349977b6b0d862d4029b56257ad",
+    "bytes": 4051,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/ota_install_test.cpp",
+    "blob": "f956716f0d0381922b005623605ff1dfa2b6ff06",
+    "bytes": 12830,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/ota_intent_test.cpp",
+    "blob": "98d8c04e7a7bcd6b68569809a318de8ded636c79",
+    "bytes": 9222,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/output_coordinator_test.cpp",
+    "blob": "c8aff27d7a5cd074e3635ca13a4c069573e2fc56",
+    "bytes": 10790,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/output_driver_test.cpp",
+    "blob": "4578e04dcec77a47d00255e21155dffa8b4fdd35",
+    "bytes": 20297,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/power_governor_test.cpp",
+    "blob": "ff390e0a24fbbf077098d5afbd2b7263ff1b5f91",
+    "bytes": 8486,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_catalog_test.cpp",
+    "blob": "6649a7aa0f5e80a0902f4c8a7c8bb0bb3fac34bb",
+    "bytes": 8087,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_history_continuity_fixture.hpp",
+    "blob": "afac233085971d7381a54435ea93681a18294aaa",
+    "bytes": 16357,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_history_continuity_test.cpp",
+    "blob": "427587a3ec9927613462049d69345a600d17089f",
+    "bytes": 12250,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_history_port_test.cpp",
+    "blob": "b09055a07307bc6a1df02f8e0dc45565793b5424",
+    "bytes": 19865,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_history_test.cpp",
+    "blob": "69d4167ffdad08fc06a040c776067e3d55ea93b3",
+    "bytes": 11645,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_storage_test.cpp",
+    "blob": "2b2611a370f13e8a25a7f14ed3eaaaaa63620efe",
+    "bytes": 3229,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/preset_store_test.cpp",
+    "blob": "669a28b085055f127957531c8acce014e1447c44",
+    "bytes": 12006,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/registry_test.cpp",
+    "blob": "4360b049a7da93fa53207e6659088fc72f248349",
+    "bytes": 4665,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/reservation_ledger_test.cpp",
+    "blob": "253f12d612061f05154ff15eab3b9a714263baf4",
+    "bytes": 3107,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/result_test.cpp",
+    "blob": "84156e0f1cb57e47c53a2a0109e8c646b2ccdb14",
+    "bytes": 2251,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/retired_ready_test.cpp",
+    "blob": "e88e243baf477c599330042ee6b346f4873de4ae",
+    "bytes": 8576,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/scene_preset_test.cpp",
+    "blob": "f80722efb550c320dae1845fd27d55cdac9e08b3",
+    "bytes": 5609,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/segmented_effects_test.cpp",
+    "blob": "9dd793846e0bc081f8e3f46c26ce4129d809431e",
+    "bytes": 5718,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/signed_ota_handoff_fixture.hpp",
+    "blob": "f539db62f5c390396bc85693add66fff589a55cc",
+    "bytes": 4644,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/signed_ota_handoff_test.cpp",
+    "blob": "417cefb4c94452cfdeec62c4b09dcc6f81954776",
+    "bytes": 10933,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_animated_effects_mutants.py",
+    "blob": "e54097a3aa0c0e3a0fa309ec2a5da09abc8fd0d4",
+    "bytes": 3625,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_applied_light_observation_mutants.py",
+    "blob": "6d7ad29e858d11936c492411b36afaa7310f9632",
+    "bytes": 3206,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_consumer_mutants.py",
+    "blob": "c037013721d77663e8b3ab1bf3eb1d84b1851ffa",
+    "bytes": 4302,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_ingress_mutants.py",
+    "blob": "16d987700723bb96d9b8ad7087da29c02407f9db",
+    "bytes": 2988,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_modulation_timing_mutants.py",
+    "blob": "92e9e3b7283fe8522bd30e133dbd260e8bdae309",
+    "bytes": 1780,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_restart_mutants.py",
+    "blob": "2ccd020ed998997ebac9a3c23d124ad58b64c569",
+    "bytes": 3622,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_spectral_mutants.py",
+    "blob": "f730e640e171128ef31da10803f088cab81d6e34",
+    "bytes": 2147,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_audio_stream_mutants.py",
+    "blob": "ab6d50d7b17e917336c362f86caedbc899cc207e",
+    "bytes": 2302,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_basic_effects_mutants.py",
+    "blob": "a19dac07e872c766bdb7b5108b3e132dd5f11bf5",
+    "bytes": 2526,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_color_mapping_mutants.py",
+    "blob": "a2fbf4b42ac6eca388ba20eee23b7929ac92d201",
+    "bytes": 2517,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_compact_command_mutants.py",
+    "blob": "7ca416a0130ffa03e373e460a3056b34f8493f39",
+    "bytes": 4088,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_consent_admission_mutants.py",
+    "blob": "13649891c2db8c038aaf201c20cdccb3c5df8906",
+    "bytes": 5390,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_effect_scene_transaction_mutants.py",
+    "blob": "9164a6c91bcfc96307332c915e34c071d0c49c09",
+    "bytes": 3989,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_fixed_byte_pool_mutants.py",
+    "blob": "38fe4887093cfc885ab74ab3035e6db4fc657c72",
+    "bytes": 2697,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_frame_pacer_mutants.py",
+    "blob": "b147bce92908e58f98d25f40c9132d7384186242",
+    "bytes": 2527,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_frame_slot_mutants.py",
+    "blob": "21f7c13cba73b6bc0a87f3f83a47e05ea7dec0f2",
+    "bytes": 2475,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_generated_render_mutants.py",
+    "blob": "766d7650e2a8a7ea0f627f976a152ecb4ebb6a68",
+    "bytes": 3672,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_grouped_render_mutants.py",
+    "blob": "78385d48d7d02743a591a70347d169e343ac5527",
+    "bytes": 2652,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_history_checkpoint_mutants.py",
+    "blob": "cd84a625785895f387f944315109363edf0be5e8",
+    "bytes": 4376,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_independent_segments_mutants.py",
+    "blob": "929d1db9be03bebf3e53fbc8ec4c84220ebb4256",
+    "bytes": 3986,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_intent_journal_mutants.py",
+    "blob": "bc37083d377fc89cf98484e611c9d5762bccacd3",
+    "bytes": 3776,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_leased_output_port_mutants.py",
+    "blob": "4e50ba0dba493a53be7bf16a3fbd82c68a845555",
+    "bytes": 2765,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_light_scene_mutants.py",
+    "blob": "be3c428fb5e01d28274512190871e55a4bc3c16f",
+    "bytes": 2219,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_maintenance_interlock_mutants.py",
+    "blob": "962e0098b730aacd84c5aede108df18c977997c8",
+    "bytes": 4041,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_ack_repair_root_mutants.py",
+    "blob": "78778734e735fb5a635c1326e3af49fc752b93ec",
+    "bytes": 3230,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_arrival_mutants.py",
+    "blob": "b2dd514fc5ba23091fe0004a9a067499a7b916d5",
+    "bytes": 2729,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_bootstrap_mutants.py",
+    "blob": "bd7774c6d120337ab5511376a35fc16c7bfb5b8f",
+    "bytes": 3658,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_cadence_root_mutants.py",
+    "blob": "eb29ca51c35c02c7026472a2c5e52a6c93c98ec2",
+    "bytes": 3431,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_coherent_startup_mutants.py",
+    "blob": "618950bff6ecada90102b64bd11e5cabac305bf9",
+    "bytes": 3052,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_command_fragments_mutants.py",
+    "blob": "d8638037d1ce3c4a0241accaa9de3d3ae5da67e9",
+    "bytes": 3239,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_initial_publication_mutants.py",
+    "blob": "0ada9dbf44648d1cb1e82a05c6efe9a84fed222c",
+    "bytes": 3436,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_light_fragments_mutants.py",
+    "blob": "d997a04207bf7fd05f4c9832b519979c68dcdb16",
+    "bytes": 3362,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_light_ingress_mutants.py",
+    "blob": "d4d49e34b8674c4b5afd84bf7ace3fb16d1970cf",
+    "bytes": 3192,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_message_deadline_mutants.py",
+    "blob": "3f67f0e89d74961a2512eab88a7ee503ac73d736",
+    "bytes": 2726,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_preset_discovery_mutants.py",
+    "blob": "ec53642895b786e7152afbaba0741e341a31ddd4",
+    "bytes": 2691,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_preset_ingress_mutants.py",
+    "blob": "64c1fe95d454216262004b348277f6cc5e861d7e",
+    "bytes": 3322,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_preset_publication_mutants.py",
+    "blob": "b4e6b78b1ea63b6d35e7b4bf7c54e15c7ba656cb",
+    "bytes": 2941,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_publication_mutants.py",
+    "blob": "2c79e55d676f3b204d7cf2e59f3841489b011450",
+    "bytes": 2326,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_refresh_root_mutants.py",
+    "blob": "078d1684b239e801836b6b5a4f22fe245747173d",
+    "bytes": 3531,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_repair_root_mutants.py",
+    "blob": "e16b630f25ef597e6465d2dac84833ba8979431e",
+    "bytes": 3136,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_startup_root_mutants.py",
+    "blob": "03a041a9af7c742ec4c2bb08771b7ba6122f13f4",
+    "bytes": 2691,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_state_refresh_root_mutants.py",
+    "blob": "661e09020b0729a2f3879255640e231cb6e4308c",
+    "bytes": 3081,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_mqtt_topics_mutants.py",
+    "blob": "013f67e2c09850b34d9134616fe6822e84f6ac00",
+    "bytes": 2699,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_native_output_inbox_mutants.py",
+    "blob": "74707a093a5a83f80b53085bb4385a017ad616c9",
+    "bytes": 2092,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_ota_admission_mutants.py",
+    "blob": "fa2f03528bba5e9edd5919a4241980f380524616",
+    "bytes": 2845,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_ota_handoff_mutants.py",
+    "blob": "216120decdcefa5c3497ea568a9ee64c1b07f3ff",
+    "bytes": 3566,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_ota_install_handoff_mutants.py",
+    "blob": "30fb2faf65cf899b0a94b66c869e5a2c73ed919b",
+    "bytes": 2584,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_ota_install_mutants.py",
+    "blob": "95b502bc3010ac64a9ca1a99566eef70871441eb",
+    "bytes": 3183,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_ota_intent_mutants.py",
+    "blob": "a1f836dc2f65424dfd80f85dbe8e99d97b6618ce",
+    "bytes": 2761,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_output_coordinator_mutants.py",
+    "blob": "68b3414f40919efd56124617d8db4d371c469d6d",
+    "bytes": 2556,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_output_owner_mutants.py",
+    "blob": "4dc5715cb63149d8bfaf3e44f27d56fbb702d5a8",
+    "bytes": 2180,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_output_wire_driver_mutants.py",
+    "blob": "b9a8cc0f19609852ca166c23aafb889a2992204a",
+    "bytes": 2828,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_power_governor_mutants.py",
+    "blob": "2fa7ea581fbd71d8c444f9ecc511755cb5421c47",
+    "bytes": 3260,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_preset_catalog_access_mutants.py",
+    "blob": "a147a21cb89eed771b4f07d58bcd2c3f01b59932",
+    "bytes": 3711,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_preset_catalog_mutants.py",
+    "blob": "109fa712161cb3fb2a8a35f948a08081183f234e",
+    "bytes": 3113,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_preset_history_continuity_mutants.py",
+    "blob": "70bc64c863991b0ce7bccb731606fb32524c4d62",
+    "bytes": 4151,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_preset_history_mutants.py",
+    "blob": "b645c6aa0254fe84e0ac621b6cb9607e093831db",
+    "bytes": 3112,
+    "mode": "100644"
+  },
+  {
+    "path": "tests/unit/test_preset_history_port_mutants.py",
+    "blob": "9dd0ee607fef0a5ad55675d75bb7dd3758a8086d",
+    "bytes": 3822,
+    "mode": "100644"
+  }
+]

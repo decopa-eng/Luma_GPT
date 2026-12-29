@@ -1,0 +1,957 @@
+[
+  {
+    "blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+    "bytes": 4351,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent_record.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent_record.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "lifecycle"
+  },
+  {
+    "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+    "bytes": 21165,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "lifecycle"
+  },
+  {
+    "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+    "bytes": 12548,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "lifecycle"
+  },
+  {
+    "blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+    "bytes": 12095,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_handoff.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_handoff.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "lifecycle"
+  },
+  {
+    "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+    "bytes": 13195,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "lifecycle"
+  },
+  {
+    "blob": "6ce77ec2cf3e3ab635f3163c81729d346d8d19f9",
+    "bytes": 3330,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/release_journal.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/release_journal.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "lifecycle"
+  },
+  {
+    "blob": "6a47d039886bacd2366e67068a5dbc945a4039a9",
+    "bytes": 6650,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "lifecycle"
+  },
+  {
+    "blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+    "bytes": 4515,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "03",
+    "group": "lifecycle"
+  },
+  {
+    "blob": "d838af0414d4629102a69ccf245cb059e3cfe75f",
+    "bytes": 2316,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/applied_light_observation.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/applied_light_observation.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "e5b045f2890a15ba34c4532df67fa06d63ca0ca7",
+    "bytes": 4744,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/audio_feature_consumer.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/audio_feature_consumer.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "a76f7dce13f7910f9531d46151d7f0e1e70ea622",
+    "bytes": 2042,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/audio_feature_mailbox.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/audio_feature_mailbox.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "4f258bef73bf7c4b4ad142a1ed164fa6a2da9baf",
+    "bytes": 11932,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/audio_ingress.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/audio_ingress.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "2b1c979d9a8cd99b74a1a3405c280fae297f1d27",
+    "bytes": 2110,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/audio_start_grant.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/audio_start_grant.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "25a53a59f04332e1afe4b69d49eade59447bf709",
+    "bytes": 1769,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/basic_effect_wire.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/basic_effect_wire.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "2e2abdd4050f0fcbd172ed2ea55d6c67ccb06519",
+    "bytes": 6783,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/leased_output_port.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/leased_output_port.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "615b295424615dcc454f22de4ad8c050a7cb6984",
+    "bytes": 4399,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/ledger_light_commit.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/ledger_light_commit.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "125cb83b79a2c2d83129d2a51ff3f18eab5abff0",
+    "bytes": 8322,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/local_consent_authority.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/local_consent_authority.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "9391ddb9ecec4bb4eceab0b459897e1bde404116",
+    "bytes": 9930,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/maintenance_interlock.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/maintenance_interlock.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "ed0b79d55a499934a3020298cbdbe21a044af713",
+    "bytes": 18081,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/mqtt_coherent_startup.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "c26db42063777ea81b63c0e4d7c838284f0950da",
+    "bytes": 1325,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/mqtt_command_fragments.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/mqtt_command_fragments.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "360191229d12cd8150377a0a4f48cfa3cf112173",
+    "bytes": 7270,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/mqtt_initial_publication.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "b30432c3eeb7f2777c0d0a58f1cbda9a55c20395",
+    "bytes": 12454,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/mqtt_light_fragments.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "5f320aa110f1540a517021f678b074d50935242d",
+    "bytes": 12125,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/mqtt_light_ingress.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/mqtt_light_ingress.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "2e5be47617208a1fbedaa81cac34ee44aa0ee480",
+    "bytes": 16792,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/mqtt_native_receive.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "43e0a7f54d0a7559f382f55dc15bd455c42e65fc",
+    "bytes": 2870,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/mqtt_preset_ingress.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/mqtt_preset_ingress.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "8dce870cb19332aadb02e9706ff5e98c6c12b94f",
+    "bytes": 9585,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/mqtt_preset_publication.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/mqtt_preset_publication.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "e5beb4da8c615960a863ee148a6a3f2d24864377",
+    "bytes": 18434,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/mqtt_startup_commands.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "7dee4ea76437c570d1522b22371eeb55c6f32252",
+    "bytes": 11943,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/output_owner.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/output_owner.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "794ff1bc6ad29228620ed484ee2108b9d6fbf4df",
+    "bytes": 10582,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/owner_command_admission.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/owner_command_admission.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "5173a522cdab66ec713dce543156f12f78119772",
+    "bytes": 22866,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/preset_catalog_access.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/preset_catalog_access.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "1b2bf710f60b8d3c65fe819024dbf60762a768bf",
+    "bytes": 10393,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/qualification_core.cpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "b8022cb0693b21e72df990e90658c844902ca438",
+    "bytes": 1852,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/qualification_core.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "2384ed1e651da9e6b08b8073eb9bec177193415f",
+    "bytes": 5402,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/qualification_main.cpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "d679cb243deabde37b2a77774eb7c82bf8fc6392",
+    "bytes": 4051,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/qualification_portable_headers.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "82411187779d86d7aa122ccc4552aafcde1cb2cd",
+    "bytes": 6719,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/qualification_sdk_abi.inc",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "a55b8092677e1d2760f243a233733c6af0030514",
+    "bytes": 6710,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/qualification_sdk_abi_newlib.inc",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "015050394e70d42ae27629d92f9e5adca7bd0271",
+    "bytes": 6402,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/qualification_sdk_apis.inc",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "92e224195526510aad8eab8161655b3db5386f38",
+    "bytes": 5061,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/restartable_audio_port.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/restartable_audio_port.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "ac82ad2df6140feef81ba9405485d265dae95d53",
+    "bytes": 20210,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/runtime_control.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/runtime_control.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+    "bytes": 28603,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/runtime_root.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/runtime_root.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+    "bytes": 16823,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/runtime_scheduler.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/runtime_scheduler.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+    "bytes": 2139,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/scene_reference_commit.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/scene_reference_commit.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+    "bytes": 6450,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/scoped_request_admission.hpp",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/main/scoped_request_admission.hpp",
+        "mode": "100644"
+      }
+    ],
+    "phase": "04",
+    "group": "runtime"
+  },
+  {
+    "blob": "2f3f7b251f84a85bc8909717d46ebe489d7a3e96",
+    "bytes": 6869,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": ".github/workflows/ev135-isolated-research.yml",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": ".github"
+  },
+  {
+    "blob": "ec55a1a2f7d3587d16efc979775465169923088d",
+    "bytes": 4482,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "tools/architecture_guard/host_includes.py",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "tools/architecture_guard/host_includes.py",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "architecture_guard"
+  },
+  {
+    "blob": "925aa0bde3be0089f561045a88659c3223e3356d",
+    "bytes": 14840,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_dependencies.py",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "architecture_guard"
+  },
+  {
+    "blob": "41cdaa8e406f20b96445e14363d379311205029f",
+    "bytes": 14637,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_direct_edges.py",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "architecture_guard"
+  },
+  {
+    "blob": "73d377081356ba3b125f9d4c940a1b7c708ad066",
+    "bytes": 15525,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_image_content.py",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "architecture_guard"
+  },
+  {
+    "blob": "0985faa3c0d323390d886854badd6fe62d04a96c",
+    "bytes": 17092,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_runtime_archives.py",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "architecture_guard"
+  },
+  {
+    "blob": "280a59946b4c0979b42ef757077d74734724745a",
+    "bytes": 19344,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_symbols.py",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "architecture_guard"
+  },
+  {
+    "blob": "b253a837d219c8266e1d34a71d7737f61772c5b3",
+    "bytes": 5871,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "tools/architecture_guard/test_host_includes.py",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "architecture_guard"
+  },
+  {
+    "blob": "339eb2a0d1c8c9e86480fb0643df7d216d2759e8",
+    "bytes": 3462,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/CMakeLists.txt",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "firmware"
+  },
+  {
+    "blob": "40107c0240e75b591f131a8808ee3e0be085eedb",
+    "bytes": 5653,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/README.md",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "firmware"
+  },
+  {
+    "blob": "d8dfe7986932859c0333f0a1cfbbe5b1e3d299fe",
+    "bytes": 1144,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/main/CMakeLists.txt",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "firmware"
+  },
+  {
+    "blob": "3b95b267403e1002372dc174125d8b0b16625393",
+    "bytes": 434,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/sdkconfig.defaults",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "firmware"
+  },
+  {
+    "blob": "0f6053f7b52845dfd16feace7784d7c7d03bd219",
+    "bytes": 25,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.esp32",
+        "mode": "100644"
+      },
+      {
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.newlib.esp32",
+        "mode": "100644"
+      },
+      {
+        "ref": "validation",
+        "path": "firmware/sdkconfig.defaults.esp32",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "firmware"
+  },
+  {
+    "blob": "5b8dd8fa1e1428d44637671313c8ed1d802af311",
+    "bytes": 171,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.esp32c3",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "firmware"
+  },
+  {
+    "blob": "8f333eb7ca0f5a090bdf6c9a2ed720b847f2e32c",
+    "bytes": 432,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.newlib",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "firmware"
+  },
+  {
+    "blob": "8418ee6b6def1cff342d4659e528c1ec8f344724",
+    "bytes": 150,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.performance",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "firmware"
+  },
+  {
+    "blob": "4399cfa5f1d40d39c2caa9cc746bcd36cc4e3ca3",
+    "bytes": 112,
+    "locations": [
+      {
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.reproducible",
+        "mode": "100644"
+      }
+    ],
+    "phase": "05",
+    "group": "firmware"
+  }
+]

@@ -9,3 +9,5 @@ Bu depo proje sahibinin bağımsız inceleme ve geliştirme hazırlığı alanı
 5. Fiziksel yazma, eFuse, enerji verme, üretim provisioning ve release ayrı onay ve güvenlik koşullarına tabidir. Ham PCM, cihaz yedeği, sır, anahtar, kişisel cihaz kimliği depoya koyma.
 6. Bulgu kimlikleri kalıcıdır; durum değişiminde tarih, upstream commit ve kanıt kaydet. Tarihsel bulguyu sessizce silme.
 7. Luma_GPT için verilen yazma yetkisi ana Luma deposunu değiştirme yetkisi değildir. Bu aşama öğrenme ve denetimdir.
+
+8. Kullanıcı 2026-12-29: önce tam Luma indeksi, sonra tek tura sığan kademeli paketler, her an ajan devri. LGRP-001 [planı](review/WORK-PLAN.md), [STATE](review/STATE.json) ve [HANDOFF](review/HANDOFF.md) bağlayıcı çalışma sırasıdır. Eski NEXT-STEPS öğrenme öncelikleri plan kapsamı içinde uygulanır, sıra atlanmaz. Her tur tek paket; checkpoint, satır/byte kanıtı, bulgu ve CAS commit zorunlu. Tamamlanmamış kapsamı tamamlandı gösterme.

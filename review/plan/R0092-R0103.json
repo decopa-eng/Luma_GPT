@@ -1,0 +1,420 @@
+[
+  {
+    "id": "R0092",
+    "phase": "05",
+    "group": ".github",
+    "kind": "READ",
+    "planned_bytes": 6869,
+    "slices": [
+      {
+        "blob": "2f3f7b251f84a85bc8909717d46ebe489d7a3e96",
+        "ref": "dev",
+        "path": ".github/workflows/ev135-isolated-research.yml",
+        "start": 0,
+        "end": 6869,
+        "blob_bytes": 6869,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0093",
+    "phase": "05",
+    "group": "architecture_guard",
+    "kind": "READ",
+    "planned_bytes": 19322,
+    "slices": [
+      {
+        "blob": "ec55a1a2f7d3587d16efc979775465169923088d",
+        "ref": "dev",
+        "path": "tools/architecture_guard/host_includes.py",
+        "start": 0,
+        "end": 4482,
+        "blob_bytes": 4482,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "925aa0bde3be0089f561045a88659c3223e3356d",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_dependencies.py",
+        "start": 0,
+        "end": 14840,
+        "blob_bytes": 14840,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0094",
+    "phase": "05",
+    "group": "architecture_guard",
+    "kind": "READ",
+    "planned_bytes": 14637,
+    "slices": [
+      {
+        "blob": "41cdaa8e406f20b96445e14363d379311205029f",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_direct_edges.py",
+        "start": 0,
+        "end": 14637,
+        "blob_bytes": 14637,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0095",
+    "phase": "05",
+    "group": "architecture_guard",
+    "kind": "READ",
+    "planned_bytes": 15525,
+    "slices": [
+      {
+        "blob": "73d377081356ba3b125f9d4c940a1b7c708ad066",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_image_content.py",
+        "start": 0,
+        "end": 15525,
+        "blob_bytes": 15525,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0096",
+    "phase": "05",
+    "group": "architecture_guard",
+    "kind": "READ",
+    "planned_bytes": 17092,
+    "slices": [
+      {
+        "blob": "0985faa3c0d323390d886854badd6fe62d04a96c",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_runtime_archives.py",
+        "start": 0,
+        "end": 17092,
+        "blob_bytes": 17092,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0097",
+    "phase": "05",
+    "group": "architecture_guard",
+    "kind": "READ",
+    "planned_bytes": 19344,
+    "slices": [
+      {
+        "blob": "280a59946b4c0979b42ef757077d74734724745a",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_symbols.py",
+        "start": 0,
+        "end": 19344,
+        "blob_bytes": 19344,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0098",
+    "phase": "05",
+    "group": "architecture_guard",
+    "kind": "READ",
+    "planned_bytes": 5871,
+    "slices": [
+      {
+        "blob": "b253a837d219c8266e1d34a71d7737f61772c5b3",
+        "ref": "dev",
+        "path": "tools/architecture_guard/test_host_includes.py",
+        "start": 0,
+        "end": 5871,
+        "blob_bytes": 5871,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0099",
+    "phase": "05",
+    "group": "firmware",
+    "kind": "READ",
+    "planned_bytes": 11471,
+    "slices": [
+      {
+        "blob": "339eb2a0d1c8c9e86480fb0643df7d216d2759e8",
+        "ref": "dev",
+        "path": "firmware/CMakeLists.txt",
+        "start": 0,
+        "end": 3462,
+        "blob_bytes": 3462,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "40107c0240e75b591f131a8808ee3e0be085eedb",
+        "ref": "dev",
+        "path": "firmware/README.md",
+        "start": 0,
+        "end": 5653,
+        "blob_bytes": 5653,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "d8dfe7986932859c0333f0a1cfbbe5b1e3d299fe",
+        "ref": "dev",
+        "path": "firmware/main/CMakeLists.txt",
+        "start": 0,
+        "end": 1144,
+        "blob_bytes": 1144,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "3b95b267403e1002372dc174125d8b0b16625393",
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults",
+        "start": 0,
+        "end": 434,
+        "blob_bytes": 434,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "0f6053f7b52845dfd16feace7784d7c7d03bd219",
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.esp32",
+        "start": 0,
+        "end": 25,
+        "blob_bytes": 25,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "5b8dd8fa1e1428d44637671313c8ed1d802af311",
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.esp32c3",
+        "start": 0,
+        "end": 171,
+        "blob_bytes": 171,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "8f333eb7ca0f5a090bdf6c9a2ed720b847f2e32c",
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.newlib",
+        "start": 0,
+        "end": 432,
+        "blob_bytes": 432,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "8418ee6b6def1cff342d4659e528c1ec8f344724",
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.performance",
+        "start": 0,
+        "end": 150,
+        "blob_bytes": 150,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0100",
+    "phase": "05",
+    "group": "firmware",
+    "kind": "READ",
+    "planned_bytes": 112,
+    "slices": [
+      {
+        "blob": "4399cfa5f1d40d39c2caa9cc746bcd36cc4e3ca3",
+        "ref": "dev",
+        "path": "firmware/sdkconfig.defaults.reproducible",
+        "start": 0,
+        "end": 112,
+        "blob_bytes": 112,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0101",
+    "phase": "05",
+    "group": "qualification",
+    "kind": "READ",
+    "planned_bytes": 24181,
+    "slices": [
+      {
+        "blob": "5e983da1d17cbba0e03500ac5dcc1773a700814e",
+        "ref": "dev",
+        "path": "qualification/esp-dsp-host/host_ansi.cpp",
+        "start": 0,
+        "end": 10165,
+        "blob_bytes": 10165,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "021bcdb26712cab71c5403eb4fcfd316ad6afb7b",
+        "ref": "dev",
+        "path": "qualification/esp-dsp-host/host_spectral_parity.cpp",
+        "start": 0,
+        "end": 14016,
+        "blob_bytes": 14016,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0102",
+    "phase": "05",
+    "group": "qualification",
+    "kind": "READ",
+    "planned_bytes": 13763,
+    "slices": [
+      {
+        "blob": "11fe54309307736f258b56facaa10b3c55cdd662",
+        "ref": "dev",
+        "path": "qualification/esp-dsp/CMakeLists.txt",
+        "start": 0,
+        "end": 2045,
+        "blob_bytes": 2045,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "4bf85159b5496aac0ccb5654867f1bf223f25c72",
+        "ref": "dev",
+        "path": "qualification/esp-dsp/main/CMakeLists.txt",
+        "start": 0,
+        "end": 433,
+        "blob_bytes": 433,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "19620e6db04924c9c3e4cde3ff8d5806f37cc4b2",
+        "ref": "dev",
+        "path": "qualification/esp-dsp/main/dsp_qualification.cpp",
+        "start": 0,
+        "end": 2718,
+        "blob_bytes": 2718,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "c050c3c32042aab0c39d234efc86331d030ffb8e",
+        "ref": "dev",
+        "path": "qualification/esp-dsp/sdkconfig.defaults",
+        "start": 0,
+        "end": 507,
+        "blob_bytes": 507,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "48d3a85ba688c981c1e3d9674ee71e55685e8131",
+        "ref": "dev",
+        "path": "qualification/managed-components/CMakeLists.txt",
+        "start": 0,
+        "end": 2328,
+        "blob_bytes": 2328,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "7f459dc7d474dac775bdf1eaaef86090015bfd60",
+        "ref": "dev",
+        "path": "qualification/managed-components/main/CMakeLists.txt",
+        "start": 0,
+        "end": 444,
+        "blob_bytes": 444,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "e3ac5136b7ca1e16477c8f99dbc40c5f383c3497",
+        "ref": "dev",
+        "path": "qualification/managed-components/main/managed_qualification.cpp",
+        "start": 0,
+        "end": 4570,
+        "blob_bytes": 4570,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "49a4c0087b6d09132763f6cb18f108a0ea79c082",
+        "ref": "dev",
+        "path": "qualification/managed-components/sdkconfig.defaults",
+        "start": 0,
+        "end": 718,
+        "blob_bytes": 718,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  },
+  {
+    "id": "R0103",
+    "phase": "05",
+    "group": "qualification",
+    "kind": "READ",
+    "planned_bytes": 5927,
+    "slices": [
+      {
+        "blob": "5ac287a5006d9aa70a138e1acf57a9b004f7ae06",
+        "ref": "dev",
+        "path": "qualification/sdk-transport/CMakeLists.txt",
+        "start": 0,
+        "end": 1312,
+        "blob_bytes": 1312,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "5769d32817dbe8ee3e22df780386ed54ff067563",
+        "ref": "dev",
+        "path": "qualification/sdk-transport/main/CMakeLists.txt",
+        "start": 0,
+        "end": 494,
+        "blob_bytes": 494,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "a0e84d9ed0f998c4c01c911df93116d2c3ee33a8",
+        "ref": "dev",
+        "path": "qualification/sdk-transport/main/sdk_transport_qualification.cpp",
+        "start": 0,
+        "end": 3306,
+        "blob_bytes": 3306,
+        "part": 1,
+        "parts": 1
+      },
+      {
+        "blob": "15af0fd762b57fed558fc3cf13e3899f1458e267",
+        "ref": "dev",
+        "path": "qualification/sdk-transport/sdkconfig.defaults",
+        "start": 0,
+        "end": 815,
+        "blob_bytes": 815,
+        "part": 1,
+        "parts": 1
+      }
+    ]
+  }
+]

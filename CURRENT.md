@@ -23,3 +23,9 @@ Son upstream kayıtlı araştırma EV-ESP32-135BA: native derleme çifti yapısa
 [Kaynak bazlı denetim](docs/reviews/2026-12-29-host-evidence.md): LG-009/LG-010 statik doğrulandı; LG-013 açıldı. LG-008 optional Clang sözleşmesi netleştirildi. 13 açık bulgu, 11 OBSERVED, 2 CANDIDATE. Firmware ve test yürütülmedi.
 
 Sonraki iş: SDK argv karşılaştırma kodu ve EV135BA kanıt zincirini ayrıntılı incele; LG-003 hipotezini gerçek kanıtla ayır. Kalan semantik kapsam ve MQTT dal eşdeğerliği açık. Kod geliştirme ancak kullanıcı talimatıyla.
+
+## Kullanıcı talimatı: kademeli tam inceleme (LGRP-001)
+
+[Çalışma planı](review/WORK-PLAN.md) · [tüm kaynak indeksi](review/index/INDEX.json) · [kesin tur listesi](review/plan/INDEX.json) · [STATE](review/STATE.json) · [devir](review/HANDOFF.md).
+
+401 tur; 0 tamamlandı. Sıradaki **R0001**. Önceki 13 bulgu korunuyor. Bu plan önceki serbest çalışma sırasının yerine geçer; upstream resmi WP planı değildir. Her tur bir paketi bitirir veya kesin PARTIAL/BLOCKED checkpoint bırakır. Yeni agent yalnız bu kayıtlardan devralabilir. Ürün/test değişikliği yapılmadı.

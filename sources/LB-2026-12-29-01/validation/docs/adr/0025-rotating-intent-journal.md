@@ -1,0 +1,15 @@
+# ADR 0025 — Rotating exact original install intent
+
+Status: candidate / partial HOST_EXECUTION (EV-HOST-067). Supersedes the single-record limitation of ADR 0023 for the portable journal composition only; ADR 0024 ready semantics unchanged. No native format lock or gate promotion.
+
+## Decision
+
+Extract the original immutable InstallIntent and codec mechanically, preserving exact encoding. Two fixed journal records carry the complete original committed intent, phase and independent monotonic journal sequence. The trusted backend independently binds an exact authoritative record in an atomic anchor; CRC is corruption detection, never authority. Read exact records and compare complete bytes, independently detect incomplete reads; stage/write and verify committed record before advancing anchor with fresh authority and exact expected state. A cut before anchor advancement retains the old authoritative record. Exact unanchored successor may be retried only with fresh proof; mismatched/corrupt/stale requests fail closed. Rotation binds prior retired intent, exact predecessor release/lineage/current selection, reversed slot identities and live retention eligibility. No implicit recycling. Durable retirement requires complete valid selected current firmware, exact original ticket, selector/data floor and release commit. Ticket clear is a separate compare-and-readback operation; already empty after a lost ACK may reconcile, partial nonempty ticket fails closed. Active proof yields exact original bytes to existing IntentBoundOta; retired proof checks prior exact active record and no attempted replacement for RetiredReady. Claims and deadlines are per operation; no mount token or cached trust.
+
+## Alternatives and consequences
+
+Rejected CRC-only newest-record authority, rewriting the sole active record, clearing the ticket before retirement, automatic old-slot/data release, or treating a ready observation as mount permission. Two bounded records (980 B) plus modeled 490 B exact anchor; caller workspace 1471 B and candidate simultaneous explicit scratch 4457 B. Additional cold-path readbacks and stack cost measured in EV-HOST-067; optimize without weakening authority. Native backend must independently qualify atomic anchor and isolation, antirollback/hardware floors, durable retention authorization and ticket-clear recovery; host fixture is not native proof. A catalog edit after retirement currently blocks rotation; shared history lifecycle must support monotonic forward-only catalog movement with exact current authority, not bypass the check. Actual owner mount and real migration remain open.
+
+## Evidence
+
+EV-HOST-067: GCC/Clang strict ASan/UBSan three positives each, 32 total exact mutant detections, 1476 journal cut/retry cases and 3920 bit corruptions per compiler. Actual existing bound installer/handoff completes two successive host OTA releases 1→2→3 on the same persistent synthetic backend (two full images, retained old firmware and synthetic data until explicit policy). Full checkout, target builds, native trust, actual PresetStore migration, guard/CI/HIL NOT RUN. See evidence index. No scope/gate change.

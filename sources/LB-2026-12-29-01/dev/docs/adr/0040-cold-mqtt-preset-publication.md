@@ -1,0 +1,9 @@
+# ADR 0040 — Cold MQTT preset-state publication bridge
+
+Status: candidate / PARTIAL HOST_EXECUTION EV-HOST-082. Parent b2c99387fa292765418a73ec64ebd549c8501b70. Refines ADR0038/0039 without changing scope, budget, feature, gate or native permission.
+
+Bind the retained preset-state role to an immutable trusted CatalogRequest and existing Root/Access observation. Require live transport scope before/after cold observation, exact runtime epoch/revision/OFF fence/catalog epoch/generation/committed association/bytes, root readiness/protection and unextended deadline. Reobserve at stage, send and matched ACK; no cached permission or optimistic/inferred association. A cold-clock regression is sticky; an observation error is not a synthesized Manual. The intent snapshot supplies fences only. No direct domain mutation or additional runtime resident fields.
+
+Prefer one cold bridge over a second catalog owner, durable copy, new command queue or inferred selection. Three cold observations can cost flash/read latency and stack; measure whole chain and evaluate reducing copies/reads only if exact authority and freshness are preserved. Serialized owner, bounded synchronous port and no reentry remain preconditions; gate must bind a real authenticated clean session and exact preset/state scope. Local lane rejection cannot retract a broker-accepted retained message or close the native session; native offline/close/repair/resnapshot still required. QoS1 is not exactly-once.
+
+Fixture execution passes, actual RuntimeRoot/PresetCatalogAccess integration target registered but not compiled/run in current partial checkout. Identity persistence/topic ACL, discovery and cleanup, applied light state, commands and LWT/availability/native lifecycle are not implemented by this bridge. Product capability remains false. See EV-HOST-082.

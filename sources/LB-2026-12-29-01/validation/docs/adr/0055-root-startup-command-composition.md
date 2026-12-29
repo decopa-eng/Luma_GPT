@@ -1,0 +1,7 @@
+# ADR 0055 — Root startup and checked command composition
+
+Status: candidate / PARTIAL HOST_EXECUTION EV-HOST-098. Parent b2b72f90fa7628f7c420e30bffd7de84d13b9ee6. No scope, gate, resource threshold or permission change.
+
+Compose the existing typed MqttInitialPublication and shared MqttCommandFragments under one noncopyable MqttStartupCommands, using the same immutable peer/runtime/catalog/deadline and topic owner. Commands require the matched final online ACK, fresh coherent startup snapshot and live native command policy; checked original arrival remains mandatory. Close-required fences and clears fragment ownership, including idle service and native command revocation. A locally disconnected owner cannot restart, even before begin. Real native close proof remains external. Revocation of already admitted commands is the independent live Root authority's responsibility, not implied by local fragment close.
+
+Rejected independent caller-set readiness flags and reopening the same immutable assembly owner. The bootstrap lease is deliberately invalidated after a changed applied snapshot, not extended to steady state. Actual Root/Control/Access/Store/scene, host policy/transport/medium drivers only. No product activation, no actual TLS, broker, durable storage or optical evidence. Host combined owner<1200,256> 2264 B (1848+400+16), separate caller scratch and native resources; cold reobservations and peak/stack/cadence remain to measure. Native arrival/session/retained repair, HA birth and real steady-state coalescing remain open. Evidence EV-HOST-098.

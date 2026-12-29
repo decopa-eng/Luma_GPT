@@ -1,0 +1,14 @@
+# ADR 0003 — SDK6 qualification and measured optimization
+
+2026-12-13 · Accepted design direction under owner's delegated review; **preferred candidate, not qualified release lock**. Input owner-supplied 13-section technology/optimization proposal; previous explicit [ADR 0002](0002-cpp20-native-esp-idf.md) remains binding. No production implementation, flash, provisioning or release authorization.
+
+## Decision
+- Prefer released Native ESP-IDF v6.1.1, source 051e4c4eb20346e043cdd47bc388fde75ff8af63; its tools manifest recommends Espressif GCC esp-15.2.0_20251204 for Xtensa/RISC-V, CMake 4.0.3 and Ninja 1.12.1. Prefer Picolibc and ESP-DSP 1.8.2 for qualification. CMake build system v1. Component Manager with target-specific locks. Keep v5.5.6/Newlib as comparison/fallback only, not two maintenance branches.
+- Retain C++20 first-party core and native C adapters. The SDK default GNU C++26/C23 is not a requirement for application code. Experimental C++26 and optional C++23 comparisons may not introduce production dependency or API changes; no mandatory std::expected. Reassess only with measured benefit and approved ADR. Retain no exceptions/RTTI, RAII, checked allocation, hot-path bounds.
+- Prefer -Os product baseline, measured selective -O2; LTO experimental until validated. No unsafe math flags or protection removal. Fixed point/LUT first, equivalent target-specific DSP backend only with contract tests. NVS + LittleFS candidate and existing signed A/B policy unchanged. No new hardware or product feature.
+- [Qualification plan](../architecture/TOOLCHAIN_QUALIFICATION.md) and [technology policy](../architecture/TECHNOLOGY_STACK.md) define actual acceptance. The submitted 24-case matrix lacked C++20 control and changed SDK/libc together in some contrasts; replace with staged matched tests. Source/tool candidate pin is not a generated dependency lock or real build result.
+
+## Reasons and rejected alternatives
+6.1.1 release and C3 revision options verified from upstream, newer supported SDK a reasonable initial candidate without existing production migration burden. Picolibc may reduce stdio footprint but vendor sample not Luma benchmark. GCC C++26 remains experimental and provides no demonstrated Luma advantage over mature C++20; reject mandatory language upgrade and unnecessary CMake v2 migration. Reject unconditional SDK/libc promotion, automatic Newlib ABI compatibility, unsupported prebuilt mix, blanket fixed-point everywhere, unbounded allocation, dual permanent SDK support and speed at expense of TLS/safety. If v6.1.1 fails qualification, document blockers and select a supported patched common fallback by ADR, not a chip-specific product tier.
+
+All C01–C06/T01–T08 actual tests NOT RUN. Exact managed dependency versions/hashes (except named candidates), actual ABI, signed artifacts and performance remain open. See A05/A20/A25/A26/A28/A30.

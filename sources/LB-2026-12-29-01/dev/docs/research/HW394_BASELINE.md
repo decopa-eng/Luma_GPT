@@ -1,0 +1,109 @@
+> **Historical V4 — superseded:** preserved for evidence only. Active requirements: [dual-platform baseline](DUAL_PLATFORM_BASELINE.md), [92-topic audit](DUAL_RESEARCH_AUDIT.md), [hardware](REFERENCE_HARDWARE.json). [Original snapshot](https://github.com/decopa-eng/Luma/blob/e3919c19410512bd36c46628a38f047f77ffa17a/docs/research/HW394_BASELINE.md).
+
+# LUMA — HW-394 bağlayıcı donanım tasarımı (Rev4)
+
+Durum: **OWNER-SCOPED DESIGN BASELINE / TARGET VALIDATION NOT RUN**. Girdi: Luma `dcbc4bd8678b31ea426807830ce74bdb69048d15`, önceki 01–92 arşivi ve kullanıcının sağladığı “ESP32 modelini öğrenme” sohbet dökümü (esptool 5.7.0 ham çıktı satırları 280–309; fiziksel kart tanımı 729–852; pin önerileri 999–1084; yedek eşitliği 1128–1135). Ham MAC, kullanıcı yolu, anahtar ve flash yedeği depoya taşınmaz. Kaynaklar korunur; bu belge, [77](77-LUMA-MASTER-BLUEPRINT.md) ve ortak karar tabloları ile birlikte **güncel** sözleşmedir; çelişen tarihsel S3/16MiB/PSRAM/2D önerilerini geçersiz kılar. Kullanıcı kararı: mevcut kart, WS2812B 1D şerit, INMP441; yeni MCU ve matrix yok. Burada eklenen sayısal tasarım hedefleri mühendislik önerisidir; gerçek ölçüm, pin enerjilendirme, flash, eFuse ve üretim onayı değildir.
+
+## 1. Kanıtlı kimlik, belirsizlik ve profil
+
+| Alan | Karar / kanıt |
+|---|---|
+| Kart | HW-394, 30 pin, USB-C, CH340; önceki fotoğraf incelemesinin dökümündeki bilgi, fotoğraf bu tur yeniden görülmedi |
+| Modül etiketi | ESP32-WROOM-32D; etiketteki model ile elektronik D0WD-V3 kimliği arasındaki fark korunur; sahte/32E olduğu sonucu çıkarılmaz |
+| SoC | ESP32-D0WD-V3 rev3.1, Xtensa LX6 çift çekirdek, azami 240MHz, 40MHz kristal; kullanıcı ham esptool çıktısı |
+| Flash | 4,194,304 B = 4MiB; JEDEC 85 20 16; 3.3V strap okuması; QIO/DIO ve flash frekansı henüz doğrulanmadı |
+| SRAM | nominal 520KiB (532480B), serbest heap değil; PSRAM yok varsayımı, zorunlu PSRAM allocation yok |
+| Güvenlik | geçmiş eFuse özeti secure boot/flash encryption kapalı, JTAG açık; ham eFuse çıktısı bu dökümde yok; yeniden teyit; hiçbir eFuse yakılmaz |
+| Yedek | iki okuma SHA256 eşitliği kullanıcı tarafından bildirildi; dosyalar/gerçek hash ve 4194304B boyut bu tur okunmadı, restore test edilmedi |
+| Tanılama | önceki sohbet HWDiag v0.1.0 kaynak paketi hazırladığını bildiriyor; gerçek kaynak/depolama ve hedef derleme bu repo snapshot'ında bulunmuyor; üretilmiş firmware varsayılmaz |
+| Ürün kapsamı | tek 1D şerit çıkışı ilk hedef, çoklu 1D yalnız açık ihtiyaç+ölçüm; 2D/3D/matrix/HUB75/XY node/2D grid tamamen kapsam dışı; INMP441 P0 donanım, capture kullanıcı opt-in |
+
+Makine okunur [profil](HW394_PROFILE.json). SDK: native ESP-IDF target esp32, referans v5.5.6 pinned commit 880a203ae603d08a94d06aa01e0d6761958e5e9e; HWDiag geçmiş 5.4.2 ayrı prototip, üretim sürümü değildir. Önce seçilen SDK'nın CVE/patch, component lock ve ESP-DSP uyumu denetlenir; daha yeni sürüm otomatik seçilmez. S3 SIMD/GDMA/LCD_CAM/OPI/16MiB optimizasyonları ürün gereksinimi değildir. Bluetooth stack başlangıçta kapalı, Wi-Fi STA ve yetkili geçici provisioning; çift çekirdek çalışma/affinity ölçüme göre.
+
+## 2. Pin sözleşmesi ve elektronik
+
+Önceki **gerçek HW-394'e yönelik** pin önerisini koru; genel WROOM-32E raporundaki 14/26/35 yerine bu profil geçerlidir. 
+| İşlev | Başlangıç adayı |
+|---|---|
+| WS2812B DIN | GPIO18 (uygun 3.3V→5V lojik tampon üzerinden) |
+| INMP441 BCLK / SCK | GPIO26 |
+| INMP441 WS | GPIO25 |
+| INMP441 SD | GPIO33 (input) |
+| INMP441 VDD/GND/LR | 3.3V / ortak GND / GND (left) |
+
+GPIO25/26/33 başka işlevlere atanamaz. Eski encoder/düğme/NTC/fault pin şablonu otomatik uygulanmaz; bu parçalar kullanıcı donanımı olarak kabul edilmez. GPIO6–11 flash; strap 0/2/5/12/15, UART0 1/3, 34–39 input-only ve dahili pull yok; GPIO16/17 modül doğrulanana dek rezerve. Kart LED D2 ayrıca kontrol edilmeden kullanılmaz. Pin sahipliği merkezi, çakışma halinde tüm config reddedilir, stop/delete/lease release sıralı. Board header fotoğrafı/schematic ve continuity kontrolü, gerçek WS2812B lot ve INMP441 modül bağlantısı doğrulanmadan çıkış/capture açılmaz. Mic 3.3V decoupling ve uygun SD pulldown; 5V mic yok. LED besleme kapasitesi, sigorta, kablo, enjeksiyon ve ortak GND gerçek uzunluk/lot/akım ile belirlenir. 60mA/pixel evrensel max değil. Reset/OE kapatılması fiziksel LED'i söndürme garantisi değil; risk gerektiren donanım koruması yoksa yüksek güç/üretim kabulü yok. Bu tasarım yeni kart, sensör, PSU veya koruyucu parça satın alınmış olduğunu varsaymaz. Tahmini akım ve ölçülmüş akım farklı; kullanıcı OFF fiziksel güç kesimi değildir.
+
+## 3. Gerçek klasik ESP32 RMT + I2S tasarımı
+
+Pinned SDK [soc_caps.h](https://github.com/espressif/esp-idf/blob/880a203ae603d08a94d06aa01e0d6761958e5e9e/components/soc/esp32/include/soc/soc_caps.h#L279-L286): 1 RMT grup, 8 toplam paylaşılmış TX/RX kanal, 64 word/blok; iki I2S (L213). Native [rmt_tx.c](https://github.com/espressif/esp-idf/blob/880a203ae603d08a94d06aa01e0d6761958e5e9e/components/esp_driver_rmt/src/rmt_tx.c#L103-L125) non-DMA blok yuvarlama ve yarım blok; L244–253 DMA desteklenmiyorsa ESP_ERR_NOT_SUPPORTED. **with_dma=false**; S3'e ait 4096B RMT DMA rezervi bu karttan çıkarıldı. 64/128/256 sembol = 1/2/4 paylaşılmış donanım blokları, 256/512/1024B donanım RMT belleği, heap kazancı olarak sayılmaz. Bir sembol bir LED biti varsayımıyla 1.30µs bit, yarım dolum teorik 41.6/83.2/166.4µs; ISR overhead, reset sembolleri ve timing margin ayrıca. Başlangıç 128 sembol adayı; 256 yalnız kanıtla, 64 karşı deney. 20MHz çözünürlük adayı, her lot için bit high/low/reset tolerance ayrı; 1.25/1.30µs yalnız model. Wi-Fi ISR gecikmesi ve flash cache kapalı pencereler zorlayıcı; IRAM-safe option tüm encoder/veri zincirini otomatik güvenli yapmaz. IRAM/DRAM map ve logic trace doğrulanmalı. RMT interrupt kurulumu ve çekirdek dağılımı benchmark kararı, S3 ayarları kopyalanmaz.
+
+Tek Render/Output owner: fixed RGB8 TX slots FREE→FILLING→READY→IN_FLIGHT→FREE. TX queue depth1, ready latest-wins, callback notify only; cancel/timeout sonrası quiescence ACK yoksa quarantine. RMT symbol memory ile RGB8 heap farklı. No per-frame malloc, no flash or network in hot path. Non-DMA RMT fail/underrun durumunda önce complexity/FPS/preview azalt (bit waveform bozulması FPS azaltınca otomatik çözülmez), interrupt/encoder/memory ayarı ölç; gerekirse tek hat SPI-DMA backend deneysel (bütün SPI bus reserve, encoded memory, timing tolerance, reset, MOSI idle). SPI alternatifi doğrulanmadan otomatik geçiş yok. LED için I2S parallel P0 yok; I2S0 RX mic başlangıç adayı, diğer port rezerve edilmez ama eşzamanlı başka sürücü izinsiz kullanamaz. LED RMT ve I2S RX farklı peripheral; CPU/interrupt/internal heap hâlâ ortak. SPI DMA başka peripheral ve DMA kaynağı; RMT DMA sanılmamalı. Wi-Fi/audio/RMT birlikte doğrulanmadan rated capacity yok.
+
+Flash yazma/OTA sırasında StateOwner maintenance barrier: yeni frame/stream lease admission durur; audio feature generation invalid, capture owner bounded read ve stop ACK; çıkış önce güvenli black frame gönderip TX ACK, gerekli bağımsız hardware veto; kalıcılık/güncelleme ayrı worker; no flash under active unqualified RMT. Flash işlemi bittikten sonra health+consent+owner kontrolü, yeni epoch/valid history; fault/OFF sonrası otomatik yeniden aydınlatma yok. NVS rutin save coalescing; güvenli black policy kullanıcıya görünür, sık yazma yok. Cache-off güvenliği ölçülmeden eşzamanlı OTA+capture iddiası yok. Stress test full concurrent *request*, güvenli serialization ve pause gözlenir; gerçek flash erase ile normal render garanti edilmez.
+
+## 4. 4 MiB flash bölümleme (tasarım adayı, flash edilmez)
+
+[CSV](HW394_PARTITIONS_CANDIDATE.csv) ESP-IDF custom table adayı. CONFIG_PARTITION_TABLE_OFFSET=0xE000; bootloader start 0x1000. ESP32 Secure Boot V2 için mutlak unsigned bootloader 48KiB üst sınırı + 4KiB imza; padding/gerçek imzalı bootloader'ın 0xE000 öncesine sığması ayrıca doğrulanır. 0xE000 seçimi bu tavanla uyumlu örnek, büyük bootloader'a izin vermez. Secure Boot V2 donanım provizyonu ayrı karar, cihaz şu an geliştirme profili.
+| Bölüm | Başlangıç | Boyut | Bitiş (exclusive) |
+|---|---:|---:|---:|
+| Boot ön alan + loader/rezerv | 0x000000 | 56 KiB | 0x00E000 |
+| Partition table | 0x00E000 | 4 KiB | 0x00F000 |
+| nvs | 0xF000 | 24 KiB | 0x15000 |
+| otadata | 0x15000 | 8 KiB | 0x17000 |
+| phy_init | 0x17000 | 4 KiB | 0x18000 |
+| nvs_keys | 0x18000 | 4 KiB | 0x19000 |
+| ota_0 | 0x20000 | 1792 KiB | 0x1E0000 |
+| ota_1 | 0x1E0000 | 1792 KiB | 0x3A0000 |
+| luma_data | 0x3A0000 | 320 KiB | 0x3F0000 |
+| Align/ön rezerv (nvs_keys sonrası) | 0x019000 | 28 KiB | 0x020000 |
+| Sondaki ayrılmamış rezerv | 0x3F0000 | 64 KiB | 0x400000 |
+
+Toplam tam 4096KiB (adresler overlap yok; nvs_keys koşullu kullanılabilir, reserve korunur). 2×1792KiB OTA, 320KiB data, 24KiB NVS, 8KiB otadata, 4KiB PHY, 4KiB keys, 60KiB boot/table/ön alan, 28KiB align ve 64KiB tail. Factory üçüncü slot yok, otadata erased başlangıçta ota_0 seçimi SDK davranışı ile test. Normal recovery UI her app slotuna gömülü; iki app de bozuksa bağımsız factory image yok, kullanıcı onaylı kablolu recovery/verified backup (eFuse sonrası uygun eligibility ayrıca). LittleFS bileşeni ve NVS encryption seçimi bağımlılık/advisory/güvenlik modeline bağlı; NVS keys ayrılması şifrelemenin aktif olduğu anlamına gelmez. No full raw PCM core dump; core dump partition yok, bounded redacted diagnostics, dev UART dump da ham ses/secrets açısından denetlenir. 
+Slot kapasitesi 1835008B; imzalı/padded nihai artifact için 85% hedef tavan floor(1835008×.85) = **1559756B (1523.20KiB)**. Gerçek IDF gen_esp32part, bootloader size check, app image padding, signer, esp_ota_get_next_update_partition ve build/flash verification gerekir. CSV'nin aritmetik kontrolü bu tur geçti, IDF generator/target build NOT RUN. Signed OTA authenticity ve A/B rollback P0 ürün gereksinimi; hardware secure boot kapalı geliştirme modelinin fiziksel saldırgana karşı güven zinciri olmadığı açıkça belirtilir. Antirollback eski slotu geçersiz kılabilir; eligible recovery gerekir. No automatic eFuse programming, no downgrade bypass. Sığmazsa UI/efekt/optional protocol küçült, security/rollback çıkarma veya 8/16MiB kart dayatma yok; P0 release block. 
+
+Flash yerleşim hedefleri: signed artifact tavan içinde tüm SDK+Wi-Fi+TLS+DSP+UI+assets+signature. Başlangıç sıkıştırılmış web ≤48KiB, toplam ≤96KiB (recovery ≤12KiB dahil), locale/font/icons dahil; önceki 80/200/15 hedefleri bu kartta geçersiz. Bunlar tavan değil ölçülebilir ürün hedefleri, derlenmiş boyut yok. Filesystem 320KiB ham, kapasiteyi metadata/erase amplification düşürür. Scene/preset iki nesil + commit metadata ve çalışma alanı önceden admit; başlangıç 32 preset, 8 segment, max import 32KiB staged streaming (P1; no whole-file heap). NVS'de küçük config/credentials; secrets never export. No format on mount failure, no unchecked rename atomicity. Actual filesystem quota, write endurance, A/B preservation and rollback migration under power cut required. 
+
+## 5. RAM/CPU kaynak planı
+
+520KiB nominal SRAM'ın bir kısmı IRAM/DRAM, RTOS, Wi-Fi, SDK, static data. Serbest heap ve en büyük blok gerçek ölçüm. P0 RGB16 logical single composite = 6L, çift RGB8 TX =6P; sizeof/layout/static asserts. Ek transition snapshot +6L yalnız P1 admit; effect scratch, geometry tables ayrı. 1D contiguous segment başlangıç; mapping için arithmetic reverse/group/mirror, tablo gerekmedikçe allocation yok. Fixed 8 segment candidate, no 2D buffers. 1D overlap/gap/duplicate explicit policy; fiziksel kopya akım hesabında ayrı. 
+| LED (L=P, tek hat) | Wire 1.25µs ms | FPS max | Wire 1.30µs ms | FPS max | 60Hz seri slack ms | RGB bytes | RGB+standard audio B | RGB+low audio B |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 100 | 3.35 | 298.51 | 3.47 | 288.18 | 13.20 | 1200 | 32952 | 26808 |
+| 150 | 4.85 | 206.19 | 5.03 | 198.81 | 11.64 | 1800 | 33552 | 27408 |
+| 300 | 9.35 | 106.95 | 9.71 | 102.99 | 6.96 | 3600 | 35352 | 29208 |
+| 450 | 13.85 | 72.20 | 14.39 | 69.49 | 2.28 | 5400 | 37152 | 31008 |
+| 500 | 15.35 | 65.15 | 15.95 | 62.70 | 0.72 | 6000 | 37752 | 31608 |
+| 600 | 18.35 | 54.50 | 19.07 | 52.44 | -2.40 | 7200 | 38952 | 32808 |
+| 1000 | 30.35 | 32.95 | 31.55 | 31.70 | -14.88 | 12000 | 43752 | 37608 |
+| 2000 | 60.35 | 16.57 | 62.75 | 15.94 | -46.08 | 24000 | 55752 | 49608 |
+
+Wire=24*P*bit +350µs example reset. 60FPS teorik tek hat limit 543 veya 522 LED (floor((16666.667−350)/(24*bit))). 300px standard audio + core arrays =35352B, low=29208B. 1000px standard=43752B, low=37608B. S3 RMT DMA 4096B artık yok; gerçek classic driver/control/ISR memory **sıfır değildir**. 128 symbol 512B hardware pool, not dynamic heap. 300px 1.30µs wire9.71ms, serial remain6.9567ms at60; 1000px wire31.55ms, 30Hz remain1.783ms; overlap yalnız immutable buffers ve measured deadline. P0 test scale 100/150/300; gerçek LED count bilinmiyor, max cap NOT QUALIFIED. 300≥55fps hedef conditional, 1000≥29fps optional measurement not product promise. 300/60 reference for latency remains defined, actual safe lower profile may be explicit. Actual WS2812B lot unknown; no universal timing or guaranteed FPS. 
+
+Initial admission *reservations* (KiB, engineering estimates, not measured): audio 31.01 (includes worker stack, DMA, estimates), image 3.52 at300, render/effect scratch+state+mapping 8, app owner/persistence/control stacks+queue/pool 20 excluding audio stack, web parse/transport 12, transient TLS handshake 32 (one at a time), RMT/driver/other overhead 8 placeholder, free reserve40 = total154.53KiB incremental envelope at300. Wi-Fi/lwIP/SDK/IRAM/static baseline not counted; some allocations static vs dynamic, actual map/lifetime dedup essential. TLS 32KiB is placeholder NOT limit or measured, actual certificate/buffers/backend may exceed. Never add nominal 520 to free heap. 
+After init and each profile commit under defined peak: internal free≥40960B, general largest≥24576B, DMA capability-specific largest≥1.25×next required aligned allocation; stack watermark remaining≥max(25%,512B) with correct IDF units. 32KiB alarm only, not allowed admission. Preallocate at scene prepare, bounded pools, overflow checked arithmetic, one in-flight command per UI, queue16 initial, emergency OFF reserved/hardware veto. 1 trusted web connection+1 live telemetry subscriber initial; stress two connections and reject additional safely. TLS handshake concurrency1; static file chunk streaming, no decompression into device full RAM, no whole file/huge JSON. If reserve violated: stop optional preview first, reduce optional effect quality, request explicit reduced audio profile, reject scene/config, maintenance barrier; no silent cap weakening, no dropping audio from product scope or security checks. 
+
+## 6. Audio on LX6
+
+INMP441 mono local capture, software never claims stereo. STD master RX Philips, stereo 32-bit wire and DMA, left slot select, signed24 normalize after observed byte/bit alignment, clip before gain, DC15Hz, RMS/peak/fast bass envelope, periodic Hann FFT power, 16 log-like visual bands with physical bin mapping and Fmax min(10000,0.423Fs,15000); low narrow bands not independent pitch resolution. Shared ESP-DSP float32 candidate, no S3 SIMD assumptions or per-effect FFT. 
+| Profile | Fs/N/H | BCLK | Window/hop ms | Feature Hz | Nominal DMA coverage | Planned bytes |
+|---|---|---|---|---|---|---:|
+| standard candidate |24000/512/256|1.536MHz|21.333/10.667|93.75|32ms|31752|
+| low candidate |16000/256/128|1.024MHz|16/8|125|48ms|25608|
+| detail | 24000/1024/512 |1.536MHz|42.667/21.333|46.875|32ms|44040, not P0 |
+
+6×128×8=6144B I2S RX DMA, 1024 staging, descriptor/driver extra included only estimate. Audio bytes=19456+24N+8. Low reduces FFT size/RAM but increases hop rate; CPU savings measured, not assumed. Start diagnostic compare low/standard; choose standard if admitted, otherwise explicit low; no silently disabled mic. Default audio CPU mean provisional ≤15% of one core including acquisition and DSP: per-hop equivalent ≤1.6ms standard or ≤1.2ms low. DSP p99≤3ms separate latency target (stretch2), cannot use p99 as mean or WCET; CPU cycles, context switches, gap counts measured. 300px/60Hz p95 audio-to-light≤100ms target (stretch50), optical test required. 4096 first startup frames discard per datasheet, 170.67ms at24k + fresh history21.33ms; at16k 256ms+16ms, standby recovery distinct. 
+AudioOwner sole driver owner; read timeout per wait, not end-to-end bound; checked complete aligned frames; gap invalidates history, stale decays. Pinned [i2s_common.c](https://github.com/espressif/esp-idf/blob/880a203ae603d08a94d06aa01e0d6761958e5e9e/components/esp_driver_i2s/i2s_common.c#L1514-L1559) semaphore+queue waits; disable L1372–1404 can block. Mute generation veto immediate at every consumer, bounded read and stop/delete ACK before GPIO release; failure quarantine and physical state UNKNOWN, not OFF. No raw PCM over network/log/files/dumps; actual capture/power state separate, no secret/feature leak. Explicit quiet calibration 2–5s consent, abort noisy calibration; bounded gain, manual sensitivity, no speech/tempo recognition. RMS/VU/spectrum/bass/ambient P0; onset/BPM/sync research only P2. FFT backend actual target numerical/time test outstanding.
+
+## 7. 1D rendering, UI and integrations
+
+1D pipeline: monotonic time + state snapshot + shared AudioFeatures → effect/segment render → linear RGB16 composition → physical map/fanout → per-output calibration/LUT → brightness/power/comfort governor → RGB8 quantization + instantaneous final-code current verification → color order → immutable TX. No per-pixel OKLab, pre-bake palette LUT, no full-grid fluid, no 2D/3D/matrix flags/menu/assets/XY fields; reject 2D/HUB75 imports, never silently reinterpret. Reverse/mirror/grouping/linear segment order are valid 1D operations. P0: solid, gradient/palette, sine/noise curated, VU, spectrum, bass glow, mirrored wave, ambient fade; O(P) and fixed scratch. Bounded 1D particles/transition/typed parameter mapping P1 after measured headroom. No unbounded scripts, runtime native plugins or arbitrary code. Temporal dithering only future verified instantaneous cap/flicker, no aggressive strobe.
+Local web Vanilla JS/CSS/HTML semantic controls, system fonts, TR/EN, no CDN/npm mandatory, four tabs Control/Effects/Scenes/More, capability-based visible features; one slider command in-flight, revision decimal uint64 string, accepted/applied/durable/TX/optical separate, stale/offline no auto replay. 1D preview default 32 RGB samples×5Hz +16B header=560 B/s payload, one shared telemetry subscriber; network overhead/TLS excluded. 128×10Hz=4000B/s optional later with measured headroom; no matrix preview. Derived audio telemetry max5Hz initially combined with preview budget, no PCM. Preserve keyboard/non-drag alternative/reduced motion/error reason. Secure management HTTPS/WSS or equivalent verified encrypted channel, trust bootstrap unresolved; no plaintext admin release, no certificate bypass. Native /api/v1 first, 4096B command/depth8/32 ops candidate; per-session auth/Origin/CSRF/rate, epoch and dedup. Timer valid clock skip/cooldown. Separate physical OFF vs mic mute. DDP/HA/MQTT and safe WLED statics import P1 after native stable; default off, no unauth admin, scoped stream lease, finite resource budget, safety clamp. No BLE concurrent default, no Thread/Zigbee radio requirement, no multi-board assumption.
+
+## 8. Gates, implementation sequence and explicit exclusions
+
+G1 board+SDK decision: exact module provenance optional if electronic identity and pin mapping qualified; verify actual LED/mic/PSU and current safety boundaries; no further desk scope blockers. G2a host pure state/color/DSP/admission/partition tests; G2b prior HWDiag source inspect, build and separate explicit flash approval, confirmed backup sizes+hash/restore plan; parallel. G2c one lane RMT at 100/150/300, audio low/standard, 1D UI; measure heap largest/stack, timing, actual signed image and user-visible status. G2d auth trust bootstrap, persistence, signed A/B, power/thermal safety; G3 integrated qualification with defined maintenance sequencing, 1h waveform stress, 24h smoke, 72h preRC,168h RC when applicable, 100 OTA interruption/500 config power cut plans from 58–67 not marked passed. P1 only after corresponding core gates. If no physical equipment beyond existing card, report actual limits honestly, no unsafe release or energization. External independent validation excluded as a *research* prerequisite, not proof of safety. 
+Explicit no purchase/new ESP32, no S3 target, no PSRAM dependency, no matrix/2D/3D/HUB75, no camera/LCD_CAM path, no arbitrary cloud, no raw audio. No source production firmware written, no SDK target compile, no flash, no eFuse change in this revision. All hardware/target qualification NOT RUN. Exact LED count/lot/PSU, pin wiring, flash mode, heap and TLS trust remain unresolved. 
+See [92-topic crosswalk](HW394_RESEARCH_CROSSWALK.md), [features](FEATURE_DECISIONS.md), [acceptance](ACCEPTANCE_CRITERIA.md), [risk](RISK_REGISTER.md), [roadmap](DEVELOPMENT_ROADMAP.md). 
+Primary references: [IDF v5.5 RMT](https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32/api-reference/peripherals/rmt.html), [IDF v5.5.6 OTA](https://docs.espressif.com/projects/esp-idf/en/v5.5.6/esp32/api-reference/system/ota.html), [bootloader limit](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/bootloader.html) (moving docs; confirm exact pinned build), [partition generator pinned](https://github.com/espressif/esp-idf/blob/880a203ae603d08a94d06aa01e0d6761958e5e9e/components/partition_table/gen_esp32part.py). Supplier INMP441 lifecycle NRND/obsolete discrepancy retained as unresolved risk; no substitution without user consent. 
+
+[Static design verification ledger](HW394_DESIGN_CHECKS.md).

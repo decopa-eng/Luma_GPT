@@ -1,0 +1,11 @@
+mutant/dangling.cpp: In function 'int main()':
+mutant/dangling.cpp:2:65: error: use of deleted function 'T* luma::contracts::Result<T>::get() && [with T = int]'
+    2 | int main(){return *luma::contracts::Result<int>::success(42).get();}
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+In file included from mutant/dangling.cpp:1:
+firmware/components/contracts/include/luma/contracts/result.hpp:55:8: note: declared here
+   55 |     T* get() && = delete;
+      |        ^~~
+mutant/dangling.cpp:2:65: note: use '-fdiagnostics-all-candidates' to display considered candidates
+    2 | int main(){return *luma::contracts::Result<int>::success(42).get();}
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~

@@ -1,0 +1,7 @@
+# ADR 0053 — Shared bounded light and preset assembly
+
+Status: candidate / PARTIAL HOST_EXECUTION EV-HOST-095. Parent e6f710a58ae633f35f78999c7d53f2cacb753461. Refines ADR0050–0052. No scope, feature, resource threshold, gate or physical permission change.
+
+Reuse the existing bounded fragment owner and its single buffer through an immutable catalog route. Require trusted original arrival stamp for shared mode, exact topic role on all fragments and service, preset maximum17 bytes, checked preset/Manual selection with final live authority and original stamp. Preserve light-only API and ownership. Reject interleaving or stale arrivals; no duplicate buffer, direct mutation or unchecked catalog fallback. Same-domain serialized owner transfers catalog high-water/sticky fault into ingress and advances catalog clock floor before cold selection and after successful final scope check. This rejects a transient catalog observation below an already observed transport sample. Do not clear sticky faults or imply native time or global clock proof.
+
+Rejected separate preset assembly and independent uncoordinated transport/catalog clocks. Host shared400 B vs light-only376 B with256 capacity; no target resource promotion. Actual catalog/scene/common admission exercised with explicit Root/native/medium/boundary fixtures; not real atomic RuntimeControl or native transport. HA birth, steady-state, native arrival normalization, close/repair, full Root and target qualification remain open. Product capability false. Evidence EV-HOST-095.

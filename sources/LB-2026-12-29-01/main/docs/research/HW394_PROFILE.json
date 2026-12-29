@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "profileId": "LUMA_HW394_ESP32_V31_4MB",
+  "status": "HISTORICAL_SUPERSEDED_V5",
+  "chip": {
+    "target": "esp32",
+    "model": "ESP32-D0WD-V3",
+    "revision": "3.1",
+    "maxCpuMHz": 240,
+    "cores": 2,
+    "nominalInternalSramBytes": 532480,
+    "flashBytes": 4194304,
+    "flashStrapVolts": 3.3,
+    "crystalMHz": 40,
+    "flashJedec": "852016",
+    "psramRequired": false,
+    "psramAssumeBytes": 0
+  },
+  "board": {
+    "label": "HW-394",
+    "moduleMarking": "ESP32-WROOM-32D",
+    "pins": 30,
+    "usb": "USB-C / CH340",
+    "pinEvidence": "previous user-supplied transcript; exact physical header and module provenance not independently re-inspected"
+  },
+  "geometry": {
+    "type": "linear_strip_1d",
+    "matrix": false,
+    "threeDimensional": false,
+    "initialOutputs": 1,
+    "led": "WS2812B",
+    "maxPixelsQualified": null
+  },
+  "pins": {
+    "ledData": 18,
+    "micBclk": 26,
+    "micWs": 25,
+    "micSd": 33,
+    "micSupplyVolts": 3.3,
+    "micSlot": "left",
+    "status": "previously proposed, not electrically qualified"
+  },
+  "rmt": {
+    "withDma": false,
+    "wordsPerBlock": 64,
+    "totalSharedBlocks": 8,
+    "initialCandidateSymbols": 128,
+    "compareSymbols": [
+      64,
+      128,
+      256
+    ],
+    "queueDepth": 1,
+    "resolutionHzCandidate": 20000000
+  },
+  "i2s": {
+    "mode": "STD master RX stereo32 left slot",
+    "sampleProfiles": [
+      {
+        "id": "standard",
+        "fs": 24000,
+        "n": 512,
+        "h": 256,
+        "estimatedBytes": 31752
+      },
+      {
+        "id": "low",
+        "fs": 16000,
+        "n": 256,
+        "h": 128,
+        "estimatedBytes": 25608
+      }
+    ],
+    "dmaDescriptors": 6,
+    "dmaFrames": 128,
+    "bytesPerWireFrame": 8
+  },
+  "flashPlan": {
+    "tableOffset": 57344,
+    "slotBytes": 1835008,
+    "signedImageTargetMaxBytes": 1559756,
+    "dataBytes": 327680,
+    "hardwareSecurityProvisioning": "not authorized"
+  },
+  "budgets": {
+    "internalFreePostPeakMinBytes": 40960,
+    "largestGeneralMinBytes": 24576,
+    "dmaLargestNextAllocationMultiplier": 1.25,
+    "stackMinRemainingBytes": 512,
+    "stackMinRemainingFraction": 0.25,
+    "initialWebGzipMaxBytes": 49152,
+    "totalWebGzipMaxBytes": 98304,
+    "recoveryGzipMaxBytes": 12288,
+    "preview": {
+      "clients": 1,
+      "pixels": 32,
+      "hz": 5
+    },
+    "nativeCommandMaxBytes": 4096
+  },
+  "unknowns": [
+    "physical module provenance",
+    "PSRAM runtime result",
+    "flash mode/frequency",
+    "LED count/revision/lot",
+    "power supply and wiring",
+    "measured internal/DMA heap",
+    "actual SDK build size",
+    "trusted management bootstrap",
+    "qualified waveform and stress results"
+  ],
+  "supersededBy": "REFERENCE_HARDWARE.json",
+  "originalSnapshot": "e3919c19410512bd36c46628a38f047f77ffa17a"
+}

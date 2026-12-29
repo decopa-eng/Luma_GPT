@@ -1,0 +1,30 @@
+# Sürümleme, migration ve OTA
+
+2026-12-13 · LMA 2.0 · Kullanıcı onaylı tasarım; uygulama/ürün doğrulaması NOT RUN. [Ana mimari indeks](README.md).
+
+Independent firmware semver, REST v1, MQTT topic v1, config/preset/scene/effect manifest/board/storage schema v1, effect algorithm semver, HA integration semver. Change only affected contract; semantic compatibility, explicit deprecation window and tests, no ID reuse. Rename intensity→energy preserving units/defaults; preserve unknown safely/reject; display names separate stable IDs/canonical HA wire names. Data-only export/import dry run, preview/undo, no creds/macros. Generation/CRC/commit marker/readback, power-cut tests, coalesced flash wear, no format-on-mount-fail.
+
+Signed A/B validate target/rev/size/slot/signature; maintenance barrier. New pending firmware stages new data generation, health/contract/storage verification, valid mark+commit order tested at power-cut boundaries. Keep old compatible generation and selection metadata until rollback window closes; no promise if both slots invalid/antirollback ineligible, authorized verified wired recovery. V5 partition candidates per target independently verify. HA identity persists normal OTA, remove old discovery. No raw flash upload. Feature flags owner/purpose/default/expiry/remove gate and tested combinations, no safety bypass or Lite. Capability discovery measured, not SKU. [58–67 R59/R60](../research/58-67-security-reliability-quality.md).
+
+Boot image validity and storage selector are separate writes: retain verified old generation, stage schema-tagged new generation, readback and self-test then mark valid; on reset after mark-valid but before selector commit, new image locates staged generation idempotently before admitting commands. Old image selects compatible data; no automatic downgrade or erase, no broker/WAN health dependency. [Operational contract](OPERATIONAL_CONTRACTS.md). Power-cut tests both targets remain mandatory.
+
+
+EV-HOST-012 is an ordinary same-schema host save increment only. VirtualStorage generation ranking does not implement OTA image/schema-tagged selection or the retained old-reader selector. Never use its inactive-slot recycling for a rollback-protected generation. Byte-level writes are simulated atomic; actual flash erase, marker redundancy, durability/readback, migration and rollback HIL remain required. No production storage schema or retention policy frozen. CRC is not an authenticity check.
+
+EV-HOST-049: [ADR 0007](../adr/0007-scene-preset-codec-candidate.md) specifies the portable LP candidate V1 (shared style) / V2 (optional independent second style), explicit LE fields, strict canonicalization and data-only bounded staging. V1 is a supported candidate input, not deployed legacy evidence; V2 only is encoded. Host ordinary same-envelope-schema VirtualStorage composition exercises migration and preserves previous active data across simulated byte-write cuts/readback failure. This does not qualify native flash, rollback-protected data generations/OTA selector, public format, import UI/undo or durable preset catalog.
+
+EV-HOST-050: [ADR 0008](../adr/0008-preset-catalog-candidate.md) specifies the bounded data-only catalog staging candidate and committed-lineage stable IDs. The ordinary host generation composition does not implement a trusted storage port, cross-lineage restore/undo/OTA ID retention or real durability. No format or capacity lock.
+
+EV-HOST-051: [ADR 0009](../adr/0009-preset-store-owner-port.md) defines the portable generation-bound owner/port and ambiguity recovery candidate. Host protected-generation refusal is not native durable retention or OTA selection. No cross-lineage ID/floor, app authorization or durability qualification.
+
+EV-HOST-052: [ADR 0010](../adr/0010-preset-noop-and-encoded-lookup.md) defines exact canonical same-content replacement without a new generation/write, and validated owned encoded lookup; physical flash wear, durability and target stack remain unqualified.
+
+EV-HOST-056: [ADR 0014](../adr/0014-preset-history-selector.md) adds a portable same-lineage retained-catalog selector planner, independent data/selector commits and forward undo with monotonic ID watermark. Host byte cuts only; independent durable floor/lineage, trusted port integration, actual image/schema-tagged selector and native flash/OTA qualification remain open.
+
+EV-HOST-057: [ADR 0015](../adr/0015-preset-history-port-floor-journal.md) integrates existing PresetStore with serialized portable history port and independent redundant floor journal, data->selector->floor ACK order, forward-only reconciliation and detached trusted retention/undo. Host byte-write domains only; native independence, maintenance, provenance, image/schema-tagged OTA and physical durability remain open.
+
+EV-HOST-059: [ADR 0017](../adr/0017-portable-image-schema-ota-handoff.md) specifies image/schema-bound portable handoff metadata and separate app-valid, selector and floor transitions with exact reread, verified old-reader read-only selection. Host same-canonical-LC fixture in synthetic schema envelopes only; real cross-schema staging, native boot/signature/maintenance and post-handoff selector lifecycle remain open.
+
+EV-HOST-060: [ADR 0018](../adr/0018-portable-ota-manifest-admission.md) adds candidate signed-manifest shape and portable pending-boot admission checks against trusted target/revision/profile/slot, release/security floor and exact selected data. Signature, boot and health facts are synthetic host fixtures; prewrite admission, native cryptographic verification and same-lease handoff including post-valid recovery remain open.
+
+EV-HOST-063: [ADR 0021](../adr/0021-bounded-inactive-slot-installer.md) adds portable signed-metadata prewrite admission and bounded inactive-slot writer/boot selection, exact final digest/header/readback and explicit restart on cut. Ambiguous boot selection is not automatically erased or retried; reconciliation and actual native handoff integration remain open. No native qualification or format lock.

@@ -1,0 +1,15 @@
+# ADR 0011 — Authorized preset catalog access candidate
+
+Status: candidate, partial host execution (EV-HOST-053). Product scope, capacities, gates and target qualification unchanged.
+
+## Decision and rationale
+
+Compose app-private noncopyable PresetCatalogAccess with generation-bound PresetStore and trusted live policy. Separate catalog read/select and native management authority from ordinary light command authority. Require trusted peer/session, action, live runtime epoch, monotonic bounded TTL, exact storage stamp and, for writes, maintenance/resource readiness. Unknown transports and non-native management are denied. Check before storage access and recheck after resolution/staging immediately before admission, durable commit or no-op receipt. Clock rollback closes the access instance. Checked store APIs use a synchronous bounded non-reentrant policy callback; existing trusted low-level APIs retain semantics. The port must hold the real maintenance fence through actual writes; revocation cannot undo an already committed synchronous transaction. No flash/network work on render path.
+
+Selection resolves owned canonical data and submits through existing owner endpoint contract, not an independent light mutation path. Native requests require light revision and nonzero request ID; standard MQTT/HA use no synthetic replay ID. Storage epoch/generation and runtime epoch/light revision remain independent. After admission ordinary command authorization, replay, expiry, OFF and resource fences govern the owned command. Admission receipt is historical, not dispatch or application proof. Power-absent preset preserves current ON/OFF and cannot initiate microphone capture. Management uses catalog stamp comparison rather than a new replay namespace; identical authorized replacement retains stamp and medium. No new persistent format.
+
+Full RuntimeRoot endpoint API inspected, but integration fixture is endpoint-shaped; actual RuntimeRoot composition, native gate and maintenance proof NOT RUN. Do not publish selected preset optimistically. Exact selected-ID association and Manual reconciliation must be carried into successful owner scene commit, including replay, equal-payload different-ID, delete/replace, stale catalog and manual edits. Do not infer association from payload equality or admission receipt. Durable lineage/floor, rollback-protected selector and undo remain independent unfinished work.
+
+## Alternatives and impact
+
+Rejected separate preset light owner (breaks single-authority commit), authorization only at receipt (stale policy), borrowed encoded views (lifetime risk), optimistic association (incorrect applied state). No new resident Graph instance, task, hot-path allocation, dependency-policy edge, feature gate or budget relaxation. Cold stack and object measurements: EV-HOST-053 in [evidence index](../validation/EVIDENCE_INDEX.md); host estimates only. Reversible candidate: remove app bridge and checked API additions, restore previous trusted calls, retain catalog schema and lower-level owner contracts. Target qualification, native security, full checkout/CI and physical validation open.

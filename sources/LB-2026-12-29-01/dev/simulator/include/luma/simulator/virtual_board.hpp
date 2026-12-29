@@ -1,0 +1,74 @@
+#pragma once
+
+#include "luma/contracts/device_capabilities.hpp"
+#include "luma/simulator/virtual_clock.hpp"
+
+namespace luma::simulator {
+
+using ReferenceProfile = contracts::ReferenceBoardId;
+struct BoardProbe {
+    ReferenceProfile profile;
+    contracts::ChipFlashProbe chip_flash;
+};
+
+// Synthetic identity fixture, not hardware attestation or OTA compatibility.
+// Single owner; clock outlives board. No GPIO/peripheral operation is exposed.
+class VirtualBoard final {
+    using Status = contracts::Status;
+public:
+    VirtualBoard(ReferenceProfile profile, const VirtualClock& clock) noexcept
+        : profile_(profile), clock_(clock) {}
+    VirtualBoard(ReferenceProfile, const VirtualClock&&) = delete;
+    VirtualBoard(const VirtualBoard&) = delete;
+    VirtualBoard& operator=(const VirtualBoard&) = delete;
+
+    // Every probe invalidates prior state; even rejected epochs cannot revive it.
+    [[nodiscard]] Status probe(BoardProbe observed, std::uint64_t epoch) noexcept {
+        caps_.reset();
+        observation_.reset();
+        if (epoch == 0 || epoch <= epoch_) return Status::conflict;
+        epoch_ = epoch;
+        auto reference = contracts::DeviceCapabilities::for_reference_board(profile_);
+        if (!reference.ok()) return reference.status();
+        if (observed.profile != profile_ ||
+            !contracts::reported_probe_matches(profile_, observed.chip_flash))
+            return Status::unsupported;
+        caps_ = *reference.get();
+        return Status::ok;
+    }
+    [[nodiscard]] std::optional<contracts::NominalResources> nominal() const noexcept {
+        if (!caps_) return std::nullopt;
+        return caps_->nominal();
+    }
+    // Injection timestamp is the local monotonic time; never a real heap measurement.
+    // Invalid samples clear previously accepted observations.
+    [[nodiscard]] Status observe(contracts::HeapObservation sample) noexcept {
+        observation_.reset();
+        if (!caps_ || sample.epoch != epoch_) return Status::conflict;
+        auto result = caps_->with_heap_observation(sample);
+        if (!result.ok()) return result.status();
+        observation_ = sample;
+        sampled_at_ = clock_.monotonic_us();
+        return Status::ok;
+    }
+    [[nodiscard]] std::optional<contracts::HeapObservation> fresh_heap(std::uint64_t max_age_us) const noexcept {
+        const auto now = clock_.monotonic_us();
+        if (!caps_ || !observation_ || observation_->epoch != epoch_ || now < sampled_at_ ||
+            now - sampled_at_ > max_age_us) return std::nullopt;
+        return observation_;
+    }
+    // Both reference profiles have unqualified pins. Matching identity or
+    // adequate simulated memory never grants output permission.
+    [[nodiscard]] Status request_gpio(std::uint8_t) const noexcept {
+        if (!caps_) return Status::conflict;
+        return Status::unsupported;
+    }
+private:
+    const ReferenceProfile profile_;
+    const VirtualClock& clock_;
+    std::uint64_t epoch_{}, sampled_at_{};
+    std::optional<contracts::DeviceCapabilities> caps_;
+    std::optional<contracts::HeapObservation> observation_;
+};
+
+} // namespace luma::simulator

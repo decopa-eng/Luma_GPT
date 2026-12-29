@@ -1,0 +1,9 @@
+# ADR 0039 — Portable MQTT publication ownership and ACK fencing
+
+Status: candidate, partial HOST_EXECUTION (EV-HOST-081). Parent 346a64dce162154ec7e0d86768368dcb18e25f38. No new dependency, feature activation, budget relaxation or release decision.
+
+Use one explicit bounded owner slot instead of an unbounded or multi-copy outbox as an initial portable lane. Stage owns exact bytes; a nonzero packet ID is accepted only from the synchronous copy port; matched session/sequence/packet, deadline and live validation are required at ACK. A stale validation, timeout, ambiguous send or clock rollback fences the lane. Wrong/stale ACK cannot consume a current publication. No automatic retry or queued stale replay. The validator and port must execute on the serialized boundary, without reentry or asynchronous borrowed bytes. Session generation and genuine event correlation are native responsibilities. Local fencing is not native disconnect, broker retain repair or availability.
+
+Alternative deferred: multiple/coalesced in-flight slots, because added memory, ownership and ordering complexity are not justified without measured throughput. A single slot may impose backpressure; choose actual capacity only after measured discovery size, native buffer and TLS peak admission. A broker may have accepted a stale or ambiguous transmission; native disconnect/LWT/offline and authoritative resnapshot/republish are required. Do not claim QoS1 exactly-once. Actual ACL/TLS, stable persisted device/entity identity, discovery encoding/cleanup, command ingress, Root/Catalog live snapshot validator and availability sequencing remain open. Keep local-first operation and product capability disabled until qualified.
+
+Evidence: EV-HOST-081 in docs/validation/EVIDENCE_INDEX.md. Existing safety, scope and qualification gates unchanged.

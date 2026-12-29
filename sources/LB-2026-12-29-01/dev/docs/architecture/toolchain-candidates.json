@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "status": "candidate-not-qualified",
+  "targets": [
+    "esp32"
+  ],
+  "production_source_cpp": 20,
+  "preferred": {
+    "sdk": "6.1.1",
+    "sdk_commit": "051e4c4eb20346e043cdd47bc388fde75ff8af63",
+    "libc": "picolibc",
+    "esp_dsp": "1.8.2",
+    "gcc": "esp-15.2.0_20251204",
+    "cmake": "4.0.3",
+    "ninja": "1.12.1",
+    "build_system": "v1",
+    "optimization": "-Os",
+    "exceptions": false,
+    "rtti": false
+  },
+  "comparison_sdk": {
+    "version": "5.5.6",
+    "commit": "880a203ae603d08a94d06aa01e0d6761958e5e9e"
+  },
+  "profiles": [
+    {
+      "id": "A",
+      "sdk": "5.5.6",
+      "cpp": 20,
+      "libc": "newlib",
+      "stage": "baseline"
+    },
+    {
+      "id": "B",
+      "sdk": "6.1.1",
+      "cpp": 20,
+      "libc": "newlib",
+      "stage": "baseline"
+    },
+    {
+      "id": "C",
+      "sdk": "6.1.1",
+      "cpp": 20,
+      "libc": "picolibc",
+      "stage": "preferred"
+    },
+    {
+      "id": "D",
+      "sdk": "6.1.1",
+      "cpp": 23,
+      "libc": "picolibc",
+      "stage": "language-experiment"
+    },
+    {
+      "id": "E",
+      "sdk": "6.1.1",
+      "cpp": 26,
+      "libc": "picolibc",
+      "stage": "language-experiment"
+    },
+    {
+      "id": "F",
+      "sdk": "5.5.6",
+      "cpp": 20,
+      "libc": "picolibc",
+      "stage": "optional-experimental-libc"
+    }
+  ],
+  "release_lock": null,
+  "qualification": "NOT RUN",
+  "reference_boards": [
+    "LUMA-DEV-01",
+    "LUMA-DEV-02"
+  ]
+}

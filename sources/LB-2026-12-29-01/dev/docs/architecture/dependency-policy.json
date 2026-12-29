@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "architecture": "LMA 2.0",
+  "status": "design-not-implemented",
+  "targets": [
+    "esp32"
+  ],
+  "dependencies": {
+    "contracts": [],
+    "domain": [
+      "contracts"
+    ],
+    "effects": [
+      "contracts",
+      "domain"
+    ],
+    "audio_dsp": [
+      "contracts",
+      "domain"
+    ],
+    "render": [
+      "contracts",
+      "domain",
+      "effects"
+    ],
+    "control": [
+      "contracts",
+      "domain"
+    ],
+    "resources": [
+      "contracts"
+    ],
+    "lifecycle": [
+      "contracts"
+    ],
+    "storage": [
+      "contracts"
+    ],
+    "security": [
+      "contracts"
+    ],
+    "network": [
+      "contracts"
+    ],
+    "transport_adapters": [
+      "contracts"
+    ],
+    "platform": [
+      "contracts"
+    ],
+    "diagnostics": [
+      "contracts"
+    ],
+    "app": [
+      "contracts",
+      "domain",
+      "effects",
+      "audio_dsp",
+      "render",
+      "control",
+      "resources",
+      "lifecycle",
+      "storage",
+      "security",
+      "network",
+      "transport_adapters",
+      "platform",
+      "diagnostics"
+    ]
+  },
+  "home_assistant": {
+    "priority": "P0",
+    "transport": "mqtt-discovery",
+    "activation": "opt-in",
+    "broker_required_for_local_core": false
+  },
+  "hardware_access": "approved owner adapters only",
+  "hot_path_forbidden": [
+    "dynamic allocation",
+    "network IO",
+    "JSON parsing",
+    "flash writes/erase",
+    "unbounded blocking"
+  ],
+  "graph_checks": {
+    "nodes": 15,
+    "edges": 32,
+    "cycle_fixtures": [
+      [
+        "contracts",
+        "domain"
+      ],
+      [
+        "domain",
+        "effects"
+      ],
+      [
+        "render",
+        "app"
+      ]
+    ]
+  },
+  "source_checks_required": true,
+  "reference_boards": [
+    "LUMA-DEV-01",
+    "LUMA-DEV-02"
+  ]
+}

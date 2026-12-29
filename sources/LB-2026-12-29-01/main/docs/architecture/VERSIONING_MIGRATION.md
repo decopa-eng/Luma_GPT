@@ -1,0 +1,9 @@
+# Sürümleme, migration ve OTA
+
+2026-12-13 · LMA 2.0 · Kullanıcı onaylı tasarım; uygulama/ürün doğrulaması NOT RUN. [Ana mimari indeks](README.md).
+
+Independent firmware semver, REST v1, MQTT topic v1, config/preset/scene/effect manifest/board/storage schema v1, effect algorithm semver, HA integration semver. Change only affected contract; semantic compatibility, explicit deprecation window and tests, no ID reuse. Rename intensity→energy preserving units/defaults; preserve unknown safely/reject; display names separate stable IDs/canonical HA wire names. Data-only export/import dry run, preview/undo, no creds/macros. Generation/CRC/commit marker/readback, power-cut tests, coalesced flash wear, no format-on-mount-fail.
+
+Signed A/B validate target/rev/size/slot/signature; maintenance barrier. New pending firmware stages new data generation, health/contract/storage verification, valid mark+commit order tested at power-cut boundaries. Keep old compatible generation and selection metadata until rollback window closes; no promise if both slots invalid/antirollback ineligible, authorized verified wired recovery. V5 partition candidates per target independently verify. HA identity persists normal OTA, remove old discovery. No raw flash upload. Feature flags owner/purpose/default/expiry/remove gate and tested combinations, no safety bypass or Lite. Capability discovery measured, not SKU. [58–67 R59/R60](../research/58-67-security-reliability-quality.md).
+
+Boot image validity and storage selector are separate writes: retain verified old generation, stage schema-tagged new generation, readback and self-test then mark valid; on reset after mark-valid but before selector commit, new image locates staged generation idempotently before admitting commands. Old image selects compatible data; no automatic downgrade or erase, no broker/WAN health dependency. [Operational contract](OPERATIONAL_CONTRACTS.md). Power-cut tests both targets remain mandatory.

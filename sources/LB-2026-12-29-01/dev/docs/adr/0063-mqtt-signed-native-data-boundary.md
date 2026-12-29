@@ -1,0 +1,9 @@
+# ADR 0063 — Checked signed native MQTT data boundary
+
+Status: candidate / PARTIAL HOST_EXECUTION EV-HOST-106. Parent 03dccac6f6f3fb6507e0886ed23e31c66df0b822. No scope, budget, gate or permission change.
+
+The [ESP-MQTT API reference](https://docs.espressif.com/projects/esp-mqtt/en/stable/esp32/) defines signed integer lengths and offset for data events, with borrowed topic/data pointers. Before creating a view, the Root MQTT command owner must validate those fields. Add a synchronous native-event-shaped command entry using the existing admitted capacity, 96-byte topic ceiling, positive total/data length, nonnegative offset, checked remaining length and non-null pointers for nonempty ranges. A zero-length topic is represented by an empty view, not by constructing a view from a null pointer. The native caller still owns readable extents, lifetime, serialization, session/ordinal and original arrival capture; null checks cannot establish arbitrary pointer validity.
+
+Route malformed metadata through the existing invalid-fragment path before constructing views. Keep old session/ordinal rejection inert, consume a rejected new ordinal, discard a malformed current assembly, and respect suspended/closed ingress. Forward valid input through EV105 checked topic normalization and the existing Root admission; do not infer first arrival, retain pointers, allocate a second buffer or add a task. This entry is command-only; HA birth remains a complete separately authorized hint. No actual SDK callback, component lock, retained ordering, packet identity or terminal retirement claim. Target cost and native proof remain open.
+
+Rejected directly casting SDK lengths to unsigned types or bypassing shared ordinal/assembly fencing on invalid metadata. Host owner and graph sizes unchanged. Evidence EV-HOST-106.

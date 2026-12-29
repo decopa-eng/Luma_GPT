@@ -1,0 +1,9 @@
+# ADR 0041 — Exact MQTT identity and topic boundary
+
+Status: candidate / PARTIAL HOST_EXECUTION EV-HOST-083. Parent bdd587856bc555b379a450575ea70e7fa6bc184d. No product scope, budget, feature phase or acceptance change.
+
+Use trusted persisted random 128-bit identity (nonzero) as lowercase 32-character hex, independent of name/IP/SSID/model. This is a wire candidate, not an identity persistence or provisioning implementation. Fixed owned 96-byte topic text, immutable validated prefix (one safe ASCII segment, 1..32 bytes), explicit device/entity roles. Reject invalid input instead of truncating; no wildcard or arbitrary topic in the lane. The prefix restriction is a reversible candidate before wire freeze; broader valid prefixes require a bounded encoding and compatibility review. Changes to prefix/identity require retained discovery cleanup and explicit reset/clone/migration policy; no automatic erase or replacement.
+
+Bind existing publication lane to exact topic and live session/kind/topic scope before synchronous port copy. Complete inbound classification admits only exact own set topics and HA birth online through live session/role/topic permission; visible retained commands denied, size bounded, birth separate. Actual native TLS/ACL/clean session/subscription/ACK-time scope coordination and topic copy ownership remain required. No command parsing or dispatch implied, no diagnostics/admin exposure, no broker disconnect/retained repair or availability ordering implemented. MQTT3.1.1 live RETAIN clearing is not detectable here; QoS1 not exactly-once. Do not claim a portable gate proves authentication.
+
+Alternative rejected: caller-provided topic strings, wildcards, mutable display names as IDs, per-role resident topic copies. Host sizes 65 B scope, 97 B transient topic, 24 B fixture port; actual cold stack and target budget unqualified. See EV-HOST-083. Product capability remains false.

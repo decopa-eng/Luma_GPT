@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 3,
+  "policy": "equal_first_class_same_product_two_esp32_boards",
+  "targets": [
+    {
+      "id": "LUMA-DEV-01",
+      "target": "esp32",
+      "board": "HW-394",
+      "moduleMarking": "ESP32-WROOM-32D",
+      "electronicChip": "ESP32-D0WD-V3",
+      "revision": "3.1",
+      "isa": "Xtensa LX6",
+      "cores": 2,
+      "maxMHz": 240,
+      "nominalSramBytes": 532480,
+      "flashBytes": 4194304,
+      "flashType": "external SPI",
+      "jedec": "852016",
+      "psramRequired": false,
+      "psramObserved": null,
+      "usbBridge": "CH340",
+      "crystalMHz": 40,
+      "hardwareFpu": true,
+      "i2s": 2,
+      "rmt": {
+        "txRxShared": 8,
+        "wordsPerBlock": 64,
+        "nativeDma": false,
+        "candidates": [
+          64,
+          128,
+          256
+        ]
+      },
+      "radio": {
+        "wifi2_4": true,
+        "ble": true,
+        "classicBt": true
+      },
+      "pins": {
+        "led": 18,
+        "bclk": 26,
+        "ws": 25,
+        "sd": 33,
+        "qualified": false
+      },
+      "security": {
+        "secureBootReported": false,
+        "flashEncryptionReported": false,
+        "jtagReported": true,
+        "uartReported": true,
+        "readbackRequired": true
+      },
+      "backup": {
+        "matchingHashesReported": true,
+        "byteSizeRechecked": false,
+        "restoreTested": false
+      },
+      "evidence": "2026-12-17 owner esptool v5.7.0 chip_id/flash_id transcript, not independently re-read; HW-394/module/bridge prior reports, GPIO/eFuse/power/backups unverified",
+      "observedPort": "COM7 (transient)"
+    },
+    {
+      "id": "LUMA-DEV-02",
+      "target": "esp32",
+      "board": null,
+      "moduleMarking": null,
+      "electronicChip": "ESP32-D0WD-V3",
+      "revision": "3.0",
+      "isa": "Xtensa LX6",
+      "cores": 2,
+      "maxMHz": 240,
+      "nominalSramBytes": 532480,
+      "flashBytes": 4194304,
+      "flashType": "SPI package unverified",
+      "jedec": "d84016",
+      "psramRequired": false,
+      "usbBridge": null,
+      "crystalMHz": 40,
+      "hardwareFpu": true,
+      "i2s": 2,
+      "rmt": {
+        "txRxShared": 8,
+        "wordsPerBlock": 64,
+        "nativeDma": false,
+        "candidates": [
+          64,
+          128,
+          256
+        ]
+      },
+      "radio": {
+        "wifi2_4": true,
+        "ble": true,
+        "classicBt": true
+      },
+      "pins": {
+        "led": null,
+        "bclk": null,
+        "ws": null,
+        "sd": null,
+        "qualified": false
+      },
+      "security": {
+        "secureBootReported": null,
+        "flashEncryptionReported": null,
+        "jtagReported": null,
+        "uartReported": null,
+        "readbackRequired": true
+      },
+      "backup": {
+        "matchingHashesReported": false,
+        "byteSizeRechecked": false,
+        "restoreTested": false
+      },
+      "evidence": "2026-12-17 owner esptool v5.7.0 chip_id/flash_id; PCB/pins/eFuse/power/backup NOT verified",
+      "psramObserved": null,
+      "observedPort": "COM9 (transient)"
+    }
+  ],
+  "common": {
+    "geometry": "1D_WS2812B",
+    "matrix": false,
+    "initialOutputs": 1,
+    "mic": "INMP441",
+    "psramRequired": false,
+    "flashBytes": 4194304,
+    "partitionTableOffset": 57344,
+    "slotBytes": 1835008,
+    "signedImageTargetMaxBytes": 1559756,
+    "uiAssetsIdentical": true,
+    "heapFreePostPeakMinBytes": 40960,
+    "generalLargestMinBytes": 24576,
+    "qualifiedMaxPixels": null,
+    "qualification": "NOT RUN: owner chip/flash transcript only, no independent HIL/target SDK build/security/backup"
+  }
+}

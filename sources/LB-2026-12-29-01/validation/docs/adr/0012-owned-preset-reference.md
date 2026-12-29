@@ -1,0 +1,21 @@
+# ADR 0012 — Owned preset reference through command admission
+
+Date: 2026-12-14. Status: portable candidate, partial host execution. Parent `8d7b045a2456b5e319b01affe25824c91512faca`. ADR 0006/0009/0011 and the existing safety/scene contracts remain binding. No product capability, wire format or release lock.
+
+## Decision
+
+A complete internal PresetReference carries catalog epoch, generation and stable ID as an owned typed value in OwnerCommand and StoredOwnerCommand. All-zero is ordinary/manual command; partial or terminal ID, non-light operation, explicit power or absent/zero brightness, absent color/effect are invalid for a tagged selection. Existing patch validation still applies. No borrowed pointer, hash equality, narrowing, ID reuse or client assertion of trust. Native exact replay compares the full reference in addition to existing typed command equality; equal content under different IDs, generations or catalog epochs is not the same native request. A historical receipt still does not prove dispatch, scene application or optical output.
+
+The common scoped and direct admission boundaries check the shape and require ordinary authority AND explicit live preset authority for a tagged command; dispatch rechecks the owned reference. Missing Auth::permits_preset or missing/false Commit::supports_preset_reference denies a tagged command. The latter is an explicit integration capability, not security proof. Do not opt in until the real commit implementation retains and revalidates identity at successful scene publication. Authority must be bounded, noexcept, in-memory and non-reentrant; do not read flash on the command/render path. Plain commands retain existing authority and OFF/mute lanes. No external tagged request path or production commit opt-in is added. Existing RuntimeRoot, PresetCatalogAccess and TransportEndpoint behavior remains unchanged; new tagged commands are not available through that composition.
+
+## Evidence and tradeoffs
+
+Host observation fixture opts in only to exercise actual OwnerCommandAdmission, ScopedRequestAdmission, LightIntentOwner, LedgerLightCommit and ReservationLedger. Its last reference is an observation of successful logical intent only, not a selected-preset state or physical/applied scene. Tests distinguish equal payload/different IDs, malformed provenance, replay, fresh authority, generation change, no implicit ON, OFF fence, unsupported policy and unsupported commit. All fields are preserved even for invalid typed values in the compact owned roundtrip. [EV-HOST-054](../validation/EVIDENCE_INDEX.md).
+
+Rejected inferring identity from equal payload, using admission as applied publication, pointer/borrowed token, hash-only identity, silently enabling unprepared commit and a separate competing state owner. Candidate adds 24 B per typed/stored host command (160 to184 B stored, 200 to224 B typed), including ordinary/safety records; previous small scoped fixture grows1000 to1120 B. This cost is explicit; actual graph/target stack, memory and resource admission unqualified. No task, per-frame allocation or dependency edge. If measured peak disallows, redesign compact storage while retaining exact full value/ownership and OFF safety.
+
+## Open integration
+
+Full root source closure was not reconstructed in this environment. Actual RuntimeRoot/TransportEndpoint and PresetCatalogAccess integration, commit-time live authorization and catalog generation/ID checks, atomic selected identity/Manual reconciliation, delete/replace and stale catalog semantics at publication, true applied scene tests and all transitive root/effect/control/consent regressions remain open. Do not set supports_preset_reference on the real path until these are implemented and tested. Native maintenance/authority, durable lineage/floor, protected OTA selector/undo, full checkout/CI/target builds and hardware/resource gates remain open. Reversible candidate: remove internal reference/opt-in and associated tests without changing persisted scenes or existing endpoints.
+
+2026-12-14 follow-up: [ADR 0013](0013-aligned-compact-command-storage.md) refines the internal owned storage layout and supersedes the earlier host size observations, without changing reference semantics or the fail-closed capability rule.

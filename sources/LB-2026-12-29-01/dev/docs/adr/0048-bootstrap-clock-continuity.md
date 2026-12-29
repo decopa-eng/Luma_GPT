@@ -1,0 +1,5 @@
+# ADR 0048 — Bootstrap clock handoff continuity
+
+Status: candidate / PARTIAL HOST_EXECUTION EV-HOST-090. Parent 35530b5133d1f440b80d8caaeaeb261b15a1b8ee. Refines ADR0043/0046. No product scope, feature activation, resource threshold, gate or physical permission change.
+
+Use the bootstrap high-water and immutable deadline for the final stage/service clock observation, not merely the subordinate lane high-water (which can be older and does not enforce the startup lease while idle). Pass the checked sample to the lane. A matched ACK must check its supplied sample against the same high-water inside the lane validator; do not clear borrowed bytes during validation or let an unmatched ACK perturb the state. Preserve sticky observed rollback and native close-required semantics. Rejected relying on earlier validation before a later clock sample and assuming both owners have seen the same time. No extra resident state. Native quiescence, actual monotonic clock proof, broker repair and steady-state remain external. Exact assertions/mutations and original recovered effect/compact regressions documented in EV-HOST-090; no host-to-target promotion.

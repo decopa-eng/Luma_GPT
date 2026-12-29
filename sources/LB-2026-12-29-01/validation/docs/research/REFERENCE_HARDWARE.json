@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 2,
+  "policy": "equal_first_class_same_product",
+  "targets": [
+    {
+      "id": "LUMA-DEV-01",
+      "target": "esp32",
+      "board": "HW-394",
+      "moduleMarking": "ESP32-WROOM-32D",
+      "electronicChip": "ESP32-D0WD-V3",
+      "revision": "3.1",
+      "isa": "Xtensa LX6",
+      "cores": 2,
+      "maxMHz": 240,
+      "nominalSramBytes": 532480,
+      "flashBytes": 4194304,
+      "flashType": "external SPI",
+      "jedec": "852016",
+      "psramRequired": false,
+      "psramObserved": null,
+      "usbBridge": "CH340",
+      "crystalMHz": 40,
+      "hardwareFpu": true,
+      "i2s": 2,
+      "rmt": {
+        "txRxShared": 8,
+        "wordsPerBlock": 64,
+        "nativeDma": false,
+        "candidates": [
+          64,
+          128,
+          256
+        ]
+      },
+      "radio": {
+        "wifi2_4": true,
+        "ble": true,
+        "classicBt": true
+      },
+      "pins": {
+        "led": 18,
+        "bclk": 26,
+        "ws": 25,
+        "sd": 33,
+        "qualified": false
+      },
+      "security": {
+        "secureBootReported": false,
+        "flashEncryptionReported": false,
+        "jtagReported": true,
+        "uartReported": true,
+        "readbackRequired": true
+      },
+      "backup": {
+        "matchingHashesReported": true,
+        "byteSizeRechecked": false,
+        "restoreTested": false
+      },
+      "evidence": "prior user raw esptool and previous photo-description transcript; exact module provenance and actual GPIO qualification pending"
+    },
+    {
+      "id": "LUMA-DEV-02",
+      "target": "esp32c3",
+      "board": null,
+      "moduleMarking": null,
+      "electronicChip": "ESP32-C3 AZ (reported)",
+      "orderCode": null,
+      "revision": "1.1",
+      "isa": "RV32",
+      "cores": 1,
+      "maxMHz": 160,
+      "nominalSramBytes": 409600,
+      "flashBytes": 4194304,
+      "flashType": "in-package SPI reported",
+      "flashVendorReported": "XMC",
+      "jedec": "464016",
+      "psramRequired": false,
+      "psramSupported": false,
+      "usbBridge": "CH340K",
+      "nativeUsbSerialJtag": true,
+      "crystalMHz": 40,
+      "hardwareFpu": false,
+      "i2s": 1,
+      "rmt": {
+        "tx": 2,
+        "rx": 2,
+        "wordsPerBlock": 48,
+        "nativeDma": false,
+        "candidates": [
+          48,
+          96
+        ]
+      },
+      "gdmaPairs": 3,
+      "radio": {
+        "wifi2_4": true,
+        "ble": true,
+        "classicBt": false
+      },
+      "pins": {
+        "led": null,
+        "bclk": null,
+        "ws": null,
+        "sd": null,
+        "qualified": false
+      },
+      "security": {
+        "secureBootReported": false,
+        "flashEncryptionReported": false,
+        "jtagReported": true,
+        "uartReported": true,
+        "readbackRequired": true
+      },
+      "backup": {
+        "matchingHashesReported": false,
+        "byteSizeRechecked": false,
+        "restoreTested": false
+      },
+      "buildRevisionCandidate": "CONFIG_ESP32C3_REV_MIN_101=y",
+      "evidence": "current owner summary, official SoC family docs and pinned SDK; raw transcript and PCB marking/pinout pending"
+    }
+  ],
+  "common": {
+    "geometry": "1D_WS2812B",
+    "matrix": false,
+    "initialOutputs": 1,
+    "mic": "INMP441",
+    "psramRequired": false,
+    "flashBytes": 4194304,
+    "partitionTableOffset": 57344,
+    "slotBytes": 1835008,
+    "signedImageTargetMaxBytes": 1559756,
+    "uiAssetsIdentical": true,
+    "heapFreePostPeakMinBytes": 40960,
+    "generalLargestMinBytes": 24576,
+    "qualifiedMaxPixels": null,
+    "qualification": "NOT RUN"
+  }
+}

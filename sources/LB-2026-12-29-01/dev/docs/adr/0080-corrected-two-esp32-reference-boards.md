@@ -1,0 +1,14 @@
+# ADR 0080 — Correct DEV-02 to ESP32-D0WD-V3 rev3.0
+
+Date 2026-12-17. Status: **owner-approved hardware scope correction**. Source: owner esptool v5.7.0 read-only `chip_id`/`flash_id` transcript, not independent hardware re-read. Input branch parent `55b81e5b7157424c0c1dd6afbcf960a20fe1e4bc`. The earlier DEV-02 ESP32-C3 AZ rev1.1 was an unverified summary and is superseded, not a chip transformation.
+
+## Accepted identities and scope
+DEV-01: COM7, ESP32-D0WD-V3 v3.1, 40MHz, 4MiB flash, JEDEC 85:20:16. DEV-02: COM9, ESP32-D0WD-V3 v3.0, 40MHz, 4MiB flash, JEDEC D8:40:16. Both target **ESP-IDF `esp32`** with two physical, independently qualified board/profile IDs, not two products. COM assignments can change; MAC values are intentionally omitted. A read-only chip probe does not qualify PCB/module, flash manufacturer, pin straps, electrical safety, efuses, backup/recovery, SDK image or OTA. Both boards' actual GPIO and electrical outputs remain disabled until independent pin/power qualification.
+
+Min silicon rev3.0 and one binary usable for both boards are **candidates only** pending actual resolved sdkconfig, linker/app image header min/max, flash/profile and rev3.0/rev3.1 HIL. Unknown profile/revision/JEDEC blocks install and energization. Preserve device-scoped flash backups, secure rollback and OTA release checks. The legacy C3 research, models, host fixtures and code may remain for portability; **not** a required active product or third reference board. Do not delete numbered 01–92 research; archive previous V5 baseline/budget/test plan where superseded.
+
+## Unchanged safety and quality
+One C++20 Native IDF code base, one effects/API/schema/UI; P0 Home Assistant MQTT Discovery opt-in, local offline operation, INMP441 opt-in privacy, 1D WS2812B, no Lite/Full, no mandatory PSRAM/FPU/second core, strict owner/ISR/DMA quiescence, OFF protection, signed A/B OTA. Keep all applicable F/A/E/HA/C/T and A20/A27/A28/A29/A30 gates, 4MiB/2×1792KiB flash and signed-image ≤1,559,756B, heap/postpeak ≥40KiB, general≥24KiB/DMA≥1.25× and stack reserve, 300/60Hz <0.1% missed, p99 DSP≤3ms, p95 sound-light≤100ms, 24h soak. Those are unmeasured targets, not new PASS.
+
+## Alternatives, impact and rollback
+Keeping DEV-02 as C3 contradicts owner readouts; declaring the two ESP32 boards electrically interchangeable ignores flash, revision, GPIO and security differences; deleting C3 fixtures loses regression value. Update active authority, machine inventory/plan, acceptance/risk/test gates, qualification build policy and docs under this ADR. Inventory schemaVersion 3 replaces older C3 target shape; dependent consumers must version-check. Preserve historical C3 analytic work as archive. If future direct chip read contradicts this, revise ADR with provenance; do not silently edit history. Actual target builds, Node/CTest, hardware/flash/recovery/CI/WLED/release are NOT RUN here. No physical write or release performed.

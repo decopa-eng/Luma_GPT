@@ -1,0 +1,1354 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "d6d2bfa3a5e806b286452d76dfb66a5087995b71",
+  "status": "approved-planning-only",
+  "targets": [
+    "esp32",
+    "esp32c3"
+  ],
+  "dependency_semantics": "Prerequisite contract or minimum deliverable ready for implementation; not whole-package completion; explicit acceptance/physical interlocks remain. WP16 continuous.",
+  "packages": [
+    {
+      "id": "WP01",
+      "title": "Mühendislik hazırlığı ve proje yönetimi",
+      "phase": "G1",
+      "depends_on": [],
+      "feature_owners": [],
+      "rejection_owners": [],
+      "acceptance_owners": [],
+      "risk_owners": [
+        "R20",
+        "R34",
+        "R37"
+      ],
+      "entry": "Güncel main ve kullanıcı onayıyla planlama; uygulama izni ayrı.",
+      "exit": "İş paketleri, görev/test/risk izlenebilirliği, açık kararlar, araç erişimi, izin sınırları ve kanıt şeması hazır; G1 kalan teknik/izin kapıları açıkça kayıtlı.",
+      "tasks": [
+        {
+          "id": "WP01.01",
+          "title": "Güncel GitHub kararlarını kontrol et"
+        },
+        {
+          "id": "WP01.02",
+          "title": "Tarihsel araştırma ve bağlayıcı karar ayrımı"
+        },
+        {
+          "id": "WP01.03",
+          "title": "Ana iş planını kaydet"
+        },
+        {
+          "id": "WP01.04",
+          "title": "İş paketi ve bağımlılık kayıtları"
+        },
+        {
+          "id": "WP01.05",
+          "title": "Özellik–görev–test–risk eşlemesi"
+        },
+        {
+          "id": "WP01.06",
+          "title": "Açık teknik karar envanteri"
+        },
+        {
+          "id": "WP01.07",
+          "title": "Geliştirme ortamı ve araç erişimi kontrolü"
+        },
+        {
+          "id": "WP01.08",
+          "title": "Lisans, kaynak kökeni ve katkı politikası (hak sahibi kararı)"
+        },
+        {
+          "id": "WP01.09",
+          "title": "Tehdit modeli başlangıcı"
+        },
+        {
+          "id": "WP01.10",
+          "title": "Test kanıtı ve rapor standardı"
+        },
+        {
+          "id": "WP01.11",
+          "title": "GitHub çalışma ve birleştirme politikası"
+        },
+        {
+          "id": "WP01.12",
+          "title": "Kullanıcı izni gerektiren işlemler"
+        }
+      ]
+    },
+    {
+      "id": "WP02",
+      "title": "SDK, build sistemi ve bağımlılıklar",
+      "phase": "G1–G2a; G3 nihai yeterlilik",
+      "depends_on": [
+        "WP01"
+      ],
+      "feature_owners": [
+        "F49"
+      ],
+      "rejection_owners": [],
+      "acceptance_owners": [
+        "A26",
+        "A30"
+      ],
+      "risk_owners": [
+        "R17",
+        "R26"
+      ],
+      "entry": "WP01 kapsam/izin ve araç hazırlığı; üretim kodu/gerçek build için ayrı yetki. İlk derleme adayı, nihai release lock değil.",
+      "exit": "İki gerçek hedef ve host C++20 derlemeleri, gerçek flags/config, linker/header/partition ve bağımlılık kökeni; T/C uygulanabilir erken kontroller. Nihai T01–08 ve release lock WP13 kanıtından sonra.",
+      "tasks": [
+        {
+          "id": "WP02.01",
+          "title": "Native ESP-IDF proje iskeleti"
+        },
+        {
+          "id": "WP02.02",
+          "title": "esp32 hedef yapılandırması"
+        },
+        {
+          "id": "WP02.03",
+          "title": "esp32c3 rev1.1 hedef yapılandırması"
+        },
+        {
+          "id": "WP02.04",
+          "title": "Efektif C++20 ve C ABI"
+        },
+        {
+          "id": "WP02.05",
+          "title": "Exceptions/RTTI off kontrolü"
+        },
+        {
+          "id": "WP02.06",
+          "title": "Ayrı hedef build dizinleri"
+        },
+        {
+          "id": "WP02.07",
+          "title": "SDK/component/toolchain hash ve lock"
+        },
+        {
+          "id": "WP02.08",
+          "title": "Partition generator ve boot alanları"
+        },
+        {
+          "id": "WP02.09",
+          "title": "C3 min101/ECO7 linker/header"
+        },
+        {
+          "id": "WP02.10",
+          "title": "Picolibc/Newlib ABI ve karşılaştırma"
+        },
+        {
+          "id": "WP02.11",
+          "title": "ESP-DSP gerçek backend compile/link"
+        },
+        {
+          "id": "WP02.12",
+          "title": "Managed MQTT/cJSON, PSA TLS, WebSocket uyumluluk probe"
+        },
+        {
+          "id": "WP02.13",
+          "title": "ELF/MAP/BIN ve imzalı boyut"
+        },
+        {
+          "id": "WP02.14",
+          "title": "SBOM/lisans/advisory"
+        },
+        {
+          "id": "WP02.15",
+          "title": "Tekrarlanabilir build ve kontrollü optimizasyon"
+        }
+      ]
+    },
+    {
+      "id": "WP03",
+      "title": "Modüler çekirdek, sözleşmeler, CI ve Virtual Luma",
+      "phase": "G2a",
+      "depends_on": [
+        "WP01",
+        "WP02"
+      ],
+      "feature_owners": [
+        "F08"
+      ],
+      "rejection_owners": [
+        "F28",
+        "F37",
+        "F40",
+        "F47"
+      ],
+      "acceptance_owners": [
+        "A08"
+      ],
+      "risk_owners": [
+        "R09",
+        "R10",
+        "R32",
+        "R33"
+      ],
+      "entry": "WP02 host ve hedef iskeleti hazır; saf host sözleşmeleri daha erken tasarlanabilir.",
+      "exit": "Ortak C++20 çekirdek, gerçek iki build, owner/lease/fence sözleşmeleri, negatif guard ve CI denetimleri; fiziksel test yerine host PASS verilmez.",
+      "tasks": [
+        {
+          "id": "WP03.01",
+          "title": "LMA 15 grup/32 bağımlılık sınırı ve composition root"
+        },
+        {
+          "id": "WP03.02",
+          "title": "Result/Status, DeviceCapabilities ve checked arithmetic"
+        },
+        {
+          "id": "WP03.03",
+          "title": "ControlCommand, StateSnapshot, SceneSnapshot"
+        },
+        {
+          "id": "WP03.04",
+          "title": "ResourceReservation ve bounded pool/queue"
+        },
+        {
+          "id": "WP03.05",
+          "title": "AudioFeatures, RenderFrame, DriverCompletion, StorageTransaction"
+        },
+        {
+          "id": "WP03.06",
+          "title": "Tek State Owner ve atomik commit, OFF fence/revision/epoch"
+        },
+        {
+          "id": "WP03.07",
+          "title": "Resource Manager peak admission ve rollback"
+        },
+        {
+          "id": "WP03.08",
+          "title": "Runtime/lifecycle, monotonic clock, bounded event bus"
+        },
+        {
+          "id": "WP03.09",
+          "title": "Architecture Guard gerçek CMake/include/map, negatif ihlal fixture"
+        },
+        {
+          "id": "WP03.10",
+          "title": "CI host, sanitizers, fuzz, iki target build ve gerçek merge gate"
+        },
+        {
+          "id": "WP03.11",
+          "title": "Virtual Clock ve LED, completion fault"
+        },
+        {
+          "id": "WP03.12",
+          "title": "Virtual Microphone ve kaynak fail injection"
+        },
+        {
+          "id": "WP03.13",
+          "title": "Virtual Storage ve Network, test MQTT broker adapter"
+        },
+        {
+          "id": "WP03.14",
+          "title": "Schema ve registry generator altyapısı, geometri reddi"
+        },
+        {
+          "id": "WP03.15",
+          "title": "Transitively affected tests ve kaynak regresyonu"
+        }
+      ]
+    },
+    {
+      "id": "WP04",
+      "title": "Güvenlik ve güven altyapısı",
+      "phase": "G1–G2d",
+      "depends_on": [
+        "WP01",
+        "WP02",
+        "WP03"
+      ],
+      "feature_owners": [
+        "F07"
+      ],
+      "rejection_owners": [
+        "F38"
+      ],
+      "acceptance_owners": [
+        "A07"
+      ],
+      "risk_owners": [
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "entry": "Tehdit modeli ve trust bootstrap WP01 ile başlar; uygulama WP02/03 portlarıyla. Güvenlik sonraya ertelenmez.",
+      "exit": "Doğrulanmış yerel güvenli kanal/pairing, ayrı scope ve TLS/ACL, mute/safety veto, negatif testler. Gerçek cihaz/broker doğrulaması gerekli.",
+      "tasks": [
+        {
+          "id": "WP04.01",
+          "title": "Tehdit modeli ve saldırı yüzeyi"
+        },
+        {
+          "id": "WP04.02",
+          "title": "Cihaz sahipliği ve pairing"
+        },
+        {
+          "id": "WP04.03",
+          "title": "Güven zinciri, zaman ve sertifika yaşam döngüsü"
+        },
+        {
+          "id": "WP04.04",
+          "title": "Oturum ve kimlik doğrulama"
+        },
+        {
+          "id": "WP04.05",
+          "title": "Light/control ve admin yetkileri"
+        },
+        {
+          "id": "WP04.06",
+          "title": "HTTPS/WSS ve handshake auth"
+        },
+        {
+          "id": "WP04.07",
+          "title": "MQTT TLS ve cihaz bazlı ACL"
+        },
+        {
+          "id": "WP04.08",
+          "title": "Secret storage ve redaction"
+        },
+        {
+          "id": "WP04.09",
+          "title": "Replay, rate-limit, bounded input"
+        },
+        {
+          "id": "WP04.10",
+          "title": "CSRF, Origin, Host doğrulaması"
+        },
+        {
+          "id": "WP04.11",
+          "title": "Yerel mikrofon izni/mute veto"
+        },
+        {
+          "id": "WP04.12",
+          "title": "Koruyucu OFF ve bağımsız elektriksel koruma sınırı"
+        },
+        {
+          "id": "WP04.13",
+          "title": "İmza/OTA key custody tasarımı (secret provisioning ayrı izin)"
+        },
+        {
+          "id": "WP04.14",
+          "title": "Negatif güvenlik ve privacy fixtures"
+        }
+      ]
+    },
+    {
+      "id": "WP05",
+      "title": "HWDiag ve fiziksel kart doğrulaması",
+      "phase": "G2b",
+      "depends_on": [
+        "WP01"
+      ],
+      "feature_owners": [
+        "F01"
+      ],
+      "rejection_owners": [
+        "F50"
+      ],
+      "acceptance_owners": [
+        "A01",
+        "A29"
+      ],
+      "risk_owners": [
+        "R01",
+        "R02",
+        "R03",
+        "R16",
+        "R24",
+        "R28",
+        "R38"
+      ],
+      "entry": "Pasif plan ve envanter WP01 ile; tanılama build WP02, fiziksel işlem ayrı izin; kart/pin/yedek doğrulaması olmadan çıktı yok.",
+      "exit": "DEV-01/02 ayrı kimlik/pin/lot/flash/PSU kayıtları, çift yedek SHA256 ve yetkili recovery, gerçek HW-01–10 uygulanabilir kanıt; bilinmeyen GPIO fail closed.",
+      "tasks": [
+        {
+          "id": "WP05.01",
+          "title": "DEV-01 ve DEV-02 kimlik/revizyon/flash doğrulaması"
+        },
+        {
+          "id": "WP05.02",
+          "title": "Kart fotoğrafı/pin, strap ve fiziksel bağlantı haritası"
+        },
+        {
+          "id": "WP05.03",
+          "title": "Her cihaz için iki ayrı 4MiB yedek, hash/size ve identity manifest"
+        },
+        {
+          "id": "WP05.04",
+          "title": "Yetkili geri yükleme/recovery planı ve testi"
+        },
+        {
+          "id": "WP05.05",
+          "title": "WS2812B/INMP441 lotu, 3.3V seviyeleri ve bağımsız PSU/koruma"
+        },
+        {
+          "id": "WP05.06",
+          "title": "Ortak HWDiag schema ve ayrı hedef uygulaması (önceki tek hedef v0.1.0 otomatik taşınmaz)"
+        },
+        {
+          "id": "WP05.07",
+          "title": "Heap/min/largest/DMA, stack ve CPU ölçümü"
+        },
+        {
+          "id": "WP05.08",
+          "title": "RMT dalga/IRQ, I2S slot/BCLK/DMA ve DSP probe"
+        },
+        {
+          "id": "WP05.09",
+          "title": "Wi-Fi/TLS/mixed stress ve reset diagnostics"
+        },
+        {
+          "id": "WP05.10",
+          "title": "Optik, akım/gerilim/termal ve pin güvenli kabul"
+        }
+      ]
+    },
+    {
+      "id": "WP06",
+      "title": "LED, renk, render ve efekt motoru",
+      "phase": "G2c",
+      "depends_on": [
+        "WP02",
+        "WP03"
+      ],
+      "feature_owners": [
+        "F02",
+        "F03",
+        "F12",
+        "F15"
+      ],
+      "rejection_owners": [
+        "F39"
+      ],
+      "acceptance_owners": [
+        "A02",
+        "A03",
+        "A14",
+        "A21"
+      ],
+      "risk_owners": [
+        "R04",
+        "R15"
+      ],
+      "entry": "WP02/03 portları ve host fixture; WP05 onayı fiziksel çıktı için; WP07 AudioFeatures sözleşmesi ses efektlerinden önce.",
+      "exit": "RMT non-DMA güvenli TX, 1D scene/renk/segment/palet, ortak registry, son güç clamp, 10–15 temsilî algoritma ve golden; gerçek E/A kapsamı iki hedefte.",
+      "tasks": [
+        {
+          "id": "WP06.01",
+          "title": "RMT portu"
+        },
+        {
+          "id": "WP06.02",
+          "title": "ESP32 RMT adapter"
+        },
+        {
+          "id": "WP06.03",
+          "title": "ESP32-C3 RMT adapter"
+        },
+        {
+          "id": "WP06.04",
+          "title": "Frame ownership, latest-ready ve completion fence"
+        },
+        {
+          "id": "WP06.05",
+          "title": "Linear RGB16 modeli"
+        },
+        {
+          "id": "WP06.06",
+          "title": "Integer/Q-format checked math"
+        },
+        {
+          "id": "WP06.07",
+          "title": "Gamma/LUT"
+        },
+        {
+          "id": "WP06.08",
+          "title": "Palette engine"
+        },
+        {
+          "id": "WP06.09",
+          "title": "1D mapping/segment/reverse/group/mirror"
+        },
+        {
+          "id": "WP06.10",
+          "title": "Güç tahmini ve quantization sonrası anlık sınır"
+        },
+        {
+          "id": "WP06.11",
+          "title": "Monotonic animasyon zamanı"
+        },
+        {
+          "id": "WP06.12",
+          "title": "Frame scheduler ve bounded deadline"
+        },
+        {
+          "id": "WP06.13",
+          "title": "Effect instance state, deterministic PRNG"
+        },
+        {
+          "id": "WP06.14",
+          "title": "Compile-time registry, stable ID"
+        },
+        {
+          "id": "WP06.15",
+          "title": "Versioned metadata, schema ve kaynak maliyeti"
+        },
+        {
+          "id": "WP06.16",
+          "title": "Golden frame ve numerik oracle"
+        },
+        {
+          "id": "WP06.17",
+          "title": "Frame pacing, waveform ve deadline testleri"
+        },
+        {
+          "id": "WP06.18",
+          "title": "Temsilî efektler, sesli prototipleri WP07 ile, preset davranışı WP08 ile"
+        }
+      ]
+    },
+    {
+      "id": "WP07",
+      "title": "INMP441, DSP ve ses modülasyonu",
+      "phase": "G2c",
+      "depends_on": [
+        "WP02",
+        "WP03"
+      ],
+      "feature_owners": [
+        "F04",
+        "F05",
+        "F06",
+        "F23"
+      ],
+      "rejection_owners": [
+        "F45"
+      ],
+      "acceptance_owners": [
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "risk_owners": [
+        "R05",
+        "R25"
+      ],
+      "entry": "WP02/03 port ve DSP aday backend; gerçek capture WP05 pin/lot ve WP04 yerel izin vetosu sonrası.",
+      "exit": "I2S STD RX DMA, 24k/N512/H256 Q15 aday backend; Float64 oracle, calibration/manual fallback, mute/stale/gap, CPU/gecikme ve eşdeğerlik iki gerçek hedefte.",
+      "tasks": [
+        {
+          "id": "WP07.01",
+          "title": "I2S capture portu"
+        },
+        {
+          "id": "WP07.02",
+          "title": "ESP32 ve C3 adapter"
+        },
+        {
+          "id": "WP07.03",
+          "title": "DMA ve bounded PCM ring"
+        },
+        {
+          "id": "WP07.04",
+          "title": "Signed24 slot/alignment decode"
+        },
+        {
+          "id": "WP07.05",
+          "title": "DC offset filtresi"
+        },
+        {
+          "id": "WP07.06",
+          "title": "RMS/peak"
+        },
+        {
+          "id": "WP07.07",
+          "title": "ESP-DSP Q15 FFT"
+        },
+        {
+          "id": "WP07.08",
+          "title": "Float64 oracle ve ölçekleme"
+        },
+        {
+          "id": "WP07.09",
+          "title": "Bant normalizasyonu ve Nyquist/DC"
+        },
+        {
+          "id": "WP07.10",
+          "title": "Smoothing/gain"
+        },
+        {
+          "id": "WP07.11",
+          "title": "Otomatik hassasiyet (quiet consent)"
+        },
+        {
+          "id": "WP07.12",
+          "title": "Manuel hassasiyet"
+        },
+        {
+          "id": "WP07.13",
+          "title": "Clipping, gap, invalid data"
+        },
+        {
+          "id": "WP07.14",
+          "title": "AudioFeatures snapshot/epoch"
+        },
+        {
+          "id": "WP07.15",
+          "title": "Audio modulation attack/release/clamp"
+        },
+        {
+          "id": "WP07.16",
+          "title": "Local mic consent/mute, stop/delete ACK"
+        },
+        {
+          "id": "WP07.17",
+          "title": "Gerçek backend benchmark ve parity"
+        },
+        {
+          "id": "WP07.18",
+          "title": "Ses-ışık p95 ve mixed stress"
+        }
+      ]
+    },
+    {
+      "id": "WP08",
+      "title": "Depolama, preset ve sahne yönetimi",
+      "phase": "G2a–G2d",
+      "depends_on": [
+        "WP03",
+        "WP04"
+      ],
+      "feature_owners": [
+        "F09",
+        "F48"
+      ],
+      "rejection_owners": [
+        "F43"
+      ],
+      "acceptance_owners": [
+        "A09"
+      ],
+      "risk_owners": [
+        "R11",
+        "R23"
+      ],
+      "entry": "WP03 storage/state portları, WP04 trust/secret sınırı; host torn-write testleri erkenden.",
+      "exit": "Transaction/migration/backup/recovery, stable IDs, preset off-preserving, generation readback; fiziksel güç kesintileri ve OTA iki nesil WP12 ile.",
+      "tasks": [
+        {
+          "id": "WP08.01",
+          "title": "Config schema"
+        },
+        {
+          "id": "WP08.02",
+          "title": "Storage portu"
+        },
+        {
+          "id": "WP08.03",
+          "title": "NVS adapter adayı"
+        },
+        {
+          "id": "WP08.04",
+          "title": "LittleFS adapter adayı"
+        },
+        {
+          "id": "WP08.05",
+          "title": "Atomik veri nesli"
+        },
+        {
+          "id": "WP08.06",
+          "title": "CRC/commit marker/readback"
+        },
+        {
+          "id": "WP08.07",
+          "title": "Preset Manager"
+        },
+        {
+          "id": "WP08.08",
+          "title": "Scene Manager"
+        },
+        {
+          "id": "WP08.09",
+          "title": "Kalıcı kimlikler"
+        },
+        {
+          "id": "WP08.10",
+          "title": "Migration Engine"
+        },
+        {
+          "id": "WP08.11",
+          "title": "Data-only backup/export"
+        },
+        {
+          "id": "WP08.12",
+          "title": "Recovery/import dry run/undo"
+        },
+        {
+          "id": "WP08.13",
+          "title": "Flash aşınma/coalescing ve maintenance barrier"
+        },
+        {
+          "id": "WP08.14",
+          "title": "Torn write/power cut fault injection"
+        },
+        {
+          "id": "WP08.15",
+          "title": "OTA rollback uyumlu eski nesil ve WP12 handoff"
+        }
+      ]
+    },
+    {
+      "id": "WP09",
+      "title": "Web uygulaması ve yerel API",
+      "phase": "G2c",
+      "depends_on": [
+        "WP04",
+        "WP06",
+        "WP08"
+      ],
+      "feature_owners": [
+        "F11",
+        "F13",
+        "F16"
+      ],
+      "rejection_owners": [],
+      "acceptance_owners": [
+        "A11",
+        "A12",
+        "A15"
+      ],
+      "risk_owners": [
+        "R18",
+        "R22"
+      ],
+      "entry": "WP04 trust + WP06/08 şema; UI mock ve kontrat testleri daha erken, gerçek ses ekranı WP07 features ile.",
+      "exit": "Güvenli yerel responsive TR/EN UI, REST/WS state sync, IP fallback, bounded preview ve aynı sıkıştırılmış asset hash; browser + iki target test.",
+      "tasks": [
+        {
+          "id": "WP09.01",
+          "title": "Design system ve responsive layout"
+        },
+        {
+          "id": "WP09.02",
+          "title": "HTML5/CSS/Vanilla JS local assets"
+        },
+        {
+          "id": "WP09.03",
+          "title": "REST API ve ortak komut gateway"
+        },
+        {
+          "id": "WP09.04",
+          "title": "WebSocket lifecycle/state sync"
+        },
+        {
+          "id": "WP09.05",
+          "title": "Registry metadata'dan dinamik UI"
+        },
+        {
+          "id": "WP09.06",
+          "title": "Renk/palet bileşenleri"
+        },
+        {
+          "id": "WP09.07",
+          "title": "Bounded 1D preview"
+        },
+        {
+          "id": "WP09.08",
+          "title": "Preset/scene ekranları"
+        },
+        {
+          "id": "WP09.09",
+          "title": "Audio ekranı ve mute"
+        },
+        {
+          "id": "WP09.10",
+          "title": "Güvenli ilk kurulum"
+        },
+        {
+          "id": "WP09.11",
+          "title": "Ağ/entegrasyon ayarları"
+        },
+        {
+          "id": "WP09.12",
+          "title": "Timer/diagnostics ekranları WP11"
+        },
+        {
+          "id": "WP09.13",
+          "title": "Recovery/OTA arayüzü WP12"
+        },
+        {
+          "id": "WP09.14",
+          "title": "TR/EN lokalizasyon"
+        },
+        {
+          "id": "WP09.15",
+          "title": "Erişilebilirlik/klavye/reduced motion"
+        },
+        {
+          "id": "WP09.16",
+          "title": "Gzip asset ve flash bütçesi"
+        },
+        {
+          "id": "WP09.17",
+          "title": "Browser/API/regression ve HA eş zamanlı kontrol"
+        }
+      ]
+    },
+    {
+      "id": "WP10",
+      "title": "MQTT ve Home Assistant",
+      "phase": "G2c–G2d",
+      "depends_on": [
+        "WP04",
+        "WP06",
+        "WP08"
+      ],
+      "feature_owners": [
+        "F21"
+      ],
+      "rejection_owners": [],
+      "acceptance_owners": [
+        "A20"
+      ],
+      "risk_owners": [
+        "R29",
+        "R30",
+        "R31",
+        "R35"
+      ],
+      "entry": "WP04 TLS/ACL, WP06 registry, WP08 stable IDs/preset; host discovery ve fixtures daha erken; gerçek broker/HA ve WP07/09/12 birlikte stres.",
+      "exit": "P0 Light/Select Discovery, nonoptimistic state, LWT, replay bounds, cleanup, offline core; HA01–34 uygulanabilir P0 her iki hedef, HA24 P2.",
+      "tasks": [
+        {
+          "id": "WP10.01",
+          "title": "Managed ESP-MQTT dependency"
+        },
+        {
+          "id": "WP10.02",
+          "title": "Bağlantı lifecycle/reconnect"
+        },
+        {
+          "id": "WP10.03",
+          "title": "TLS hostname/CA ve broker ACL"
+        },
+        {
+          "id": "WP10.04",
+          "title": "Kalıcı cihaz/entity IDs"
+        },
+        {
+          "id": "WP10.05",
+          "title": "Registry tabanlı Discovery"
+        },
+        {
+          "id": "WP10.06",
+          "title": "MQTT Light"
+        },
+        {
+          "id": "WP10.07",
+          "title": "Preset Select/Manual"
+        },
+        {
+          "id": "WP10.08",
+          "title": "Uygulanmış nonoptimistic state"
+        },
+        {
+          "id": "WP10.09",
+          "title": "Availability ve LWT"
+        },
+        {
+          "id": "WP10.10",
+          "title": "Retained state/nonretained set"
+        },
+        {
+          "id": "WP10.11",
+          "title": "QoS1 tekrar/interleaved replay, OFF fence"
+        },
+        {
+          "id": "WP10.12",
+          "title": "Bounded outbox ve parçalanmış mesajlar"
+        },
+        {
+          "id": "WP10.13",
+          "title": "Discovery cleanup/disable/revoke"
+        },
+        {
+          "id": "WP10.14",
+          "title": "Broker ve HA restart"
+        },
+        {
+          "id": "WP10.15",
+          "title": "Çoklu cihaz kimlik çakışması"
+        },
+        {
+          "id": "WP10.16",
+          "title": "Mic consent veto"
+        },
+        {
+          "id": "WP10.17",
+          "title": "Web–MQTT eş zamanlı kontrol, preview/render load"
+        },
+        {
+          "id": "WP10.18",
+          "title": "HA01–34 uygulanabilir testler ve pinned HA/broker"
+        }
+      ]
+    },
+    {
+      "id": "WP11",
+      "title": "Otomasyon ve tanılama",
+      "phase": "G2c–G2d",
+      "depends_on": [
+        "WP03",
+        "WP08"
+      ],
+      "feature_owners": [
+        "F14",
+        "F17"
+      ],
+      "rejection_owners": [],
+      "acceptance_owners": [
+        "A13",
+        "A16"
+      ],
+      "risk_owners": [
+        "R19"
+      ],
+      "entry": "WP03 clock/control ve WP08 durable scene; güvenlik WP04, UI WP09, gerçek ölçüm WP05/06/07.",
+      "exit": "P0 bounded timer (valid clock, DST/backward jump, OFF veto) ve redacted diagnostics/export; düşük maliyet ve kaynak testleri.",
+      "tasks": [
+        {
+          "id": "WP11.01",
+          "title": "Monotonic vs wall clock ve invalid-time skip"
+        },
+        {
+          "id": "WP11.02",
+          "title": "Temel timer ve durable referanslar"
+        },
+        {
+          "id": "WP11.03",
+          "title": "Manual/automation lease, OFF priority ve no catch-up surprise"
+        },
+        {
+          "id": "WP11.04",
+          "title": "Bounded event/log ve diagnostic export redaction"
+        },
+        {
+          "id": "WP11.05",
+          "title": "FPS/jitter/CPU/heap/stack/DMA/deadline counters"
+        },
+        {
+          "id": "WP11.06",
+          "title": "MQTT queue/reconnect ve reset nedenleri"
+        },
+        {
+          "id": "WP11.07",
+          "title": "Ölçüm örnekleme/telemetry budget"
+        },
+        {
+          "id": "WP11.08",
+          "title": "Clock/DST, flood, fault ve regression tests"
+        }
+      ]
+    },
+    {
+      "id": "WP12",
+      "title": "OTA, recovery ve güvenli yaşam döngüsü",
+      "phase": "G2d",
+      "depends_on": [
+        "WP02",
+        "WP04",
+        "WP08"
+      ],
+      "feature_owners": [
+        "F10"
+      ],
+      "rejection_owners": [],
+      "acceptance_owners": [
+        "A10"
+      ],
+      "risk_owners": [
+        "R12",
+        "R36"
+      ],
+      "entry": "WP02 image/partition, WP04 trust/signature, WP08 staged data; fiziksel flash ayrı izin ve WP05 backup; RT maintenance WP06/07.",
+      "exit": "İmzalı A/B, target/profile/revision checks, maintenance/ACK, staged generation and image-valid/selector power-cut, eligible rollback veya wired recovery; gerçek iki hedef.",
+      "tasks": [
+        {
+          "id": "WP12.01",
+          "title": "Firmware manifest"
+        },
+        {
+          "id": "WP12.02",
+          "title": "İmza ve public trust doğrulaması"
+        },
+        {
+          "id": "WP12.03",
+          "title": "Target/silicon revision/profile guard"
+        },
+        {
+          "id": "WP12.04",
+          "title": "A/B slot yönetimi"
+        },
+        {
+          "id": "WP12.05",
+          "title": "Maintenance barrier"
+        },
+        {
+          "id": "WP12.06",
+          "title": "RMT/I2S/DMA quiescence"
+        },
+        {
+          "id": "WP12.07",
+          "title": "Pending image sağlık testi (WAN/broker zorunlu değil)"
+        },
+        {
+          "id": "WP12.08",
+          "title": "Image-valid/data-selector ayrı commit"
+        },
+        {
+          "id": "WP12.09",
+          "title": "Eski uyumlu veri nesli"
+        },
+        {
+          "id": "WP12.10",
+          "title": "Eligible rollback"
+        },
+        {
+          "id": "WP12.11",
+          "title": "Kablolu recovery (yetkili)"
+        },
+        {
+          "id": "WP12.12",
+          "title": "Yanlış/bozuk firmware negatif fixtures"
+        },
+        {
+          "id": "WP12.13",
+          "title": "Güç kesintisi ve reset sınırı testleri"
+        },
+        {
+          "id": "WP12.14",
+          "title": "Release provenance ve signing key isolation"
+        },
+        {
+          "id": "WP12.15",
+          "title": "OTA sonrası HA kimliği, eski discovery ve migration"
+        }
+      ]
+    },
+    {
+      "id": "WP13",
+      "title": "Entegre ürün yeterliliği",
+      "phase": "G3",
+      "depends_on": [
+        "WP05",
+        "WP06",
+        "WP07",
+        "WP09",
+        "WP10",
+        "WP11",
+        "WP12"
+      ],
+      "feature_owners": [],
+      "rejection_owners": [],
+      "acceptance_owners": [
+        "A25",
+        "A27",
+        "A28"
+      ],
+      "risk_owners": [
+        "R27"
+      ],
+      "entry": "Bileşenler için gereken uygulama/kanıtlar hazır; WP01–12 ilgili tüm çıkışlar, fiziksel erişim/izin ve araçlar. Planlama/host testleri daha erken.",
+      "exit": "İki hedefte tüm uygulanabilir P0 A/E/HA/C/T/HW ve uzman kapıları, A20/A28/A27, eş WLED, 24h soak ve mevcut daha ileri release soak/power-cut koşulları; lisans/trust ve gerçek CI, owner release izni ayrı.",
+      "tasks": [
+        {
+          "id": "WP13.01",
+          "title": "Entegre release aday build/provenance ve signed size"
+        },
+        {
+          "id": "WP13.02",
+          "title": "Target parity/schema/catalogue/UI hash"
+        },
+        {
+          "id": "WP13.03",
+          "title": "100/150/300 LED ve 300/60 nominal deadline"
+        },
+        {
+          "id": "WP13.04",
+          "title": "RMT waveform ve optik/elektriksel güvenlik"
+        },
+        {
+          "id": "WP13.05",
+          "title": "DSP oracle, p99 ve ses-ışık p95"
+        },
+        {
+          "id": "WP13.06",
+          "title": "Wi-Fi/web/HA/TLS/reconnect mixed stress"
+        },
+        {
+          "id": "WP13.07",
+          "title": "Heap/DMA/stack/CPU peak ve no-frame-allocation"
+        },
+        {
+          "id": "WP13.08",
+          "title": "Güvenlik, privacy ve negatif API/HA"
+        },
+        {
+          "id": "WP13.09",
+          "title": "Persistence/OTA power-cut ve eligible recovery"
+        },
+        {
+          "id": "WP13.10",
+          "title": "1h stress/24h soak, ayrıca geçerli pre-RC/RC süreleri"
+        },
+        {
+          "id": "WP13.11",
+          "title": "Eş WLED A27/E11 iki cihazda, önceden eşik/workload"
+        },
+        {
+          "id": "WP13.12",
+          "title": "T01–08 nihai aday promotion, tek SDK lock"
+        },
+        {
+          "id": "WP13.13",
+          "title": "Tüm uygulanabilir A/E/HA/C/T/HW ve uzman kapı ledger"
+        },
+        {
+          "id": "WP13.14",
+          "title": "Release readiness, residual risks, kullanıcı izni olmadan publish yok"
+        }
+      ]
+    },
+    {
+      "id": "WP14",
+      "title": "Gelişmiş premium özellikler",
+      "phase": "G4",
+      "depends_on": [
+        "WP13"
+      ],
+      "feature_owners": [
+        "F18",
+        "F19",
+        "F20",
+        "F22",
+        "F24",
+        "F25",
+        "F26",
+        "F34",
+        "F35",
+        "F44",
+        "F46",
+        "F51"
+      ],
+      "rejection_owners": [
+        "F36"
+      ],
+      "acceptance_owners": [
+        "A17",
+        "A18",
+        "A19"
+      ],
+      "risk_owners": [
+        "R13",
+        "R14"
+      ],
+      "entry": "G3 P0 kabulünden sonra, her özelliğin demand/resource/safety/owner koşulları. Ek donanım veya çıkış zorunlu değil.",
+      "exit": "Kabul edilen P1 kapsamı her iki hedefte ilgili A/E/HA kapıları ve P0 regresyonu; talep/ölçüm gerektiren F24/F25 ayrı onay.",
+      "tasks": [
+        {
+          "id": "WP14.01",
+          "title": "DDP opt-in bounded lease"
+        },
+        {
+          "id": "WP14.02",
+          "title": "Statik WLED preset import/dry run/undo"
+        },
+        {
+          "id": "WP14.03",
+          "title": "Sınırlı WLED JSON adapter; kimlik taklidi yok"
+        },
+        {
+          "id": "WP14.04",
+          "title": "Crossfade ve curated palette"
+        },
+        {
+          "id": "WP14.05",
+          "title": "İsteğe bağlı INA226/NTC fizibilite (donanım zorunluluğu yok)"
+        },
+        {
+          "id": "WP14.06",
+          "title": "Ek 1D çıkış yalnız talep ve ölçüm (F25)"
+        },
+        {
+          "id": "WP14.07",
+          "title": "Gelişmiş parçacık/noise ve Composer"
+        },
+        {
+          "id": "WP14.08",
+          "title": "Ölçüme bağlı adaptif kalite/enerji"
+        },
+        {
+          "id": "WP14.09",
+          "title": "Signature/deterministic generative scenes"
+        },
+        {
+          "id": "WP14.10",
+          "title": "Yerel koşullu otomasyon"
+        },
+        {
+          "id": "WP14.11",
+          "title": "Versioned effect SDK metadata"
+        },
+        {
+          "id": "WP14.12",
+          "title": "Bounded 1D preset playlist"
+        },
+        {
+          "id": "WP14.13",
+          "title": "Gelişmiş HA entity'leri, güvenli transition/admin scopes"
+        },
+        {
+          "id": "WP14.14",
+          "title": "P1 parity, admission, safety ve regresyon"
+        }
+      ]
+    },
+    {
+      "id": "WP15",
+      "title": "Effect Studio ve ileri entegrasyonlar",
+      "phase": "G5",
+      "depends_on": [
+        "WP13",
+        "WP14"
+      ],
+      "feature_owners": [
+        "F27",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33",
+        "F41",
+        "F42"
+      ],
+      "rejection_owners": [],
+      "acceptance_owners": [
+        "A22",
+        "A23",
+        "A24"
+      ],
+      "risk_owners": [
+        "R21"
+      ],
+      "entry": "G3 kabulü ve ilgili WP14 primitives; bütün P1 bitişi gerekmez. P2/P3 ayrı fizibilite/admission; F42 P3.",
+      "exit": "Typed bounded 1D graph/Studio/timeline ve onaylanan P2 deneyleri için maliyet/doğruluk/security/UX; P3 yalnız fizibilite; native HA isteğe bağlı, HA24 migration test.",
+      "tasks": [
+        {
+          "id": "WP15.01",
+          "title": "Typed 1D DAG graph ve kaynak admission"
+        },
+        {
+          "id": "WP15.02",
+          "title": "Görsel Effect Studio, katman/palet/audio mapping"
+        },
+        {
+          "id": "WP15.03",
+          "title": "Timeline/keyframe"
+        },
+        {
+          "id": "WP15.04",
+          "title": "Tempo/BPM/beat confidence ve gerçek corpus"
+        },
+        {
+          "id": "WP15.05",
+          "title": "Authenticated audio feature sync (PCM yok)"
+        },
+        {
+          "id": "WP15.06",
+          "title": "Multi-device groups, stale clock/epoch"
+        },
+        {
+          "id": "WP15.07",
+          "title": "Temporal dithering/flicker/power validation"
+        },
+        {
+          "id": "WP15.08",
+          "title": "Art-Net/E1.31 talep ve güvenli profile fizibilitesi"
+        },
+        {
+          "id": "WP15.09",
+          "title": "Native brokerless HA, pairing/discovery ve HA24 migration"
+        },
+        {
+          "id": "WP15.10",
+          "title": "Sürümlü data-only efekt export/import"
+        },
+        {
+          "id": "WP15.11",
+          "title": "Matter-over-Wi-Fi P3 fizibilite, scope değişimi yok"
+        },
+        {
+          "id": "WP15.12",
+          "title": "P2/P3 ilgili kapılar ve P0/P1 regresyon"
+        }
+      ]
+    },
+    {
+      "id": "WP16",
+      "title": "Sürdürülebilir bakım ve sürüm yönetimi",
+      "phase": "Sürekli",
+      "depends_on": [
+        "WP01"
+      ],
+      "feature_owners": [],
+      "rejection_owners": [],
+      "acceptance_owners": [],
+      "risk_owners": [],
+      "entry": "WP01 ile yönetişim başlar; yayın sonrası bakım tekrar eden görevler.",
+      "exit": "Sürekli paket; her maintenance increment kanıtla ayrı kapanır, pakete sahte DONE verilmez.",
+      "tasks": [
+        {
+          "id": "WP16.01",
+          "title": "SDK lifecycle ve vulnerability review"
+        },
+        {
+          "id": "WP16.02",
+          "title": "Lisans/SBOM/provenance güncellemesi"
+        },
+        {
+          "id": "WP16.03",
+          "title": "Geriye uyumluluk/API deprecation"
+        },
+        {
+          "id": "WP16.04",
+          "title": "Preset schema/migration ve backup/recovery drill"
+        },
+        {
+          "id": "WP16.05",
+          "title": "HA/broker sürüm desteği"
+        },
+        {
+          "id": "WP16.06",
+          "title": "Performans/golden baseline history"
+        },
+        {
+          "id": "WP16.07",
+          "title": "Teknik borç ve risk takibi"
+        },
+        {
+          "id": "WP16.08",
+          "title": "Release/support lifetime ve güvenlik müdahale politikası"
+        },
+        {
+          "id": "WP16.09",
+          "title": "Kullanıcı belgeleri ve lokalizasyon"
+        },
+        {
+          "id": "WP16.10",
+          "title": "Etki analizi, regression ve yetkili release"
+        }
+      ]
+    }
+  ]
+}

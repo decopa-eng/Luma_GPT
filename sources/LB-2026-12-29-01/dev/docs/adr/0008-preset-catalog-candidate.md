@@ -1,0 +1,17 @@
+# ADR 0008 — Bounded preset catalog staging candidate
+
+Date: 2026-12-14. Status: implemented, partial host verification. Parent `11ff6fd43cc0a076f35c4c1795a9948e67037c78`. No public wire/flash format, capacity, native durability or release lock.
+
+## Decision
+
+PresetCatalog<Slots> is a portable cold-path staging codec/editor in contracts, with no new dependency edge, task, allocation or resident RuntimeRoot object. Caller owns staging bytes, serializes and authorizes edits, reserves actual resources, atomically persists the candidate and publishes an ID only after acknowledged storage commit. It is not an externally exposed command boundary. Explicit empty initialization is authorized separately; recovery must never auto-format. Existing owner-only data-only ScenePresetCodec and apply boundary remain unchanged.
+
+Candidate LC V1 encoding: 8-byte header (ASCII LC, version u8, count u8, next_id LE u32); each of Slots fixed 108-byte records is ID LE u32 plus exactly canonical LP V2 (104 bytes). Occupied IDs strictly increase and are nonzero and strictly below next_id. Unused slots are all zero. Every operation validates the entire catalog and explicit strip capacity. Create allocates the next ID, rejects full/exhausted states, and advances the high-water mark. Replace preserves ID. Erase compacts and clears trailing bytes without resetting high-water. IDs are never reused within a committed, non-rolled-back lineage; a staged unacknowledged ID is provisional. UINT32_MAX is an exhaustion sentinel, never issued. Catalog restore/undo/OTA rollback across lineages must preserve durable ID issuance semantics; not implemented here. No arbitrary raw catalog import; individual LP V1/V2 input is canonicalized before modifying staging. No ON/capture/credential data; lookup returns owned scene data, not an executed command.
+
+## Alternatives, resources and limitations
+
+Rejected: IDs based on array position, ID recycling, raw C++ struct dumps, unbounded maps, resident duplicate decoded catalog, and direct apply from storage. A fixed 8+108*Slots byte buffer permits deterministic bound and no dynamic allocation; template bound 1..32 is a candidate implementation bound, not an approved product cap. Host test uses 3 slots (332-byte catalog and 706-byte two-record simulated medium). Cold operations validate O(Slots) and can copy/shift bytes; full caller/stack/flash costs must be admitted and measured before selection. No change to existing Graph or resource limits; no catalog instance added to Graph. The host test stages copies and uses ordinary VirtualStorage, including all simulated write cuts for create/replace/delete. This is not a production storage port, flash erase/power-loss proof or rollback-protected generation selector. An acknowledged generation must not be silently rolled back. CRC is not authentication.
+
+## Follow-up and rollback
+
+Next: trusted single-owner storage port with generation/revision-bound transactions, durable acknowledgment/ambiguous failure handling, authenticated management/explicit apply, undo and rollback retention; then native adapter/maintenance and measured costs. If catalog representation fails budget/latency qualification, change the candidate before format lock or explicitly migrate, preserving stable IDs, data-only semantics and old-generation retention. No changes to scope, security rules, numeric gates or required tests. [Evidence EV-HOST-050](../validation/EVIDENCE_INDEX.md).

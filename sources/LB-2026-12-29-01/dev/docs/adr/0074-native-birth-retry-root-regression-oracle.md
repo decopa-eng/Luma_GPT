@@ -1,0 +1,27 @@
+# ADR 0074 — Correct native HA birth retry regression oracle against the live receive floor
+
+Date: 2026-12-16. Status: candidate / EV-HOST-117 REAL FULL-TREE HOST EXECUTION (partial test qualification).
+Baseline remote `docs/wp01-execution-readiness` HEAD `b39389727ad751eedee1c6d62201227350ef17e8`, Git tree `ddd2b3c018790e891607c949ce99198c424b1865`.
+Follows ADR0006, ADR0064–0073, architecture constitution and unchanged user scope/permissions/security/P0 gates.
+
+## Source provenance: the user-supplied **complete** Git tree
+
+The owner uploaded `Luma-b39389727ad751eedee1c6d62201227350ef17e8.zip`, SHA256 `6dbd2830541140df9ff6d44351595f2bc69d35b9e3acfec10d996eea6c2ddf38`. ZIP CRC verified and 454 files unpacked. A local `git init`, `git add -A`, `git write-tree` regenerated **exactly** `ddd2b3c018790e891607c949ce99198c424b1865`; its 454 Git blobs, 67 directories and test blob `87b91b73f931d8f67bca850583d5b806bd59779c` match the live GitHub remote recursive tree. This is byte-for-byte verified full **source tree**, **not** a cloned/authenticated .git history or a clean original checkout. No remote branch moved during evidence collection. The user-supplied archive is retained separately and not fabricated as an assistant-created full source ZIP.
+
+## Actual failure and narrow test fix
+
+Real full-tree GCC14.2 strict C++20 `-Os` ASan+UBSan CMake/Ninja build of six core/native Root tests initially yielded **5 PASS / 1 FAIL**: `mqtt_preset_root_test` assertion **718**, with LeakSanitizer reporting 8168 bytes left live when the assertion exited early. The failing loop (`firmware/main/tests/mqtt_startup_root_cases.hpp`, EV108 real RuntimeRoot) saves `before=native_receive_floor()` before negative/invalid HA birth attempts. Modes 3,4,8,9 consume the rejected birth event's receive ordinal **by contract**. The later valid birth retry therefore must increase the **current** floor, not `before`. Instrumented baseline mode 3 showed `before=0`, first bad birth floor=1, accepted retry floor=2, while the old oracle required 1. Other modes confirmed the same sequence; no production ingress bug or native transport proof was observed.
+
+Change only test assertion 718: capture `retry_before=c.native_receive_floor()` immediately before the valid second birth, then assert successful birth and `native_receive_floor()==retry_before+1`. All individual negative-path floor checks (706/707/710/711), mode-6 legacy-route conflict (719), OFF, preset/control, packet/QoS and final closed-session fences remain unchanged. Do not hide an error by skipping or relaxing the first negative assertion. Source Git blob `87b91b73f931d8f67bca850583d5b806bd59779c` to **`67d7e7d15d52c06b8b6cca038ce847c3a2918df9`**. No firmware production code modified. This corrects an originally unexecuted test oracle, not a product behavioral requirement. No new regression test falsely credited as an additional CTest case.
+
+## Execution results and limits
+
+GCC14.2 and Clang17 strict C++20 `-Os -fno-exceptions -fno-rtti -Wall -Wextra -Wconversion -Wsign-conversion -Werror` with `-fsanitize=address,undefined` built and ran the actual six selected **full-tree** CTest registrations `runtime_control_test`, `runtime_root_test`, `mqtt_preset_root_test`, `mqtt_native_receive_test`, `mqtt_native_observation_test`, `mqtt_native_birth_failure_test`: **6/6 PASS each** after the correction. Actual CMake configure discovers **173** total registered tests, not a historical estimate. After an interrupted first GCC full build, subsequent resumed commands completed all 171 pending Ninja steps successfully. The GCC nonmutation tests excluding the long-running `host_include_guard` passed **90/90** in a separate complete run (including host include guard fixtures); one earlier 91-test run had timed out after **90/91** because `host_include_guard` had not finished. All three real Node reference scripts `decision_consistency.js`, `operational_contract_models.js`, `work_plan_consistency.js` PASS with Node22.16.0.
+
+**NOT RUN / NOT PASS:** full 173/173 CTest (82 mutation/slow cases not executed here), standalone actual compiler-backed `host_include_guard` completion, full Clang build, ESP-IDF target builds for esp32 and esp32c3, native ESP-MQTT callback issuer/transport stop/drain/TLS/HA broker, ESP hardware/WLED matched baseline, target size/heap/DMA/stack/timing and soak. Host tests are not physical or release qualification. This full-tree availability eliminates the previous *missing source archive* impediment, but B02/B03/B05/B07/B09, R30/R35 and acceptance gates remain open; `supports_preset_reference=false`. No flash/erase/eFuse/provision/energize/merge/release action.
+
+## Evidence
+
+Raw `Luma_EV-HOST-117_full_tree_root_regression_evidence.zip`, SHA256 **`f57766f46520f371bde5bef7ab1539a53454fe7defe015dd7f7b4731c0c89eb5`**, **43,782 bytes**, **23 ZIP entries/22 SHA256 manifest entries** verified after readback. Contains original failure and local debug logs, fixed GCC/Clang six-tests result, GCC 90-tests result, configure/build/discovery, three Node logs, exact complete Git index and source test patch. Input full archive remains an independent source. Exact build evidence and host output are not target metrics.
+
+Next: run remaining long Architecture Guard/real CTest mutants and transitive tests with bounded staged execution; then obtain ESP-IDF candidate SDK and native transport qualification without silently weakening safety or pretending target/HIL tests ran.

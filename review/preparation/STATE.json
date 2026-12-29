@@ -2,8 +2,8 @@
   "schema": 1,
   "cycle": "LGRP-PREP-10",
   "status": "READY",
-  "current_round": 2,
-  "completed_rounds": 1,
+  "current_round": 3,
+  "completed_rounds": 2,
   "total_rounds": 10,
   "execution_paused": true,
   "baseline_id": "LB-2026-12-29-01",
@@ -20,7 +20,9 @@
       "n": 2,
       "title": "Tam kaynak envanteri ve değişmez kapsam",
       "acceptance": "All path/blob/line mappings, aliases, imports, frozen baseline and separately queued deltas reconcile.",
-      "status": "PLANNED"
+      "status": "DONE",
+      "record": "review/preparation/rounds/P02.json",
+      "notes": "review/preparation/rounds/P02.md"
     },
     {
       "n": 3,
@@ -72,9 +74,11 @@
     }
   ],
   "rule": "One numbered preparation round per user turn; keep earlier evidence, do not mark DONE without verified acceptance. All semantic execution stays paused until round 10 freeze; a blocker does not count as a completed round. Schedule is exact only for frozen scope under one successfully closed package per turn; unforeseen blockers and new upstream scope cannot be guaranteed away.",
-  "remaining_rounds": 9,
-  "last_completed_round": 1,
-  "next_round": "P02",
+  "remaining_rounds": 8,
+  "last_completed_round": 2,
+  "next_round": "P03",
   "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
-  "final_execution_package_count": "UNFROZEN_UNTIL_P10"
+  "final_execution_package_count": "UNFROZEN_UNTIL_P10",
+  "scope_record": "review/baseline/SCOPE.json",
+  "delta_state": "review/delta/STATE.json"
 }

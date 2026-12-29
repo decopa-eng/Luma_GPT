@@ -26,6 +26,6 @@ Tarihsel öncelikler: SDK argv ve bağımsız MQTT. Aktif sıra aşağıdaki pla
 
 ## Aktif çalışma — 10 turluk plan sağlamlaştırma
 
-Kullanıcı talimatı: ana Luma'dan bağımsız kaynak snapshot, 10 tur plan denetimi ve kesin devir. [Hazırlık STATE](review/preparation/STATE.json) · [Hazırlık devri](review/preparation/HANDOFF.md) · [Baseline manifest](review/baseline/manifest.json).
+[Hazırlık STATE](review/preparation/STATE.json) · [Devir](review/preparation/HANDOFF.md) · [Baseline manifest](review/baseline/manifest.json) · [Doğrulanmış kapsam](review/baseline/SCOPE.json) · [Delta](review/delta/STATE.json).
 
-**P01 DONE, P02 sıradaki; 1/10, 9 hazırlık turu kaldı.** Kaynaklar bu depoda `sources/LB-2026-12-29-01/`, import commit `bb2d661833d1017ec67851d3490223ba887fccfc`, 1086 kaynak dosya, üç exact Git tree, runner PASS. Ana Luma değiştirilmedi. LGRP-002 planı 0/382, provisional ve paused; P10 freeze öncesi semantik inceleme yok. Önceki 13 bulgu korunuyor. Son toplam yürütme paketi sayısı P10'da belirlenir; frozen kapsam için N başarılı tur sonrası kesin pointer, bilinmeyen yeni upstream kapsamı için garanti yok.
+**P02 DONE, P03 sıradaki; 2/10, 8 hazırlık turu kaldı.** Kaynaklar `sources/LB-2026-12-29-01/` import commit `bb2d661833d1017ec67851d3490223ba887fccfc`: 1086 path, 669 blob, 7559471 byte, 78932 satır. P02 actual inventory/769 slice/14 test PASS, default frozen source reader. D0001 upstream delta 0 at observation. LGRP-002 0/382 provisional ve PAUSED; P10 freeze öncesi semantik yürütme yok. 13 önceki ürün bulgusu korunuyor. Sıradaki iş gerçekçi iş yükü ve kesin paket atamaları; final count P10. Ana Luma değişmedi, ürün testi yok.

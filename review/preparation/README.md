@@ -7,3 +7,5 @@ Kullanıcı talimatı 2026-12-29: kaynak ZIP'lerini kendi Luma_GPT depomuzda izo
 Kaynaklar `sources/LB-2026-12-29-01/{dev,main,validation}/` altında; root .github dışında arşiv CI dosyaları yürütülmez. Orijinal ZIP sıkıştırılmış kapsayıcı baytları değil birebir açılmış dosya içeriği saklanır. ZIP SHA256 kimliği, Git tree ve her dosya SHA256 içeren manifest digest'leri kaydedildi. Lisans durumu ayrı inceleme konusu; kullanıcı kendi public repo içeriğinin çalışma reposuna aktarımını açıkça yetkilendirdi. Harici dağıtım lisansı çıkarımı yapılmaz.
 
 P01 tamamlandı: [kayıt](rounds/P01.md), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52507513665), [exact import](https://github.com/decopa-eng/Luma_GPT/commit/bb2d661833d1017ec67851d3490223ba887fccfc). Sıradaki [P02](STATE.json). Aktarım workflow'u kapatılıp manual read-only verifier yapıldı; write import tarihçede.
+
+P02 DONE: [kanıt](rounds/P02.md), [sabit kapsam](../baseline/SCOPE.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52508598174), [delta policy](../delta/POLICY.md). 14 fixture ve 769 exact provisional source slice PASS. Aktif hazırlık pointer P03. 8 tur kaldı.

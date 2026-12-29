@@ -1,6 +1,6 @@
 # DURAKLATILDI — LGRP-PREP-10
 
-Şu an yürütme yok. Aktif devir: [review/preparation/HANDOFF.md](preparation/HANDOFF.md), [hazırlık STATE](preparation/STATE.json). P01 DONE, P02 sıradaki. 9 hazırlık turu kaldı. Eski LGRP-002 planı P10 freeze'e kadar provisional, R2-0001 başlatma.
+Şu an yürütme yok. Aktif devir: [review/preparation/HANDOFF.md](preparation/HANDOFF.md), [hazırlık STATE](preparation/STATE.json). P02 DONE, P03 sıradaki. 8 hazırlık turu kaldı. Eski LGRP-002 planı P10 freeze'e kadar provisional, R2-0001 başlatma.
 
 ## Önceki kayıt (tarihsel, yürütme izni değil)
 

@@ -1,0 +1,272 @@
+{
+  "schema": 1,
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "repository": "decopa-eng/Luma_GPT",
+  "status": "FROZEN_SOURCE_SCOPE_VERIFIED",
+  "source_index": {
+    "path": "review/index/INDEX.json",
+    "blob": "52fe754a9b89ddfb8d014cc60d7236ae1e9cb6f1",
+    "bytes": 3537
+  },
+  "manifest": {
+    "path": "review/baseline/manifest.json",
+    "blob": "a7194faf457d3632471f6fa2fc67ff28c313cdf4",
+    "bytes": 2933
+  },
+  "index_shards": [
+    {
+      "path": "review/index/dev-01.json",
+      "blob": "bf75760f01f2498286f7184fe678fd348f39b9c8",
+      "bytes": 13340
+    },
+    {
+      "path": "review/index/dev-02.json",
+      "blob": "e4ba5ca0ac30e365b7d49c33a4c11a884fff8163",
+      "bytes": 13041
+    },
+    {
+      "path": "review/index/dev-03.json",
+      "blob": "e21e93fdf053ebe6b71a3e3a6cd561ade1fb68c8",
+      "bytes": 14710
+    },
+    {
+      "path": "review/index/dev-04.json",
+      "blob": "01a788b12b49e5b985add21f478857006af6c053",
+      "bytes": 13573
+    },
+    {
+      "path": "review/index/dev-05.json",
+      "blob": "649c68a4d9b3511161764b653d611c60439e343c",
+      "bytes": 13414
+    },
+    {
+      "path": "review/index/dev-06.json",
+      "blob": "3bdc4919b5e9fb4723dbeaa6d3e2a9bd435bd653",
+      "bytes": 12747
+    },
+    {
+      "path": "review/index/dev-07.json",
+      "blob": "428d03b2333d7303b8f7297d8f96dbc091c5ad07",
+      "bytes": 13022
+    },
+    {
+      "path": "review/index/dev-08.json",
+      "blob": "85f3e29fa550624279f9f1d0f210f9d9256f9b57",
+      "bytes": 2033
+    },
+    {
+      "path": "review/index/main-01.json",
+      "blob": "9690837802948fbe0c050511e884f7898daf7864",
+      "bytes": 12593
+    },
+    {
+      "path": "review/index/validation-01.json",
+      "blob": "f1582f866de473ce6631ee45d01cd47dad1fed24",
+      "bytes": 13141
+    },
+    {
+      "path": "review/index/validation-02.json",
+      "blob": "1baca965c9ba059e27125a7ed4df09d7de645fd0",
+      "bytes": 13418
+    },
+    {
+      "path": "review/index/validation-03.json",
+      "blob": "bfc1ad581f01a78ab9742a00008cf3a68c4ed864",
+      "bytes": 14050
+    },
+    {
+      "path": "review/index/validation-04.json",
+      "blob": "64c4679e8c26354bd6df48b528402a0c8c297ab5",
+      "bytes": 13005
+    },
+    {
+      "path": "review/index/validation-05.json",
+      "blob": "86d0ded1bde5cd77691485be54890bd938192487",
+      "bytes": 13014
+    },
+    {
+      "path": "review/index/validation-06.json",
+      "blob": "7716788d01ad95137c6bb7c06e96f6c00da5398e",
+      "bytes": 5434
+    },
+    {
+      "path": "review/index/blobs-01.json",
+      "blob": "0f428df3a8f35e7f62df333ddd44112fda64a5b4",
+      "bytes": 21897
+    },
+    {
+      "path": "review/index/blobs-02.json",
+      "blob": "e8dcf6ec9ab18acfc3981319fc6cbd1a11f8dc31",
+      "bytes": 22886
+    },
+    {
+      "path": "review/index/blobs-03.json",
+      "blob": "9e5e9dad7e9a7a714beda4ac56d217e09a732d8c",
+      "bytes": 27223
+    },
+    {
+      "path": "review/index/blobs-04.json",
+      "blob": "5e77534d55261b9e91709f53ff1910ea9ccf0bf6",
+      "bytes": 21523
+    },
+    {
+      "path": "review/index/blobs-05.json",
+      "blob": "ca72071f34527333cf5b1b30a2df65a4e7e971b9",
+      "bytes": 20085
+    },
+    {
+      "path": "review/index/blobs-06.json",
+      "blob": "f8781eacec5bf8d35237cce999363e62f4f60180",
+      "bytes": 20911
+    },
+    {
+      "path": "review/index/blobs-07.json",
+      "blob": "533a43f4f1e8d4f3da77b80e19005acb63acc1fb",
+      "bytes": 23729
+    },
+    {
+      "path": "review/index/blobs-08.json",
+      "blob": "3ad9a31eccd46f0a453462961199ad2858e7aebb",
+      "bytes": 23097
+    },
+    {
+      "path": "review/index/blobs-09.json",
+      "blob": "1bbca5fecfd08ee10db683e9dda314346d4aab6e",
+      "bytes": 25584
+    },
+    {
+      "path": "review/index/blobs-10.json",
+      "blob": "5f5b94e219b5646829c4cb99a950f9a29f5b17de",
+      "bytes": 19633
+    },
+    {
+      "path": "review/index/blobs-11.json",
+      "blob": "cb82b339324daa9c30fd5ab8059b87d44ab3c1b9",
+      "bytes": 18021
+    },
+    {
+      "path": "review/index/blobs-12.json",
+      "blob": "033086ea89aa4af9bb8c4ae146d521afb6f1569b",
+      "bytes": 2510
+    }
+  ],
+  "snapshots": [
+    {
+      "key": "dev",
+      "branch": "docs/wp01-execution-readiness",
+      "upstream_commit": "c58c97656f242bb959449073ae957992fd2adf31",
+      "frozen_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+      "frozen_prefix": "sources/LB-2026-12-29-01/dev/",
+      "tree": "65dac307bc91ebdb7232c452ad1042e583cf345c",
+      "paths": 573,
+      "bytes": 6091689,
+      "content_manifest_sha256": "47b24437ac923ce6c5ebb12af175e3d2e614025fe9229d68b34ef864fc5fc410"
+    },
+    {
+      "key": "main",
+      "branch": "main",
+      "upstream_commit": "788281d82736f1366e82716bc2c2ded674fb725a",
+      "frozen_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+      "frozen_prefix": "sources/LB-2026-12-29-01/main/",
+      "tree": "ac0bc718716c72e6ca2cd90e78ea9405b0a76982",
+      "paths": 79,
+      "bytes": 1588950,
+      "content_manifest_sha256": "aa47dbaf41c4531777aca3dbac956bc122ad246a7f4761ca3ab574dbf98d3bc0"
+    },
+    {
+      "key": "validation",
+      "branch": "validation/ev103-independent-ack-repair",
+      "upstream_commit": "7c18c0d3d34b9cc0cfd217d7f6e8f60876510c7a",
+      "frozen_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+      "frozen_prefix": "sources/LB-2026-12-29-01/validation/",
+      "tree": "99f1b59f6d37a2df0db966b09313124e039851f9",
+      "paths": 434,
+      "bytes": 4616909,
+      "content_manifest_sha256": "3252363727aff405916801ef219bbe4373f1f928b269fb41546cc3b33ea7935c"
+    }
+  ],
+  "totals": {
+    "path_versions": 1086,
+    "unique_blobs": 669,
+    "duplicate_blob_references": 417,
+    "distinct_path_alias_blobs": 6,
+    "unique_bytes": 7559471,
+    "unique_lf_lines": 78932,
+    "all_path_bytes": 12297548
+  },
+  "verified_provisional_plan": {
+    "status": "PROVISIONAL_PAUSED",
+    "version": "LGRP-002",
+    "index": {
+      "path": "review/plan-v2/INDEX.json",
+      "blob": "39448a0569d33cd8bf707eb4ca87c83b96fd27eb",
+      "bytes": 10273
+    },
+    "packages": 382,
+    "read_packages": 372,
+    "gate_packages": 10,
+    "exact_line_slices": 769,
+    "ordered_fingerprint": "c5c7af1e24225b31",
+    "completion_credit": 0,
+    "rule": "Source scope is fixed; P03-P10 can change grouping and schedule without changing coverage. Final count remains UNFROZEN until P10."
+  },
+  "delta": {
+    "policy": "review/delta/POLICY.md",
+    "state": "review/delta/STATE.json",
+    "observation": "review/delta/observations/D0001.json",
+    "admitted_path_changes": 0
+  },
+  "evidence": {
+    "workflow_run": 52508598174,
+    "job": 162448309865,
+    "verified_commit": "ea4c6ef55ac79cb0a2d00c034154608bd2e06daf",
+    "verified_tree": "8f437299c8c834dfbec1dcf3db3a65a4a0cc39c2",
+    "conclusion": "success",
+    "runner": "ubuntu-24.04 GitHub-hosted standard",
+    "permissions": "contents: read",
+    "fixture_tests": {
+      "passed": 14,
+      "total": 14
+    },
+    "actual_frozen_inventory": "PASS",
+    "actual_full_content_sha256": "PASS",
+    "actual_exact_ranges": "PASS",
+    "structural_plan_and_empty_ledger": "PASS",
+    "cli_frozen_reader": "PASS",
+    "source_executed": false,
+    "firmware_tests": "NOT_RUN",
+    "artifacts": [
+      {
+        "path": "tools/read_review_slice.py",
+        "blob": "442d9d5445d0b5e2b0d171efce48f4e21e2463f3",
+        "bytes": 6261
+      },
+      {
+        "path": "tools/verify_frozen_scope.py",
+        "blob": "034f5ca50773184dc08addd5ae6886b9b3b00b59",
+        "bytes": 6928
+      },
+      {
+        "path": "tools/test_frozen_scope.py",
+        "blob": "c8e576aa73fdcc839bc301a87ce451c457b65d11",
+        "bytes": 3731
+      },
+      {
+        "path": "tools/check_review.py",
+        "blob": "a2a2237eea4f06fcb3e21dea6802cfdf3628c36a",
+        "bytes": 14232
+      },
+      {
+        "path": ".github/workflows/verify-frozen-scope.yml",
+        "blob": "ff3e24e4e8ad585115d2183163f8bc9dbc57683e",
+        "bytes": 1243
+      },
+      {
+        "path": "review/preparation/requests/P02.json",
+        "blob": "aefd68843e4ce6dae161cb6b838be99d66e45c5d",
+        "bytes": 328
+      }
+    ]
+  }
+}

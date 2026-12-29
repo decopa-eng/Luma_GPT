@@ -13,4 +13,12 @@ Bu depo, proje sahibinin 2026-12-29 tarihinde ayırdığı LUMA inceleme, teknik
 
 Her bulgu sabit kaynak revizyonu, dosya/konum, kanıt sınıfı, açık belirsizlik ve önerilen sonraki adımla kaydedilir. Güncel Luma HEAD'i geliştirme öncesinde yeniden doğrulanır. Gereksiz test ve belge tekrarı yok; doğrulanmamış iş kapatılmaz. Ana Luma deposuna bu kayıt işlemi kapsamında değişiklik yapılmaz. Cihaz yazma/enerjilendirme ve release işlemleri ayrı yetki ve güvenlik kapıları gerektirir.
 
-Başlangıç denetimi, bulgu kaydı ve devam planı ayrı belgeler halinde tutulacaktır.
+## Başvuru dizini
+
+- [Güncel durum ve inceleme referansı](CURRENT.md)
+- [Bağlayıcı çalışma ilkeleri](AGENTS.md)
+- [Ürün ve mimari](docs/PRODUCT-ARCHITECTURE.md)
+- [İnceleme kapsamı](docs/REVIEW-COVERAGE.md)
+- [12 açık bulgu](docs/FINDINGS.md)
+- [Devam planı](docs/NEXT-STEPS.md)
+- [Makine okunabilir snapshot](records/snapshot-2026-12-29.json)

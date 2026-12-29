@@ -2,8 +2,8 @@
   "schema": 1,
   "cycle": "LGRP-PREP-10",
   "status": "READY",
-  "current_round": 6,
-  "completed_rounds": 5,
+  "current_round": 7,
+  "completed_rounds": 6,
   "total_rounds": 10,
   "execution_paused": true,
   "baseline_id": "LB-2026-12-29-01",
@@ -52,7 +52,9 @@
       "n": 6,
       "title": "Ledger, ilerleme ve tur tahmini",
       "acceptance": "Exact ordered remaining count for frozen plan; n-turn forecast, gate counts, blocked/partial and revision accounting derived not guessed.",
-      "status": "PLANNED"
+      "status": "DONE",
+      "record": "review/preparation/rounds/P06.json",
+      "notes": "review/preparation/rounds/P06.md"
     },
     {
       "n": 7,
@@ -80,9 +82,9 @@
     }
   ],
   "rule": "One numbered preparation round per user turn; keep earlier evidence, do not mark DONE without verified acceptance. All semantic execution stays paused until round 10 freeze; a blocker does not count as a completed round. Schedule is exact only for frozen scope under one successfully closed package per turn; unforeseen blockers and new upstream scope cannot be guaranteed away.",
-  "remaining_rounds": 5,
-  "last_completed_round": 5,
-  "next_round": "P06",
+  "remaining_rounds": 4,
+  "last_completed_round": 6,
+  "next_round": "P07",
   "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
   "final_execution_package_count": "UNFROZEN_UNTIL_P10",
   "scope_record": "review/baseline/SCOPE.json",
@@ -112,6 +114,29 @@
       },
       "ordered_sha256": "d28f5c8abc82739834ed66532fd1510ca970a1d1556136c7b3d31e4b07c751be",
       "status": "PROVISIONAL_PAUSED"
+    },
+    "execution": {
+      "version": "LGRP-004-CANDIDATE",
+      "index": "review/execution-candidate/INDEX.json",
+      "commit": "3390ddece70fa4ba6c359b2d26de4d1c919a7ec6",
+      "ordered_sha256": "24b0d5f778152b534b60ad3c2078e6e1784709892d230faf56858da2a39674b6",
+      "total_units": 1761,
+      "counts": {
+        "READ": 1356,
+        "CROSS": 107,
+        "ROLLUP": 288,
+        "GATE": 9,
+        "RECONCILE": 1
+      },
+      "scope": {
+        "blobs": 669,
+        "bytes": 7559471,
+        "lines": 78932,
+        "slices": 1460
+      },
+      "execution_state": "review/execution/STATE.json",
+      "status": "PROVISIONAL_PAUSED",
+      "verified_state_commit": "f5187be7335f544d75e9ebeb19f0803ba5ffd1ea"
     }
   }
 }

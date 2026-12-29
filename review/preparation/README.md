@@ -15,3 +15,5 @@ P03 DONE: [kanıt](rounds/P03.md), [LGRP-003 candidate](../plan-v3/INDEX.json), 
 P04 DONE: [kanıt](rounds/P04.md), [authority](../dependencies/AUTHORITY.md), [ordering overlay](../dependencies/ORDERING.json), [22 cross-review topics](../dependencies/CROSS-REVIEW-ASSIGNMENTS.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52512764915). 11 fixture and deterministic index PASS. P05 next; 6 prep turns remain. All execution paused.
 
 P05 DONE: [kanıt](rounds/P05.md), [acceptance assignments](../acceptance/INDEX.json), [contract](../acceptance/CONTRACT.md), [deliverables](../acceptance/DELIVERABLES.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52514603564). 1761 provisional units, 14 fixtures and deterministic regeneration PASS. P06 next, 5 prep turns remain. All execution paused.
+
+P06 DONE: [kanıt](rounds/P06.md), [exact candidate](../execution-candidate/INDEX.json), [forecast](../execution-candidate/FORECAST.json), [ledger](../execution/CONTRACT.md), 19+11 fixtures PASS. P07 next; 4 prep turns remain. No execution before P10.

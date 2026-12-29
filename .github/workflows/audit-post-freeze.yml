@@ -1,0 +1,44 @@
+name: LUMA post-freeze preparation triple audit
+on:
+  push:
+    branches: [main]
+    paths: ['review/preparation/post-freeze/REQUEST.json']
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.repository == 'decopa-eng/Luma_GPT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Exact checkout
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init work
+          cd work
+          git remote add origin https://github.com/decopa-eng/Luma_GPT.git
+          git fetch --no-tags origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Audit 1 all preparation and scope
+        shell: bash
+        run: |
+          cd work
+          export PYTHONDONTWRITEBYTECODE=1
+          unset PYTHONOPTIMIZE
+          python3 tools/audit_post_freeze.py . scope
+      - name: Audit 2 all preparation and full ledger
+        shell: bash
+        run: |
+          cd work
+          export PYTHONDONTWRITEBYTECODE=1
+          unset PYTHONOPTIMIZE
+          python3 tools/audit_post_freeze.py . records
+      - name: Audit 3 all preparation and transport
+        shell: bash
+        run: |
+          cd work
+          export PYTHONDONTWRITEBYTECODE=1
+          unset PYTHONOPTIMIZE
+          python3 tools/audit_post_freeze.py . operations

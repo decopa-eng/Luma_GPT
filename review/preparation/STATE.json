@@ -5,7 +5,7 @@
   "current_round": 10,
   "completed_rounds": 10,
   "total_rounds": 10,
-  "execution_paused": false,
+  "execution_paused": true,
   "baseline_id": "LB-2026-12-29-01",
   "rounds": [
     {
@@ -160,6 +160,12 @@
     "execution_state": "review/execution/STATE.json",
     "schedule_sha256": "24b0d5f778152b534b60ad3c2078e6e1784709892d230faf56858da2a39674b6",
     "total_units": 1761,
-    "status": "FROZEN_ACCEPTED"
+    "status": "FROZEN_ACCEPTED_USER_HOLD"
+  },
+  "execution_hold": {
+    "reason": "User requested three comprehensive preparation audits and separate working-method agreement before execution",
+    "release": "Explicit user authorization after working method agreed",
+    "since": "2026-12-29",
+    "audit": "review/preparation/post-freeze/STATE.json"
   }
 }

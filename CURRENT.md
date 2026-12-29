@@ -26,4 +26,6 @@ Tarihsel öncelikler: SDK argv ve bağımsız MQTT. Aktif sıra aşağıdaki pla
 
 ## Aktif çalışma — LGRP-004
 
-**P10 DONE, hazırlık 10/10; gerçek inceleme READY.** [FREEZE](review/execution/FREEZE.json) · [Canlı STATE](review/execution/STATE.json) · [Aktif devir](review/execution/HANDOFF.md) · [P10](review/preparation/rounds/P10.md) · [Plan](review/execution-candidate/INDEX.json) · [Forecast](review/execution-candidate/FORECAST.json). Başlangıç 0/1761; sonraki gerçek görev R3-0001, canlı STATE'ten doğrula. Delta D0002 11 path, frozen scope dışında. 13 önceki bulgu korunuyor. Ürün testleri NOT_RUN.
+**P10 DONE, hazırlık 10/10; gerçek inceleme PAUSED — kullanıcı çalışma biçimini belirleyecek.** [FREEZE](review/execution/FREEZE.json) · [Canlı STATE](review/execution/STATE.json) · [Aktif devir](review/execution/HANDOFF.md) · [P10](review/preparation/rounds/P10.md) · [Plan](review/execution-candidate/INDEX.json) · [Forecast](review/execution-candidate/FORECAST.json). Başlangıç 0/1761; sonraki gerçek görev R3-0001, canlı STATE'ten doğrula. Delta D0002 11 path, frozen scope dışında. 13 önceki bulgu korunuyor. Ürün testleri NOT_RUN.
+ 
+**Kullanıcı bekletme talimatı:** Hazırlık kabulü korunur, 3 denetim + son kontrol; yeni kullanıcı onayı olmadan CLAIM yasak. [Denetim STATE](review/preparation/post-freeze/STATE.json).

@@ -1,0 +1,424 @@
+[
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4594,
+      "lines": 70,
+      "points": 92,
+      "output_bytes": 4865
+    },
+    "slices": [
+      {
+        "blob": "f2beef6c90b258b058befa59a9558cd2be8b2a97",
+        "ref": "dev",
+        "path": "tests/unit/CMakeLists.txt",
+        "start": 0,
+        "end": 4594,
+        "blob_bytes": 45607,
+        "first_line": 1,
+        "last_line": 70,
+        "line_count": 70,
+        "workload": {
+          "bytes": 4594,
+          "lines": 70,
+          "points": 92,
+          "output_bytes": 4865
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4594,
+    "planned_lines": 70,
+    "continuation_dependencies": [],
+    "id": "R3-0699",
+    "predecessor": "R3-0698"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6017,
+      "lines": 96,
+      "points": 129,
+      "output_bytes": 6468
+    },
+    "slices": [
+      {
+        "blob": "f2beef6c90b258b058befa59a9558cd2be8b2a97",
+        "ref": "dev",
+        "path": "tests/unit/CMakeLists.txt",
+        "start": 4594,
+        "end": 10611,
+        "blob_bytes": 45607,
+        "first_line": 71,
+        "last_line": 166,
+        "line_count": 96,
+        "workload": {
+          "bytes": 6017,
+          "lines": 96,
+          "points": 129,
+          "output_bytes": 6468
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 2,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6017,
+    "planned_lines": 96,
+    "continuation_dependencies": [
+      "R3-0699"
+    ],
+    "id": "R3-0700",
+    "predecessor": "R3-0699"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7956,
+      "lines": 100,
+      "points": 150,
+      "output_bytes": 8456
+    },
+    "slices": [
+      {
+        "blob": "f2beef6c90b258b058befa59a9558cd2be8b2a97",
+        "ref": "dev",
+        "path": "tests/unit/CMakeLists.txt",
+        "start": 10611,
+        "end": 18567,
+        "blob_bytes": 45607,
+        "first_line": 167,
+        "last_line": 266,
+        "line_count": 100,
+        "workload": {
+          "bytes": 7956,
+          "lines": 100,
+          "points": 150,
+          "output_bytes": 8456
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 3,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7956,
+    "planned_lines": 100,
+    "continuation_dependencies": [
+      "R3-0700"
+    ],
+    "id": "R3-0701",
+    "predecessor": "R3-0700"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6916,
+      "lines": 100,
+      "points": 141,
+      "output_bytes": 7416
+    },
+    "slices": [
+      {
+        "blob": "f2beef6c90b258b058befa59a9558cd2be8b2a97",
+        "ref": "dev",
+        "path": "tests/unit/CMakeLists.txt",
+        "start": 18567,
+        "end": 25483,
+        "blob_bytes": 45607,
+        "first_line": 267,
+        "last_line": 366,
+        "line_count": 100,
+        "workload": {
+          "bytes": 6916,
+          "lines": 100,
+          "points": 141,
+          "output_bytes": 7416
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 4,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6916,
+    "planned_lines": 100,
+    "continuation_dependencies": [
+      "R3-0701"
+    ],
+    "id": "R3-0702",
+    "predecessor": "R3-0701"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7286,
+      "lines": 97,
+      "points": 150,
+      "output_bytes": 7771
+    },
+    "slices": [
+      {
+        "blob": "f2beef6c90b258b058befa59a9558cd2be8b2a97",
+        "ref": "dev",
+        "path": "tests/unit/CMakeLists.txt",
+        "start": 25483,
+        "end": 32769,
+        "blob_bytes": 45607,
+        "first_line": 367,
+        "last_line": 463,
+        "line_count": 97,
+        "workload": {
+          "bytes": 7286,
+          "lines": 97,
+          "points": 150,
+          "output_bytes": 7771
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 5,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7286,
+    "planned_lines": 97,
+    "continuation_dependencies": [
+      "R3-0702"
+    ],
+    "id": "R3-0703",
+    "predecessor": "R3-0702"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8041,
+      "lines": 100,
+      "points": 152,
+      "output_bytes": 8541
+    },
+    "slices": [
+      {
+        "blob": "f2beef6c90b258b058befa59a9558cd2be8b2a97",
+        "ref": "dev",
+        "path": "tests/unit/CMakeLists.txt",
+        "start": 32769,
+        "end": 40810,
+        "blob_bytes": 45607,
+        "first_line": 464,
+        "last_line": 563,
+        "line_count": 100,
+        "workload": {
+          "bytes": 8041,
+          "lines": 100,
+          "points": 152,
+          "output_bytes": 8541
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 6,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8041,
+    "planned_lines": 100,
+    "continuation_dependencies": [
+      "R3-0703"
+    ],
+    "id": "R3-0704",
+    "predecessor": "R3-0703"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4797,
+      "lines": 77,
+      "points": 121,
+      "output_bytes": 5182
+    },
+    "slices": [
+      {
+        "blob": "f2beef6c90b258b058befa59a9558cd2be8b2a97",
+        "ref": "dev",
+        "path": "tests/unit/CMakeLists.txt",
+        "start": 40810,
+        "end": 45607,
+        "blob_bytes": 45607,
+        "first_line": 564,
+        "last_line": 640,
+        "line_count": 77,
+        "workload": {
+          "bytes": 4797,
+          "lines": 77,
+          "points": 121,
+          "output_bytes": 5182
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 7,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4797,
+    "planned_lines": 77,
+    "continuation_dependencies": [
+      "R3-0704"
+    ],
+    "id": "R3-0705",
+    "predecessor": "R3-0704"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5438,
+      "lines": 73,
+      "points": 148,
+      "output_bytes": 5721
+    },
+    "slices": [
+      {
+        "blob": "f68ccb94656f1d3e5eee59cfc6b164089fc16eaa",
+        "ref": "dev",
+        "path": "tests/unit/animated_effects_test.cpp",
+        "start": 0,
+        "end": 5438,
+        "blob_bytes": 5438,
+        "first_line": 1,
+        "last_line": 73,
+        "line_count": 73,
+        "workload": {
+          "bytes": 5438,
+          "lines": 73,
+          "points": 148,
+          "output_bytes": 5721
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5438,
+    "planned_lines": 73,
+    "continuation_dependencies": [],
+    "id": "R3-0706",
+    "predecessor": "R3-0705"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4104,
+      "lines": 65,
+      "points": 135,
+      "output_bytes": 4355
+    },
+    "slices": [
+      {
+        "blob": "1db283e3ceb6b86c3cef4c0812e8439369c96141",
+        "ref": "dev",
+        "path": "tests/unit/audio_modulation_timing_test.cpp",
+        "start": 0,
+        "end": 4104,
+        "blob_bytes": 4104,
+        "first_line": 1,
+        "last_line": 65,
+        "line_count": 65,
+        "workload": {
+          "bytes": 4104,
+          "lines": 65,
+          "points": 135,
+          "output_bytes": 4355
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4104,
+    "planned_lines": 65,
+    "continuation_dependencies": [],
+    "id": "R3-0707",
+    "predecessor": "R3-0706"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5062,
+      "lines": 84,
+      "points": 176,
+      "output_bytes": 5389
+    },
+    "slices": [
+      {
+        "blob": "4d41555b64d7cdabe0e91b3673eff5692637ba9a",
+        "ref": "dev",
+        "path": "tests/unit/basic_effects_test.cpp",
+        "start": 0,
+        "end": 5062,
+        "blob_bytes": 5062,
+        "first_line": 1,
+        "last_line": 84,
+        "line_count": 84,
+        "workload": {
+          "bytes": 5062,
+          "lines": 84,
+          "points": 176,
+          "output_bytes": 5389
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5062,
+    "planned_lines": 84,
+    "continuation_dependencies": [],
+    "id": "R3-0708",
+    "predecessor": "R3-0707"
+  }
+]

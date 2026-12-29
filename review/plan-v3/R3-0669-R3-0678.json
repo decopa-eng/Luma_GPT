@@ -1,0 +1,424 @@
+[
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3621,
+      "lines": 94,
+      "points": 137,
+      "output_bytes": 3988
+    },
+    "slices": [
+      {
+        "blob": "4ac72933085ed9f30508383e35130e9ccd0c860e",
+        "ref": "dev",
+        "path": "tests/qualification/test_recover_host_checkout.py",
+        "start": 0,
+        "end": 3621,
+        "blob_bytes": 5827,
+        "first_line": 1,
+        "last_line": 94,
+        "line_count": 94,
+        "workload": {
+          "bytes": 3621,
+          "lines": 94,
+          "points": 137,
+          "output_bytes": 3988
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3621,
+    "planned_lines": 94,
+    "continuation_dependencies": [],
+    "id": "R3-0669",
+    "predecessor": "R3-0668"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2206,
+      "lines": 35,
+      "points": 60,
+      "output_bytes": 2376
+    },
+    "slices": [
+      {
+        "blob": "4ac72933085ed9f30508383e35130e9ccd0c860e",
+        "ref": "dev",
+        "path": "tests/qualification/test_recover_host_checkout.py",
+        "start": 3621,
+        "end": 5827,
+        "blob_bytes": 5827,
+        "first_line": 95,
+        "last_line": 129,
+        "line_count": 35,
+        "workload": {
+          "bytes": 2206,
+          "lines": 35,
+          "points": 60,
+          "output_bytes": 2376
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2206,
+    "planned_lines": 35,
+    "continuation_dependencies": [
+      "R3-0669"
+    ],
+    "id": "R3-0670",
+    "predecessor": "R3-0669"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4146,
+      "lines": 92,
+      "points": 136,
+      "output_bytes": 4505
+    },
+    "slices": [
+      {
+        "blob": "ce8f621bc83207aeec8365c66f7a131523b20cf1",
+        "ref": "dev",
+        "path": "tests/qualification/test_reproducibility_comparison.py",
+        "start": 0,
+        "end": 4146,
+        "blob_bytes": 10108,
+        "first_line": 1,
+        "last_line": 92,
+        "line_count": 92,
+        "workload": {
+          "bytes": 4146,
+          "lines": 92,
+          "points": 136,
+          "output_bytes": 4505
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4146,
+    "planned_lines": 92,
+    "continuation_dependencies": [],
+    "id": "R3-0671",
+    "predecessor": "R3-0670"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5381,
+      "lines": 92,
+      "points": 151,
+      "output_bytes": 5834
+    },
+    "slices": [
+      {
+        "blob": "ce8f621bc83207aeec8365c66f7a131523b20cf1",
+        "ref": "dev",
+        "path": "tests/qualification/test_reproducibility_comparison.py",
+        "start": 4146,
+        "end": 9527,
+        "blob_bytes": 10108,
+        "first_line": 93,
+        "last_line": 184,
+        "line_count": 92,
+        "workload": {
+          "bytes": 5381,
+          "lines": 92,
+          "points": 151,
+          "output_bytes": 5834
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5381,
+    "planned_lines": 92,
+    "continuation_dependencies": [
+      "R3-0671"
+    ],
+    "id": "R3-0672",
+    "predecessor": "R3-0671"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 581,
+      "lines": 13,
+      "points": 21,
+      "output_bytes": 646
+    },
+    "slices": [
+      {
+        "blob": "ce8f621bc83207aeec8365c66f7a131523b20cf1",
+        "ref": "dev",
+        "path": "tests/qualification/test_reproducibility_comparison.py",
+        "start": 9527,
+        "end": 10108,
+        "blob_bytes": 10108,
+        "first_line": 185,
+        "last_line": 197,
+        "line_count": 13,
+        "workload": {
+          "bytes": 581,
+          "lines": 13,
+          "points": 21,
+          "output_bytes": 646
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 581,
+    "planned_lines": 13,
+    "continuation_dependencies": [
+      "R3-0672"
+    ],
+    "id": "R3-0673",
+    "predecessor": "R3-0672"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6390,
+      "lines": 98,
+      "points": 175,
+      "output_bytes": 6773
+    },
+    "slices": [
+      {
+        "blob": "ab3c2c33e5274a26936c2c0c32611d4b9238a427",
+        "ref": "dev",
+        "path": "tests/qualification/test_reproducibility_research_batch.py",
+        "start": 0,
+        "end": 6390,
+        "blob_bytes": 14491,
+        "first_line": 1,
+        "last_line": 98,
+        "line_count": 98,
+        "workload": {
+          "bytes": 6390,
+          "lines": 98,
+          "points": 175,
+          "output_bytes": 6773
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6390,
+    "planned_lines": 98,
+    "continuation_dependencies": [],
+    "id": "R3-0674",
+    "predecessor": "R3-0673"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6187,
+      "lines": 91,
+      "points": 174,
+      "output_bytes": 6641
+    },
+    "slices": [
+      {
+        "blob": "ab3c2c33e5274a26936c2c0c32611d4b9238a427",
+        "ref": "dev",
+        "path": "tests/qualification/test_reproducibility_research_batch.py",
+        "start": 6390,
+        "end": 12577,
+        "blob_bytes": 14491,
+        "first_line": 99,
+        "last_line": 189,
+        "line_count": 91,
+        "workload": {
+          "bytes": 6187,
+          "lines": 91,
+          "points": 174,
+          "output_bytes": 6641
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6187,
+    "planned_lines": 91,
+    "continuation_dependencies": [
+      "R3-0674"
+    ],
+    "id": "R3-0675",
+    "predecessor": "R3-0674"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1914,
+      "lines": 37,
+      "points": 54,
+      "output_bytes": 2099
+    },
+    "slices": [
+      {
+        "blob": "ab3c2c33e5274a26936c2c0c32611d4b9238a427",
+        "ref": "dev",
+        "path": "tests/qualification/test_reproducibility_research_batch.py",
+        "start": 12577,
+        "end": 14491,
+        "blob_bytes": 14491,
+        "first_line": 190,
+        "last_line": 226,
+        "line_count": 37,
+        "workload": {
+          "bytes": 1914,
+          "lines": 37,
+          "points": 54,
+          "output_bytes": 2099
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1914,
+    "planned_lines": 37,
+    "continuation_dependencies": [
+      "R3-0675"
+    ],
+    "id": "R3-0676",
+    "predecessor": "R3-0675"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5416,
+      "lines": 96,
+      "points": 154,
+      "output_bytes": 5791
+    },
+    "slices": [
+      {
+        "blob": "0c5aa5ea07eb9e41b2b6bb15e611941b82dc2e26",
+        "ref": "dev",
+        "path": "tests/qualification/test_reproducible_profile.py",
+        "start": 0,
+        "end": 5416,
+        "blob_bytes": 15256,
+        "first_line": 1,
+        "last_line": 96,
+        "line_count": 96,
+        "workload": {
+          "bytes": 5416,
+          "lines": 96,
+          "points": 154,
+          "output_bytes": 5791
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5416,
+    "planned_lines": 96,
+    "continuation_dependencies": [],
+    "id": "R3-0677",
+    "predecessor": "R3-0676"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4056,
+      "lines": 88,
+      "points": 124,
+      "output_bytes": 4493
+    },
+    "slices": [
+      {
+        "blob": "0c5aa5ea07eb9e41b2b6bb15e611941b82dc2e26",
+        "ref": "dev",
+        "path": "tests/qualification/test_reproducible_profile.py",
+        "start": 5416,
+        "end": 9472,
+        "blob_bytes": 15256,
+        "first_line": 97,
+        "last_line": 184,
+        "line_count": 88,
+        "workload": {
+          "bytes": 4056,
+          "lines": 88,
+          "points": 124,
+          "output_bytes": 4493
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4056,
+    "planned_lines": 88,
+    "continuation_dependencies": [
+      "R3-0677"
+    ],
+    "id": "R3-0678",
+    "predecessor": "R3-0677"
+  }
+]

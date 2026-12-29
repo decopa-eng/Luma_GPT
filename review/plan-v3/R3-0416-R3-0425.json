@@ -1,0 +1,426 @@
+[
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 194,
+      "lines": 7,
+      "points": 10,
+      "output_bytes": 229
+    },
+    "slices": [
+      {
+        "blob": "332afcad3c6c7bece51088de7946b83a51ac2b35",
+        "ref": "dev",
+        "path": "tools/recover_host_checkout.py",
+        "start": 10620,
+        "end": 10814,
+        "blob_bytes": 10814,
+        "first_line": 182,
+        "last_line": 188,
+        "line_count": 7,
+        "workload": {
+          "bytes": 194,
+          "lines": 7,
+          "points": 10,
+          "output_bytes": 229
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 194,
+    "planned_lines": 7,
+    "continuation_dependencies": [
+      "R3-0415"
+    ],
+    "id": "R3-0416",
+    "predecessor": "R3-0415"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4365,
+      "lines": 99,
+      "points": 137,
+      "output_bytes": 4752
+    },
+    "slices": [
+      {
+        "blob": "dd50124af8c1558a34370116236697da38af6456",
+        "ref": "dev",
+        "path": "tools/run_dsp_optimization_research_batch.py",
+        "start": 0,
+        "end": 4365,
+        "blob_bytes": 21454,
+        "first_line": 1,
+        "last_line": 99,
+        "line_count": 99,
+        "workload": {
+          "bytes": 4365,
+          "lines": 99,
+          "points": 137,
+          "output_bytes": 4752
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4365,
+    "planned_lines": 99,
+    "continuation_dependencies": [],
+    "id": "R3-0417",
+    "predecessor": "R3-0416"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5657,
+      "lines": 91,
+      "points": 154,
+      "output_bytes": 6112
+    },
+    "slices": [
+      {
+        "blob": "dd50124af8c1558a34370116236697da38af6456",
+        "ref": "dev",
+        "path": "tools/run_dsp_optimization_research_batch.py",
+        "start": 4365,
+        "end": 10022,
+        "blob_bytes": 21454,
+        "first_line": 100,
+        "last_line": 190,
+        "line_count": 91,
+        "workload": {
+          "bytes": 5657,
+          "lines": 91,
+          "points": 154,
+          "output_bytes": 6112
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5657,
+    "planned_lines": 91,
+    "continuation_dependencies": [
+      "R3-0417"
+    ],
+    "id": "R3-0418",
+    "predecessor": "R3-0417"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5392,
+      "lines": 100,
+      "points": 163,
+      "output_bytes": 5892
+    },
+    "slices": [
+      {
+        "blob": "dd50124af8c1558a34370116236697da38af6456",
+        "ref": "dev",
+        "path": "tools/run_dsp_optimization_research_batch.py",
+        "start": 10022,
+        "end": 15414,
+        "blob_bytes": 21454,
+        "first_line": 191,
+        "last_line": 290,
+        "line_count": 100,
+        "workload": {
+          "bytes": 5392,
+          "lines": 100,
+          "points": 163,
+          "output_bytes": 5892
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5392,
+    "planned_lines": 100,
+    "continuation_dependencies": [
+      "R3-0418"
+    ],
+    "id": "R3-0419",
+    "predecessor": "R3-0418"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6040,
+      "lines": 93,
+      "points": 157,
+      "output_bytes": 6505
+    },
+    "slices": [
+      {
+        "blob": "dd50124af8c1558a34370116236697da38af6456",
+        "ref": "dev",
+        "path": "tools/run_dsp_optimization_research_batch.py",
+        "start": 15414,
+        "end": 21454,
+        "blob_bytes": 21454,
+        "first_line": 291,
+        "last_line": 383,
+        "line_count": 93,
+        "workload": {
+          "bytes": 6040,
+          "lines": 93,
+          "points": 157,
+          "output_bytes": 6505
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6040,
+    "planned_lines": 93,
+    "continuation_dependencies": [
+      "R3-0419"
+    ],
+    "id": "R3-0420",
+    "predecessor": "R3-0419"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3817,
+      "lines": 83,
+      "points": 116,
+      "output_bytes": 4140
+    },
+    "slices": [
+      {
+        "blob": "0a4886f17bb91f7404d5f24007e259530ea20a03",
+        "ref": "dev",
+        "path": "tools/run_dsp_recheck_batch.py",
+        "start": 0,
+        "end": 3817,
+        "blob_bytes": 18145,
+        "first_line": 1,
+        "last_line": 83,
+        "line_count": 83,
+        "workload": {
+          "bytes": 3817,
+          "lines": 83,
+          "points": 116,
+          "output_bytes": 4140
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3817,
+    "planned_lines": 83,
+    "continuation_dependencies": [],
+    "id": "R3-0421",
+    "predecessor": "R3-0420"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4305,
+      "lines": 65,
+      "points": 114,
+      "output_bytes": 4614
+    },
+    "slices": [
+      {
+        "blob": "0a4886f17bb91f7404d5f24007e259530ea20a03",
+        "ref": "dev",
+        "path": "tools/run_dsp_recheck_batch.py",
+        "start": 3817,
+        "end": 8122,
+        "blob_bytes": 18145,
+        "first_line": 84,
+        "last_line": 148,
+        "line_count": 65,
+        "workload": {
+          "bytes": 4305,
+          "lines": 65,
+          "points": 114,
+          "output_bytes": 4614
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4305,
+    "planned_lines": 65,
+    "continuation_dependencies": [
+      "R3-0421"
+    ],
+    "id": "R3-0422",
+    "predecessor": "R3-0421"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5300,
+      "lines": 99,
+      "points": 163,
+      "output_bytes": 5795
+    },
+    "slices": [
+      {
+        "blob": "0a4886f17bb91f7404d5f24007e259530ea20a03",
+        "ref": "dev",
+        "path": "tools/run_dsp_recheck_batch.py",
+        "start": 8122,
+        "end": 13422,
+        "blob_bytes": 18145,
+        "first_line": 149,
+        "last_line": 247,
+        "line_count": 99,
+        "workload": {
+          "bytes": 5300,
+          "lines": 99,
+          "points": 163,
+          "output_bytes": 5795
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5300,
+    "planned_lines": 99,
+    "continuation_dependencies": [
+      "R3-0422"
+    ],
+    "id": "R3-0423",
+    "predecessor": "R3-0422"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4723,
+      "lines": 66,
+      "points": 121,
+      "output_bytes": 5053
+    },
+    "slices": [
+      {
+        "blob": "0a4886f17bb91f7404d5f24007e259530ea20a03",
+        "ref": "dev",
+        "path": "tools/run_dsp_recheck_batch.py",
+        "start": 13422,
+        "end": 18145,
+        "blob_bytes": 18145,
+        "first_line": 248,
+        "last_line": 313,
+        "line_count": 66,
+        "workload": {
+          "bytes": 4723,
+          "lines": 66,
+          "points": 121,
+          "output_bytes": 5053
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4723,
+    "planned_lines": 66,
+    "continuation_dependencies": [
+      "R3-0423"
+    ],
+    "id": "R3-0424",
+    "predecessor": "R3-0423"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3422,
+      "lines": 88,
+      "points": 113,
+      "output_bytes": 3765
+    },
+    "slices": [
+      {
+        "blob": "8a4a9ea9528b2e7d0ccc85a537b6d58aacbdfeb2",
+        "ref": "dev",
+        "path": "tools/run_evidence_batch.py",
+        "start": 0,
+        "end": 3422,
+        "blob_bytes": 17427,
+        "first_line": 1,
+        "last_line": 88,
+        "line_count": 88,
+        "workload": {
+          "bytes": 3422,
+          "lines": 88,
+          "points": 113,
+          "output_bytes": 3765
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3422,
+    "planned_lines": 88,
+    "continuation_dependencies": [],
+    "id": "R3-0425",
+    "predecessor": "R3-0424"
+  }
+]

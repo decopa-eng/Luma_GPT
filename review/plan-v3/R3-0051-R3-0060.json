@@ -1,0 +1,410 @@
+[
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1276,
+      "lines": 8,
+      "points": 20,
+      "output_bytes": 1316
+    },
+    "slices": [
+      {
+        "blob": "e2fb9ed68337fb6c6b340df3605336cb09532e35",
+        "ref": "dev",
+        "path": "docs/planning/TRACEABILITY_MATRIX.md",
+        "start": 14881,
+        "end": 16157,
+        "blob_bytes": 16157,
+        "first_line": 204,
+        "last_line": 211,
+        "line_count": 8,
+        "workload": {
+          "bytes": 1276,
+          "lines": 8,
+          "points": 20,
+          "output_bytes": 1316
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1276,
+    "planned_lines": 8,
+    "continuation_dependencies": [
+      "R3-0050"
+    ],
+    "id": "R3-0051",
+    "predecessor": "R3-0050"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9680,
+      "lines": 65,
+      "points": 156,
+      "output_bytes": 9931
+    },
+    "slices": [
+      {
+        "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+        "ref": "dev",
+        "path": "docs/planning/BLOCKERS.md",
+        "start": 0,
+        "end": 9680,
+        "blob_bytes": 41996,
+        "first_line": 1,
+        "last_line": 65,
+        "line_count": 65,
+        "workload": {
+          "bytes": 9680,
+          "lines": 65,
+          "points": 156,
+          "output_bytes": 9931
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9680,
+    "planned_lines": 65,
+    "continuation_dependencies": [],
+    "id": "R3-0052",
+    "predecessor": "R3-0051"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9469,
+      "lines": 31,
+      "points": 94,
+      "output_bytes": 9593
+    },
+    "slices": [
+      {
+        "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+        "ref": "dev",
+        "path": "docs/planning/BLOCKERS.md",
+        "start": 9680,
+        "end": 19149,
+        "blob_bytes": 41996,
+        "first_line": 66,
+        "last_line": 96,
+        "line_count": 31,
+        "workload": {
+          "bytes": 9469,
+          "lines": 31,
+          "points": 94,
+          "output_bytes": 9593
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 2,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9469,
+    "planned_lines": 31,
+    "continuation_dependencies": [
+      "R3-0052"
+    ],
+    "id": "R3-0053",
+    "predecessor": "R3-0052"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9145,
+      "lines": 32,
+      "points": 99,
+      "output_bytes": 9302
+    },
+    "slices": [
+      {
+        "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+        "ref": "dev",
+        "path": "docs/planning/BLOCKERS.md",
+        "start": 19149,
+        "end": 28294,
+        "blob_bytes": 41996,
+        "first_line": 97,
+        "last_line": 128,
+        "line_count": 32,
+        "workload": {
+          "bytes": 9145,
+          "lines": 32,
+          "points": 99,
+          "output_bytes": 9302
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 3,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9145,
+    "planned_lines": 32,
+    "continuation_dependencies": [
+      "R3-0053"
+    ],
+    "id": "R3-0054",
+    "predecessor": "R3-0053"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9704,
+      "lines": 31,
+      "points": 93,
+      "output_bytes": 9859
+    },
+    "slices": [
+      {
+        "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+        "ref": "dev",
+        "path": "docs/planning/BLOCKERS.md",
+        "start": 28294,
+        "end": 37998,
+        "blob_bytes": 41996,
+        "first_line": 129,
+        "last_line": 159,
+        "line_count": 31,
+        "workload": {
+          "bytes": 9704,
+          "lines": 31,
+          "points": 93,
+          "output_bytes": 9859
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 4,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9704,
+    "planned_lines": 31,
+    "continuation_dependencies": [
+      "R3-0054"
+    ],
+    "id": "R3-0055",
+    "predecessor": "R3-0054"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3998,
+      "lines": 19,
+      "points": 49,
+      "output_bytes": 4093
+    },
+    "slices": [
+      {
+        "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+        "ref": "dev",
+        "path": "docs/planning/BLOCKERS.md",
+        "start": 37998,
+        "end": 41996,
+        "blob_bytes": 41996,
+        "first_line": 160,
+        "last_line": 178,
+        "line_count": 19,
+        "workload": {
+          "bytes": 3998,
+          "lines": 19,
+          "points": 49,
+          "output_bytes": 4093
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 5,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3998,
+    "planned_lines": 19,
+    "continuation_dependencies": [
+      "R3-0055"
+    ],
+    "id": "R3-0056",
+    "predecessor": "R3-0055"
+  },
+  {
+    "phase": "01",
+    "group": "planning",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9414,
+      "lines": 25,
+      "points": 85,
+      "output_bytes": 9505
+    },
+    "slices": [
+      {
+        "blob": "829cd962b5b043d6e9f720ac0e4871d9b40d7857",
+        "ref": "dev",
+        "path": "docs/planning/DEPENDENCY_PROVENANCE_CANDIDATE.md",
+        "start": 0,
+        "end": 9414,
+        "blob_bytes": 18735,
+        "first_line": 1,
+        "last_line": 25,
+        "line_count": 25,
+        "workload": {
+          "bytes": 9414,
+          "lines": 25,
+          "points": 85,
+          "output_bytes": 9505
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9414,
+    "planned_lines": 25,
+    "continuation_dependencies": [],
+    "id": "R3-0057",
+    "predecessor": "R3-0056"
+  },
+  {
+    "phase": "01",
+    "group": "planning",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9321,
+      "lines": 41,
+      "points": 107,
+      "output_bytes": 9485
+    },
+    "slices": [
+      {
+        "blob": "829cd962b5b043d6e9f720ac0e4871d9b40d7857",
+        "ref": "dev",
+        "path": "docs/planning/DEPENDENCY_PROVENANCE_CANDIDATE.md",
+        "start": 9414,
+        "end": 18735,
+        "blob_bytes": 18735,
+        "first_line": 26,
+        "last_line": 66,
+        "line_count": 41,
+        "workload": {
+          "bytes": 9321,
+          "lines": 41,
+          "points": 107,
+          "output_bytes": 9485
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9321,
+    "planned_lines": 41,
+    "continuation_dependencies": [
+      "R3-0057"
+    ],
+    "id": "R3-0058",
+    "predecessor": "R3-0057"
+  },
+  {
+    "phase": "01",
+    "group": "planning",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6396,
+      "lines": 50,
+      "points": 100,
+      "output_bytes": 6587
+    },
+    "slices": [
+      {
+        "blob": "c09cf3195f15b5e8aeda63c3c8b137271f35d0a3",
+        "ref": "dev",
+        "path": "docs/planning/PROVENANCE.md",
+        "start": 0,
+        "end": 6396,
+        "blob_bytes": 6396,
+        "first_line": 1,
+        "last_line": 50,
+        "line_count": 50,
+        "workload": {
+          "bytes": 6396,
+          "lines": 50,
+          "points": 100,
+          "output_bytes": 6587
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6396,
+    "planned_lines": 50,
+    "continuation_dependencies": [],
+    "id": "R3-0059",
+    "predecessor": "R3-0058"
+  },
+  {
+    "phase": "01",
+    "group": "phase-gate",
+    "profile": "gate",
+    "kind": "GATE",
+    "planned_bytes": 0,
+    "planned_lines": 0,
+    "workload": {
+      "bytes": 0,
+      "lines": 0,
+      "points": 0,
+      "output_bytes": 0
+    },
+    "slices": [],
+    "continuation_dependencies": [],
+    "input_read_packages": 59,
+    "checks": [
+      "Exact coverage, ordered completion ledger and record hashes.",
+      "Verify phase ledger prefix, exact record blob hashes, package/range/line/byte totals and no omitted work",
+      "Decision authority / active vs historical scope",
+      "P0 features, work packages, acceptance and hardware constraints; conflicts/open items linked",
+      "Record actionable open items, owners/target package or explicit blocker; test status and next pointer",
+      "Use incremental bounded rollups; no source reread. P05/P06 must define output and rollup contracts before P10 freeze."
+    ],
+    "id": "R3-0060",
+    "predecessor": "R3-0059"
+  }
+]

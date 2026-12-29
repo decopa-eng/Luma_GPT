@@ -1,0 +1,444 @@
+[
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2024,
+      "lines": 33,
+      "points": 75,
+      "output_bytes": 2181
+    },
+    "slices": [
+      {
+        "blob": "ebe39c02a342bb1e6818a2f6f0d572274186ad18",
+        "ref": "validation",
+        "path": "firmware/main/mqtt_initial_publication.hpp",
+        "start": 5246,
+        "end": 7270,
+        "blob_bytes": 7270,
+        "first_line": 92,
+        "last_line": 124,
+        "line_count": 33,
+        "workload": {
+          "bytes": 2024,
+          "lines": 33,
+          "points": 75,
+          "output_bytes": 2181
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2024,
+    "planned_lines": 33,
+    "continuation_dependencies": [
+      "R3-1300"
+    ],
+    "id": "R3-1301",
+    "predecessor": "R3-1300"
+  },
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5513,
+      "lines": 100,
+      "points": 178,
+      "output_bytes": 5905
+    },
+    "slices": [
+      {
+        "blob": "c3eab3bb1bd123754d36c2e606b4fcd039ea1123",
+        "ref": "validation",
+        "path": "firmware/main/mqtt_light_fragments.hpp",
+        "start": 0,
+        "end": 5513,
+        "blob_bytes": 9084,
+        "first_line": 1,
+        "last_line": 100,
+        "line_count": 100,
+        "workload": {
+          "bytes": 5513,
+          "lines": 100,
+          "points": 178,
+          "output_bytes": 5905
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5513,
+    "planned_lines": 100,
+    "continuation_dependencies": [],
+    "id": "R3-1302",
+    "predecessor": "R3-1301"
+  },
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3571,
+      "lines": 66,
+      "points": 119,
+      "output_bytes": 3901
+    },
+    "slices": [
+      {
+        "blob": "c3eab3bb1bd123754d36c2e606b4fcd039ea1123",
+        "ref": "validation",
+        "path": "firmware/main/mqtt_light_fragments.hpp",
+        "start": 5513,
+        "end": 9084,
+        "blob_bytes": 9084,
+        "first_line": 101,
+        "last_line": 166,
+        "line_count": 66,
+        "workload": {
+          "bytes": 3571,
+          "lines": 66,
+          "points": 119,
+          "output_bytes": 3901
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3571,
+    "planned_lines": 66,
+    "continuation_dependencies": [
+      "R3-1302"
+    ],
+    "id": "R3-1303",
+    "predecessor": "R3-1302"
+  },
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5727,
+      "lines": 98,
+      "points": 170,
+      "output_bytes": 6110
+    },
+    "slices": [
+      {
+        "blob": "aa5dbd0fcfefdbcfd72ae850454f96c8226eaddc",
+        "ref": "validation",
+        "path": "firmware/main/mqtt_startup_commands.hpp",
+        "start": 0,
+        "end": 5727,
+        "blob_bytes": 11021,
+        "first_line": 1,
+        "last_line": 98,
+        "line_count": 98,
+        "workload": {
+          "bytes": 5727,
+          "lines": 98,
+          "points": 170,
+          "output_bytes": 6110
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5727,
+    "planned_lines": 98,
+    "continuation_dependencies": [],
+    "id": "R3-1304",
+    "predecessor": "R3-1303"
+  },
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5294,
+      "lines": 89,
+      "points": 179,
+      "output_bytes": 5738
+    },
+    "slices": [
+      {
+        "blob": "aa5dbd0fcfefdbcfd72ae850454f96c8226eaddc",
+        "ref": "validation",
+        "path": "firmware/main/mqtt_startup_commands.hpp",
+        "start": 5727,
+        "end": 11021,
+        "blob_bytes": 11021,
+        "first_line": 99,
+        "last_line": 187,
+        "line_count": 89,
+        "workload": {
+          "bytes": 5294,
+          "lines": 89,
+          "points": 179,
+          "output_bytes": 5738
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5294,
+    "planned_lines": 89,
+    "continuation_dependencies": [
+      "R3-1304"
+    ],
+    "id": "R3-1305",
+    "predecessor": "R3-1304"
+  },
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4331,
+      "lines": 83,
+      "points": 129,
+      "output_bytes": 4645
+    },
+    "slices": [
+      {
+        "blob": "83cda4c4d218488548a81d5769a1b656926a469e",
+        "ref": "validation",
+        "path": "firmware/main/qualification_core.cpp",
+        "start": 0,
+        "end": 3276,
+        "blob_bytes": 3276,
+        "first_line": 1,
+        "last_line": 59,
+        "line_count": 59,
+        "workload": {
+          "bytes": 3276,
+          "lines": 59,
+          "points": 103,
+          "output_bytes": 3503
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "fb9a4d74ef0568df6b65d1fbfddc78a406d82849",
+        "ref": "validation",
+        "path": "firmware/main/qualification_core.hpp",
+        "start": 0,
+        "end": 1055,
+        "blob_bytes": 1055,
+        "first_line": 1,
+        "last_line": 24,
+        "line_count": 24,
+        "workload": {
+          "bytes": 1055,
+          "lines": 24,
+          "points": 26,
+          "output_bytes": 1142
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4331,
+    "planned_lines": 83,
+    "continuation_dependencies": [],
+    "id": "R3-1306",
+    "predecessor": "R3-1305"
+  },
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2396,
+      "lines": 43,
+      "points": 80,
+      "output_bytes": 2559
+    },
+    "slices": [
+      {
+        "blob": "4ca26796949a3564b6bd461a67b48a24f5f35c0c",
+        "ref": "validation",
+        "path": "firmware/main/qualification_main.cpp",
+        "start": 0,
+        "end": 2396,
+        "blob_bytes": 2396,
+        "first_line": 1,
+        "last_line": 43,
+        "line_count": 43,
+        "workload": {
+          "bytes": 2396,
+          "lines": 43,
+          "points": 80,
+          "output_bytes": 2559
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2396,
+    "planned_lines": 43,
+    "continuation_dependencies": [],
+    "id": "R3-1307",
+    "predecessor": "R3-1306"
+  },
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5246,
+      "lines": 81,
+      "points": 163,
+      "output_bytes": 5561
+    },
+    "slices": [
+      {
+        "blob": "7bdfaead12e49fc42c222366cca7a228610033d8",
+        "ref": "validation",
+        "path": "firmware/main/tests/mqtt_coherent_startup_test.cpp",
+        "start": 0,
+        "end": 5246,
+        "blob_bytes": 14914,
+        "first_line": 1,
+        "last_line": 81,
+        "line_count": 81,
+        "workload": {
+          "bytes": 5246,
+          "lines": 81,
+          "points": 163,
+          "output_bytes": 5561
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5246,
+    "planned_lines": 81,
+    "continuation_dependencies": [],
+    "id": "R3-1308",
+    "predecessor": "R3-1307"
+  },
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5265,
+      "lines": 66,
+      "points": 190,
+      "output_bytes": 5577
+    },
+    "slices": [
+      {
+        "blob": "7bdfaead12e49fc42c222366cca7a228610033d8",
+        "ref": "validation",
+        "path": "firmware/main/tests/mqtt_coherent_startup_test.cpp",
+        "start": 5246,
+        "end": 10511,
+        "blob_bytes": 14914,
+        "first_line": 82,
+        "last_line": 147,
+        "line_count": 66,
+        "workload": {
+          "bytes": 5265,
+          "lines": 66,
+          "points": 190,
+          "output_bytes": 5577
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5265,
+    "planned_lines": 66,
+    "continuation_dependencies": [
+      "R3-1308"
+    ],
+    "id": "R3-1309",
+    "predecessor": "R3-1308"
+  },
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4403,
+      "lines": 33,
+      "points": 113,
+      "output_bytes": 4568
+    },
+    "slices": [
+      {
+        "blob": "7bdfaead12e49fc42c222366cca7a228610033d8",
+        "ref": "validation",
+        "path": "firmware/main/tests/mqtt_coherent_startup_test.cpp",
+        "start": 10511,
+        "end": 14914,
+        "blob_bytes": 14914,
+        "first_line": 148,
+        "last_line": 180,
+        "line_count": 33,
+        "workload": {
+          "bytes": 4403,
+          "lines": 33,
+          "points": 113,
+          "output_bytes": 4568
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4403,
+    "planned_lines": 33,
+    "continuation_dependencies": [
+      "R3-1309"
+    ],
+    "id": "R3-1310",
+    "predecessor": "R3-1309"
+  }
+]

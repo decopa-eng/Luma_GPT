@@ -1,0 +1,432 @@
+[
+  {
+    "phase": "09",
+    "group": "validation-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 12254,
+      "lines": 51,
+      "points": 114,
+      "output_bytes": 12509
+    },
+    "slices": [
+      {
+        "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+        "ref": "validation",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 85494,
+        "end": 97748,
+        "blob_bytes": 426199,
+        "first_line": 712,
+        "last_line": 762,
+        "line_count": 51,
+        "workload": {
+          "bytes": 12254,
+          "lines": 51,
+          "points": 114,
+          "output_bytes": 12509
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 11,
+        "parts": 43,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 12254,
+    "planned_lines": 51,
+    "continuation_dependencies": [
+      "R3-1250"
+    ],
+    "id": "R3-1251",
+    "predecessor": "R3-1250"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9116,
+      "lines": 35,
+      "points": 82,
+      "output_bytes": 9291
+    },
+    "slices": [
+      {
+        "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+        "ref": "validation",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 97748,
+        "end": 106864,
+        "blob_bytes": 426199,
+        "first_line": 763,
+        "last_line": 797,
+        "line_count": 35,
+        "workload": {
+          "bytes": 9116,
+          "lines": 35,
+          "points": 82,
+          "output_bytes": 9291
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 12,
+        "parts": 43,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9116,
+    "planned_lines": 35,
+    "continuation_dependencies": [
+      "R3-1251"
+    ],
+    "id": "R3-1252",
+    "predecessor": "R3-1251"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 12102,
+      "lines": 61,
+      "points": 127,
+      "output_bytes": 12407
+    },
+    "slices": [
+      {
+        "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+        "ref": "validation",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 106864,
+        "end": 118966,
+        "blob_bytes": 426199,
+        "first_line": 798,
+        "last_line": 858,
+        "line_count": 61,
+        "workload": {
+          "bytes": 12102,
+          "lines": 61,
+          "points": 127,
+          "output_bytes": 12407
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 13,
+        "parts": 43,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 12102,
+    "planned_lines": 61,
+    "continuation_dependencies": [
+      "R3-1252"
+    ],
+    "id": "R3-1253",
+    "predecessor": "R3-1252"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8477,
+      "lines": 44,
+      "points": 91,
+      "output_bytes": 8697
+    },
+    "slices": [
+      {
+        "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+        "ref": "validation",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 118966,
+        "end": 127443,
+        "blob_bytes": 426199,
+        "first_line": 859,
+        "last_line": 902,
+        "line_count": 44,
+        "workload": {
+          "bytes": 8477,
+          "lines": 44,
+          "points": 91,
+          "output_bytes": 8697
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 14,
+        "parts": 43,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8477,
+    "planned_lines": 44,
+    "continuation_dependencies": [
+      "R3-1253"
+    ],
+    "id": "R3-1254",
+    "predecessor": "R3-1253"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 12111,
+      "lines": 62,
+      "points": 127,
+      "output_bytes": 12421
+    },
+    "slices": [
+      {
+        "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+        "ref": "validation",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 127443,
+        "end": 139554,
+        "blob_bytes": 426199,
+        "first_line": 903,
+        "last_line": 964,
+        "line_count": 62,
+        "workload": {
+          "bytes": 12111,
+          "lines": 62,
+          "points": 127,
+          "output_bytes": 12421
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 15,
+        "parts": 43,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 12111,
+    "planned_lines": 62,
+    "continuation_dependencies": [
+      "R3-1254"
+    ],
+    "id": "R3-1255",
+    "predecessor": "R3-1254"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7851,
+      "lines": 40,
+      "points": 85,
+      "output_bytes": 8056
+    },
+    "slices": [
+      {
+        "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+        "ref": "validation",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 139554,
+        "end": 147405,
+        "blob_bytes": 426199,
+        "first_line": 965,
+        "last_line": 1004,
+        "line_count": 40,
+        "workload": {
+          "bytes": 7851,
+          "lines": 40,
+          "points": 85,
+          "output_bytes": 8056
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 16,
+        "parts": 43,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7851,
+    "planned_lines": 40,
+    "continuation_dependencies": [
+      "R3-1255"
+    ],
+    "id": "R3-1256",
+    "predecessor": "R3-1255"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 12063,
+      "lines": 57,
+      "points": 121,
+      "output_bytes": 12405
+    },
+    "slices": [
+      {
+        "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+        "ref": "validation",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 147405,
+        "end": 159468,
+        "blob_bytes": 426199,
+        "first_line": 1005,
+        "last_line": 1061,
+        "line_count": 57,
+        "workload": {
+          "bytes": 12063,
+          "lines": 57,
+          "points": 121,
+          "output_bytes": 12405
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 17,
+        "parts": 43,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 12063,
+    "planned_lines": 57,
+    "continuation_dependencies": [
+      "R3-1256"
+    ],
+    "id": "R3-1257",
+    "predecessor": "R3-1256"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8646,
+      "lines": 43,
+      "points": 90,
+      "output_bytes": 8904
+    },
+    "slices": [
+      {
+        "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+        "ref": "validation",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 159468,
+        "end": 168114,
+        "blob_bytes": 426199,
+        "first_line": 1062,
+        "last_line": 1104,
+        "line_count": 43,
+        "workload": {
+          "bytes": 8646,
+          "lines": 43,
+          "points": 90,
+          "output_bytes": 8904
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 18,
+        "parts": 43,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8646,
+    "planned_lines": 43,
+    "continuation_dependencies": [
+      "R3-1257"
+    ],
+    "id": "R3-1258",
+    "predecessor": "R3-1257"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9349,
+      "lines": 39,
+      "points": 94,
+      "output_bytes": 9583
+    },
+    "slices": [
+      {
+        "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+        "ref": "validation",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 168114,
+        "end": 177463,
+        "blob_bytes": 426199,
+        "first_line": 1105,
+        "last_line": 1143,
+        "line_count": 39,
+        "workload": {
+          "bytes": 9349,
+          "lines": 39,
+          "points": 94,
+          "output_bytes": 9583
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 19,
+        "parts": 43,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9349,
+    "planned_lines": 39,
+    "continuation_dependencies": [
+      "R3-1258"
+    ],
+    "id": "R3-1259",
+    "predecessor": "R3-1258"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 10499,
+      "lines": 18,
+      "points": 69,
+      "output_bytes": 10607
+    },
+    "slices": [
+      {
+        "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+        "ref": "validation",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 177463,
+        "end": 187962,
+        "blob_bytes": 426199,
+        "first_line": 1144,
+        "last_line": 1161,
+        "line_count": 18,
+        "workload": {
+          "bytes": 10499,
+          "lines": 18,
+          "points": 69,
+          "output_bytes": 10607
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 20,
+        "parts": 43,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 10499,
+    "planned_lines": 18,
+    "continuation_dependencies": [
+      "R3-1259"
+    ],
+    "id": "R3-1260",
+    "predecessor": "R3-1259"
+  }
+]

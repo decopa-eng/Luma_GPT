@@ -1,0 +1,426 @@
+[
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3368,
+      "lines": 51,
+      "points": 88,
+      "output_bytes": 3623
+    },
+    "slices": [
+      {
+        "blob": "a9d080dcb2777cdb637b0e6c58d8adc212014212",
+        "ref": "dev",
+        "path": "tools/audit_qualification.py",
+        "start": 23367,
+        "end": 26735,
+        "blob_bytes": 26735,
+        "first_line": 433,
+        "last_line": 483,
+        "line_count": 51,
+        "workload": {
+          "bytes": 3368,
+          "lines": 51,
+          "points": 88,
+          "output_bytes": 3623
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 6,
+        "parts": 6,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3368,
+    "planned_lines": 51,
+    "continuation_dependencies": [
+      "R3-0385"
+    ],
+    "id": "R3-0386",
+    "predecessor": "R3-0385"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3398,
+      "lines": 93,
+      "points": 114,
+      "output_bytes": 3761
+    },
+    "slices": [
+      {
+        "blob": "179cc811925fbf9ff145da8afc0d6acefc310396",
+        "ref": "dev",
+        "path": "tools/audit_toolchain_packages.py",
+        "start": 0,
+        "end": 3398,
+        "blob_bytes": 23435,
+        "first_line": 1,
+        "last_line": 93,
+        "line_count": 93,
+        "workload": {
+          "bytes": 3398,
+          "lines": 93,
+          "points": 114,
+          "output_bytes": 3761
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3398,
+    "planned_lines": 93,
+    "continuation_dependencies": [],
+    "id": "R3-0387",
+    "predecessor": "R3-0386"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3764,
+      "lines": 79,
+      "points": 133,
+      "output_bytes": 4153
+    },
+    "slices": [
+      {
+        "blob": "179cc811925fbf9ff145da8afc0d6acefc310396",
+        "ref": "dev",
+        "path": "tools/audit_toolchain_packages.py",
+        "start": 3398,
+        "end": 7162,
+        "blob_bytes": 23435,
+        "first_line": 94,
+        "last_line": 172,
+        "line_count": 79,
+        "workload": {
+          "bytes": 3764,
+          "lines": 79,
+          "points": 133,
+          "output_bytes": 4153
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3764,
+    "planned_lines": 79,
+    "continuation_dependencies": [
+      "R3-0387"
+    ],
+    "id": "R3-0388",
+    "predecessor": "R3-0387"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4485,
+      "lines": 84,
+      "points": 135,
+      "output_bytes": 4905
+    },
+    "slices": [
+      {
+        "blob": "179cc811925fbf9ff145da8afc0d6acefc310396",
+        "ref": "dev",
+        "path": "tools/audit_toolchain_packages.py",
+        "start": 7162,
+        "end": 11647,
+        "blob_bytes": 23435,
+        "first_line": 173,
+        "last_line": 256,
+        "line_count": 84,
+        "workload": {
+          "bytes": 4485,
+          "lines": 84,
+          "points": 135,
+          "output_bytes": 4905
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4485,
+    "planned_lines": 84,
+    "continuation_dependencies": [
+      "R3-0388"
+    ],
+    "id": "R3-0389",
+    "predecessor": "R3-0388"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5683,
+      "lines": 94,
+      "points": 170,
+      "output_bytes": 6153
+    },
+    "slices": [
+      {
+        "blob": "179cc811925fbf9ff145da8afc0d6acefc310396",
+        "ref": "dev",
+        "path": "tools/audit_toolchain_packages.py",
+        "start": 11647,
+        "end": 17330,
+        "blob_bytes": 23435,
+        "first_line": 257,
+        "last_line": 350,
+        "line_count": 94,
+        "workload": {
+          "bytes": 5683,
+          "lines": 94,
+          "points": 170,
+          "output_bytes": 6153
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 4,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5683,
+    "planned_lines": 94,
+    "continuation_dependencies": [
+      "R3-0389"
+    ],
+    "id": "R3-0390",
+    "predecessor": "R3-0389"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6105,
+      "lines": 91,
+      "points": 162,
+      "output_bytes": 6560
+    },
+    "slices": [
+      {
+        "blob": "179cc811925fbf9ff145da8afc0d6acefc310396",
+        "ref": "dev",
+        "path": "tools/audit_toolchain_packages.py",
+        "start": 17330,
+        "end": 23435,
+        "blob_bytes": 23435,
+        "first_line": 351,
+        "last_line": 441,
+        "line_count": 91,
+        "workload": {
+          "bytes": 6105,
+          "lines": 91,
+          "points": 162,
+          "output_bytes": 6560
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 5,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6105,
+    "planned_lines": 91,
+    "continuation_dependencies": [
+      "R3-0390"
+    ],
+    "id": "R3-0391",
+    "predecessor": "R3-0390"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3739,
+      "lines": 75,
+      "points": 121,
+      "output_bytes": 4030
+    },
+    "slices": [
+      {
+        "blob": "21db9aeba82c99e81e2465782d232284a831be33",
+        "ref": "dev",
+        "path": "tools/build_qualification.py",
+        "start": 0,
+        "end": 3739,
+        "blob_bytes": 12234,
+        "first_line": 1,
+        "last_line": 75,
+        "line_count": 75,
+        "workload": {
+          "bytes": 3739,
+          "lines": 75,
+          "points": 121,
+          "output_bytes": 4030
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3739,
+    "planned_lines": 75,
+    "continuation_dependencies": [],
+    "id": "R3-0392",
+    "predecessor": "R3-0391"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4588,
+      "lines": 69,
+      "points": 124,
+      "output_bytes": 4909
+    },
+    "slices": [
+      {
+        "blob": "21db9aeba82c99e81e2465782d232284a831be33",
+        "ref": "dev",
+        "path": "tools/build_qualification.py",
+        "start": 3739,
+        "end": 8327,
+        "blob_bytes": 12234,
+        "first_line": 76,
+        "last_line": 144,
+        "line_count": 69,
+        "workload": {
+          "bytes": 4588,
+          "lines": 69,
+          "points": 124,
+          "output_bytes": 4909
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4588,
+    "planned_lines": 69,
+    "continuation_dependencies": [
+      "R3-0392"
+    ],
+    "id": "R3-0393",
+    "predecessor": "R3-0392"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3907,
+      "lines": 61,
+      "points": 102,
+      "output_bytes": 4212
+    },
+    "slices": [
+      {
+        "blob": "21db9aeba82c99e81e2465782d232284a831be33",
+        "ref": "dev",
+        "path": "tools/build_qualification.py",
+        "start": 8327,
+        "end": 12234,
+        "blob_bytes": 12234,
+        "first_line": 145,
+        "last_line": 205,
+        "line_count": 61,
+        "workload": {
+          "bytes": 3907,
+          "lines": 61,
+          "points": 102,
+          "output_bytes": 4212
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3907,
+    "planned_lines": 61,
+    "continuation_dependencies": [
+      "R3-0393"
+    ],
+    "id": "R3-0394",
+    "predecessor": "R3-0393"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3668,
+      "lines": 85,
+      "points": 104,
+      "output_bytes": 3999
+    },
+    "slices": [
+      {
+        "blob": "4442adf31cbc64898a2cb67c54ee561a2dbe97f8",
+        "ref": "dev",
+        "path": "tools/qualify_esp_dsp.py",
+        "start": 0,
+        "end": 3668,
+        "blob_bytes": 17954,
+        "first_line": 1,
+        "last_line": 85,
+        "line_count": 85,
+        "workload": {
+          "bytes": 3668,
+          "lines": 85,
+          "points": 104,
+          "output_bytes": 3999
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3668,
+    "planned_lines": 85,
+    "continuation_dependencies": [],
+    "id": "R3-0395",
+    "predecessor": "R3-0394"
+  }
+]

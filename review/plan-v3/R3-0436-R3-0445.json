@@ -1,0 +1,428 @@
+[
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6353,
+      "lines": 100,
+      "points": 166,
+      "output_bytes": 6853
+    },
+    "slices": [
+      {
+        "blob": "77471de1f6d0425be6dee829a598a0d711b02e85",
+        "ref": "dev",
+        "path": "tools/run_libc_comparison.py",
+        "start": 11294,
+        "end": 17647,
+        "blob_bytes": 18510,
+        "first_line": 184,
+        "last_line": 283,
+        "line_count": 100,
+        "workload": {
+          "bytes": 6353,
+          "lines": 100,
+          "points": 166,
+          "output_bytes": 6853
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6353,
+    "planned_lines": 100,
+    "continuation_dependencies": [
+      "R3-0435"
+    ],
+    "id": "R3-0436",
+    "predecessor": "R3-0435"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 863,
+      "lines": 16,
+      "points": 26,
+      "output_bytes": 943
+    },
+    "slices": [
+      {
+        "blob": "77471de1f6d0425be6dee829a598a0d711b02e85",
+        "ref": "dev",
+        "path": "tools/run_libc_comparison.py",
+        "start": 17647,
+        "end": 18510,
+        "blob_bytes": 18510,
+        "first_line": 284,
+        "last_line": 299,
+        "line_count": 16,
+        "workload": {
+          "bytes": 863,
+          "lines": 16,
+          "points": 26,
+          "output_bytes": 943
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 863,
+    "planned_lines": 16,
+    "continuation_dependencies": [
+      "R3-0436"
+    ],
+    "id": "R3-0437",
+    "predecessor": "R3-0436"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3952,
+      "lines": 84,
+      "points": 109,
+      "output_bytes": 4279
+    },
+    "slices": [
+      {
+        "blob": "cda4ba4c60ce2a0593226b665df9c99cb05800e5",
+        "ref": "dev",
+        "path": "tools/run_native_research_batch.py",
+        "start": 0,
+        "end": 3952,
+        "blob_bytes": 19709,
+        "first_line": 1,
+        "last_line": 84,
+        "line_count": 84,
+        "workload": {
+          "bytes": 3952,
+          "lines": 84,
+          "points": 109,
+          "output_bytes": 4279
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3952,
+    "planned_lines": 84,
+    "continuation_dependencies": [],
+    "id": "R3-0438",
+    "predecessor": "R3-0437"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5519,
+      "lines": 95,
+      "points": 154,
+      "output_bytes": 5979
+    },
+    "slices": [
+      {
+        "blob": "cda4ba4c60ce2a0593226b665df9c99cb05800e5",
+        "ref": "dev",
+        "path": "tools/run_native_research_batch.py",
+        "start": 3952,
+        "end": 9471,
+        "blob_bytes": 19709,
+        "first_line": 85,
+        "last_line": 179,
+        "line_count": 95,
+        "workload": {
+          "bytes": 5519,
+          "lines": 95,
+          "points": 154,
+          "output_bytes": 5979
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5519,
+    "planned_lines": 95,
+    "continuation_dependencies": [
+      "R3-0438"
+    ],
+    "id": "R3-0439",
+    "predecessor": "R3-0438"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4285,
+      "lines": 73,
+      "points": 116,
+      "output_bytes": 4650
+    },
+    "slices": [
+      {
+        "blob": "cda4ba4c60ce2a0593226b665df9c99cb05800e5",
+        "ref": "dev",
+        "path": "tools/run_native_research_batch.py",
+        "start": 9471,
+        "end": 13756,
+        "blob_bytes": 19709,
+        "first_line": 180,
+        "last_line": 252,
+        "line_count": 73,
+        "workload": {
+          "bytes": 4285,
+          "lines": 73,
+          "points": 116,
+          "output_bytes": 4650
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4285,
+    "planned_lines": 73,
+    "continuation_dependencies": [
+      "R3-0439"
+    ],
+    "id": "R3-0440",
+    "predecessor": "R3-0439"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5953,
+      "lines": 98,
+      "points": 162,
+      "output_bytes": 6443
+    },
+    "slices": [
+      {
+        "blob": "cda4ba4c60ce2a0593226b665df9c99cb05800e5",
+        "ref": "dev",
+        "path": "tools/run_native_research_batch.py",
+        "start": 13756,
+        "end": 19709,
+        "blob_bytes": 19709,
+        "first_line": 253,
+        "last_line": 350,
+        "line_count": 98,
+        "workload": {
+          "bytes": 5953,
+          "lines": 98,
+          "points": 162,
+          "output_bytes": 6443
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5953,
+    "planned_lines": 98,
+    "continuation_dependencies": [
+      "R3-0440"
+    ],
+    "id": "R3-0441",
+    "predecessor": "R3-0440"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3814,
+      "lines": 82,
+      "points": 111,
+      "output_bytes": 4133
+    },
+    "slices": [
+      {
+        "blob": "f17dc8328bba43ea5fe5b0a126084e81a897b9f1",
+        "ref": "dev",
+        "path": "tools/run_optimization_comparison.py",
+        "start": 0,
+        "end": 3814,
+        "blob_bytes": 18320,
+        "first_line": 1,
+        "last_line": 82,
+        "line_count": 82,
+        "workload": {
+          "bytes": 3814,
+          "lines": 82,
+          "points": 111,
+          "output_bytes": 4133
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3814,
+    "planned_lines": 82,
+    "continuation_dependencies": [],
+    "id": "R3-0442",
+    "predecessor": "R3-0441"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5462,
+      "lines": 99,
+      "points": 158,
+      "output_bytes": 5940
+    },
+    "slices": [
+      {
+        "blob": "f17dc8328bba43ea5fe5b0a126084e81a897b9f1",
+        "ref": "dev",
+        "path": "tools/run_optimization_comparison.py",
+        "start": 3814,
+        "end": 9276,
+        "blob_bytes": 18320,
+        "first_line": 83,
+        "last_line": 181,
+        "line_count": 99,
+        "workload": {
+          "bytes": 5462,
+          "lines": 99,
+          "points": 158,
+          "output_bytes": 5940
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5462,
+    "planned_lines": 99,
+    "continuation_dependencies": [
+      "R3-0442"
+    ],
+    "id": "R3-0443",
+    "predecessor": "R3-0442"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4346,
+      "lines": 69,
+      "points": 114,
+      "output_bytes": 4691
+    },
+    "slices": [
+      {
+        "blob": "f17dc8328bba43ea5fe5b0a126084e81a897b9f1",
+        "ref": "dev",
+        "path": "tools/run_optimization_comparison.py",
+        "start": 9276,
+        "end": 13622,
+        "blob_bytes": 18320,
+        "first_line": 182,
+        "last_line": 250,
+        "line_count": 69,
+        "workload": {
+          "bytes": 4346,
+          "lines": 69,
+          "points": 114,
+          "output_bytes": 4691
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4346,
+    "planned_lines": 69,
+    "continuation_dependencies": [
+      "R3-0443"
+    ],
+    "id": "R3-0444",
+    "predecessor": "R3-0443"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4698,
+      "lines": 79,
+      "points": 126,
+      "output_bytes": 5093
+    },
+    "slices": [
+      {
+        "blob": "f17dc8328bba43ea5fe5b0a126084e81a897b9f1",
+        "ref": "dev",
+        "path": "tools/run_optimization_comparison.py",
+        "start": 13622,
+        "end": 18320,
+        "blob_bytes": 18320,
+        "first_line": 251,
+        "last_line": 329,
+        "line_count": 79,
+        "workload": {
+          "bytes": 4698,
+          "lines": 79,
+          "points": 126,
+          "output_bytes": 5093
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4698,
+    "planned_lines": 79,
+    "continuation_dependencies": [
+      "R3-0444"
+    ],
+    "id": "R3-0445",
+    "predecessor": "R3-0444"
+  }
+]

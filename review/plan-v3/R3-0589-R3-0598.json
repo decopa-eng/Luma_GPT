@@ -1,0 +1,428 @@
+[
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5735,
+      "lines": 71,
+      "points": 190,
+      "output_bytes": 6090
+    },
+    "slices": [
+      {
+        "blob": "1d23685cab1f1a83529b27a416fd78051d47791e",
+        "ref": "dev",
+        "path": "firmware/main/tests/runtime_root_test.cpp",
+        "start": 35252,
+        "end": 40987,
+        "blob_bytes": 50286,
+        "first_line": 461,
+        "last_line": 531,
+        "line_count": 71,
+        "workload": {
+          "bytes": 5735,
+          "lines": 71,
+          "points": 190,
+          "output_bytes": 6090
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 8,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5735,
+    "planned_lines": 71,
+    "continuation_dependencies": [
+      "R3-0588"
+    ],
+    "id": "R3-0589",
+    "predecessor": "R3-0588"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5406,
+      "lines": 54,
+      "points": 185,
+      "output_bytes": 5676
+    },
+    "slices": [
+      {
+        "blob": "1d23685cab1f1a83529b27a416fd78051d47791e",
+        "ref": "dev",
+        "path": "firmware/main/tests/runtime_root_test.cpp",
+        "start": 40987,
+        "end": 46393,
+        "blob_bytes": 50286,
+        "first_line": 532,
+        "last_line": 585,
+        "line_count": 54,
+        "workload": {
+          "bytes": 5406,
+          "lines": 54,
+          "points": 185,
+          "output_bytes": 5676
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 9,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5406,
+    "planned_lines": 54,
+    "continuation_dependencies": [
+      "R3-0589"
+    ],
+    "id": "R3-0590",
+    "predecessor": "R3-0589"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3893,
+      "lines": 33,
+      "points": 136,
+      "output_bytes": 4058
+    },
+    "slices": [
+      {
+        "blob": "1d23685cab1f1a83529b27a416fd78051d47791e",
+        "ref": "dev",
+        "path": "firmware/main/tests/runtime_root_test.cpp",
+        "start": 46393,
+        "end": 50286,
+        "blob_bytes": 50286,
+        "first_line": 586,
+        "last_line": 618,
+        "line_count": 33,
+        "workload": {
+          "bytes": 3893,
+          "lines": 33,
+          "points": 136,
+          "output_bytes": 4058
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 10,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3893,
+    "planned_lines": 33,
+    "continuation_dependencies": [
+      "R3-0590"
+    ],
+    "id": "R3-0591",
+    "predecessor": "R3-0590"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4100,
+      "lines": 70,
+      "points": 148,
+      "output_bytes": 4371
+    },
+    "slices": [
+      {
+        "blob": "8ac4b187efe85059a8392ec9f3c55c21d779b367",
+        "ref": "dev",
+        "path": "firmware/main/tests/runtime_scheduler_test.cpp",
+        "start": 0,
+        "end": 4100,
+        "blob_bytes": 12315,
+        "first_line": 1,
+        "last_line": 70,
+        "line_count": 70,
+        "workload": {
+          "bytes": 4100,
+          "lines": 70,
+          "points": 148,
+          "output_bytes": 4371
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4100,
+    "planned_lines": 70,
+    "continuation_dependencies": [],
+    "id": "R3-0592",
+    "predecessor": "R3-0591"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4754,
+      "lines": 46,
+      "points": 185,
+      "output_bytes": 4955
+    },
+    "slices": [
+      {
+        "blob": "8ac4b187efe85059a8392ec9f3c55c21d779b367",
+        "ref": "dev",
+        "path": "firmware/main/tests/runtime_scheduler_test.cpp",
+        "start": 4100,
+        "end": 8854,
+        "blob_bytes": 12315,
+        "first_line": 71,
+        "last_line": 116,
+        "line_count": 46,
+        "workload": {
+          "bytes": 4754,
+          "lines": 46,
+          "points": 185,
+          "output_bytes": 4955
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4754,
+    "planned_lines": 46,
+    "continuation_dependencies": [
+      "R3-0592"
+    ],
+    "id": "R3-0593",
+    "predecessor": "R3-0592"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3461,
+      "lines": 32,
+      "points": 112,
+      "output_bytes": 3621
+    },
+    "slices": [
+      {
+        "blob": "8ac4b187efe85059a8392ec9f3c55c21d779b367",
+        "ref": "dev",
+        "path": "firmware/main/tests/runtime_scheduler_test.cpp",
+        "start": 8854,
+        "end": 12315,
+        "blob_bytes": 12315,
+        "first_line": 117,
+        "last_line": 148,
+        "line_count": 32,
+        "workload": {
+          "bytes": 3461,
+          "lines": 32,
+          "points": 112,
+          "output_bytes": 3621
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3461,
+    "planned_lines": 32,
+    "continuation_dependencies": [
+      "R3-0593"
+    ],
+    "id": "R3-0594",
+    "predecessor": "R3-0593"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3167,
+      "lines": 70,
+      "points": 120,
+      "output_bytes": 3438
+    },
+    "slices": [
+      {
+        "blob": "7acc56386e6f3c3b056169101c99bdadda4297ab",
+        "ref": "dev",
+        "path": "firmware/main/tests/scene_reference_commit_test.cpp",
+        "start": 0,
+        "end": 3167,
+        "blob_bytes": 25777,
+        "first_line": 1,
+        "last_line": 70,
+        "line_count": 70,
+        "workload": {
+          "bytes": 3167,
+          "lines": 70,
+          "points": 120,
+          "output_bytes": 3438
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 6,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3167,
+    "planned_lines": 70,
+    "continuation_dependencies": [],
+    "id": "R3-0595",
+    "predecessor": "R3-0594"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3692,
+      "lines": 59,
+      "points": 128,
+      "output_bytes": 3958
+    },
+    "slices": [
+      {
+        "blob": "7acc56386e6f3c3b056169101c99bdadda4297ab",
+        "ref": "dev",
+        "path": "firmware/main/tests/scene_reference_commit_test.cpp",
+        "start": 3167,
+        "end": 6859,
+        "blob_bytes": 25777,
+        "first_line": 71,
+        "last_line": 129,
+        "line_count": 59,
+        "workload": {
+          "bytes": 3692,
+          "lines": 59,
+          "points": 128,
+          "output_bytes": 3958
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 6,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3692,
+    "planned_lines": 59,
+    "continuation_dependencies": [
+      "R3-0595"
+    ],
+    "id": "R3-0596",
+    "predecessor": "R3-0595"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6436,
+      "lines": 73,
+      "points": 189,
+      "output_bytes": 6801
+    },
+    "slices": [
+      {
+        "blob": "7acc56386e6f3c3b056169101c99bdadda4297ab",
+        "ref": "dev",
+        "path": "firmware/main/tests/scene_reference_commit_test.cpp",
+        "start": 6859,
+        "end": 13295,
+        "blob_bytes": 25777,
+        "first_line": 130,
+        "last_line": 202,
+        "line_count": 73,
+        "workload": {
+          "bytes": 6436,
+          "lines": 73,
+          "points": 189,
+          "output_bytes": 6801
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 3,
+        "parts": 6,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6436,
+    "planned_lines": 73,
+    "continuation_dependencies": [
+      "R3-0596"
+    ],
+    "id": "R3-0597",
+    "predecessor": "R3-0596"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5399,
+      "lines": 66,
+      "points": 188,
+      "output_bytes": 5729
+    },
+    "slices": [
+      {
+        "blob": "7acc56386e6f3c3b056169101c99bdadda4297ab",
+        "ref": "dev",
+        "path": "firmware/main/tests/scene_reference_commit_test.cpp",
+        "start": 13295,
+        "end": 18694,
+        "blob_bytes": 25777,
+        "first_line": 203,
+        "last_line": 268,
+        "line_count": 66,
+        "workload": {
+          "bytes": 5399,
+          "lines": 66,
+          "points": 188,
+          "output_bytes": 5729
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 4,
+        "parts": 6,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5399,
+    "planned_lines": 66,
+    "continuation_dependencies": [
+      "R3-0597"
+    ],
+    "id": "R3-0598",
+    "predecessor": "R3-0597"
+  }
+]

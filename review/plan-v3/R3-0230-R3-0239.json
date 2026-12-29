@@ -1,0 +1,426 @@
+[
+  {
+    "phase": "03",
+    "group": "storage",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1202,
+      "lines": 24,
+      "points": 42,
+      "output_bytes": 1322
+    },
+    "slices": [
+      {
+        "blob": "37be70fdafdc9e16d62f4067c4d814a922f4228c",
+        "ref": "dev",
+        "path": "firmware/components/storage/include/luma/storage/preset_store.hpp",
+        "start": 9719,
+        "end": 10921,
+        "blob_bytes": 10921,
+        "first_line": 180,
+        "last_line": 203,
+        "line_count": 24,
+        "workload": {
+          "bytes": 1202,
+          "lines": 24,
+          "points": 42,
+          "output_bytes": 1322
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1202,
+    "planned_lines": 24,
+    "continuation_dependencies": [
+      "R3-0229"
+    ],
+    "id": "R3-0230",
+    "predecessor": "R3-0229"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3793,
+      "lines": 76,
+      "points": 125,
+      "output_bytes": 4088
+    },
+    "slices": [
+      {
+        "blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+        "start": 0,
+        "end": 3793,
+        "blob_bytes": 8940,
+        "first_line": 1,
+        "last_line": 76,
+        "line_count": 76,
+        "workload": {
+          "bytes": 3793,
+          "lines": 76,
+          "points": 125,
+          "output_bytes": 4088
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3793,
+    "planned_lines": 76,
+    "continuation_dependencies": [],
+    "id": "R3-0231",
+    "predecessor": "R3-0230"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3309,
+      "lines": 55,
+      "points": 131,
+      "output_bytes": 3561
+    },
+    "slices": [
+      {
+        "blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+        "start": 3793,
+        "end": 7102,
+        "blob_bytes": 8940,
+        "first_line": 77,
+        "last_line": 131,
+        "line_count": 55,
+        "workload": {
+          "bytes": 3309,
+          "lines": 55,
+          "points": 131,
+          "output_bytes": 3561
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3309,
+    "planned_lines": 55,
+    "continuation_dependencies": [
+      "R3-0231"
+    ],
+    "id": "R3-0232",
+    "predecessor": "R3-0231"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1838,
+      "lines": 30,
+      "points": 58,
+      "output_bytes": 1988
+    },
+    "slices": [
+      {
+        "blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+        "start": 7102,
+        "end": 8940,
+        "blob_bytes": 8940,
+        "first_line": 132,
+        "last_line": 161,
+        "line_count": 30,
+        "workload": {
+          "bytes": 1838,
+          "lines": 30,
+          "points": 58,
+          "output_bytes": 1988
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1838,
+    "planned_lines": 30,
+    "continuation_dependencies": [
+      "R3-0232"
+    ],
+    "id": "R3-0233",
+    "predecessor": "R3-0232"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4351,
+      "lines": 65,
+      "points": 141,
+      "output_bytes": 4602
+    },
+    "slices": [
+      {
+        "blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent_record.hpp",
+        "start": 0,
+        "end": 4351,
+        "blob_bytes": 4351,
+        "first_line": 1,
+        "last_line": 65,
+        "line_count": 65,
+        "workload": {
+          "bytes": 4351,
+          "lines": 65,
+          "points": 141,
+          "output_bytes": 4602
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4351,
+    "planned_lines": 65,
+    "continuation_dependencies": [],
+    "id": "R3-0234",
+    "predecessor": "R3-0233"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5255,
+      "lines": 96,
+      "points": 161,
+      "output_bytes": 5630
+    },
+    "slices": [
+      {
+        "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+        "start": 0,
+        "end": 5255,
+        "blob_bytes": 21165,
+        "first_line": 1,
+        "last_line": 96,
+        "line_count": 96,
+        "workload": {
+          "bytes": 5255,
+          "lines": 96,
+          "points": 161,
+          "output_bytes": 5630
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5255,
+    "planned_lines": 96,
+    "continuation_dependencies": [],
+    "id": "R3-0235",
+    "predecessor": "R3-0234"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4438,
+      "lines": 57,
+      "points": 179,
+      "output_bytes": 4720
+    },
+    "slices": [
+      {
+        "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+        "start": 5255,
+        "end": 9693,
+        "blob_bytes": 21165,
+        "first_line": 97,
+        "last_line": 153,
+        "line_count": 57,
+        "workload": {
+          "bytes": 4438,
+          "lines": 57,
+          "points": 179,
+          "output_bytes": 4720
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4438,
+    "planned_lines": 57,
+    "continuation_dependencies": [
+      "R3-0235"
+    ],
+    "id": "R3-0236",
+    "predecessor": "R3-0235"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3869,
+      "lines": 55,
+      "points": 139,
+      "output_bytes": 4144
+    },
+    "slices": [
+      {
+        "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+        "start": 9693,
+        "end": 13562,
+        "blob_bytes": 21165,
+        "first_line": 154,
+        "last_line": 208,
+        "line_count": 55,
+        "workload": {
+          "bytes": 3869,
+          "lines": 55,
+          "points": 139,
+          "output_bytes": 4144
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3869,
+    "planned_lines": 55,
+    "continuation_dependencies": [
+      "R3-0236"
+    ],
+    "id": "R3-0237",
+    "predecessor": "R3-0236"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5187,
+      "lines": 64,
+      "points": 176,
+      "output_bytes": 5507
+    },
+    "slices": [
+      {
+        "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+        "start": 13562,
+        "end": 18749,
+        "blob_bytes": 21165,
+        "first_line": 209,
+        "last_line": 272,
+        "line_count": 64,
+        "workload": {
+          "bytes": 5187,
+          "lines": 64,
+          "points": 176,
+          "output_bytes": 5507
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 4,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5187,
+    "planned_lines": 64,
+    "continuation_dependencies": [
+      "R3-0237"
+    ],
+    "id": "R3-0238",
+    "predecessor": "R3-0237"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2416,
+      "lines": 42,
+      "points": 113,
+      "output_bytes": 2626
+    },
+    "slices": [
+      {
+        "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+        "start": 18749,
+        "end": 21165,
+        "blob_bytes": 21165,
+        "first_line": 273,
+        "last_line": 314,
+        "line_count": 42,
+        "workload": {
+          "bytes": 2416,
+          "lines": 42,
+          "points": 113,
+          "output_bytes": 2626
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 5,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2416,
+    "planned_lines": 42,
+    "continuation_dependencies": [
+      "R3-0238"
+    ],
+    "id": "R3-0239",
+    "predecessor": "R3-0238"
+  }
+]

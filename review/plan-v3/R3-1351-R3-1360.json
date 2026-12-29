@@ -1,0 +1,438 @@
+[
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3531,
+      "lines": 60,
+      "points": 120,
+      "output_bytes": 3762
+    },
+    "slices": [
+      {
+        "blob": "078d1684b239e801836b6b5a4f22fe245747173d",
+        "ref": "validation",
+        "path": "tests/unit/test_mqtt_refresh_root_mutants.py",
+        "start": 0,
+        "end": 3531,
+        "blob_bytes": 3531,
+        "first_line": 1,
+        "last_line": 60,
+        "line_count": 60,
+        "workload": {
+          "bytes": 3531,
+          "lines": 60,
+          "points": 120,
+          "output_bytes": 3762
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3531,
+    "planned_lines": 60,
+    "continuation_dependencies": [],
+    "id": "R3-1351",
+    "predecessor": "R3-1350"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3136,
+      "lines": 51,
+      "points": 115,
+      "output_bytes": 3331
+    },
+    "slices": [
+      {
+        "blob": "e16b630f25ef597e6465d2dac84833ba8979431e",
+        "ref": "validation",
+        "path": "tests/unit/test_mqtt_repair_root_mutants.py",
+        "start": 0,
+        "end": 3136,
+        "blob_bytes": 3136,
+        "first_line": 1,
+        "last_line": 51,
+        "line_count": 51,
+        "workload": {
+          "bytes": 3136,
+          "lines": 51,
+          "points": 115,
+          "output_bytes": 3331
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3136,
+    "planned_lines": 51,
+    "continuation_dependencies": [],
+    "id": "R3-1352",
+    "predecessor": "R3-1351"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5247,
+      "lines": 89,
+      "points": 175,
+      "output_bytes": 5585
+    },
+    "slices": [
+      {
+        "blob": "03a041a9af7c742ec4c2bb08771b7ba6122f13f4",
+        "ref": "validation",
+        "path": "tests/unit/test_mqtt_startup_root_mutants.py",
+        "start": 0,
+        "end": 2691,
+        "blob_bytes": 2691,
+        "first_line": 1,
+        "last_line": 43,
+        "line_count": 43,
+        "workload": {
+          "bytes": 2691,
+          "lines": 43,
+          "points": 90,
+          "output_bytes": 2854
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "68b3414f40919efd56124617d8db4d371c469d6d",
+        "ref": "validation",
+        "path": "tests/unit/test_output_coordinator_mutants.py",
+        "start": 0,
+        "end": 2556,
+        "blob_bytes": 2556,
+        "first_line": 1,
+        "last_line": 46,
+        "line_count": 46,
+        "workload": {
+          "bytes": 2556,
+          "lines": 46,
+          "points": 85,
+          "output_bytes": 2731
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5247,
+    "planned_lines": 89,
+    "continuation_dependencies": [],
+    "id": "R3-1353",
+    "predecessor": "R3-1352"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4696,
+      "lines": 59,
+      "points": 145,
+      "output_bytes": 4923
+    },
+    "slices": [
+      {
+        "blob": "64151fe78a04a74fe6a53ff6c05411c7240ffcc3",
+        "ref": "validation",
+        "path": "tests/unit/test_runtime_root_mutants.py",
+        "start": 0,
+        "end": 4696,
+        "blob_bytes": 4696,
+        "first_line": 1,
+        "last_line": 59,
+        "line_count": 59,
+        "workload": {
+          "bytes": 4696,
+          "lines": 59,
+          "points": 145,
+          "output_bytes": 4923
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4696,
+    "planned_lines": 59,
+    "continuation_dependencies": [],
+    "id": "R3-1354",
+    "predecessor": "R3-1353"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2316,
+      "lines": 44,
+      "points": 82,
+      "output_bytes": 2483
+    },
+    "slices": [
+      {
+        "blob": "a8c3595cd918c5b9e20a3a520215515e9ff52429",
+        "ref": "validation",
+        "path": "tests/unit/test_virtual_board_mutants.py",
+        "start": 0,
+        "end": 2316,
+        "blob_bytes": 2316,
+        "first_line": 1,
+        "last_line": 44,
+        "line_count": 44,
+        "workload": {
+          "bytes": 2316,
+          "lines": 44,
+          "points": 82,
+          "output_bytes": 2483
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2316,
+    "planned_lines": 44,
+    "continuation_dependencies": [],
+    "id": "R3-1355",
+    "predecessor": "R3-1354"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3450,
+      "lines": 54,
+      "points": 147,
+      "output_bytes": 3657
+    },
+    "slices": [
+      {
+        "blob": "9e21459d861707ca7ab6b30fbce1f186ce7aec9e",
+        "ref": "validation",
+        "path": "tests/unit/virtual_board_test.cpp",
+        "start": 0,
+        "end": 3450,
+        "blob_bytes": 3450,
+        "first_line": 1,
+        "last_line": 54,
+        "line_count": 54,
+        "workload": {
+          "bytes": 3450,
+          "lines": 54,
+          "points": 147,
+          "output_bytes": 3657
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3450,
+    "planned_lines": 54,
+    "continuation_dependencies": [],
+    "id": "R3-1356",
+    "predecessor": "R3-1355"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3720,
+      "lines": 66,
+      "points": 99,
+      "output_bytes": 3975
+    },
+    "slices": [
+      {
+        "blob": "081a8c204c3abab90ad2af07c175503c77e5712f",
+        "ref": "validation",
+        "path": "tools/architecture_guard/test_host_includes.py",
+        "start": 0,
+        "end": 3720,
+        "blob_bytes": 3720,
+        "first_line": 1,
+        "last_line": 66,
+        "line_count": 66,
+        "workload": {
+          "bytes": 3720,
+          "lines": 66,
+          "points": 99,
+          "output_bytes": 3975
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3720,
+    "planned_lines": 66,
+    "continuation_dependencies": [],
+    "id": "R3-1357",
+    "predecessor": "R3-1356"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2774,
+      "lines": 84,
+      "points": 112,
+      "output_bytes": 3101
+    },
+    "slices": [
+      {
+        "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+        "ref": "validation",
+        "path": "tools/audit_qualification.py",
+        "start": 0,
+        "end": 2774,
+        "blob_bytes": 20353,
+        "first_line": 1,
+        "last_line": 84,
+        "line_count": 84,
+        "workload": {
+          "bytes": 2774,
+          "lines": 84,
+          "points": 112,
+          "output_bytes": 3101
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2774,
+    "planned_lines": 84,
+    "continuation_dependencies": [],
+    "id": "R3-1358",
+    "predecessor": "R3-1357"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5797,
+      "lines": 95,
+      "points": 167,
+      "output_bytes": 6257
+    },
+    "slices": [
+      {
+        "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+        "ref": "validation",
+        "path": "tools/audit_qualification.py",
+        "start": 2774,
+        "end": 8571,
+        "blob_bytes": 20353,
+        "first_line": 85,
+        "last_line": 179,
+        "line_count": 95,
+        "workload": {
+          "bytes": 5797,
+          "lines": 95,
+          "points": 167,
+          "output_bytes": 6257
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5797,
+    "planned_lines": 95,
+    "continuation_dependencies": [
+      "R3-1358"
+    ],
+    "id": "R3-1359",
+    "predecessor": "R3-1358"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4534,
+      "lines": 83,
+      "points": 147,
+      "output_bytes": 4949
+    },
+    "slices": [
+      {
+        "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+        "ref": "validation",
+        "path": "tools/audit_qualification.py",
+        "start": 8571,
+        "end": 13105,
+        "blob_bytes": 20353,
+        "first_line": 180,
+        "last_line": 262,
+        "line_count": 83,
+        "workload": {
+          "bytes": 4534,
+          "lines": 83,
+          "points": 147,
+          "output_bytes": 4949
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4534,
+    "planned_lines": 83,
+    "continuation_dependencies": [
+      "R3-1359"
+    ],
+    "id": "R3-1360",
+    "predecessor": "R3-1359"
+  }
+]

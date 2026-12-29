@@ -1,0 +1,404 @@
+[
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2474,
+      "lines": 46,
+      "points": 113,
+      "output_bytes": 2649
+    },
+    "slices": [
+      {
+        "blob": "5ac9088eb22236b0995ff26fa876d2375c272748",
+        "ref": "dev",
+        "path": "tests/unit/virtual_clock_test.cpp",
+        "start": 0,
+        "end": 2474,
+        "blob_bytes": 2474,
+        "first_line": 1,
+        "last_line": 46,
+        "line_count": 46,
+        "workload": {
+          "bytes": 2474,
+          "lines": 46,
+          "points": 113,
+          "output_bytes": 2649
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2474,
+    "planned_lines": 46,
+    "continuation_dependencies": [],
+    "id": "R3-0879",
+    "predecessor": "R3-0878"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4563,
+      "lines": 76,
+      "points": 188,
+      "output_bytes": 4858
+    },
+    "slices": [
+      {
+        "blob": "4c70a50309b2442422082a5b8f7a0993503c50bc",
+        "ref": "dev",
+        "path": "tests/unit/virtual_led_test.cpp",
+        "start": 0,
+        "end": 4563,
+        "blob_bytes": 4854,
+        "first_line": 1,
+        "last_line": 76,
+        "line_count": 76,
+        "workload": {
+          "bytes": 4563,
+          "lines": 76,
+          "points": 188,
+          "output_bytes": 4858
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4563,
+    "planned_lines": 76,
+    "continuation_dependencies": [],
+    "id": "R3-0880",
+    "predecessor": "R3-0879"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 291,
+      "lines": 4,
+      "points": 15,
+      "output_bytes": 307
+    },
+    "slices": [
+      {
+        "blob": "4c70a50309b2442422082a5b8f7a0993503c50bc",
+        "ref": "dev",
+        "path": "tests/unit/virtual_led_test.cpp",
+        "start": 4563,
+        "end": 4854,
+        "blob_bytes": 4854,
+        "first_line": 77,
+        "last_line": 80,
+        "line_count": 4,
+        "workload": {
+          "bytes": 291,
+          "lines": 4,
+          "points": 15,
+          "output_bytes": 307
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 291,
+    "planned_lines": 4,
+    "continuation_dependencies": [
+      "R3-0880"
+    ],
+    "id": "R3-0881",
+    "predecessor": "R3-0880"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4205,
+      "lines": 70,
+      "points": 188,
+      "output_bytes": 4476
+    },
+    "slices": [
+      {
+        "blob": "21f850b15548360d9a8361c7b28f1e0e4d1fde66",
+        "ref": "dev",
+        "path": "tests/unit/virtual_microphone_test.cpp",
+        "start": 0,
+        "end": 4205,
+        "blob_bytes": 4205,
+        "first_line": 1,
+        "last_line": 70,
+        "line_count": 70,
+        "workload": {
+          "bytes": 4205,
+          "lines": 70,
+          "points": 188,
+          "output_bytes": 4476
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4205,
+    "planned_lines": 70,
+    "continuation_dependencies": [],
+    "id": "R3-0882",
+    "predecessor": "R3-0881"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4406,
+      "lines": 70,
+      "points": 184,
+      "output_bytes": 4677
+    },
+    "slices": [
+      {
+        "blob": "e6c92074b8fdc917d74d2d1ca8474323030f34ee",
+        "ref": "dev",
+        "path": "tests/unit/virtual_network_test.cpp",
+        "start": 0,
+        "end": 4406,
+        "blob_bytes": 5418,
+        "first_line": 1,
+        "last_line": 70,
+        "line_count": 70,
+        "workload": {
+          "bytes": 4406,
+          "lines": 70,
+          "points": 184,
+          "output_bytes": 4677
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4406,
+    "planned_lines": 70,
+    "continuation_dependencies": [],
+    "id": "R3-0883",
+    "predecessor": "R3-0882"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1012,
+      "lines": 15,
+      "points": 42,
+      "output_bytes": 1072
+    },
+    "slices": [
+      {
+        "blob": "e6c92074b8fdc917d74d2d1ca8474323030f34ee",
+        "ref": "dev",
+        "path": "tests/unit/virtual_network_test.cpp",
+        "start": 4406,
+        "end": 5418,
+        "blob_bytes": 5418,
+        "first_line": 71,
+        "last_line": 85,
+        "line_count": 15,
+        "workload": {
+          "bytes": 1012,
+          "lines": 15,
+          "points": 42,
+          "output_bytes": 1072
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1012,
+    "planned_lines": 15,
+    "continuation_dependencies": [
+      "R3-0883"
+    ],
+    "id": "R3-0884",
+    "predecessor": "R3-0883"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3830,
+      "lines": 66,
+      "points": 135,
+      "output_bytes": 4085
+    },
+    "slices": [
+      {
+        "blob": "74d573bb3dc07d9890fbcf1dbb3cbc8742f3769c",
+        "ref": "dev",
+        "path": "tests/unit/virtual_storage_test.cpp",
+        "start": 0,
+        "end": 3830,
+        "blob_bytes": 3830,
+        "first_line": 1,
+        "last_line": 66,
+        "line_count": 66,
+        "workload": {
+          "bytes": 3830,
+          "lines": 66,
+          "points": 135,
+          "output_bytes": 4085
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3830,
+    "planned_lines": 66,
+    "continuation_dependencies": [],
+    "id": "R3-0885",
+    "predecessor": "R3-0884"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4283,
+      "lines": 82,
+      "points": 156,
+      "output_bytes": 4602
+    },
+    "slices": [
+      {
+        "blob": "8e4e64e7c5ec30ad63660e9ca15e951dbdafa1c6",
+        "ref": "dev",
+        "path": "tests/unit/ws2812_wire_test.cpp",
+        "start": 0,
+        "end": 4283,
+        "blob_bytes": 6879,
+        "first_line": 1,
+        "last_line": 82,
+        "line_count": 82,
+        "workload": {
+          "bytes": 4283,
+          "lines": 82,
+          "points": 156,
+          "output_bytes": 4602
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4283,
+    "planned_lines": 82,
+    "continuation_dependencies": [],
+    "id": "R3-0886",
+    "predecessor": "R3-0885"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2596,
+      "lines": 36,
+      "points": 89,
+      "output_bytes": 2759
+    },
+    "slices": [
+      {
+        "blob": "8e4e64e7c5ec30ad63660e9ca15e951dbdafa1c6",
+        "ref": "dev",
+        "path": "tests/unit/ws2812_wire_test.cpp",
+        "start": 4283,
+        "end": 6879,
+        "blob_bytes": 6879,
+        "first_line": 83,
+        "last_line": 118,
+        "line_count": 36,
+        "workload": {
+          "bytes": 2596,
+          "lines": 36,
+          "points": 89,
+          "output_bytes": 2759
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2596,
+    "planned_lines": 36,
+    "continuation_dependencies": [
+      "R3-0886"
+    ],
+    "id": "R3-0887",
+    "predecessor": "R3-0886"
+  },
+  {
+    "phase": "06",
+    "group": "phase-gate",
+    "profile": "gate",
+    "kind": "GATE",
+    "planned_bytes": 0,
+    "planned_lines": 0,
+    "workload": {
+      "bytes": 0,
+      "lines": 0,
+      "points": 0,
+      "output_bytes": 0
+    },
+    "slices": [],
+    "continuation_dependencies": [],
+    "input_read_packages": 429,
+    "checks": [
+      "Exact coverage, ordered completion ledger and record hashes.",
+      "Verify phase ledger prefix, exact record blob hashes, package/range/line/byte totals and no omitted work",
+      "Test entrypoints and source contracts, positive/negative/mutation coverage",
+      "Duplicate/skip/oracle risk and test NOT_RUN versus historical evidence",
+      "Record actionable open items, owners/target package or explicit blocker; test status and next pointer",
+      "Use incremental bounded rollups; no source reread. P05/P06 must define output and rollup contracts before P10 freeze."
+    ],
+    "id": "R3-0888",
+    "predecessor": "R3-0887"
+  }
+]

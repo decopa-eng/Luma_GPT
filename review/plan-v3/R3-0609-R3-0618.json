@@ -1,0 +1,438 @@
+[
+  {
+    "phase": "06",
+    "group": "simulator/include",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4388,
+      "lines": 100,
+      "points": 173,
+      "output_bytes": 4780
+    },
+    "slices": [
+      {
+        "blob": "44e993e4eecaf45c59ef64cd0f0b5ad113943b14",
+        "ref": "dev",
+        "path": "simulator/include/luma/simulator/virtual_network.hpp",
+        "start": 0,
+        "end": 4388,
+        "blob_bytes": 5258,
+        "first_line": 1,
+        "last_line": 100,
+        "line_count": 100,
+        "workload": {
+          "bytes": 4388,
+          "lines": 100,
+          "points": 173,
+          "output_bytes": 4780
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4388,
+    "planned_lines": 100,
+    "continuation_dependencies": [],
+    "id": "R3-0609",
+    "predecessor": "R3-0608"
+  },
+  {
+    "phase": "06",
+    "group": "simulator/include",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 870,
+      "lines": 22,
+      "points": 32,
+      "output_bytes": 980
+    },
+    "slices": [
+      {
+        "blob": "44e993e4eecaf45c59ef64cd0f0b5ad113943b14",
+        "ref": "dev",
+        "path": "simulator/include/luma/simulator/virtual_network.hpp",
+        "start": 4388,
+        "end": 5258,
+        "blob_bytes": 5258,
+        "first_line": 101,
+        "last_line": 122,
+        "line_count": 22,
+        "workload": {
+          "bytes": 870,
+          "lines": 22,
+          "points": 32,
+          "output_bytes": 980
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 870,
+    "planned_lines": 22,
+    "continuation_dependencies": [
+      "R3-0609"
+    ],
+    "id": "R3-0610",
+    "predecessor": "R3-0609"
+  },
+  {
+    "phase": "06",
+    "group": "simulator/include",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3789,
+      "lines": 74,
+      "points": 130,
+      "output_bytes": 4076
+    },
+    "slices": [
+      {
+        "blob": "d3ba742ca84dbb4854212b75687d5a1eea17fffc",
+        "ref": "dev",
+        "path": "simulator/include/luma/simulator/virtual_storage.hpp",
+        "start": 0,
+        "end": 3789,
+        "blob_bytes": 3789,
+        "first_line": 1,
+        "last_line": 74,
+        "line_count": 74,
+        "workload": {
+          "bytes": 3789,
+          "lines": 74,
+          "points": 130,
+          "output_bytes": 4076
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3789,
+    "planned_lines": 74,
+    "continuation_dependencies": [],
+    "id": "R3-0611",
+    "predecessor": "R3-0610"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5380,
+      "lines": 91,
+      "points": 159,
+      "output_bytes": 5726
+    },
+    "slices": [
+      {
+        "blob": "e9efacce27b98a11eecbbbee403cea076394233d",
+        "ref": "dev",
+        "path": "tests/qualification/CMakeLists.txt",
+        "start": 0,
+        "end": 3686,
+        "blob_bytes": 3686,
+        "first_line": 1,
+        "last_line": 47,
+        "line_count": 47,
+        "workload": {
+          "bytes": 3686,
+          "lines": 47,
+          "points": 90,
+          "output_bytes": 3865
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "75ffa4b2298f301c24e44fc08562607afcaeae76",
+        "ref": "dev",
+        "path": "tests/qualification/reference_oracle.py",
+        "start": 0,
+        "end": 1694,
+        "blob_bytes": 1694,
+        "first_line": 1,
+        "last_line": 44,
+        "line_count": 44,
+        "workload": {
+          "bytes": 1694,
+          "lines": 44,
+          "points": 69,
+          "output_bytes": 1861
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5380,
+    "planned_lines": 91,
+    "continuation_dependencies": [],
+    "id": "R3-0612",
+    "predecessor": "R3-0611"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4607,
+      "lines": 92,
+      "points": 145,
+      "output_bytes": 4966
+    },
+    "slices": [
+      {
+        "blob": "62f26afa6ea2fc5d9a0a355bad69c7948751453d",
+        "ref": "dev",
+        "path": "tests/qualification/test_analyze_ev133_reproducibility.py",
+        "start": 0,
+        "end": 4607,
+        "blob_bytes": 11034,
+        "first_line": 1,
+        "last_line": 92,
+        "line_count": 92,
+        "workload": {
+          "bytes": 4607,
+          "lines": 92,
+          "points": 145,
+          "output_bytes": 4966
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4607,
+    "planned_lines": 92,
+    "continuation_dependencies": [],
+    "id": "R3-0613",
+    "predecessor": "R3-0612"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6427,
+      "lines": 95,
+      "points": 169,
+      "output_bytes": 6895
+    },
+    "slices": [
+      {
+        "blob": "62f26afa6ea2fc5d9a0a355bad69c7948751453d",
+        "ref": "dev",
+        "path": "tests/qualification/test_analyze_ev133_reproducibility.py",
+        "start": 4607,
+        "end": 11034,
+        "blob_bytes": 11034,
+        "first_line": 93,
+        "last_line": 187,
+        "line_count": 95,
+        "workload": {
+          "bytes": 6427,
+          "lines": 95,
+          "points": 169,
+          "output_bytes": 6895
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6427,
+    "planned_lines": 95,
+    "continuation_dependencies": [
+      "R3-0613"
+    ],
+    "id": "R3-0614",
+    "predecessor": "R3-0613"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4159,
+      "lines": 59,
+      "points": 137,
+      "output_bytes": 4386
+    },
+    "slices": [
+      {
+        "blob": "3dffdb2d1f9ebfe9e4b981d81ad21dc1cfd9d9c1",
+        "ref": "dev",
+        "path": "tests/qualification/test_audit_mutants.py",
+        "start": 0,
+        "end": 4159,
+        "blob_bytes": 4159,
+        "first_line": 1,
+        "last_line": 59,
+        "line_count": 59,
+        "workload": {
+          "bytes": 4159,
+          "lines": 59,
+          "points": 137,
+          "output_bytes": 4386
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4159,
+    "planned_lines": 59,
+    "continuation_dependencies": [],
+    "id": "R3-0615",
+    "predecessor": "R3-0614"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5379,
+      "lines": 63,
+      "points": 122,
+      "output_bytes": 5622
+    },
+    "slices": [
+      {
+        "blob": "99f9ffbf49081cc7f6ae22cc710648b76f661871",
+        "ref": "dev",
+        "path": "tests/qualification/test_build_boundary.py",
+        "start": 0,
+        "end": 5379,
+        "blob_bytes": 5379,
+        "first_line": 1,
+        "last_line": 63,
+        "line_count": 63,
+        "workload": {
+          "bytes": 5379,
+          "lines": 63,
+          "points": 122,
+          "output_bytes": 5622
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5379,
+    "planned_lines": 63,
+    "continuation_dependencies": [],
+    "id": "R3-0616",
+    "predecessor": "R3-0615"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2528,
+      "lines": 40,
+      "points": 74,
+      "output_bytes": 2679
+    },
+    "slices": [
+      {
+        "blob": "97090d01c40e527ccf2545ff5ed962cb9ae27585",
+        "ref": "dev",
+        "path": "tests/qualification/test_core_mutants.py",
+        "start": 0,
+        "end": 2528,
+        "blob_bytes": 2528,
+        "first_line": 1,
+        "last_line": 40,
+        "line_count": 40,
+        "workload": {
+          "bytes": 2528,
+          "lines": 40,
+          "points": 74,
+          "output_bytes": 2679
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2528,
+    "planned_lines": 40,
+    "continuation_dependencies": [],
+    "id": "R3-0617",
+    "predecessor": "R3-0616"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6011,
+      "lines": 96,
+      "points": 169,
+      "output_bytes": 6386
+    },
+    "slices": [
+      {
+        "blob": "9cea1450c56733dafb64ff893d003fff34cb072b",
+        "ref": "dev",
+        "path": "tests/qualification/test_dsp_optimization_research_batch.py",
+        "start": 0,
+        "end": 6011,
+        "blob_bytes": 17325,
+        "first_line": 1,
+        "last_line": 96,
+        "line_count": 96,
+        "workload": {
+          "bytes": 6011,
+          "lines": 96,
+          "points": 169,
+          "output_bytes": 6386
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6011,
+    "planned_lines": 96,
+    "continuation_dependencies": [],
+    "id": "R3-0618",
+    "predecessor": "R3-0617"
+  }
+]

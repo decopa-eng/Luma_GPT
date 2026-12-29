@@ -1,0 +1,424 @@
+[
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1758,
+      "lines": 21,
+      "points": 58,
+      "output_bytes": 1863
+    },
+    "slices": [
+      {
+        "blob": "0ff0f4baa9471d6205c4848221f15987fd6a664a",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_initial_publication_test.cpp",
+        "start": 16015,
+        "end": 17773,
+        "blob_bytes": 17773,
+        "first_line": 205,
+        "last_line": 225,
+        "line_count": 21,
+        "workload": {
+          "bytes": 1758,
+          "lines": 21,
+          "points": 58,
+          "output_bytes": 1863
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1758,
+    "planned_lines": 21,
+    "continuation_dependencies": [
+      "R3-0508"
+    ],
+    "id": "R3-0509",
+    "predecessor": "R3-0508"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3689,
+      "lines": 54,
+      "points": 122,
+      "output_bytes": 3896
+    },
+    "slices": [
+      {
+        "blob": "2f708680b77b217e528449a136451ebdbc3d1946",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_light_fragments_test.cpp",
+        "start": 0,
+        "end": 3689,
+        "blob_bytes": 11058,
+        "first_line": 1,
+        "last_line": 54,
+        "line_count": 54,
+        "workload": {
+          "bytes": 3689,
+          "lines": 54,
+          "points": 122,
+          "output_bytes": 3896
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3689,
+    "planned_lines": 54,
+    "continuation_dependencies": [],
+    "id": "R3-0510",
+    "predecessor": "R3-0509"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4938,
+      "lines": 53,
+      "points": 186,
+      "output_bytes": 5158
+    },
+    "slices": [
+      {
+        "blob": "2f708680b77b217e528449a136451ebdbc3d1946",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_light_fragments_test.cpp",
+        "start": 3689,
+        "end": 8627,
+        "blob_bytes": 11058,
+        "first_line": 55,
+        "last_line": 107,
+        "line_count": 53,
+        "workload": {
+          "bytes": 4938,
+          "lines": 53,
+          "points": 186,
+          "output_bytes": 5158
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4938,
+    "planned_lines": 53,
+    "continuation_dependencies": [
+      "R3-0510"
+    ],
+    "id": "R3-0511",
+    "predecessor": "R3-0510"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2431,
+      "lines": 29,
+      "points": 85,
+      "output_bytes": 2576
+    },
+    "slices": [
+      {
+        "blob": "2f708680b77b217e528449a136451ebdbc3d1946",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_light_fragments_test.cpp",
+        "start": 8627,
+        "end": 11058,
+        "blob_bytes": 11058,
+        "first_line": 108,
+        "last_line": 136,
+        "line_count": 29,
+        "workload": {
+          "bytes": 2431,
+          "lines": 29,
+          "points": 85,
+          "output_bytes": 2576
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2431,
+    "planned_lines": 29,
+    "continuation_dependencies": [
+      "R3-0511"
+    ],
+    "id": "R3-0512",
+    "predecessor": "R3-0511"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5347,
+      "lines": 79,
+      "points": 161,
+      "output_bytes": 5654
+    },
+    "slices": [
+      {
+        "blob": "a9bf2500dc267056aa5df2f0bc9f211df0d83a7b",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_light_ingress_test.cpp",
+        "start": 0,
+        "end": 5347,
+        "blob_bytes": 13358,
+        "first_line": 1,
+        "last_line": 79,
+        "line_count": 79,
+        "workload": {
+          "bytes": 5347,
+          "lines": 79,
+          "points": 161,
+          "output_bytes": 5654
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5347,
+    "planned_lines": 79,
+    "continuation_dependencies": [],
+    "id": "R3-0513",
+    "predecessor": "R3-0512"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5556,
+      "lines": 45,
+      "points": 190,
+      "output_bytes": 5761
+    },
+    "slices": [
+      {
+        "blob": "a9bf2500dc267056aa5df2f0bc9f211df0d83a7b",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_light_ingress_test.cpp",
+        "start": 5347,
+        "end": 10903,
+        "blob_bytes": 13358,
+        "first_line": 80,
+        "last_line": 124,
+        "line_count": 45,
+        "workload": {
+          "bytes": 5556,
+          "lines": 45,
+          "points": 190,
+          "output_bytes": 5761
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5556,
+    "planned_lines": 45,
+    "continuation_dependencies": [
+      "R3-0513"
+    ],
+    "id": "R3-0514",
+    "predecessor": "R3-0513"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2455,
+      "lines": 22,
+      "points": 84,
+      "output_bytes": 2565
+    },
+    "slices": [
+      {
+        "blob": "a9bf2500dc267056aa5df2f0bc9f211df0d83a7b",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_light_ingress_test.cpp",
+        "start": 10903,
+        "end": 13358,
+        "blob_bytes": 13358,
+        "first_line": 125,
+        "last_line": 146,
+        "line_count": 22,
+        "workload": {
+          "bytes": 2455,
+          "lines": 22,
+          "points": 84,
+          "output_bytes": 2565
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2455,
+    "planned_lines": 22,
+    "continuation_dependencies": [
+      "R3-0514"
+    ],
+    "id": "R3-0515",
+    "predecessor": "R3-0514"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3213,
+      "lines": 64,
+      "points": 134,
+      "output_bytes": 3460
+    },
+    "slices": [
+      {
+        "blob": "c61b65712d7b91df5fd1ecb06e5ebddf3d0e408e",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_native_birth_failure_test.cpp",
+        "start": 0,
+        "end": 3213,
+        "blob_bytes": 6045,
+        "first_line": 1,
+        "last_line": 64,
+        "line_count": 64,
+        "workload": {
+          "bytes": 3213,
+          "lines": 64,
+          "points": 134,
+          "output_bytes": 3460
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3213,
+    "planned_lines": 64,
+    "continuation_dependencies": [],
+    "id": "R3-0516",
+    "predecessor": "R3-0515"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2832,
+      "lines": 46,
+      "points": 141,
+      "output_bytes": 3027
+    },
+    "slices": [
+      {
+        "blob": "c61b65712d7b91df5fd1ecb06e5ebddf3d0e408e",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_native_birth_failure_test.cpp",
+        "start": 3213,
+        "end": 6045,
+        "blob_bytes": 6045,
+        "first_line": 65,
+        "last_line": 110,
+        "line_count": 46,
+        "workload": {
+          "bytes": 2832,
+          "lines": 46,
+          "points": 141,
+          "output_bytes": 3027
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2832,
+    "planned_lines": 46,
+    "continuation_dependencies": [
+      "R3-0516"
+    ],
+    "id": "R3-0517",
+    "predecessor": "R3-0516"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4865,
+      "lines": 96,
+      "points": 158,
+      "output_bytes": 5240
+    },
+    "slices": [
+      {
+        "blob": "626a2252ded753fa5db80b8023ced32ac0a12090",
+        "ref": "dev",
+        "path": "firmware/main/tests/mqtt_native_callback_reentrancy_test.cpp",
+        "start": 0,
+        "end": 4865,
+        "blob_bytes": 19423,
+        "first_line": 1,
+        "last_line": 96,
+        "line_count": 96,
+        "workload": {
+          "bytes": 4865,
+          "lines": 96,
+          "points": 158,
+          "output_bytes": 5240
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4865,
+    "planned_lines": 96,
+    "continuation_dependencies": [],
+    "id": "R3-0518",
+    "predecessor": "R3-0517"
+  }
+]

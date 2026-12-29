@@ -1,0 +1,424 @@
+[
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2515,
+      "lines": 55,
+      "points": 79,
+      "output_bytes": 2790
+    },
+    "slices": [
+      {
+        "blob": "056827cfa7721f086ed6266bd9df17464c6cf40f",
+        "ref": "dev",
+        "path": "tests/qualification/test_esp_dsp_spectral.py",
+        "start": 4792,
+        "end": 7307,
+        "blob_bytes": 7307,
+        "first_line": 100,
+        "last_line": 154,
+        "line_count": 55,
+        "workload": {
+          "bytes": 2515,
+          "lines": 55,
+          "points": 79,
+          "output_bytes": 2790
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2515,
+    "planned_lines": 55,
+    "continuation_dependencies": [
+      "R3-0628"
+    ],
+    "id": "R3-0629",
+    "predecessor": "R3-0628"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4896,
+      "lines": 93,
+      "points": 150,
+      "output_bytes": 5259
+    },
+    "slices": [
+      {
+        "blob": "d9fee698f8bd0080aae141c572179ba49ce2409f",
+        "ref": "dev",
+        "path": "tests/qualification/test_evidence_batch.py",
+        "start": 0,
+        "end": 4896,
+        "blob_bytes": 11423,
+        "first_line": 1,
+        "last_line": 93,
+        "line_count": 93,
+        "workload": {
+          "bytes": 4896,
+          "lines": 93,
+          "points": 150,
+          "output_bytes": 5259
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4896,
+    "planned_lines": 93,
+    "continuation_dependencies": [],
+    "id": "R3-0630",
+    "predecessor": "R3-0629"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5754,
+      "lines": 91,
+      "points": 170,
+      "output_bytes": 6203
+    },
+    "slices": [
+      {
+        "blob": "d9fee698f8bd0080aae141c572179ba49ce2409f",
+        "ref": "dev",
+        "path": "tests/qualification/test_evidence_batch.py",
+        "start": 4896,
+        "end": 10650,
+        "blob_bytes": 11423,
+        "first_line": 94,
+        "last_line": 184,
+        "line_count": 91,
+        "workload": {
+          "bytes": 5754,
+          "lines": 91,
+          "points": 170,
+          "output_bytes": 6203
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5754,
+    "planned_lines": 91,
+    "continuation_dependencies": [
+      "R3-0630"
+    ],
+    "id": "R3-0631",
+    "predecessor": "R3-0630"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 773,
+      "lines": 15,
+      "points": 23,
+      "output_bytes": 848
+    },
+    "slices": [
+      {
+        "blob": "d9fee698f8bd0080aae141c572179ba49ce2409f",
+        "ref": "dev",
+        "path": "tests/qualification/test_evidence_batch.py",
+        "start": 10650,
+        "end": 11423,
+        "blob_bytes": 11423,
+        "first_line": 185,
+        "last_line": 199,
+        "line_count": 15,
+        "workload": {
+          "bytes": 773,
+          "lines": 15,
+          "points": 23,
+          "output_bytes": 848
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 773,
+    "planned_lines": 15,
+    "continuation_dependencies": [
+      "R3-0631"
+    ],
+    "id": "R3-0632",
+    "predecessor": "R3-0631"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5292,
+      "lines": 98,
+      "points": 171,
+      "output_bytes": 5675
+    },
+    "slices": [
+      {
+        "blob": "fd4fe02c01171e7abe2fff8aa4acdb9481bf826e",
+        "ref": "dev",
+        "path": "tests/qualification/test_libc_comparison.py",
+        "start": 0,
+        "end": 5292,
+        "blob_bytes": 12295,
+        "first_line": 1,
+        "last_line": 98,
+        "line_count": 98,
+        "workload": {
+          "bytes": 5292,
+          "lines": 98,
+          "points": 171,
+          "output_bytes": 5675
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5292,
+    "planned_lines": 98,
+    "continuation_dependencies": [],
+    "id": "R3-0633",
+    "predecessor": "R3-0632"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7003,
+      "lines": 100,
+      "points": 179,
+      "output_bytes": 7502
+    },
+    "slices": [
+      {
+        "blob": "fd4fe02c01171e7abe2fff8aa4acdb9481bf826e",
+        "ref": "dev",
+        "path": "tests/qualification/test_libc_comparison.py",
+        "start": 5292,
+        "end": 12295,
+        "blob_bytes": 12295,
+        "first_line": 99,
+        "last_line": 198,
+        "line_count": 100,
+        "workload": {
+          "bytes": 7003,
+          "lines": 100,
+          "points": 179,
+          "output_bytes": 7502
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7003,
+    "planned_lines": 100,
+    "continuation_dependencies": [
+      "R3-0633"
+    ],
+    "id": "R3-0634",
+    "predecessor": "R3-0633"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4243,
+      "lines": 95,
+      "points": 136,
+      "output_bytes": 4614
+    },
+    "slices": [
+      {
+        "blob": "17492856cbb9967e0067042d7188871619eb734e",
+        "ref": "dev",
+        "path": "tests/qualification/test_managed_components_qualification.py",
+        "start": 0,
+        "end": 4243,
+        "blob_bytes": 8536,
+        "first_line": 1,
+        "last_line": 95,
+        "line_count": 95,
+        "workload": {
+          "bytes": 4243,
+          "lines": 95,
+          "points": 136,
+          "output_bytes": 4614
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4243,
+    "planned_lines": 95,
+    "continuation_dependencies": [],
+    "id": "R3-0635",
+    "predecessor": "R3-0634"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4293,
+      "lines": 74,
+      "points": 125,
+      "output_bytes": 4659
+    },
+    "slices": [
+      {
+        "blob": "17492856cbb9967e0067042d7188871619eb734e",
+        "ref": "dev",
+        "path": "tests/qualification/test_managed_components_qualification.py",
+        "start": 4243,
+        "end": 8536,
+        "blob_bytes": 8536,
+        "first_line": 96,
+        "last_line": 169,
+        "line_count": 74,
+        "workload": {
+          "bytes": 4293,
+          "lines": 74,
+          "points": 125,
+          "output_bytes": 4659
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4293,
+    "planned_lines": 74,
+    "continuation_dependencies": [
+      "R3-0635"
+    ],
+    "id": "R3-0636",
+    "predecessor": "R3-0635"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2788,
+      "lines": 69,
+      "points": 92,
+      "output_bytes": 3055
+    },
+    "slices": [
+      {
+        "blob": "bd8c51066f69d4d79935a996f18e4f39b8539c53",
+        "ref": "dev",
+        "path": "tests/qualification/test_native_dependencies.py",
+        "start": 0,
+        "end": 2788,
+        "blob_bytes": 17345,
+        "first_line": 1,
+        "last_line": 69,
+        "line_count": 69,
+        "workload": {
+          "bytes": 2788,
+          "lines": 69,
+          "points": 92,
+          "output_bytes": 3055
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2788,
+    "planned_lines": 69,
+    "continuation_dependencies": [],
+    "id": "R3-0637",
+    "predecessor": "R3-0636"
+  },
+  {
+    "phase": "06",
+    "group": "tests/qualification",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4892,
+      "lines": 90,
+      "points": 127,
+      "output_bytes": 5312
+    },
+    "slices": [
+      {
+        "blob": "bd8c51066f69d4d79935a996f18e4f39b8539c53",
+        "ref": "dev",
+        "path": "tests/qualification/test_native_dependencies.py",
+        "start": 2788,
+        "end": 7680,
+        "blob_bytes": 17345,
+        "first_line": 70,
+        "last_line": 159,
+        "line_count": 90,
+        "workload": {
+          "bytes": 4892,
+          "lines": 90,
+          "points": 127,
+          "output_bytes": 5312
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 2,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4892,
+    "planned_lines": 90,
+    "continuation_dependencies": [
+      "R3-0637"
+    ],
+    "id": "R3-0638",
+    "predecessor": "R3-0637"
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7806,
+      "lines": 18,
+      "points": 48,
+      "output_bytes": 7880
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 18589,
+        "end": 26395,
+        "blob_bytes": 109705,
+        "first_line": 84,
+        "last_line": 101,
+        "line_count": 18,
+        "workload": {
+          "bytes": 7806,
+          "lines": 18,
+          "points": 48,
+          "output_bytes": 7880
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 3,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7806,
+    "planned_lines": 18,
+    "continuation_dependencies": [
+      "R3-0070"
+    ],
+    "id": "R3-0071",
+    "predecessor": "R3-0070"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6201,
+      "lines": 12,
+      "points": 40,
+      "output_bytes": 6261
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 26395,
+        "end": 32596,
+        "blob_bytes": 109705,
+        "first_line": 102,
+        "last_line": 113,
+        "line_count": 12,
+        "workload": {
+          "bytes": 6201,
+          "lines": 12,
+          "points": 40,
+          "output_bytes": 6261
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 4,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6201,
+    "planned_lines": 12,
+    "continuation_dependencies": [
+      "R3-0071"
+    ],
+    "id": "R3-0072",
+    "predecessor": "R3-0071"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9526,
+      "lines": 16,
+      "points": 66,
+      "output_bytes": 9606
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 32596,
+        "end": 42122,
+        "blob_bytes": 109705,
+        "first_line": 114,
+        "last_line": 129,
+        "line_count": 16,
+        "workload": {
+          "bytes": 9526,
+          "lines": 16,
+          "points": 66,
+          "output_bytes": 9606
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 5,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9526,
+    "planned_lines": 16,
+    "continuation_dependencies": [
+      "R3-0072"
+    ],
+    "id": "R3-0073",
+    "predecessor": "R3-0072"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8586,
+      "lines": 13,
+      "points": 49,
+      "output_bytes": 8651
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 42122,
+        "end": 50708,
+        "blob_bytes": 109705,
+        "first_line": 130,
+        "last_line": 142,
+        "line_count": 13,
+        "workload": {
+          "bytes": 8586,
+          "lines": 13,
+          "points": 49,
+          "output_bytes": 8651
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 6,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8586,
+    "planned_lines": 13,
+    "continuation_dependencies": [
+      "R3-0073"
+    ],
+    "id": "R3-0074",
+    "predecessor": "R3-0073"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8562,
+      "lines": 13,
+      "points": 48,
+      "output_bytes": 8627
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 50708,
+        "end": 59270,
+        "blob_bytes": 109705,
+        "first_line": 143,
+        "last_line": 155,
+        "line_count": 13,
+        "workload": {
+          "bytes": 8562,
+          "lines": 13,
+          "points": 48,
+          "output_bytes": 8627
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 7,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8562,
+    "planned_lines": 13,
+    "continuation_dependencies": [
+      "R3-0074"
+    ],
+    "id": "R3-0075",
+    "predecessor": "R3-0074"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7641,
+      "lines": 14,
+      "points": 53,
+      "output_bytes": 7711
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 59270,
+        "end": 66911,
+        "blob_bytes": 109705,
+        "first_line": 156,
+        "last_line": 169,
+        "line_count": 14,
+        "workload": {
+          "bytes": 7641,
+          "lines": 14,
+          "points": 53,
+          "output_bytes": 7711
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 8,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7641,
+    "planned_lines": 14,
+    "continuation_dependencies": [
+      "R3-0075"
+    ],
+    "id": "R3-0076",
+    "predecessor": "R3-0075"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6690,
+      "lines": 11,
+      "points": 48,
+      "output_bytes": 6745
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 66911,
+        "end": 73601,
+        "blob_bytes": 109705,
+        "first_line": 170,
+        "last_line": 180,
+        "line_count": 11,
+        "workload": {
+          "bytes": 6690,
+          "lines": 11,
+          "points": 48,
+          "output_bytes": 6745
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 9,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6690,
+    "planned_lines": 11,
+    "continuation_dependencies": [
+      "R3-0076"
+    ],
+    "id": "R3-0077",
+    "predecessor": "R3-0076"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9781,
+      "lines": 17,
+      "points": 62,
+      "output_bytes": 9866
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 73601,
+        "end": 83382,
+        "blob_bytes": 109705,
+        "first_line": 181,
+        "last_line": 197,
+        "line_count": 17,
+        "workload": {
+          "bytes": 9781,
+          "lines": 17,
+          "points": 62,
+          "output_bytes": 9866
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 10,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9781,
+    "planned_lines": 17,
+    "continuation_dependencies": [
+      "R3-0077"
+    ],
+    "id": "R3-0078",
+    "predecessor": "R3-0077"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8254,
+      "lines": 14,
+      "points": 49,
+      "output_bytes": 8324
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 83382,
+        "end": 91636,
+        "blob_bytes": 109705,
+        "first_line": 198,
+        "last_line": 211,
+        "line_count": 14,
+        "workload": {
+          "bytes": 8254,
+          "lines": 14,
+          "points": 49,
+          "output_bytes": 8324
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 11,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8254,
+    "planned_lines": 14,
+    "continuation_dependencies": [
+      "R3-0078"
+    ],
+    "id": "R3-0079",
+    "predecessor": "R3-0078"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9335,
+      "lines": 35,
+      "points": 112,
+      "output_bytes": 9510
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 91636,
+        "end": 100971,
+        "blob_bytes": 109705,
+        "first_line": 212,
+        "last_line": 246,
+        "line_count": 35,
+        "workload": {
+          "bytes": 9335,
+          "lines": 35,
+          "points": 112,
+          "output_bytes": 9510
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 12,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9335,
+    "planned_lines": 35,
+    "continuation_dependencies": [
+      "R3-0079"
+    ],
+    "id": "R3-0080",
+    "predecessor": "R3-0079"
+  }
+]

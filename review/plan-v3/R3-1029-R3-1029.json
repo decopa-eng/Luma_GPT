@@ -1,0 +1,29 @@
+[
+  {
+    "phase": "07",
+    "group": "phase-gate",
+    "profile": "gate",
+    "kind": "GATE",
+    "planned_bytes": 0,
+    "planned_lines": 0,
+    "workload": {
+      "bytes": 0,
+      "lines": 0,
+      "points": 0,
+      "output_bytes": 0
+    },
+    "slices": [],
+    "continuation_dependencies": [],
+    "input_read_packages": 140,
+    "checks": [
+      "Exact coverage, ordered completion ledger and record hashes.",
+      "Verify phase ledger prefix, exact record blob hashes, package/range/line/byte totals and no omitted work",
+      "92 research topics and current/historical/adopted/rejected status",
+      "Research claims versus actual implementation/measurement",
+      "Record actionable open items, owners/target package or explicit blocker; test status and next pointer",
+      "Use incremental bounded rollups; no source reread. P05/P06 must define output and rollup contracts before P10 freeze."
+    ],
+    "id": "R3-1029",
+    "predecessor": "R3-1028"
+  }
+]

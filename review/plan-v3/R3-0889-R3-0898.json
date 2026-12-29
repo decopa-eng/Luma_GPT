@@ -1,0 +1,416 @@
+[
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4417,
+      "lines": 39,
+      "points": 68,
+      "output_bytes": 4564
+    },
+    "slices": [
+      {
+        "blob": "eb5e7e08723efe205068a67f7dd0f1e5cbff4a38",
+        "ref": "dev",
+        "path": "docs/research/01-wled-overview.md",
+        "start": 0,
+        "end": 4417,
+        "blob_bytes": 4417,
+        "first_line": 1,
+        "last_line": 39,
+        "line_count": 39,
+        "workload": {
+          "bytes": 4417,
+          "lines": 39,
+          "points": 68,
+          "output_bytes": 4564
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4417,
+    "planned_lines": 39,
+    "continuation_dependencies": [],
+    "id": "R3-0889",
+    "predecessor": "R3-0888"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9414,
+      "lines": 52,
+      "points": 127,
+      "output_bytes": 9613
+    },
+    "slices": [
+      {
+        "blob": "397d22ded7f0f5abd7c6682b7fe7f677d0fb92cd",
+        "ref": "dev",
+        "path": "docs/research/02-wled-source-architecture.md",
+        "start": 0,
+        "end": 9414,
+        "blob_bytes": 9414,
+        "first_line": 1,
+        "last_line": 52,
+        "line_count": 52,
+        "workload": {
+          "bytes": 9414,
+          "lines": 52,
+          "points": 127,
+          "output_bytes": 9613
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9414,
+    "planned_lines": 52,
+    "continuation_dependencies": [],
+    "id": "R3-0890",
+    "predecessor": "R3-0889"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7195,
+      "lines": 46,
+      "points": 122,
+      "output_bytes": 7370
+    },
+    "slices": [
+      {
+        "blob": "efffe520315c4609571d4dab7a56dbeaf4e65d7c",
+        "ref": "dev",
+        "path": "docs/research/03-wled-security-reliability.md",
+        "start": 0,
+        "end": 7195,
+        "blob_bytes": 7195,
+        "first_line": 1,
+        "last_line": 46,
+        "line_count": 46,
+        "workload": {
+          "bytes": 7195,
+          "lines": 46,
+          "points": 122,
+          "output_bytes": 7370
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7195,
+    "planned_lines": 46,
+    "continuation_dependencies": [],
+    "id": "R3-0891",
+    "predecessor": "R3-0890"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6993,
+      "lines": 100,
+      "points": 131,
+      "output_bytes": 7385
+    },
+    "slices": [
+      {
+        "blob": "151399427d5047e32be350cff2f6eeee278d4f5f",
+        "ref": "dev",
+        "path": "docs/research/04-wled-effects-usermods.md",
+        "start": 0,
+        "end": 6993,
+        "blob_bytes": 8889,
+        "first_line": 1,
+        "last_line": 100,
+        "line_count": 100,
+        "workload": {
+          "bytes": 6993,
+          "lines": 100,
+          "points": 131,
+          "output_bytes": 7385
+        },
+        "end_boundary": "FENCE_CONTINUATION",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6993,
+    "planned_lines": 100,
+    "continuation_dependencies": [],
+    "id": "R3-0892",
+    "predecessor": "R3-0891"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1896,
+      "lines": 26,
+      "points": 40,
+      "output_bytes": 2026
+    },
+    "slices": [
+      {
+        "blob": "151399427d5047e32be350cff2f6eeee278d4f5f",
+        "ref": "dev",
+        "path": "docs/research/04-wled-effects-usermods.md",
+        "start": 6993,
+        "end": 8889,
+        "blob_bytes": 8889,
+        "first_line": 101,
+        "last_line": 126,
+        "line_count": 26,
+        "workload": {
+          "bytes": 1896,
+          "lines": 26,
+          "points": 40,
+          "output_bytes": 2026
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1896,
+    "planned_lines": 26,
+    "continuation_dependencies": [
+      "R3-0892"
+    ],
+    "id": "R3-0893",
+    "predecessor": "R3-0892"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9867,
+      "lines": 91,
+      "points": 192,
+      "output_bytes": 10222
+    },
+    "slices": [
+      {
+        "blob": "d143952387e3d7cd2966fac02ba1ed7b9e66bc0a",
+        "ref": "dev",
+        "path": "docs/research/05-wled-hardware.md",
+        "start": 0,
+        "end": 9867,
+        "blob_bytes": 9867,
+        "first_line": 1,
+        "last_line": 91,
+        "line_count": 91,
+        "workload": {
+          "bytes": 9867,
+          "lines": 91,
+          "points": 192,
+          "output_bytes": 10222
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9867,
+    "planned_lines": 91,
+    "continuation_dependencies": [],
+    "id": "R3-0894",
+    "predecessor": "R3-0893"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5131,
+      "lines": 42,
+      "points": 98,
+      "output_bytes": 5290
+    },
+    "slices": [
+      {
+        "blob": "64783c359ffdefe123815c5a561463a79628f6c5",
+        "ref": "dev",
+        "path": "docs/research/06-luma-design-directions.md",
+        "start": 0,
+        "end": 5131,
+        "blob_bytes": 5131,
+        "first_line": 1,
+        "last_line": 42,
+        "line_count": 42,
+        "workload": {
+          "bytes": 5131,
+          "lines": 42,
+          "points": 98,
+          "output_bytes": 5290
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5131,
+    "planned_lines": 42,
+    "continuation_dependencies": [],
+    "id": "R3-0895",
+    "predecessor": "R3-0894"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9315,
+      "lines": 56,
+      "points": 130,
+      "output_bytes": 9530
+    },
+    "slices": [
+      {
+        "blob": "9ec8347919bf66d2aa57aba2c91a01a5c330fb7c",
+        "ref": "dev",
+        "path": "docs/research/07-wled-related-projects.md",
+        "start": 0,
+        "end": 9315,
+        "blob_bytes": 13988,
+        "first_line": 1,
+        "last_line": 56,
+        "line_count": 56,
+        "workload": {
+          "bytes": 9315,
+          "lines": 56,
+          "points": 130,
+          "output_bytes": 9530
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9315,
+    "planned_lines": 56,
+    "continuation_dependencies": [],
+    "id": "R3-0896",
+    "predecessor": "R3-0895"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4673,
+      "lines": 35,
+      "points": 68,
+      "output_bytes": 4813
+    },
+    "slices": [
+      {
+        "blob": "9ec8347919bf66d2aa57aba2c91a01a5c330fb7c",
+        "ref": "dev",
+        "path": "docs/research/07-wled-related-projects.md",
+        "start": 9315,
+        "end": 13988,
+        "blob_bytes": 13988,
+        "first_line": 57,
+        "last_line": 91,
+        "line_count": 35,
+        "workload": {
+          "bytes": 4673,
+          "lines": 35,
+          "points": 68,
+          "output_bytes": 4813
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4673,
+    "planned_lines": 35,
+    "continuation_dependencies": [
+      "R3-0896"
+    ],
+    "id": "R3-0897",
+    "predecessor": "R3-0896"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9363,
+      "lines": 65,
+      "points": 161,
+      "output_bytes": 9614
+    },
+    "slices": [
+      {
+        "blob": "391e8c8715cc7f041814b2c7de0b878f91c7eb16",
+        "ref": "dev",
+        "path": "docs/research/08-17-firmware-architecture-performance.md",
+        "start": 0,
+        "end": 9363,
+        "blob_bytes": 106016,
+        "first_line": 1,
+        "last_line": 65,
+        "line_count": 65,
+        "workload": {
+          "bytes": 9363,
+          "lines": 65,
+          "points": 161,
+          "output_bytes": 9614
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": false,
+        "part": 1,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9363,
+    "planned_lines": 65,
+    "continuation_dependencies": [],
+    "id": "R3-0898",
+    "predecessor": "R3-0897"
+  }
+]

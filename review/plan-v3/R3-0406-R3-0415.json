@@ -1,0 +1,426 @@
+[
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4369,
+      "lines": 94,
+      "points": 117,
+      "output_bytes": 4736
+    },
+    "slices": [
+      {
+        "blob": "09053cba0991fc9379b4a3125a1b70273263fcc8",
+        "ref": "dev",
+        "path": "tools/qualify_managed_components.py",
+        "start": 0,
+        "end": 4369,
+        "blob_bytes": 20119,
+        "first_line": 1,
+        "last_line": 94,
+        "line_count": 94,
+        "workload": {
+          "bytes": 4369,
+          "lines": 94,
+          "points": 117,
+          "output_bytes": 4736
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4369,
+    "planned_lines": 94,
+    "continuation_dependencies": [],
+    "id": "R3-0406",
+    "predecessor": "R3-0405"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6460,
+      "lines": 100,
+      "points": 172,
+      "output_bytes": 6955
+    },
+    "slices": [
+      {
+        "blob": "09053cba0991fc9379b4a3125a1b70273263fcc8",
+        "ref": "dev",
+        "path": "tools/qualify_managed_components.py",
+        "start": 4369,
+        "end": 10829,
+        "blob_bytes": 20119,
+        "first_line": 95,
+        "last_line": 194,
+        "line_count": 100,
+        "workload": {
+          "bytes": 6460,
+          "lines": 100,
+          "points": 172,
+          "output_bytes": 6955
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6460,
+    "planned_lines": 100,
+    "continuation_dependencies": [
+      "R3-0406"
+    ],
+    "id": "R3-0407",
+    "predecessor": "R3-0406"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4877,
+      "lines": 76,
+      "points": 140,
+      "output_bytes": 5257
+    },
+    "slices": [
+      {
+        "blob": "09053cba0991fc9379b4a3125a1b70273263fcc8",
+        "ref": "dev",
+        "path": "tools/qualify_managed_components.py",
+        "start": 10829,
+        "end": 15706,
+        "blob_bytes": 20119,
+        "first_line": 195,
+        "last_line": 270,
+        "line_count": 76,
+        "workload": {
+          "bytes": 4877,
+          "lines": 76,
+          "points": 140,
+          "output_bytes": 5257
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4877,
+    "planned_lines": 76,
+    "continuation_dependencies": [
+      "R3-0407"
+    ],
+    "id": "R3-0408",
+    "predecessor": "R3-0407"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4413,
+      "lines": 65,
+      "points": 104,
+      "output_bytes": 4738
+    },
+    "slices": [
+      {
+        "blob": "09053cba0991fc9379b4a3125a1b70273263fcc8",
+        "ref": "dev",
+        "path": "tools/qualify_managed_components.py",
+        "start": 15706,
+        "end": 20119,
+        "blob_bytes": 20119,
+        "first_line": 271,
+        "last_line": 335,
+        "line_count": 65,
+        "workload": {
+          "bytes": 4413,
+          "lines": 65,
+          "points": 104,
+          "output_bytes": 4738
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4413,
+    "planned_lines": 65,
+    "continuation_dependencies": [
+      "R3-0408"
+    ],
+    "id": "R3-0409",
+    "predecessor": "R3-0408"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5478,
+      "lines": 99,
+      "points": 147,
+      "output_bytes": 5865
+    },
+    "slices": [
+      {
+        "blob": "4cfc7578397d865bcc020a9361e651bffee4f850",
+        "ref": "dev",
+        "path": "tools/qualify_sdk_transport.py",
+        "start": 0,
+        "end": 5478,
+        "blob_bytes": 19907,
+        "first_line": 1,
+        "last_line": 99,
+        "line_count": 99,
+        "workload": {
+          "bytes": 5478,
+          "lines": 99,
+          "points": 147,
+          "output_bytes": 5865
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5478,
+    "planned_lines": 99,
+    "continuation_dependencies": [],
+    "id": "R3-0410",
+    "predecessor": "R3-0409"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5573,
+      "lines": 91,
+      "points": 152,
+      "output_bytes": 6028
+    },
+    "slices": [
+      {
+        "blob": "4cfc7578397d865bcc020a9361e651bffee4f850",
+        "ref": "dev",
+        "path": "tools/qualify_sdk_transport.py",
+        "start": 5478,
+        "end": 11051,
+        "blob_bytes": 19907,
+        "first_line": 100,
+        "last_line": 190,
+        "line_count": 91,
+        "workload": {
+          "bytes": 5573,
+          "lines": 91,
+          "points": 152,
+          "output_bytes": 6028
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5573,
+    "planned_lines": 91,
+    "continuation_dependencies": [
+      "R3-0410"
+    ],
+    "id": "R3-0411",
+    "predecessor": "R3-0410"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5364,
+      "lines": 93,
+      "points": 155,
+      "output_bytes": 5829
+    },
+    "slices": [
+      {
+        "blob": "4cfc7578397d865bcc020a9361e651bffee4f850",
+        "ref": "dev",
+        "path": "tools/qualify_sdk_transport.py",
+        "start": 11051,
+        "end": 16415,
+        "blob_bytes": 19907,
+        "first_line": 191,
+        "last_line": 283,
+        "line_count": 93,
+        "workload": {
+          "bytes": 5364,
+          "lines": 93,
+          "points": 155,
+          "output_bytes": 5829
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5364,
+    "planned_lines": 93,
+    "continuation_dependencies": [
+      "R3-0411"
+    ],
+    "id": "R3-0412",
+    "predecessor": "R3-0411"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3492,
+      "lines": 53,
+      "points": 83,
+      "output_bytes": 3757
+    },
+    "slices": [
+      {
+        "blob": "4cfc7578397d865bcc020a9361e651bffee4f850",
+        "ref": "dev",
+        "path": "tools/qualify_sdk_transport.py",
+        "start": 16415,
+        "end": 19907,
+        "blob_bytes": 19907,
+        "first_line": 284,
+        "last_line": 336,
+        "line_count": 53,
+        "workload": {
+          "bytes": 3492,
+          "lines": 53,
+          "points": 83,
+          "output_bytes": 3757
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3492,
+    "planned_lines": 53,
+    "continuation_dependencies": [
+      "R3-0412"
+    ],
+    "id": "R3-0413",
+    "predecessor": "R3-0412"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4190,
+      "lines": 87,
+      "points": 140,
+      "output_bytes": 4529
+    },
+    "slices": [
+      {
+        "blob": "332afcad3c6c7bece51088de7946b83a51ac2b35",
+        "ref": "dev",
+        "path": "tools/recover_host_checkout.py",
+        "start": 0,
+        "end": 4190,
+        "blob_bytes": 10814,
+        "first_line": 1,
+        "last_line": 87,
+        "line_count": 87,
+        "workload": {
+          "bytes": 4190,
+          "lines": 87,
+          "points": 140,
+          "output_bytes": 4529
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4190,
+    "planned_lines": 87,
+    "continuation_dependencies": [],
+    "id": "R3-0414",
+    "predecessor": "R3-0413"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6430,
+      "lines": 94,
+      "points": 180,
+      "output_bytes": 6888
+    },
+    "slices": [
+      {
+        "blob": "332afcad3c6c7bece51088de7946b83a51ac2b35",
+        "ref": "dev",
+        "path": "tools/recover_host_checkout.py",
+        "start": 4190,
+        "end": 10620,
+        "blob_bytes": 10814,
+        "first_line": 88,
+        "last_line": 181,
+        "line_count": 94,
+        "workload": {
+          "bytes": 6430,
+          "lines": 94,
+          "points": 180,
+          "output_bytes": 6888
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6430,
+    "planned_lines": 94,
+    "continuation_dependencies": [
+      "R3-0414"
+    ],
+    "id": "R3-0415",
+    "predecessor": "R3-0414"
+  }
+]

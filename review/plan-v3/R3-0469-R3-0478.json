@@ -1,0 +1,426 @@
+[
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6094,
+      "lines": 59,
+      "points": 190,
+      "output_bytes": 6361
+    },
+    "slices": [
+      {
+        "blob": "1e5a429e7e0e486c1d05ff63df51c7329d76e3b0",
+        "ref": "dev",
+        "path": "firmware/main/tests/audio_ingress_test.cpp",
+        "start": 5084,
+        "end": 11178,
+        "blob_bytes": 12684,
+        "first_line": 72,
+        "last_line": 130,
+        "line_count": 59,
+        "workload": {
+          "bytes": 6094,
+          "lines": 59,
+          "points": 190,
+          "output_bytes": 6361
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6094,
+    "planned_lines": 59,
+    "continuation_dependencies": [
+      "R3-0468"
+    ],
+    "id": "R3-0469",
+    "predecessor": "R3-0468"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1506,
+      "lines": 17,
+      "points": 53,
+      "output_bytes": 1591
+    },
+    "slices": [
+      {
+        "blob": "1e5a429e7e0e486c1d05ff63df51c7329d76e3b0",
+        "ref": "dev",
+        "path": "firmware/main/tests/audio_ingress_test.cpp",
+        "start": 11178,
+        "end": 12684,
+        "blob_bytes": 12684,
+        "first_line": 131,
+        "last_line": 147,
+        "line_count": 17,
+        "workload": {
+          "bytes": 1506,
+          "lines": 17,
+          "points": 53,
+          "output_bytes": 1591
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1506,
+    "planned_lines": 17,
+    "continuation_dependencies": [
+      "R3-0469"
+    ],
+    "id": "R3-0470",
+    "predecessor": "R3-0469"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4740,
+      "lines": 92,
+      "points": 170,
+      "output_bytes": 5099
+    },
+    "slices": [
+      {
+        "blob": "be08a66511581d998d00ac95b6d9100da901149b",
+        "ref": "dev",
+        "path": "firmware/main/tests/audio_restart_test.cpp",
+        "start": 0,
+        "end": 4740,
+        "blob_bytes": 19090,
+        "first_line": 1,
+        "last_line": 92,
+        "line_count": 92,
+        "workload": {
+          "bytes": 4740,
+          "lines": 92,
+          "points": 170,
+          "output_bytes": 5099
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4740,
+    "planned_lines": 92,
+    "continuation_dependencies": [],
+    "id": "R3-0471",
+    "predecessor": "R3-0470"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5449,
+      "lines": 71,
+      "points": 187,
+      "output_bytes": 5797
+    },
+    "slices": [
+      {
+        "blob": "be08a66511581d998d00ac95b6d9100da901149b",
+        "ref": "dev",
+        "path": "firmware/main/tests/audio_restart_test.cpp",
+        "start": 4740,
+        "end": 10189,
+        "blob_bytes": 19090,
+        "first_line": 93,
+        "last_line": 163,
+        "line_count": 71,
+        "workload": {
+          "bytes": 5449,
+          "lines": 71,
+          "points": 187,
+          "output_bytes": 5797
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5449,
+    "planned_lines": 71,
+    "continuation_dependencies": [
+      "R3-0471"
+    ],
+    "id": "R3-0472",
+    "predecessor": "R3-0471"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4991,
+      "lines": 59,
+      "points": 190,
+      "output_bytes": 5286
+    },
+    "slices": [
+      {
+        "blob": "be08a66511581d998d00ac95b6d9100da901149b",
+        "ref": "dev",
+        "path": "firmware/main/tests/audio_restart_test.cpp",
+        "start": 10189,
+        "end": 15180,
+        "blob_bytes": 19090,
+        "first_line": 164,
+        "last_line": 222,
+        "line_count": 59,
+        "workload": {
+          "bytes": 4991,
+          "lines": 59,
+          "points": 190,
+          "output_bytes": 5286
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4991,
+    "planned_lines": 59,
+    "continuation_dependencies": [
+      "R3-0472"
+    ],
+    "id": "R3-0473",
+    "predecessor": "R3-0472"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3910,
+      "lines": 44,
+      "points": 128,
+      "output_bytes": 4130
+    },
+    "slices": [
+      {
+        "blob": "be08a66511581d998d00ac95b6d9100da901149b",
+        "ref": "dev",
+        "path": "firmware/main/tests/audio_restart_test.cpp",
+        "start": 15180,
+        "end": 19090,
+        "blob_bytes": 19090,
+        "first_line": 223,
+        "last_line": 266,
+        "line_count": 44,
+        "workload": {
+          "bytes": 3910,
+          "lines": 44,
+          "points": 128,
+          "output_bytes": 4130
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3910,
+    "planned_lines": 44,
+    "continuation_dependencies": [
+      "R3-0473"
+    ],
+    "id": "R3-0474",
+    "predecessor": "R3-0473"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4901,
+      "lines": 93,
+      "points": 178,
+      "output_bytes": 5264
+    },
+    "slices": [
+      {
+        "blob": "e66d8cbff5fe72040d13f7008e5ce2547a41027c",
+        "ref": "dev",
+        "path": "firmware/main/tests/audio_spectral_test.cpp",
+        "start": 0,
+        "end": 4901,
+        "blob_bytes": 10891,
+        "first_line": 1,
+        "last_line": 93,
+        "line_count": 93,
+        "workload": {
+          "bytes": 4901,
+          "lines": 93,
+          "points": 178,
+          "output_bytes": 5264
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4901,
+    "planned_lines": 93,
+    "continuation_dependencies": [],
+    "id": "R3-0475",
+    "predecessor": "R3-0474"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5488,
+      "lines": 60,
+      "points": 186,
+      "output_bytes": 5782
+    },
+    "slices": [
+      {
+        "blob": "e66d8cbff5fe72040d13f7008e5ce2547a41027c",
+        "ref": "dev",
+        "path": "firmware/main/tests/audio_spectral_test.cpp",
+        "start": 4901,
+        "end": 10389,
+        "blob_bytes": 10891,
+        "first_line": 94,
+        "last_line": 153,
+        "line_count": 60,
+        "workload": {
+          "bytes": 5488,
+          "lines": 60,
+          "points": 186,
+          "output_bytes": 5782
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5488,
+    "planned_lines": 60,
+    "continuation_dependencies": [
+      "R3-0475"
+    ],
+    "id": "R3-0476",
+    "predecessor": "R3-0475"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 502,
+      "lines": 3,
+      "points": 11,
+      "output_bytes": 517
+    },
+    "slices": [
+      {
+        "blob": "e66d8cbff5fe72040d13f7008e5ce2547a41027c",
+        "ref": "dev",
+        "path": "firmware/main/tests/audio_spectral_test.cpp",
+        "start": 10389,
+        "end": 10891,
+        "blob_bytes": 10891,
+        "first_line": 154,
+        "last_line": 156,
+        "line_count": 3,
+        "workload": {
+          "bytes": 502,
+          "lines": 3,
+          "points": 11,
+          "output_bytes": 517
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 502,
+    "planned_lines": 3,
+    "continuation_dependencies": [
+      "R3-0476"
+    ],
+    "id": "R3-0477",
+    "predecessor": "R3-0476"
+  },
+  {
+    "phase": "06",
+    "group": "firmware/main/tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3590,
+      "lines": 59,
+      "points": 125,
+      "output_bytes": 3817
+    },
+    "slices": [
+      {
+        "blob": "63260be75aac46dd1276972039943640ae0f4d98",
+        "ref": "dev",
+        "path": "firmware/main/tests/audio_stream_test.cpp",
+        "start": 0,
+        "end": 3590,
+        "blob_bytes": 7933,
+        "first_line": 1,
+        "last_line": 59,
+        "line_count": 59,
+        "workload": {
+          "bytes": 3590,
+          "lines": 59,
+          "points": 125,
+          "output_bytes": 3817
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3590,
+    "planned_lines": 59,
+    "continuation_dependencies": [],
+    "id": "R3-0478",
+    "predecessor": "R3-0477"
+  }
+]

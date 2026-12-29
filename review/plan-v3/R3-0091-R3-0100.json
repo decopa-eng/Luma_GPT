@@ -1,0 +1,422 @@
+[
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9983,
+      "lines": 41,
+      "points": 106,
+      "output_bytes": 10138
+    },
+    "slices": [
+      {
+        "blob": "3ccaa550040684486ab8c79425ad9fc0850c1567",
+        "ref": "dev",
+        "path": "docs/architecture/RESOURCE_MANAGEMENT.md",
+        "start": 0,
+        "end": 9983,
+        "blob_bytes": 25225,
+        "first_line": 1,
+        "last_line": 41,
+        "line_count": 41,
+        "workload": {
+          "bytes": 9983,
+          "lines": 41,
+          "points": 106,
+          "output_bytes": 10138
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9983,
+    "planned_lines": 41,
+    "continuation_dependencies": [],
+    "id": "R3-0091",
+    "predecessor": "R3-0090"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9975,
+      "lines": 31,
+      "points": 92,
+      "output_bytes": 10099
+    },
+    "slices": [
+      {
+        "blob": "3ccaa550040684486ab8c79425ad9fc0850c1567",
+        "ref": "dev",
+        "path": "docs/architecture/RESOURCE_MANAGEMENT.md",
+        "start": 9983,
+        "end": 19958,
+        "blob_bytes": 25225,
+        "first_line": 42,
+        "last_line": 72,
+        "line_count": 31,
+        "workload": {
+          "bytes": 9975,
+          "lines": 31,
+          "points": 92,
+          "output_bytes": 10099
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9975,
+    "planned_lines": 31,
+    "continuation_dependencies": [
+      "R3-0091"
+    ],
+    "id": "R3-0092",
+    "predecessor": "R3-0091"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5267,
+      "lines": 11,
+      "points": 36,
+      "output_bytes": 5311
+    },
+    "slices": [
+      {
+        "blob": "3ccaa550040684486ab8c79425ad9fc0850c1567",
+        "ref": "dev",
+        "path": "docs/architecture/RESOURCE_MANAGEMENT.md",
+        "start": 19958,
+        "end": 25225,
+        "blob_bytes": 25225,
+        "first_line": 73,
+        "last_line": 83,
+        "line_count": 11,
+        "workload": {
+          "bytes": 5267,
+          "lines": 11,
+          "points": 36,
+          "output_bytes": 5311
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5267,
+    "planned_lines": 11,
+    "continuation_dependencies": [
+      "R3-0092"
+    ],
+    "id": "R3-0093",
+    "predecessor": "R3-0092"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9732,
+      "lines": 39,
+      "points": 108,
+      "output_bytes": 9879
+    },
+    "slices": [
+      {
+        "blob": "5fb09c9fda7d1d1d27da29abde07aa3ffa01661e",
+        "ref": "dev",
+        "path": "docs/architecture/RUNTIME_MODEL.md",
+        "start": 0,
+        "end": 9732,
+        "blob_bytes": 16616,
+        "first_line": 1,
+        "last_line": 39,
+        "line_count": 39,
+        "workload": {
+          "bytes": 9732,
+          "lines": 39,
+          "points": 108,
+          "output_bytes": 9879
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9732,
+    "planned_lines": 39,
+    "continuation_dependencies": [],
+    "id": "R3-0094",
+    "predecessor": "R3-0093"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6884,
+      "lines": 24,
+      "points": 68,
+      "output_bytes": 6980
+    },
+    "slices": [
+      {
+        "blob": "5fb09c9fda7d1d1d27da29abde07aa3ffa01661e",
+        "ref": "dev",
+        "path": "docs/architecture/RUNTIME_MODEL.md",
+        "start": 9732,
+        "end": 16616,
+        "blob_bytes": 16616,
+        "first_line": 40,
+        "last_line": 63,
+        "line_count": 24,
+        "workload": {
+          "bytes": 6884,
+          "lines": 24,
+          "points": 68,
+          "output_bytes": 6980
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6884,
+    "planned_lines": 24,
+    "continuation_dependencies": [
+      "R3-0094"
+    ],
+    "id": "R3-0095",
+    "predecessor": "R3-0094"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9749,
+      "lines": 34,
+      "points": 102,
+      "output_bytes": 9876
+    },
+    "slices": [
+      {
+        "blob": "d1ff3f5b1cfd2f9db68b4f9d78ba776afcb043b2",
+        "ref": "dev",
+        "path": "docs/architecture/SECURITY_MODEL.md",
+        "start": 0,
+        "end": 9749,
+        "blob_bytes": 12243,
+        "first_line": 1,
+        "last_line": 34,
+        "line_count": 34,
+        "workload": {
+          "bytes": 9749,
+          "lines": 34,
+          "points": 102,
+          "output_bytes": 9876
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9749,
+    "planned_lines": 34,
+    "continuation_dependencies": [],
+    "id": "R3-0096",
+    "predecessor": "R3-0095"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2494,
+      "lines": 7,
+      "points": 27,
+      "output_bytes": 2522
+    },
+    "slices": [
+      {
+        "blob": "d1ff3f5b1cfd2f9db68b4f9d78ba776afcb043b2",
+        "ref": "dev",
+        "path": "docs/architecture/SECURITY_MODEL.md",
+        "start": 9749,
+        "end": 12243,
+        "blob_bytes": 12243,
+        "first_line": 35,
+        "last_line": 41,
+        "line_count": 7,
+        "workload": {
+          "bytes": 2494,
+          "lines": 7,
+          "points": 27,
+          "output_bytes": 2522
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2494,
+    "planned_lines": 7,
+    "continuation_dependencies": [
+      "R3-0096"
+    ],
+    "id": "R3-0097",
+    "predecessor": "R3-0096"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8142,
+      "lines": 70,
+      "points": 161,
+      "output_bytes": 8413
+    },
+    "slices": [
+      {
+        "blob": "e7cc099f9ab42bcb186acc525db402faeaa08eb1",
+        "ref": "dev",
+        "path": "docs/architecture/TEST_STRATEGY.md",
+        "start": 0,
+        "end": 8142,
+        "blob_bytes": 13900,
+        "first_line": 1,
+        "last_line": 70,
+        "line_count": 70,
+        "workload": {
+          "bytes": 8142,
+          "lines": 70,
+          "points": 161,
+          "output_bytes": 8413
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8142,
+    "planned_lines": 70,
+    "continuation_dependencies": [],
+    "id": "R3-0098",
+    "predecessor": "R3-0097"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5758,
+      "lines": 18,
+      "points": 52,
+      "output_bytes": 5830
+    },
+    "slices": [
+      {
+        "blob": "e7cc099f9ab42bcb186acc525db402faeaa08eb1",
+        "ref": "dev",
+        "path": "docs/architecture/TEST_STRATEGY.md",
+        "start": 8142,
+        "end": 13900,
+        "blob_bytes": 13900,
+        "first_line": 71,
+        "last_line": 88,
+        "line_count": 18,
+        "workload": {
+          "bytes": 5758,
+          "lines": 18,
+          "points": 52,
+          "output_bytes": 5830
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5758,
+    "planned_lines": 18,
+    "continuation_dependencies": [
+      "R3-0098"
+    ],
+    "id": "R3-0099",
+    "predecessor": "R3-0098"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8232,
+      "lines": 41,
+      "points": 113,
+      "output_bytes": 8387
+    },
+    "slices": [
+      {
+        "blob": "0cfe18f7404d11ecf591df1a9661c46241469a9b",
+        "ref": "dev",
+        "path": "docs/architecture/TOOLCHAIN_QUALIFICATION.md",
+        "start": 0,
+        "end": 8232,
+        "blob_bytes": 8232,
+        "first_line": 1,
+        "last_line": 41,
+        "line_count": 41,
+        "workload": {
+          "bytes": 8232,
+          "lines": 41,
+          "points": 113,
+          "output_bytes": 8387
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8232,
+    "planned_lines": 41,
+    "continuation_dependencies": [],
+    "id": "R3-0100",
+    "predecessor": "R3-0099"
+  }
+]

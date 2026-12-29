@@ -1,0 +1,444 @@
+[
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11204,
+      "lines": 41,
+      "points": 147,
+      "output_bytes": 11450
+    },
+    "slices": [
+      {
+        "blob": "55aa41664779c5f23991c094a79408b91f141996",
+        "ref": "dev",
+        "path": "docs/research/78-92-inmp441-i2s-dsp-audio-reactive.md",
+        "start": 171574,
+        "end": 182778,
+        "blob_bytes": 213804,
+        "first_line": 1298,
+        "last_line": 1338,
+        "line_count": 41,
+        "workload": {
+          "bytes": 11204,
+          "lines": 41,
+          "points": 147,
+          "output_bytes": 11450
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 19,
+        "parts": 22,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11204,
+    "planned_lines": 41,
+    "continuation_dependencies": [
+      "R3-1008"
+    ],
+    "id": "R3-1009",
+    "predecessor": "R3-1008"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 12211,
+      "lines": 54,
+      "points": 145,
+      "output_bytes": 12535
+    },
+    "slices": [
+      {
+        "blob": "55aa41664779c5f23991c094a79408b91f141996",
+        "ref": "dev",
+        "path": "docs/research/78-92-inmp441-i2s-dsp-audio-reactive.md",
+        "start": 182778,
+        "end": 194989,
+        "blob_bytes": 213804,
+        "first_line": 1339,
+        "last_line": 1392,
+        "line_count": 54,
+        "workload": {
+          "bytes": 12211,
+          "lines": 54,
+          "points": 145,
+          "output_bytes": 12535
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 20,
+        "parts": 22,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 12211,
+    "planned_lines": 54,
+    "continuation_dependencies": [
+      "R3-1009"
+    ],
+    "id": "R3-1010",
+    "predecessor": "R3-1009"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 12227,
+      "lines": 75,
+      "points": 188,
+      "output_bytes": 12677
+    },
+    "slices": [
+      {
+        "blob": "55aa41664779c5f23991c094a79408b91f141996",
+        "ref": "dev",
+        "path": "docs/research/78-92-inmp441-i2s-dsp-audio-reactive.md",
+        "start": 194989,
+        "end": 207216,
+        "blob_bytes": 213804,
+        "first_line": 1393,
+        "last_line": 1467,
+        "line_count": 75,
+        "workload": {
+          "bytes": 12227,
+          "lines": 75,
+          "points": 188,
+          "output_bytes": 12677
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 21,
+        "parts": 22,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 12227,
+    "planned_lines": 75,
+    "continuation_dependencies": [
+      "R3-1010"
+    ],
+    "id": "R3-1011",
+    "predecessor": "R3-1010"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6588,
+      "lines": 23,
+      "points": 92,
+      "output_bytes": 6726
+    },
+    "slices": [
+      {
+        "blob": "55aa41664779c5f23991c094a79408b91f141996",
+        "ref": "dev",
+        "path": "docs/research/78-92-inmp441-i2s-dsp-audio-reactive.md",
+        "start": 207216,
+        "end": 213804,
+        "blob_bytes": 213804,
+        "first_line": 1468,
+        "last_line": 1490,
+        "line_count": 23,
+        "workload": {
+          "bytes": 6588,
+          "lines": 23,
+          "points": 92,
+          "output_bytes": 6726
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 22,
+        "parts": 22,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6588,
+    "planned_lines": 23,
+    "continuation_dependencies": [
+      "R3-1011"
+    ],
+    "id": "R3-1012",
+    "predecessor": "R3-1011"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7166,
+      "lines": 37,
+      "points": 107,
+      "output_bytes": 7305
+    },
+    "slices": [
+      {
+        "blob": "be85ee99196d8b9c80668dd0b1db2d26bb76207b",
+        "ref": "dev",
+        "path": "docs/research/ARCHITECTURE_DECISIONS.md",
+        "start": 0,
+        "end": 7166,
+        "blob_bytes": 7166,
+        "first_line": 1,
+        "last_line": 37,
+        "line_count": 37,
+        "workload": {
+          "bytes": 7166,
+          "lines": 37,
+          "points": 107,
+          "output_bytes": 7305
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7166,
+    "planned_lines": 37,
+    "continuation_dependencies": [],
+    "id": "R3-1013",
+    "predecessor": "R3-1012"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 442,
+      "lines": 9,
+      "points": 10,
+      "output_bytes": 469
+    },
+    "slices": [
+      {
+        "blob": "2a15ed10c117b8bb3121b773546e9279099cd5e2",
+        "ref": "dev",
+        "path": "docs/research/DUAL_PARTITIONS_CANDIDATE.csv",
+        "start": 0,
+        "end": 442,
+        "blob_bytes": 442,
+        "first_line": 1,
+        "last_line": 9,
+        "line_count": 9,
+        "workload": {
+          "bytes": 442,
+          "lines": 9,
+          "points": 10,
+          "output_bytes": 469
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 442,
+    "planned_lines": 9,
+    "continuation_dependencies": [],
+    "id": "R3-1014",
+    "predecessor": "R3-1013"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4016,
+      "lines": 36,
+      "points": 66,
+      "output_bytes": 4142
+    },
+    "slices": [
+      {
+        "blob": "fb6b534c9eb4c1a6c85542a9bca6bcb3472c41ba",
+        "ref": "dev",
+        "path": "docs/research/DUAL_PLATFORM_MODEL_RESULTS.md",
+        "start": 0,
+        "end": 1453,
+        "blob_bytes": 1453,
+        "first_line": 1,
+        "last_line": 22,
+        "line_count": 22,
+        "workload": {
+          "bytes": 1453,
+          "lines": 22,
+          "points": 29,
+          "output_bytes": 1532
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "81d5941bb8896181499dd80ba3c8d33cff3af8bf",
+        "ref": "dev",
+        "path": "docs/research/DUAL_PLATFORM_TEST_PLAN.md",
+        "start": 0,
+        "end": 2563,
+        "blob_bytes": 2563,
+        "first_line": 1,
+        "last_line": 14,
+        "line_count": 14,
+        "workload": {
+          "bytes": 2563,
+          "lines": 14,
+          "points": 37,
+          "output_bytes": 2610
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4016,
+    "planned_lines": 36,
+    "continuation_dependencies": [],
+    "id": "R3-1015",
+    "predecessor": "R3-1014"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11570,
+      "lines": 65,
+      "points": 138,
+      "output_bytes": 11821
+    },
+    "slices": [
+      {
+        "blob": "a0d97999acb643077f12513dfd945c03fd2a7fce",
+        "ref": "dev",
+        "path": "docs/research/HW394_BASELINE.md",
+        "start": 0,
+        "end": 11570,
+        "blob_bytes": 22483,
+        "first_line": 1,
+        "last_line": 65,
+        "line_count": 65,
+        "workload": {
+          "bytes": 11570,
+          "lines": 65,
+          "points": 138,
+          "output_bytes": 11821
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11570,
+    "planned_lines": 65,
+    "continuation_dependencies": [],
+    "id": "R3-1016",
+    "predecessor": "R3-1015"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 10913,
+      "lines": 44,
+      "points": 121,
+      "output_bytes": 11099
+    },
+    "slices": [
+      {
+        "blob": "a0d97999acb643077f12513dfd945c03fd2a7fce",
+        "ref": "dev",
+        "path": "docs/research/HW394_BASELINE.md",
+        "start": 11570,
+        "end": 22483,
+        "blob_bytes": 22483,
+        "first_line": 66,
+        "last_line": 109,
+        "line_count": 44,
+        "workload": {
+          "bytes": 10913,
+          "lines": 44,
+          "points": 121,
+          "output_bytes": 11099
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 10913,
+    "planned_lines": 44,
+    "continuation_dependencies": [
+      "R3-1016"
+    ],
+    "id": "R3-1017",
+    "predecessor": "R3-1016"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2231,
+      "lines": 21,
+      "points": 41,
+      "output_bytes": 2306
+    },
+    "slices": [
+      {
+        "blob": "48c471de10d37ae1e0092ffe363aabcc0e2de08b",
+        "ref": "dev",
+        "path": "docs/research/HW394_DESIGN_CHECKS.md",
+        "start": 0,
+        "end": 2231,
+        "blob_bytes": 2231,
+        "first_line": 1,
+        "last_line": 21,
+        "line_count": 21,
+        "workload": {
+          "bytes": 2231,
+          "lines": 21,
+          "points": 41,
+          "output_bytes": 2306
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2231,
+    "planned_lines": 21,
+    "continuation_dependencies": [],
+    "id": "R3-1018",
+    "predecessor": "R3-1017"
+  }
+]

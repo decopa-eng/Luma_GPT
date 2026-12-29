@@ -1,0 +1,426 @@
+[
+  {
+    "phase": "04",
+    "group": "runtime",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5443,
+      "lines": 84,
+      "points": 173,
+      "output_bytes": 5863
+    },
+    "slices": [
+      {
+        "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+        "ref": "dev",
+        "path": "firmware/main/runtime_root.hpp",
+        "start": 14196,
+        "end": 19639,
+        "blob_bytes": 28603,
+        "first_line": 231,
+        "last_line": 314,
+        "line_count": 84,
+        "workload": {
+          "bytes": 5443,
+          "lines": 84,
+          "points": 173,
+          "output_bytes": 5863
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": true,
+        "part": 4,
+        "parts": 6,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5443,
+    "planned_lines": 84,
+    "continuation_dependencies": [
+      "R3-0324"
+    ],
+    "id": "R3-0325",
+    "predecessor": "R3-0324"
+  },
+  {
+    "phase": "04",
+    "group": "runtime",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4933,
+      "lines": 71,
+      "points": 168,
+      "output_bytes": 5288
+    },
+    "slices": [
+      {
+        "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+        "ref": "dev",
+        "path": "firmware/main/runtime_root.hpp",
+        "start": 19639,
+        "end": 24572,
+        "blob_bytes": 28603,
+        "first_line": 315,
+        "last_line": 385,
+        "line_count": 71,
+        "workload": {
+          "bytes": 4933,
+          "lines": 71,
+          "points": 168,
+          "output_bytes": 5288
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": true,
+        "part": 5,
+        "parts": 6,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4933,
+    "planned_lines": 71,
+    "continuation_dependencies": [
+      "R3-0325"
+    ],
+    "id": "R3-0326",
+    "predecessor": "R3-0325"
+  },
+  {
+    "phase": "04",
+    "group": "runtime",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4031,
+      "lines": 75,
+      "points": 166,
+      "output_bytes": 4406
+    },
+    "slices": [
+      {
+        "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+        "ref": "dev",
+        "path": "firmware/main/runtime_root.hpp",
+        "start": 24572,
+        "end": 28603,
+        "blob_bytes": 28603,
+        "first_line": 386,
+        "last_line": 460,
+        "line_count": 75,
+        "workload": {
+          "bytes": 4031,
+          "lines": 75,
+          "points": 166,
+          "output_bytes": 4406
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 6,
+        "parts": 6,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4031,
+    "planned_lines": 75,
+    "continuation_dependencies": [
+      "R3-0326"
+    ],
+    "id": "R3-0327",
+    "predecessor": "R3-0326"
+  },
+  {
+    "phase": "04",
+    "group": "runtime",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5350,
+      "lines": 99,
+      "points": 164,
+      "output_bytes": 5737
+    },
+    "slices": [
+      {
+        "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+        "ref": "dev",
+        "path": "firmware/main/runtime_scheduler.hpp",
+        "start": 0,
+        "end": 5350,
+        "blob_bytes": 16823,
+        "first_line": 1,
+        "last_line": 99,
+        "line_count": 99,
+        "workload": {
+          "bytes": 5350,
+          "lines": 99,
+          "points": 164,
+          "output_bytes": 5737
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5350,
+    "planned_lines": 99,
+    "continuation_dependencies": [],
+    "id": "R3-0328",
+    "predecessor": "R3-0327"
+  },
+  {
+    "phase": "04",
+    "group": "runtime",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4608,
+      "lines": 83,
+      "points": 174,
+      "output_bytes": 5023
+    },
+    "slices": [
+      {
+        "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+        "ref": "dev",
+        "path": "firmware/main/runtime_scheduler.hpp",
+        "start": 5350,
+        "end": 9958,
+        "blob_bytes": 16823,
+        "first_line": 100,
+        "last_line": 182,
+        "line_count": 83,
+        "workload": {
+          "bytes": 4608,
+          "lines": 83,
+          "points": 174,
+          "output_bytes": 5023
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4608,
+    "planned_lines": 83,
+    "continuation_dependencies": [
+      "R3-0328"
+    ],
+    "id": "R3-0329",
+    "predecessor": "R3-0328"
+  },
+  {
+    "phase": "04",
+    "group": "runtime",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3606,
+      "lines": 62,
+      "points": 157,
+      "output_bytes": 3916
+    },
+    "slices": [
+      {
+        "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+        "ref": "dev",
+        "path": "firmware/main/runtime_scheduler.hpp",
+        "start": 9958,
+        "end": 13564,
+        "blob_bytes": 16823,
+        "first_line": 183,
+        "last_line": 244,
+        "line_count": 62,
+        "workload": {
+          "bytes": 3606,
+          "lines": 62,
+          "points": 157,
+          "output_bytes": 3916
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3606,
+    "planned_lines": 62,
+    "continuation_dependencies": [
+      "R3-0329"
+    ],
+    "id": "R3-0330",
+    "predecessor": "R3-0329"
+  },
+  {
+    "phase": "04",
+    "group": "runtime",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3259,
+      "lines": 62,
+      "points": 138,
+      "output_bytes": 3569
+    },
+    "slices": [
+      {
+        "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+        "ref": "dev",
+        "path": "firmware/main/runtime_scheduler.hpp",
+        "start": 13564,
+        "end": 16823,
+        "blob_bytes": 16823,
+        "first_line": 245,
+        "last_line": 306,
+        "line_count": 62,
+        "workload": {
+          "bytes": 3259,
+          "lines": 62,
+          "points": 138,
+          "output_bytes": 3569
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3259,
+    "planned_lines": 62,
+    "continuation_dependencies": [
+      "R3-0330"
+    ],
+    "id": "R3-0331",
+    "predecessor": "R3-0330"
+  },
+  {
+    "phase": "04",
+    "group": "runtime",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2139,
+      "lines": 42,
+      "points": 78,
+      "output_bytes": 2298
+    },
+    "slices": [
+      {
+        "blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+        "ref": "dev",
+        "path": "firmware/main/scene_reference_commit.hpp",
+        "start": 0,
+        "end": 2139,
+        "blob_bytes": 2139,
+        "first_line": 1,
+        "last_line": 42,
+        "line_count": 42,
+        "workload": {
+          "bytes": 2139,
+          "lines": 42,
+          "points": 78,
+          "output_bytes": 2298
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2139,
+    "planned_lines": 42,
+    "continuation_dependencies": [],
+    "id": "R3-0332",
+    "predecessor": "R3-0331"
+  },
+  {
+    "phase": "04",
+    "group": "runtime",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4517,
+      "lines": 77,
+      "points": 166,
+      "output_bytes": 4816
+    },
+    "slices": [
+      {
+        "blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+        "ref": "dev",
+        "path": "firmware/main/scoped_request_admission.hpp",
+        "start": 0,
+        "end": 4517,
+        "blob_bytes": 6450,
+        "first_line": 1,
+        "last_line": 77,
+        "line_count": 77,
+        "workload": {
+          "bytes": 4517,
+          "lines": 77,
+          "points": 166,
+          "output_bytes": 4816
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4517,
+    "planned_lines": 77,
+    "continuation_dependencies": [],
+    "id": "R3-0333",
+    "predecessor": "R3-0332"
+  },
+  {
+    "phase": "04",
+    "group": "runtime",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1933,
+      "lines": 38,
+      "points": 79,
+      "output_bytes": 2101
+    },
+    "slices": [
+      {
+        "blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+        "ref": "dev",
+        "path": "firmware/main/scoped_request_admission.hpp",
+        "start": 4517,
+        "end": 6450,
+        "blob_bytes": 6450,
+        "first_line": 78,
+        "last_line": 115,
+        "line_count": 38,
+        "workload": {
+          "bytes": 1933,
+          "lines": 38,
+          "points": 79,
+          "output_bytes": 2101
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1933,
+    "planned_lines": 38,
+    "continuation_dependencies": [
+      "R3-0333"
+    ],
+    "id": "R3-0334",
+    "predecessor": "R3-0333"
+  }
+]

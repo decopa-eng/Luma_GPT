@@ -1,0 +1,436 @@
+[
+  {
+    "phase": "03",
+    "group": "contracts",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3315,
+      "lines": 86,
+      "points": 121,
+      "output_bytes": 3641
+    },
+    "slices": [
+      {
+        "blob": "133bd3248dd4c636e03f8ad3cfde580dd29557fd",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/preset_reference.hpp",
+        "start": 0,
+        "end": 531,
+        "blob_bytes": 531,
+        "first_line": 1,
+        "last_line": 15,
+        "line_count": 15,
+        "workload": {
+          "bytes": 531,
+          "lines": 15,
+          "points": 20,
+          "output_bytes": 582
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "3ca27063713da332f25302277f29bcd1fe1fa043",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/reference_board_profile.hpp",
+        "start": 0,
+        "end": 2784,
+        "blob_bytes": 2784,
+        "first_line": 1,
+        "last_line": 71,
+        "line_count": 71,
+        "workload": {
+          "bytes": 2784,
+          "lines": 71,
+          "points": 101,
+          "output_bytes": 3059
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3315,
+    "planned_lines": 86,
+    "continuation_dependencies": [],
+    "id": "R3-0160",
+    "predecessor": "R3-0159"
+  },
+  {
+    "phase": "03",
+    "group": "contracts",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2493,
+      "lines": 66,
+      "points": 96,
+      "output_bytes": 2748
+    },
+    "slices": [
+      {
+        "blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/result.hpp",
+        "start": 0,
+        "end": 2493,
+        "blob_bytes": 2493,
+        "first_line": 1,
+        "last_line": 66,
+        "line_count": 66,
+        "workload": {
+          "bytes": 2493,
+          "lines": 66,
+          "points": 96,
+          "output_bytes": 2748
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2493,
+    "planned_lines": 66,
+    "continuation_dependencies": [],
+    "id": "R3-0161",
+    "predecessor": "R3-0160"
+  },
+  {
+    "phase": "03",
+    "group": "contracts",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4814,
+      "lines": 91,
+      "points": 157,
+      "output_bytes": 5169
+    },
+    "slices": [
+      {
+        "blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+        "start": 0,
+        "end": 4814,
+        "blob_bytes": 6100,
+        "first_line": 1,
+        "last_line": 91,
+        "line_count": 91,
+        "workload": {
+          "bytes": 4814,
+          "lines": 91,
+          "points": 157,
+          "output_bytes": 5169
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4814,
+    "planned_lines": 91,
+    "continuation_dependencies": [],
+    "id": "R3-0162",
+    "predecessor": "R3-0161"
+  },
+  {
+    "phase": "03",
+    "group": "contracts",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1286,
+      "lines": 23,
+      "points": 34,
+      "output_bytes": 1393
+    },
+    "slices": [
+      {
+        "blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+        "start": 4814,
+        "end": 6100,
+        "blob_bytes": 6100,
+        "first_line": 92,
+        "last_line": 114,
+        "line_count": 23,
+        "workload": {
+          "bytes": 1286,
+          "lines": 23,
+          "points": 34,
+          "output_bytes": 1393
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1286,
+    "planned_lines": 23,
+    "continuation_dependencies": [
+      "R3-0162"
+    ],
+    "id": "R3-0163",
+    "predecessor": "R3-0162"
+  },
+  {
+    "phase": "03",
+    "group": "contracts",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3543,
+      "lines": 79,
+      "points": 125,
+      "output_bytes": 3850
+    },
+    "slices": [
+      {
+        "blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/storage_record.hpp",
+        "start": 0,
+        "end": 3543,
+        "blob_bytes": 3543,
+        "first_line": 1,
+        "last_line": 79,
+        "line_count": 79,
+        "workload": {
+          "bytes": 3543,
+          "lines": 79,
+          "points": 125,
+          "output_bytes": 3850
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3543,
+    "planned_lines": 79,
+    "continuation_dependencies": [],
+    "id": "R3-0164",
+    "predecessor": "R3-0163"
+  },
+  {
+    "phase": "03",
+    "group": "contracts",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3548,
+      "lines": 85,
+      "points": 123,
+      "output_bytes": 3879
+    },
+    "slices": [
+      {
+        "blob": "73b903fe2123da11c364241018ff8722a29b6291",
+        "ref": "dev",
+        "path": "firmware/components/contracts/include/luma/contracts/tx_lease.hpp",
+        "start": 0,
+        "end": 3548,
+        "blob_bytes": 3548,
+        "first_line": 1,
+        "last_line": 85,
+        "line_count": 85,
+        "workload": {
+          "bytes": 3548,
+          "lines": 85,
+          "points": 123,
+          "output_bytes": 3879
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3548,
+    "planned_lines": 85,
+    "continuation_dependencies": [],
+    "id": "R3-0165",
+    "predecessor": "R3-0164"
+  },
+  {
+    "phase": "03",
+    "group": "domain",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3438,
+      "lines": 55,
+      "points": 81,
+      "output_bytes": 3649
+    },
+    "slices": [
+      {
+        "blob": "aea4661b664ed5b7e2815f460735429603368f7b",
+        "ref": "dev",
+        "path": "firmware/components/domain/include/luma/domain/linear_color.hpp",
+        "start": 0,
+        "end": 3438,
+        "blob_bytes": 3438,
+        "first_line": 1,
+        "last_line": 55,
+        "line_count": 55,
+        "workload": {
+          "bytes": 3438,
+          "lines": 55,
+          "points": 81,
+          "output_bytes": 3649
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3438,
+    "planned_lines": 55,
+    "continuation_dependencies": [],
+    "id": "R3-0166",
+    "predecessor": "R3-0165"
+  },
+  {
+    "phase": "03",
+    "group": "domain",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2178,
+      "lines": 48,
+      "points": 70,
+      "output_bytes": 2361
+    },
+    "slices": [
+      {
+        "blob": "156b856942e46106aff063272574aff037d31f22",
+        "ref": "dev",
+        "path": "firmware/components/domain/include/luma/domain/palette.hpp",
+        "start": 0,
+        "end": 2178,
+        "blob_bytes": 2178,
+        "first_line": 1,
+        "last_line": 48,
+        "line_count": 48,
+        "workload": {
+          "bytes": 2178,
+          "lines": 48,
+          "points": 70,
+          "output_bytes": 2361
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2178,
+    "planned_lines": 48,
+    "continuation_dependencies": [],
+    "id": "R3-0167",
+    "predecessor": "R3-0166"
+  },
+  {
+    "phase": "03",
+    "group": "domain",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3538,
+      "lines": 68,
+      "points": 108,
+      "output_bytes": 3801
+    },
+    "slices": [
+      {
+        "blob": "7e208cc8fe54f76fa51be3e3f62605f8c1110165",
+        "ref": "dev",
+        "path": "firmware/components/domain/include/luma/domain/strip_mapping.hpp",
+        "start": 0,
+        "end": 3538,
+        "blob_bytes": 3538,
+        "first_line": 1,
+        "last_line": 68,
+        "line_count": 68,
+        "workload": {
+          "bytes": 3538,
+          "lines": 68,
+          "points": 108,
+          "output_bytes": 3801
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3538,
+    "planned_lines": 68,
+    "continuation_dependencies": [],
+    "id": "R3-0168",
+    "predecessor": "R3-0167"
+  },
+  {
+    "phase": "03",
+    "group": "resources",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4363,
+      "lines": 78,
+      "points": 161,
+      "output_bytes": 4666
+    },
+    "slices": [
+      {
+        "blob": "7181a6a57a8d733bb3620199add8b42e6509725a",
+        "ref": "dev",
+        "path": "firmware/components/resources/include/luma/resources/exclusive_lease.hpp",
+        "start": 0,
+        "end": 4363,
+        "blob_bytes": 6185,
+        "first_line": 1,
+        "last_line": 78,
+        "line_count": 78,
+        "workload": {
+          "bytes": 4363,
+          "lines": 78,
+          "points": 161,
+          "output_bytes": 4666
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4363,
+    "planned_lines": 78,
+    "continuation_dependencies": [],
+    "id": "R3-0169",
+    "predecessor": "R3-0168"
+  }
+]

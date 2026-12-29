@@ -1,0 +1,195 @@
+[
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3330,
+      "lines": 58,
+      "points": 116,
+      "output_bytes": 3553
+    },
+    "slices": [
+      {
+        "blob": "6ce77ec2cf3e3ab635f3163c81729d346d8d19f9",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/release_journal.hpp",
+        "start": 0,
+        "end": 3330,
+        "blob_bytes": 3330,
+        "first_line": 1,
+        "last_line": 58,
+        "line_count": 58,
+        "workload": {
+          "bytes": 3330,
+          "lines": 58,
+          "points": 116,
+          "output_bytes": 3553
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3330,
+    "planned_lines": 58,
+    "continuation_dependencies": [],
+    "id": "R3-0250",
+    "predecessor": "R3-0249"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4561,
+      "lines": 75,
+      "points": 159,
+      "output_bytes": 4852
+    },
+    "slices": [
+      {
+        "blob": "6a47d039886bacd2366e67068a5dbc945a4039a9",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+        "start": 0,
+        "end": 4561,
+        "blob_bytes": 6650,
+        "first_line": 1,
+        "last_line": 75,
+        "line_count": 75,
+        "workload": {
+          "bytes": 4561,
+          "lines": 75,
+          "points": 159,
+          "output_bytes": 4852
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4561,
+    "planned_lines": 75,
+    "continuation_dependencies": [],
+    "id": "R3-0251",
+    "predecessor": "R3-0250"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2089,
+      "lines": 32,
+      "points": 98,
+      "output_bytes": 2225
+    },
+    "slices": [
+      {
+        "blob": "6a47d039886bacd2366e67068a5dbc945a4039a9",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+        "start": 4561,
+        "end": 6650,
+        "blob_bytes": 6650,
+        "first_line": 76,
+        "last_line": 107,
+        "line_count": 32,
+        "workload": {
+          "bytes": 2089,
+          "lines": 32,
+          "points": 98,
+          "output_bytes": 2225
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2089,
+    "planned_lines": 32,
+    "continuation_dependencies": [
+      "R3-0251"
+    ],
+    "id": "R3-0252",
+    "predecessor": "R3-0251"
+  },
+  {
+    "phase": "03",
+    "group": "lifecycle",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4515,
+      "lines": 74,
+      "points": 152,
+      "output_bytes": 4802
+    },
+    "slices": [
+      {
+        "blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+        "ref": "dev",
+        "path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+        "start": 0,
+        "end": 4515,
+        "blob_bytes": 4515,
+        "first_line": 1,
+        "last_line": 74,
+        "line_count": 74,
+        "workload": {
+          "bytes": 4515,
+          "lines": 74,
+          "points": 152,
+          "output_bytes": 4802
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4515,
+    "planned_lines": 74,
+    "continuation_dependencies": [],
+    "id": "R3-0253",
+    "predecessor": "R3-0252"
+  },
+  {
+    "phase": "03",
+    "group": "phase-gate",
+    "profile": "gate",
+    "kind": "GATE",
+    "planned_bytes": 0,
+    "planned_lines": 0,
+    "workload": {
+      "bytes": 0,
+      "lines": 0,
+      "points": 0,
+      "output_bytes": 0
+    },
+    "slices": [],
+    "continuation_dependencies": [],
+    "input_read_packages": 104,
+    "checks": [
+      "Exact coverage, ordered completion ledger and record hashes.",
+      "Verify phase ledger prefix, exact record blob hashes, package/range/line/byte totals and no omitted work",
+      "Module interfaces, resource ownership, safety, fixed bounds",
+      "Contracts-to-components relationships; implementation versus target",
+      "Record actionable open items, owners/target package or explicit blocker; test status and next pointer",
+      "Use incremental bounded rollups; no source reread. P05/P06 must define output and rollup contracts before P10 freeze."
+    ],
+    "id": "R3-0254",
+    "predecessor": "R3-0253"
+  }
+]

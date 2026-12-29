@@ -1,0 +1,1230 @@
+{
+  "schema": 3,
+  "version": "LGRP-003",
+  "status": "PROVISIONAL_PAUSED",
+  "supersedes_candidate": "LGRP-002",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "source_index": "review/index/INDEX.json",
+  "source_scope": "review/baseline/SCOPE.json",
+  "total_packages": 1366,
+  "read_packages": 1356,
+  "gate_packages": 10,
+  "unique_blobs": 669,
+  "total_bytes": 7559471,
+  "total_lines": 78932,
+  "total_slices": 1460,
+  "profiles": {
+    "code": {
+      "max_bytes": 8192,
+      "max_lines": 100,
+      "max_points": 180,
+      "max_output_bytes": 10000,
+      "max_slices": 3
+    },
+    "test": {
+      "max_bytes": 8192,
+      "max_lines": 100,
+      "max_points": 190,
+      "max_output_bytes": 10000,
+      "max_slices": 3
+    },
+    "decision": {
+      "max_bytes": 10000,
+      "max_lines": 70,
+      "max_points": 165,
+      "max_output_bytes": 12000,
+      "max_slices": 3
+    },
+    "history": {
+      "max_bytes": 12288,
+      "max_lines": 100,
+      "max_points": 200,
+      "max_output_bytes": 14000,
+      "max_slices": 3
+    },
+    "data": {
+      "max_bytes": 8192,
+      "max_lines": 140,
+      "max_points": 185,
+      "max_output_bytes": 10000,
+      "max_slices": 3
+    }
+  },
+  "phases": [
+    {
+      "phase": "01",
+      "title": "Karar otoritesi, ürün hedefleri ve iş planı",
+      "first": "R3-0001",
+      "last": "R3-0060",
+      "packages": 60,
+      "read_packages": 59,
+      "planned_bytes": 342699,
+      "planned_lines": 3374,
+      "unique_blobs": 24,
+      "shards": [
+        {
+          "path": "review/plan-v3/R3-0001-R3-0010.json",
+          "first": "R3-0001",
+          "last": "R3-0010",
+          "count": 10,
+          "sha256": "d284ee259e2197a3edbf793359e6e8c42decf85214348150f55402e5de1015a3"
+        },
+        {
+          "path": "review/plan-v3/R3-0011-R3-0020.json",
+          "first": "R3-0011",
+          "last": "R3-0020",
+          "count": 10,
+          "sha256": "e426937619f2bfb82c793867d1f1c508fdc3cb2284ec89323a7ed62e7ca86eef"
+        },
+        {
+          "path": "review/plan-v3/R3-0021-R3-0030.json",
+          "first": "R3-0021",
+          "last": "R3-0030",
+          "count": 10,
+          "sha256": "2bea7509ed6d7668cc6ea57be39cc637af5dd4105c01f4b3eec5b58db3534e16"
+        },
+        {
+          "path": "review/plan-v3/R3-0031-R3-0040.json",
+          "first": "R3-0031",
+          "last": "R3-0040",
+          "count": 10,
+          "sha256": "b1e0142474f604860945538a4d6b89c714d31f3daeaadcc2a412d1cf7ffd9928"
+        },
+        {
+          "path": "review/plan-v3/R3-0041-R3-0050.json",
+          "first": "R3-0041",
+          "last": "R3-0050",
+          "count": 10,
+          "sha256": "d09751ac9a8095c92f12d359a57688de8278b86186cd7ad73f918162475495c5"
+        },
+        {
+          "path": "review/plan-v3/R3-0051-R3-0060.json",
+          "first": "R3-0051",
+          "last": "R3-0060",
+          "count": 10,
+          "sha256": "0e5bd810f11150d2b5b0be96e08b9336bbf16a6092d6dc4bc574c8ca414d9384"
+        }
+      ]
+    },
+    {
+      "phase": "02",
+      "title": "Mimari sözleşmeler ve ADR",
+      "first": "R3-0061",
+      "last": "R3-0149",
+      "packages": 89,
+      "read_packages": 88,
+      "planned_bytes": 608201,
+      "planned_lines": 2746,
+      "unique_blobs": 101,
+      "shards": [
+        {
+          "path": "review/plan-v3/R3-0061-R3-0070.json",
+          "first": "R3-0061",
+          "last": "R3-0070",
+          "count": 10,
+          "sha256": "c0611bf371159a073378d97b8425a201302f4e72d01f05aa2d187bda4e392e34"
+        },
+        {
+          "path": "review/plan-v3/R3-0071-R3-0080.json",
+          "first": "R3-0071",
+          "last": "R3-0080",
+          "count": 10,
+          "sha256": "d12c9bdb4e33a5278146192332950ab7cefc2c38b230d96be7076ddcebf294ac"
+        },
+        {
+          "path": "review/plan-v3/R3-0081-R3-0090.json",
+          "first": "R3-0081",
+          "last": "R3-0090",
+          "count": 10,
+          "sha256": "5d088fc70930650e7ca6cdeb4e982e11f73b24aeb42cee8e754b1044b780066e"
+        },
+        {
+          "path": "review/plan-v3/R3-0091-R3-0100.json",
+          "first": "R3-0091",
+          "last": "R3-0100",
+          "count": 10,
+          "sha256": "c03fc392ec1ed543e42c646ffab7091963982d75f8af3cc8a6bb34c1d4c62d70"
+        },
+        {
+          "path": "review/plan-v3/R3-0101-R3-0110.json",
+          "first": "R3-0101",
+          "last": "R3-0110",
+          "count": 10,
+          "sha256": "6566ac62b32c567544a6c4801af00295902db82c6692f8c95c853887590958c0"
+        },
+        {
+          "path": "review/plan-v3/R3-0111-R3-0120.json",
+          "first": "R3-0111",
+          "last": "R3-0120",
+          "count": 10,
+          "sha256": "d277407e4c805d9ba0e9b465dd93858fc290712e7669fc679b24421c2c4faa7b"
+        },
+        {
+          "path": "review/plan-v3/R3-0121-R3-0130.json",
+          "first": "R3-0121",
+          "last": "R3-0130",
+          "count": 10,
+          "sha256": "31cd9e5f761bce08e50d41e7c060a1ecbfa113fcb4e0b2b64a98a7e83bdc8b99"
+        },
+        {
+          "path": "review/plan-v3/R3-0131-R3-0140.json",
+          "first": "R3-0131",
+          "last": "R3-0140",
+          "count": 10,
+          "sha256": "06d02aad51d976f1358a7babf920527e74f797a20f97abcdc4893c33cf29f0b4"
+        },
+        {
+          "path": "review/plan-v3/R3-0141-R3-0149.json",
+          "first": "R3-0141",
+          "last": "R3-0149",
+          "count": 9,
+          "sha256": "467ead18ca3e1be56c521c6ad5620099a65309561554c43c7d0b1ced0fe502cc"
+        }
+      ]
+    },
+    {
+      "phase": "03",
+      "title": "Firmware modülleri",
+      "first": "R3-0150",
+      "last": "R3-0254",
+      "packages": 105,
+      "read_packages": 104,
+      "planned_bytes": 384712,
+      "planned_lines": 7083,
+      "unique_blobs": 60,
+      "shards": [
+        {
+          "path": "review/plan-v3/R3-0150-R3-0159.json",
+          "first": "R3-0150",
+          "last": "R3-0159",
+          "count": 10,
+          "sha256": "ca27ba469d128822f87549c7c8fe705a5c62fc375b8de963dd10800a33e708ff"
+        },
+        {
+          "path": "review/plan-v3/R3-0160-R3-0169.json",
+          "first": "R3-0160",
+          "last": "R3-0169",
+          "count": 10,
+          "sha256": "9e9cc84b31bae7ce40f8d7a5327c9eb2f1c7b2bd3ba773513fb729b48ee77a40"
+        },
+        {
+          "path": "review/plan-v3/R3-0170-R3-0179.json",
+          "first": "R3-0170",
+          "last": "R3-0179",
+          "count": 10,
+          "sha256": "0e51f0e50f401cf6cd7546d6474a136a961b590064e8e35f5d266bb9e43e3339"
+        },
+        {
+          "path": "review/plan-v3/R3-0180-R3-0189.json",
+          "first": "R3-0180",
+          "last": "R3-0189",
+          "count": 10,
+          "sha256": "c1e168065dd07375de5e6a64f77b17ec24512418c031258009c2dec9f78a871e"
+        },
+        {
+          "path": "review/plan-v3/R3-0190-R3-0199.json",
+          "first": "R3-0190",
+          "last": "R3-0199",
+          "count": 10,
+          "sha256": "2920bc28adb2bff128bfc9651191f634db710bff01898b9cc2dc699fa924e50c"
+        },
+        {
+          "path": "review/plan-v3/R3-0200-R3-0209.json",
+          "first": "R3-0200",
+          "last": "R3-0209",
+          "count": 10,
+          "sha256": "1651bd79109d766977c443a4a2d5b612f9f38c571b807ca6754a9a5154d72895"
+        },
+        {
+          "path": "review/plan-v3/R3-0210-R3-0219.json",
+          "first": "R3-0210",
+          "last": "R3-0219",
+          "count": 10,
+          "sha256": "1a7c85df3515f5aa5bfa4a6b0f63bdfd4d649992ce652a7712a0a0c84f8aae3e"
+        },
+        {
+          "path": "review/plan-v3/R3-0220-R3-0229.json",
+          "first": "R3-0220",
+          "last": "R3-0229",
+          "count": 10,
+          "sha256": "00f790f77dabbc6287c4f7f60b1cd5578d6cc6cd8bca0958cd096195466d64e8"
+        },
+        {
+          "path": "review/plan-v3/R3-0230-R3-0239.json",
+          "first": "R3-0230",
+          "last": "R3-0239",
+          "count": 10,
+          "sha256": "9122ba2d4fbfa7bff50b59ae04a177a95cb33016d961365c65586d8aec39019d"
+        },
+        {
+          "path": "review/plan-v3/R3-0240-R3-0249.json",
+          "first": "R3-0240",
+          "last": "R3-0249",
+          "count": 10,
+          "sha256": "0fdd000335b8d84b65a2566667a33fe179dc1bb13a11522582712c3de0dc328d"
+        },
+        {
+          "path": "review/plan-v3/R3-0250-R3-0254.json",
+          "first": "R3-0250",
+          "last": "R3-0254",
+          "count": 5,
+          "sha256": "faeb7a10637409fe7b21e2202297e016000fae50f9c01f1278ee7f20cde9918a"
+        }
+      ]
+    },
+    {
+      "phase": "04",
+      "title": "Uygulama çekirdeği ve çalışma zamanı",
+      "first": "R3-0255",
+      "last": "R3-0335",
+      "packages": 81,
+      "read_packages": 80,
+      "planned_bytes": 319489,
+      "planned_lines": 5599,
+      "unique_blobs": 35,
+      "shards": [
+        {
+          "path": "review/plan-v3/R3-0255-R3-0264.json",
+          "first": "R3-0255",
+          "last": "R3-0264",
+          "count": 10,
+          "sha256": "5e78a4a95f7b2d74787cf62bb9b05055e873c1aabeadf3874f4dbc05f1b13d61"
+        },
+        {
+          "path": "review/plan-v3/R3-0265-R3-0274.json",
+          "first": "R3-0265",
+          "last": "R3-0274",
+          "count": 10,
+          "sha256": "55b5045966f9aab638ca90d8aca07264364ac6f14ea05e241244930ed39a2410"
+        },
+        {
+          "path": "review/plan-v3/R3-0275-R3-0284.json",
+          "first": "R3-0275",
+          "last": "R3-0284",
+          "count": 10,
+          "sha256": "cef541d0fa83e6eda6c6f1edfcf9efebad445feb2e070fda013d7f4fe569371e"
+        },
+        {
+          "path": "review/plan-v3/R3-0285-R3-0294.json",
+          "first": "R3-0285",
+          "last": "R3-0294",
+          "count": 10,
+          "sha256": "4f6d6071e0978518cf8a7c45eb566368a325789531359081ea56e1a5681fbccd"
+        },
+        {
+          "path": "review/plan-v3/R3-0295-R3-0304.json",
+          "first": "R3-0295",
+          "last": "R3-0304",
+          "count": 10,
+          "sha256": "d8ce7746968d4fae8670bef0d9437820bce179293e9e45cb2c65fb31b1f4f572"
+        },
+        {
+          "path": "review/plan-v3/R3-0305-R3-0314.json",
+          "first": "R3-0305",
+          "last": "R3-0314",
+          "count": 10,
+          "sha256": "9d0202deb01f9d18aa1f273fd44e912ffd7ce041524df0f4db6d97c054e54e08"
+        },
+        {
+          "path": "review/plan-v3/R3-0315-R3-0324.json",
+          "first": "R3-0315",
+          "last": "R3-0324",
+          "count": 10,
+          "sha256": "0604c85da0e2bf5870a67020012b16d940bd0d81f1567ce8bb2e4e9203907bf0"
+        },
+        {
+          "path": "review/plan-v3/R3-0325-R3-0334.json",
+          "first": "R3-0325",
+          "last": "R3-0334",
+          "count": 10,
+          "sha256": "068b78224d9471d98b35e6cd5ad1274e2878defda0174308a51b02a3afc92506"
+        },
+        {
+          "path": "review/plan-v3/R3-0335-R3-0335.json",
+          "first": "R3-0335",
+          "last": "R3-0335",
+          "count": 1,
+          "sha256": "3285e643d953ea300a69f9022753c2796ee482b1f6b100618ffa1c98934bb1ad"
+        }
+      ]
+    },
+    {
+      "phase": "05",
+      "title": "Derleme, SDK, optimizasyon ve CI",
+      "first": "R3-0336",
+      "last": "R3-0458",
+      "packages": 123,
+      "read_packages": 122,
+      "planned_bytes": 526312,
+      "planned_lines": 9493,
+      "unique_blobs": 55,
+      "shards": [
+        {
+          "path": "review/plan-v3/R3-0336-R3-0345.json",
+          "first": "R3-0336",
+          "last": "R3-0345",
+          "count": 10,
+          "sha256": "63ad635a3b020631493a7632304b8e3593669728d158bfdcbcd57be3658205d1"
+        },
+        {
+          "path": "review/plan-v3/R3-0346-R3-0355.json",
+          "first": "R3-0346",
+          "last": "R3-0355",
+          "count": 10,
+          "sha256": "bee106f7f56744ba7d277ca7da0ce3ffec235f83390f42787e2542a662d18648"
+        },
+        {
+          "path": "review/plan-v3/R3-0356-R3-0365.json",
+          "first": "R3-0356",
+          "last": "R3-0365",
+          "count": 10,
+          "sha256": "e831a007ca8c45da3c0199e4be477dce3f3c91b8b83c8557a3a6e59564b0df5e"
+        },
+        {
+          "path": "review/plan-v3/R3-0366-R3-0375.json",
+          "first": "R3-0366",
+          "last": "R3-0375",
+          "count": 10,
+          "sha256": "172a159878c0c6fa160b27cd3835d6a6eced114440112ca2183c7f65c2fa5c97"
+        },
+        {
+          "path": "review/plan-v3/R3-0376-R3-0385.json",
+          "first": "R3-0376",
+          "last": "R3-0385",
+          "count": 10,
+          "sha256": "2f5dc0d75f0dd09f79e2b088797dcfbbf603929778f616569572a614e492d033"
+        },
+        {
+          "path": "review/plan-v3/R3-0386-R3-0395.json",
+          "first": "R3-0386",
+          "last": "R3-0395",
+          "count": 10,
+          "sha256": "00978d298d3dd3e9f6afcf1684fd77900e07a095240ff091e13211a95b64d8a8"
+        },
+        {
+          "path": "review/plan-v3/R3-0396-R3-0405.json",
+          "first": "R3-0396",
+          "last": "R3-0405",
+          "count": 10,
+          "sha256": "d99bf90694d8d3efaab0a66db9ab144151ed302e00930787b8f34ac2a0a4420f"
+        },
+        {
+          "path": "review/plan-v3/R3-0406-R3-0415.json",
+          "first": "R3-0406",
+          "last": "R3-0415",
+          "count": 10,
+          "sha256": "7a63d2a75d58f310989506d08a4a642eb702be8ced70e8732ab996148ec05ca5"
+        },
+        {
+          "path": "review/plan-v3/R3-0416-R3-0425.json",
+          "first": "R3-0416",
+          "last": "R3-0425",
+          "count": 10,
+          "sha256": "fc7004886fc2ff188fea05771253da0066cc89b9ce002d8f124f2cd5adc0f6f4"
+        },
+        {
+          "path": "review/plan-v3/R3-0426-R3-0435.json",
+          "first": "R3-0426",
+          "last": "R3-0435",
+          "count": 10,
+          "sha256": "23f67e081013cc02696dbff8b43e5d8f63e6c279dbf81cb056b73376fc804c68"
+        },
+        {
+          "path": "review/plan-v3/R3-0436-R3-0445.json",
+          "first": "R3-0436",
+          "last": "R3-0445",
+          "count": 10,
+          "sha256": "938371874cad283a3f7b862e2467ff87d2e8d645110fb42ba38895109fc273e5"
+        },
+        {
+          "path": "review/plan-v3/R3-0446-R3-0455.json",
+          "first": "R3-0446",
+          "last": "R3-0455",
+          "count": 10,
+          "sha256": "67506bc36591270add43a5e2730312fe9da325bbbc43b843e052af05ccf19e49"
+        },
+        {
+          "path": "review/plan-v3/R3-0456-R3-0458.json",
+          "first": "R3-0456",
+          "last": "R3-0458",
+          "count": 3,
+          "sha256": "ed4d1fa85f9f9ad3e7a70dd04ca92e3e5c210df73bd5d1aaa58ce6863050ee33"
+        }
+      ]
+    },
+    {
+      "phase": "06",
+      "title": "Test kaynakları ve doğrulama",
+      "first": "R3-0459",
+      "last": "R3-0888",
+      "packages": 430,
+      "read_packages": 429,
+      "planned_bytes": 1787436,
+      "planned_lines": 26978,
+      "unique_blobs": 223,
+      "shards": [
+        {
+          "path": "review/plan-v3/R3-0459-R3-0468.json",
+          "first": "R3-0459",
+          "last": "R3-0468",
+          "count": 10,
+          "sha256": "69925a7239fe4076d07e28d87cfb32f38039de3dedf3917d8b6e63a19891c3ee"
+        },
+        {
+          "path": "review/plan-v3/R3-0469-R3-0478.json",
+          "first": "R3-0469",
+          "last": "R3-0478",
+          "count": 10,
+          "sha256": "e50c60a3f33bd3b8d999c02d6b64c0ce126d62615a3b59111ba64b96b75a2a59"
+        },
+        {
+          "path": "review/plan-v3/R3-0479-R3-0488.json",
+          "first": "R3-0479",
+          "last": "R3-0488",
+          "count": 10,
+          "sha256": "70540e5b293a151924b70d2236f9def97963e516fa54d0f3b6a5c54ac6d8a1e8"
+        },
+        {
+          "path": "review/plan-v3/R3-0489-R3-0498.json",
+          "first": "R3-0489",
+          "last": "R3-0498",
+          "count": 10,
+          "sha256": "c39c3caf3139e696ab0ec05be4e7e303d333da4845b9f3f7ae83cb7a75952937"
+        },
+        {
+          "path": "review/plan-v3/R3-0499-R3-0508.json",
+          "first": "R3-0499",
+          "last": "R3-0508",
+          "count": 10,
+          "sha256": "b436e5f0134ad23867ecd070281978e84820403746f4da89d93a3c1df88d1047"
+        },
+        {
+          "path": "review/plan-v3/R3-0509-R3-0518.json",
+          "first": "R3-0509",
+          "last": "R3-0518",
+          "count": 10,
+          "sha256": "9b55243861f956adffa669f23e03ac4fe5de488dcbadba9b30aa1c4000a571cc"
+        },
+        {
+          "path": "review/plan-v3/R3-0519-R3-0528.json",
+          "first": "R3-0519",
+          "last": "R3-0528",
+          "count": 10,
+          "sha256": "8c62d17cf1b586136c66e158e288e92bcb523458359d5352c07704726da6375e"
+        },
+        {
+          "path": "review/plan-v3/R3-0529-R3-0538.json",
+          "first": "R3-0529",
+          "last": "R3-0538",
+          "count": 10,
+          "sha256": "bd16c6d6b2fb248c5dee5d1f2d8cbcd2589ba791d7e047f76b61685d6d86ae50"
+        },
+        {
+          "path": "review/plan-v3/R3-0539-R3-0548.json",
+          "first": "R3-0539",
+          "last": "R3-0548",
+          "count": 10,
+          "sha256": "3393fa93295b2cf86443c8a76b71f0e6195e9f8e5776adea5ecf5cd1a4352482"
+        },
+        {
+          "path": "review/plan-v3/R3-0549-R3-0558.json",
+          "first": "R3-0549",
+          "last": "R3-0558",
+          "count": 10,
+          "sha256": "d331847f48ed950e9e478ba22a680540d816134d193d6a932da448932153beb2"
+        },
+        {
+          "path": "review/plan-v3/R3-0559-R3-0568.json",
+          "first": "R3-0559",
+          "last": "R3-0568",
+          "count": 10,
+          "sha256": "50844aeec996ba875f0ef57aa0dcd9faf579c1c41400620b920ab5813b5590b7"
+        },
+        {
+          "path": "review/plan-v3/R3-0569-R3-0578.json",
+          "first": "R3-0569",
+          "last": "R3-0578",
+          "count": 10,
+          "sha256": "ca31df3b8932197c1e32081287f57b614b9d385fbd0f88e3969d725f277e3380"
+        },
+        {
+          "path": "review/plan-v3/R3-0579-R3-0588.json",
+          "first": "R3-0579",
+          "last": "R3-0588",
+          "count": 10,
+          "sha256": "8b6773ad22a9a769da71d0d1fb7d5c2f74e48781dac25b6ab64c3c90da7b70f5"
+        },
+        {
+          "path": "review/plan-v3/R3-0589-R3-0598.json",
+          "first": "R3-0589",
+          "last": "R3-0598",
+          "count": 10,
+          "sha256": "952a970849ab9b6004b5f1f24c955db981cc24553d84e0c46c75af6dc1241f32"
+        },
+        {
+          "path": "review/plan-v3/R3-0599-R3-0608.json",
+          "first": "R3-0599",
+          "last": "R3-0608",
+          "count": 10,
+          "sha256": "f31569fe0276c73416fb29aa0ad0f65f56f0c3048d3aa50a2ef7e6e40a19e046"
+        },
+        {
+          "path": "review/plan-v3/R3-0609-R3-0618.json",
+          "first": "R3-0609",
+          "last": "R3-0618",
+          "count": 10,
+          "sha256": "1c38a62ce10f77d4b2cfc420e7a5e7dd469302db0b3f3e36f05c6871db034c5d"
+        },
+        {
+          "path": "review/plan-v3/R3-0619-R3-0628.json",
+          "first": "R3-0619",
+          "last": "R3-0628",
+          "count": 10,
+          "sha256": "f36869af5aa4e85578ea368d6ea2c750f435fc3b6b69e2842645fd16b3f1e72e"
+        },
+        {
+          "path": "review/plan-v3/R3-0629-R3-0638.json",
+          "first": "R3-0629",
+          "last": "R3-0638",
+          "count": 10,
+          "sha256": "d43e83745dc89815f7a36a6538e1bf4d40978f2e2794a2fdb88ef9c8b995f4c6"
+        },
+        {
+          "path": "review/plan-v3/R3-0639-R3-0648.json",
+          "first": "R3-0639",
+          "last": "R3-0648",
+          "count": 10,
+          "sha256": "ab0991e1ed4c706eb4a734e51ce99f0ffc19da14d6c428705125626328ee8016"
+        },
+        {
+          "path": "review/plan-v3/R3-0649-R3-0658.json",
+          "first": "R3-0649",
+          "last": "R3-0658",
+          "count": 10,
+          "sha256": "8f3c8fd7103422e02d50ff30449c97cb60b43af1c8fb78174ef5f3c8caabb16b"
+        },
+        {
+          "path": "review/plan-v3/R3-0659-R3-0668.json",
+          "first": "R3-0659",
+          "last": "R3-0668",
+          "count": 10,
+          "sha256": "c5d7628c0b3f2f70b7cf82016840ad28d50e0a774a62137bd9b2c81d3c4cf4e5"
+        },
+        {
+          "path": "review/plan-v3/R3-0669-R3-0678.json",
+          "first": "R3-0669",
+          "last": "R3-0678",
+          "count": 10,
+          "sha256": "fb42cdc503874815cd1241fb4e60c4814068a39d263008e8a6d7e8d91cd3a715"
+        },
+        {
+          "path": "review/plan-v3/R3-0679-R3-0688.json",
+          "first": "R3-0679",
+          "last": "R3-0688",
+          "count": 10,
+          "sha256": "d7e40b03a1ffca8017dc051942767c9851e5378fdc456d96347cd568dbc1b093"
+        },
+        {
+          "path": "review/plan-v3/R3-0689-R3-0698.json",
+          "first": "R3-0689",
+          "last": "R3-0698",
+          "count": 10,
+          "sha256": "fcc56745c01b390cb5873501406a2c2994bf2bea67c6c0ccd3cfb01d9bff9d09"
+        },
+        {
+          "path": "review/plan-v3/R3-0699-R3-0708.json",
+          "first": "R3-0699",
+          "last": "R3-0708",
+          "count": 10,
+          "sha256": "96d5f8da5b1c9540296da7a3e996fb4c8e9472b7dc6efa6931d93502a4a2c1db"
+        },
+        {
+          "path": "review/plan-v3/R3-0709-R3-0718.json",
+          "first": "R3-0709",
+          "last": "R3-0718",
+          "count": 10,
+          "sha256": "fe69812fdce43dffc15e41c3f4941eb745fd8e23583c2c2c82037cb0b5ae790c"
+        },
+        {
+          "path": "review/plan-v3/R3-0719-R3-0728.json",
+          "first": "R3-0719",
+          "last": "R3-0728",
+          "count": 10,
+          "sha256": "7740529249ae745b6bbfd5fc9334a97358e8cf950b07125e6a2c771aef68da28"
+        },
+        {
+          "path": "review/plan-v3/R3-0729-R3-0738.json",
+          "first": "R3-0729",
+          "last": "R3-0738",
+          "count": 10,
+          "sha256": "95a4ffa474ca04a270df4c5ea3ac99169c006c0006d9eaa3c4987be6b22fd411"
+        },
+        {
+          "path": "review/plan-v3/R3-0739-R3-0748.json",
+          "first": "R3-0739",
+          "last": "R3-0748",
+          "count": 10,
+          "sha256": "7ec443a5f75618b5b1f11f04859d1c2f22cdd7638591251d4a9a6dd24efca0e2"
+        },
+        {
+          "path": "review/plan-v3/R3-0749-R3-0758.json",
+          "first": "R3-0749",
+          "last": "R3-0758",
+          "count": 10,
+          "sha256": "bcaf3527f924e1195ca256e56e49cd0b1a40cd5aa73ff8cb8d7ec1cd59caf887"
+        },
+        {
+          "path": "review/plan-v3/R3-0759-R3-0768.json",
+          "first": "R3-0759",
+          "last": "R3-0768",
+          "count": 10,
+          "sha256": "a2260a87c4f923e52b3ab38fbed6c4e5c127cb42bf0f3e1e1b21e0683cd131b3"
+        },
+        {
+          "path": "review/plan-v3/R3-0769-R3-0778.json",
+          "first": "R3-0769",
+          "last": "R3-0778",
+          "count": 10,
+          "sha256": "cf28a1e0ba34ea5365554da17219eebbedeeb3d9e78a789a6604c04fc167d34c"
+        },
+        {
+          "path": "review/plan-v3/R3-0779-R3-0788.json",
+          "first": "R3-0779",
+          "last": "R3-0788",
+          "count": 10,
+          "sha256": "194312c70b38b60061d18742f1a2d97e6bd9cc1ce6e7af13a080312ff5a7443d"
+        },
+        {
+          "path": "review/plan-v3/R3-0789-R3-0798.json",
+          "first": "R3-0789",
+          "last": "R3-0798",
+          "count": 10,
+          "sha256": "bafa154c2cdd65e4c19b926ed5a3ee4b03edd8af3b65036015c212615696bba4"
+        },
+        {
+          "path": "review/plan-v3/R3-0799-R3-0808.json",
+          "first": "R3-0799",
+          "last": "R3-0808",
+          "count": 10,
+          "sha256": "eb75a8132e95763e8b00959af2a918935f406334502a67ffb460676f0143b92b"
+        },
+        {
+          "path": "review/plan-v3/R3-0809-R3-0818.json",
+          "first": "R3-0809",
+          "last": "R3-0818",
+          "count": 10,
+          "sha256": "45dc3adec24efd74de50c1a5c81cf592d782008c6747d142462eeff4da82e395"
+        },
+        {
+          "path": "review/plan-v3/R3-0819-R3-0828.json",
+          "first": "R3-0819",
+          "last": "R3-0828",
+          "count": 10,
+          "sha256": "b7be49e2340eb5f83acf2199f7ba95eeec57cc148469df25e725c79c93bfc7ee"
+        },
+        {
+          "path": "review/plan-v3/R3-0829-R3-0838.json",
+          "first": "R3-0829",
+          "last": "R3-0838",
+          "count": 10,
+          "sha256": "4a40af12e734f863076d3e29170b45f274a6a693b2596a1c2f97100ddfabb538"
+        },
+        {
+          "path": "review/plan-v3/R3-0839-R3-0848.json",
+          "first": "R3-0839",
+          "last": "R3-0848",
+          "count": 10,
+          "sha256": "309c995e3840d34b8585d0902a0b287e2d26425598e3fa10ed3265f797b020d4"
+        },
+        {
+          "path": "review/plan-v3/R3-0849-R3-0858.json",
+          "first": "R3-0849",
+          "last": "R3-0858",
+          "count": 10,
+          "sha256": "873d640df8a60fd8da092a64c12411c2f4eaa3a9ca8a43bff6f1d87a4b9abe44"
+        },
+        {
+          "path": "review/plan-v3/R3-0859-R3-0868.json",
+          "first": "R3-0859",
+          "last": "R3-0868",
+          "count": 10,
+          "sha256": "00c95d93de994cd9c156730e94192711068e5be5569d50187044b3665ec322b8"
+        },
+        {
+          "path": "review/plan-v3/R3-0869-R3-0878.json",
+          "first": "R3-0869",
+          "last": "R3-0878",
+          "count": 10,
+          "sha256": "bef9117af73fe3ce69f7cc59a5e958aad40e22d19e941e02c055ea72f36f772b"
+        },
+        {
+          "path": "review/plan-v3/R3-0879-R3-0888.json",
+          "first": "R3-0879",
+          "last": "R3-0888",
+          "count": 10,
+          "sha256": "9af7977580d8d30f18394eb783f043a19bd4e01adb5eff9cf110c28561efc6d1"
+        }
+      ]
+    },
+    {
+      "phase": "07",
+      "title": "Araştırma arşivleri ve tarihsel gerekçeler",
+      "first": "R3-0889",
+      "last": "R3-1029",
+      "packages": 141,
+      "read_packages": 140,
+      "planned_bytes": 1277846,
+      "planned_lines": 8317,
+      "unique_blobs": 31,
+      "shards": [
+        {
+          "path": "review/plan-v3/R3-0889-R3-0898.json",
+          "first": "R3-0889",
+          "last": "R3-0898",
+          "count": 10,
+          "sha256": "fc722f061f236e59a89beac48b64542656a5a902cb2135d05240d27cfbe5861a"
+        },
+        {
+          "path": "review/plan-v3/R3-0899-R3-0908.json",
+          "first": "R3-0899",
+          "last": "R3-0908",
+          "count": 10,
+          "sha256": "9872862b8153cb094d2fe46722c9ebc86fecda60bd564b3b45b5c5547536d1bc"
+        },
+        {
+          "path": "review/plan-v3/R3-0909-R3-0918.json",
+          "first": "R3-0909",
+          "last": "R3-0918",
+          "count": 10,
+          "sha256": "e66f84f8d2adba91208ae657e117abb9a09e8b235ddf66c5e409b33a94d64cfb"
+        },
+        {
+          "path": "review/plan-v3/R3-0919-R3-0928.json",
+          "first": "R3-0919",
+          "last": "R3-0928",
+          "count": 10,
+          "sha256": "6f2a4bcf2829483b451b7edae17cc824a432aee184ec76f4b341ccfe39f115e1"
+        },
+        {
+          "path": "review/plan-v3/R3-0929-R3-0938.json",
+          "first": "R3-0929",
+          "last": "R3-0938",
+          "count": 10,
+          "sha256": "1b1bc3f127cbdda6c7e2ad7b4294f8c5275a1afaaa055da2c6f27ba9605836ea"
+        },
+        {
+          "path": "review/plan-v3/R3-0939-R3-0948.json",
+          "first": "R3-0939",
+          "last": "R3-0948",
+          "count": 10,
+          "sha256": "427256e8bfb9d97598272478a15ea2a73ceafbe5d1bdb866813e89e0d17c9991"
+        },
+        {
+          "path": "review/plan-v3/R3-0949-R3-0958.json",
+          "first": "R3-0949",
+          "last": "R3-0958",
+          "count": 10,
+          "sha256": "4d51133bc18d6bd4106d8b04863d35c56bf9ec79fb1f3dc1ecec49fa905949a5"
+        },
+        {
+          "path": "review/plan-v3/R3-0959-R3-0968.json",
+          "first": "R3-0959",
+          "last": "R3-0968",
+          "count": 10,
+          "sha256": "54c0e1e07b911fd2540c240da94d473df5e12ca1e09ec8dd391156e56fcda58b"
+        },
+        {
+          "path": "review/plan-v3/R3-0969-R3-0978.json",
+          "first": "R3-0969",
+          "last": "R3-0978",
+          "count": 10,
+          "sha256": "a8f87d72899d225f4eac11e219d0fa4e5773d99d40997bebe9eefae194467c05"
+        },
+        {
+          "path": "review/plan-v3/R3-0979-R3-0988.json",
+          "first": "R3-0979",
+          "last": "R3-0988",
+          "count": 10,
+          "sha256": "b480e6da3965d7d046a85ab2e4f707efcd23ba53265e399495caeea6d67be3cb"
+        },
+        {
+          "path": "review/plan-v3/R3-0989-R3-0998.json",
+          "first": "R3-0989",
+          "last": "R3-0998",
+          "count": 10,
+          "sha256": "5482b41c3c32952e64051c489d7d54153b51c0b55b51eaaf8fc23a81a295e0c6"
+        },
+        {
+          "path": "review/plan-v3/R3-0999-R3-1008.json",
+          "first": "R3-0999",
+          "last": "R3-1008",
+          "count": 10,
+          "sha256": "d442a91c6935a1ce5c665f23ffe8394aeec448460b34ba00a9a267d0d2dad788"
+        },
+        {
+          "path": "review/plan-v3/R3-1009-R3-1018.json",
+          "first": "R3-1009",
+          "last": "R3-1018",
+          "count": 10,
+          "sha256": "5279376576e5a090c46b36f307265cd6360e35c25f806dbd06c2c1049565c6ab"
+        },
+        {
+          "path": "review/plan-v3/R3-1019-R3-1028.json",
+          "first": "R3-1019",
+          "last": "R3-1028",
+          "count": 10,
+          "sha256": "8c4c3415ff2663e4a0ae82b059f14c091df5edeaa92c9fa3e5e95f9dd92789cb"
+        },
+        {
+          "path": "review/plan-v3/R3-1029-R3-1029.json",
+          "first": "R3-1029",
+          "last": "R3-1029",
+          "count": 1,
+          "sha256": "77be157cc4a9aa167baa5d6cbff3c145e007b7ca061d900313963929f56f94f9"
+        }
+      ]
+    },
+    {
+      "phase": "08",
+      "title": "Kanıt kayıtları, ilerleme ve açık kapılar",
+      "first": "R3-1030",
+      "last": "R3-1120",
+      "packages": 91,
+      "read_packages": 90,
+      "planned_bytes": 844493,
+      "planned_lines": 3053,
+      "unique_blobs": 36,
+      "shards": [
+        {
+          "path": "review/plan-v3/R3-1030-R3-1039.json",
+          "first": "R3-1030",
+          "last": "R3-1039",
+          "count": 10,
+          "sha256": "3e50c2cbb185ff12234b958822c5ed2b8080745630ca43a08cd08616728bd3cc"
+        },
+        {
+          "path": "review/plan-v3/R3-1040-R3-1049.json",
+          "first": "R3-1040",
+          "last": "R3-1049",
+          "count": 10,
+          "sha256": "f1681777c94ff0876adfeb2109b00bfc679a96abc25baf77dd0bb0e5260b07f4"
+        },
+        {
+          "path": "review/plan-v3/R3-1050-R3-1059.json",
+          "first": "R3-1050",
+          "last": "R3-1059",
+          "count": 10,
+          "sha256": "db8cb72c58594e458c9a286ca7ccf6d278e30d1a69445afd3d53ea6a10180fec"
+        },
+        {
+          "path": "review/plan-v3/R3-1060-R3-1069.json",
+          "first": "R3-1060",
+          "last": "R3-1069",
+          "count": 10,
+          "sha256": "e1cb01d726b7817bf83dfdfacf5fa6884b849c61b64985e74701185495effed9"
+        },
+        {
+          "path": "review/plan-v3/R3-1070-R3-1079.json",
+          "first": "R3-1070",
+          "last": "R3-1079",
+          "count": 10,
+          "sha256": "8ab9a9d9302fd2e6a68e2243cfd6b6b8d7e96ebcddcc2890aef132419401af37"
+        },
+        {
+          "path": "review/plan-v3/R3-1080-R3-1089.json",
+          "first": "R3-1080",
+          "last": "R3-1089",
+          "count": 10,
+          "sha256": "226d3d35cf22fdba47c7fc9dc4baf59d6c0e888db1035218f1758efc68d4092e"
+        },
+        {
+          "path": "review/plan-v3/R3-1090-R3-1099.json",
+          "first": "R3-1090",
+          "last": "R3-1099",
+          "count": 10,
+          "sha256": "f8416c4dfad52dea28549a2613a3d234ba12e7423b91deb52fb4f4f051f29a65"
+        },
+        {
+          "path": "review/plan-v3/R3-1100-R3-1109.json",
+          "first": "R3-1100",
+          "last": "R3-1109",
+          "count": 10,
+          "sha256": "c278cb4ef67c4cdd08910f886a4afe4d9d4f727dc9d9b9592c5af1a31456ff22"
+        },
+        {
+          "path": "review/plan-v3/R3-1110-R3-1119.json",
+          "first": "R3-1110",
+          "last": "R3-1119",
+          "count": 10,
+          "sha256": "5c370a364ed3dfd0eefbae52e45b7a117f2fb1d1bd4d3eb2a761d39ce0f03ef4"
+        },
+        {
+          "path": "review/plan-v3/R3-1120-R3-1120.json",
+          "first": "R3-1120",
+          "last": "R3-1120",
+          "count": 1,
+          "sha256": "ca670e51e1d58f40574429767309c4c5011125130d1faf4d2b0975d1c54ad0af"
+        }
+      ]
+    },
+    {
+      "phase": "09",
+      "title": "Diğer dallardaki farklı içerikler",
+      "first": "R3-1121",
+      "last": "R3-1365",
+      "packages": 245,
+      "read_packages": 244,
+      "planned_bytes": 1468283,
+      "planned_lines": 12289,
+      "unique_blobs": 104,
+      "shards": [
+        {
+          "path": "review/plan-v3/R3-1121-R3-1130.json",
+          "first": "R3-1121",
+          "last": "R3-1130",
+          "count": 10,
+          "sha256": "ec2f1d8b5a893c25800b1590b6b9d71a03c632bf16f9855e9e43a30f1f7ae8fa"
+        },
+        {
+          "path": "review/plan-v3/R3-1131-R3-1140.json",
+          "first": "R3-1131",
+          "last": "R3-1140",
+          "count": 10,
+          "sha256": "b4c8026472cfd32d44a9646977378376c395b5770c05322df375d0e6494e3b70"
+        },
+        {
+          "path": "review/plan-v3/R3-1141-R3-1150.json",
+          "first": "R3-1141",
+          "last": "R3-1150",
+          "count": 10,
+          "sha256": "977d04f60b41c4021b3755672f097db07b3362d2ad0f166f054f0b30c3805562"
+        },
+        {
+          "path": "review/plan-v3/R3-1151-R3-1160.json",
+          "first": "R3-1151",
+          "last": "R3-1160",
+          "count": 10,
+          "sha256": "10d0461033857af31b330d71839a8547942eaacd0ac9caa16f6777f6dd0fa481"
+        },
+        {
+          "path": "review/plan-v3/R3-1161-R3-1170.json",
+          "first": "R3-1161",
+          "last": "R3-1170",
+          "count": 10,
+          "sha256": "63e8a83db37b5f38f87551fa3eb1e83797f13b06792cfcfabedd1c8bd647fac8"
+        },
+        {
+          "path": "review/plan-v3/R3-1171-R3-1180.json",
+          "first": "R3-1171",
+          "last": "R3-1180",
+          "count": 10,
+          "sha256": "3f78cdae6f1eb4c33b9080d30a2307b87ea2366d967b3c4fa1003e27ff866666"
+        },
+        {
+          "path": "review/plan-v3/R3-1181-R3-1190.json",
+          "first": "R3-1181",
+          "last": "R3-1190",
+          "count": 10,
+          "sha256": "6a266f971cdedfc862a66f7c83950cb77ecc41904452f5ef10abb965a61af21a"
+        },
+        {
+          "path": "review/plan-v3/R3-1191-R3-1200.json",
+          "first": "R3-1191",
+          "last": "R3-1200",
+          "count": 10,
+          "sha256": "1855c51824622a715614d2795fd4ef9c1dba914efbc86eacdb7dc00f30f951c6"
+        },
+        {
+          "path": "review/plan-v3/R3-1201-R3-1210.json",
+          "first": "R3-1201",
+          "last": "R3-1210",
+          "count": 10,
+          "sha256": "8aa50cf2dd251922e80cd4568923ed37e2d0e23aa7a08f3e8968a02a4e7e9bb7"
+        },
+        {
+          "path": "review/plan-v3/R3-1211-R3-1220.json",
+          "first": "R3-1211",
+          "last": "R3-1220",
+          "count": 10,
+          "sha256": "6d772313c6dda7e00b71cfaac9186af622814ff017786e8760ff8ead1c848b3b"
+        },
+        {
+          "path": "review/plan-v3/R3-1221-R3-1230.json",
+          "first": "R3-1221",
+          "last": "R3-1230",
+          "count": 10,
+          "sha256": "1f810fad3c25cb63490e7212ef135b6ee3cb82e63dffe22d00aa033e64b65869"
+        },
+        {
+          "path": "review/plan-v3/R3-1231-R3-1240.json",
+          "first": "R3-1231",
+          "last": "R3-1240",
+          "count": 10,
+          "sha256": "1703cea5ac4c1a41277ed86fa811ed91ff3e3da0ffa5e729171bf8a426516dc5"
+        },
+        {
+          "path": "review/plan-v3/R3-1241-R3-1250.json",
+          "first": "R3-1241",
+          "last": "R3-1250",
+          "count": 10,
+          "sha256": "a73f1eb389a07685acbc5635bffcfcdf256e7d2bc5005b0ca8da785fb833732a"
+        },
+        {
+          "path": "review/plan-v3/R3-1251-R3-1260.json",
+          "first": "R3-1251",
+          "last": "R3-1260",
+          "count": 10,
+          "sha256": "96b02b634cc14c3c1c2909100698201ede8da4f6133e589eba098d4031e7577c"
+        },
+        {
+          "path": "review/plan-v3/R3-1261-R3-1270.json",
+          "first": "R3-1261",
+          "last": "R3-1270",
+          "count": 10,
+          "sha256": "08ca3e0f30a9c1b516b857b540f9dc9ffd4b81e13a3af8de7ecbd255b48b0909"
+        },
+        {
+          "path": "review/plan-v3/R3-1271-R3-1280.json",
+          "first": "R3-1271",
+          "last": "R3-1280",
+          "count": 10,
+          "sha256": "712efc1adb441325f006278c885f33c2e042a40ff600734596235c0222f35999"
+        },
+        {
+          "path": "review/plan-v3/R3-1281-R3-1290.json",
+          "first": "R3-1281",
+          "last": "R3-1290",
+          "count": 10,
+          "sha256": "f1db5fd0d0bdea1af74de96a3476644fe2407cdf2f0da1cedff6a82ed648b96a"
+        },
+        {
+          "path": "review/plan-v3/R3-1291-R3-1300.json",
+          "first": "R3-1291",
+          "last": "R3-1300",
+          "count": 10,
+          "sha256": "db6f61649e2dbbc477e69d2b47bc9456f2d9e1ca95d12964afe0166d5e59fad1"
+        },
+        {
+          "path": "review/plan-v3/R3-1301-R3-1310.json",
+          "first": "R3-1301",
+          "last": "R3-1310",
+          "count": 10,
+          "sha256": "a4025f1c4be82d7873a9569e4f149b10d4e589bbebdf1ab14b53c668faa4f261"
+        },
+        {
+          "path": "review/plan-v3/R3-1311-R3-1320.json",
+          "first": "R3-1311",
+          "last": "R3-1320",
+          "count": 10,
+          "sha256": "c5bb2db4b909986dc796dbeca89bf409f0514b1d615c1627739f8a03f131d6bb"
+        },
+        {
+          "path": "review/plan-v3/R3-1321-R3-1330.json",
+          "first": "R3-1321",
+          "last": "R3-1330",
+          "count": 10,
+          "sha256": "4a558236a723b6d44771ba023d512d43ac36bf5f30559409cd8247fd0e05394b"
+        },
+        {
+          "path": "review/plan-v3/R3-1331-R3-1340.json",
+          "first": "R3-1331",
+          "last": "R3-1340",
+          "count": 10,
+          "sha256": "3cdb26cb3a81b7ebfc6c7a589e98b58df4a6a261bf7c08342523ae5fe6bde5be"
+        },
+        {
+          "path": "review/plan-v3/R3-1341-R3-1350.json",
+          "first": "R3-1341",
+          "last": "R3-1350",
+          "count": 10,
+          "sha256": "0e508f65a566bb4a99d7c89e41d52777059d370cecc2c1da20a51e28ec323872"
+        },
+        {
+          "path": "review/plan-v3/R3-1351-R3-1360.json",
+          "first": "R3-1351",
+          "last": "R3-1360",
+          "count": 10,
+          "sha256": "1cdadff6603df7855f38b3d98e0b5ad9533c4a47f3170141ce143896d6e9fa6c"
+        },
+        {
+          "path": "review/plan-v3/R3-1361-R3-1365.json",
+          "first": "R3-1361",
+          "last": "R3-1365",
+          "count": 5,
+          "sha256": "91a3727a76903afacd03b81462844be3cee2170604aa75af032d6da209799db1"
+        }
+      ]
+    },
+    {
+      "phase": "10",
+      "title": "Nihai kapsam mutabakatı ve devir",
+      "first": "R3-1366",
+      "last": "R3-1366",
+      "packages": 1,
+      "read_packages": 0,
+      "planned_bytes": 0,
+      "planned_lines": 0,
+      "unique_blobs": 0,
+      "shards": [
+        {
+          "path": "review/plan-v3/R3-1366-R3-1366.json",
+          "first": "R3-1366",
+          "last": "R3-1366",
+          "count": 1,
+          "sha256": "d3c504e2f320ed27e00e1e0bb0abc35085d83ab73042a57a536832651f4e18de"
+        }
+      ]
+    }
+  ],
+  "ordered_sha256": "4053850e683e540eb75efc298d4c176b930539fd2832c15a234e9cb5e60d66ad",
+  "work_budget": {
+    "source_numbered_output_max_bytes": 14000,
+    "previous_slice_context_max_bytes": 4096,
+    "additional_reference_max_count": 2,
+    "additional_reference_total_bytes": 4096,
+    "notes_target_bytes": 6000,
+    "explanation": "Conservative byte/line/lexical complexity budgets, not a model token or time guarantee. Unexpected complexity/access: checkpoint PARTIAL/BLOCKED without credit. Boundary hints are not parser guarantees."
+  },
+  "measured": {
+    "old_read_packages": 372,
+    "old_max_lines": 924,
+    "old_max_bytes": 32767,
+    "read_workload": {
+      "bytes": {
+        "min": 16,
+        "median": 4925.5,
+        "p90": 10499,
+        "max": 12280
+      },
+      "lines": {
+        "min": 1,
+        "median": 59.0,
+        "p90": 95,
+        "max": 140
+      },
+      "points": {
+        "min": 1,
+        "median": 127.0,
+        "p90": 181,
+        "max": 200
+      },
+      "output_bytes": {
+        "min": 26,
+        "median": 5242.0,
+        "p90": 10713,
+        "max": 12677
+      }
+    },
+    "boundary_counts": {
+      "BEFORE_HEADING": 240,
+      "BLANK": 117,
+      "CLOSING_BRACE_HINT": 186,
+      "DATA_ENTRY_HINT": 18,
+      "DECLARATION_HINT": 109,
+      "EXACT_LINE_CONTINUATION": 114,
+      "FENCE_CONTINUATION": 7,
+      "FILE_END": 669
+    }
+  }
+}

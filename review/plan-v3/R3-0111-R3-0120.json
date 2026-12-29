@@ -1,0 +1,456 @@
+[
+  {
+    "phase": "02",
+    "group": "docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9838,
+      "lines": 40,
+      "points": 94,
+      "output_bytes": 9980
+    },
+    "slices": [
+      {
+        "blob": "770e421f58c18e0831385570359722cf4e9a7148",
+        "ref": "dev",
+        "path": "docs/adr/0013-aligned-compact-command-storage.md",
+        "start": 0,
+        "end": 3701,
+        "blob_bytes": 3701,
+        "first_line": 1,
+        "last_line": 17,
+        "line_count": 17,
+        "workload": {
+          "bytes": 3701,
+          "lines": 17,
+          "points": 37,
+          "output_bytes": 3760
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+        "ref": "dev",
+        "path": "docs/adr/0014-preset-history-selector.md",
+        "start": 0,
+        "end": 6137,
+        "blob_bytes": 6137,
+        "first_line": 1,
+        "last_line": 23,
+        "line_count": 23,
+        "workload": {
+          "bytes": 6137,
+          "lines": 23,
+          "points": 57,
+          "output_bytes": 6220
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9838,
+    "planned_lines": 40,
+    "continuation_dependencies": [],
+    "id": "R3-0111",
+    "predecessor": "R3-0110"
+  },
+  {
+    "phase": "02",
+    "group": "docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6074,
+      "lines": 23,
+      "points": 54,
+      "output_bytes": 6157
+    },
+    "slices": [
+      {
+        "blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+        "ref": "dev",
+        "path": "docs/adr/0015-preset-history-port-floor-journal.md",
+        "start": 0,
+        "end": 6074,
+        "blob_bytes": 6074,
+        "first_line": 1,
+        "last_line": 23,
+        "line_count": 23,
+        "workload": {
+          "bytes": 6074,
+          "lines": 23,
+          "points": 54,
+          "output_bytes": 6157
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6074,
+    "planned_lines": 23,
+    "continuation_dependencies": [],
+    "id": "R3-0112",
+    "predecessor": "R3-0111"
+  },
+  {
+    "phase": "02",
+    "group": "docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4290,
+      "lines": 19,
+      "points": 45,
+      "output_bytes": 4357
+    },
+    "slices": [
+      {
+        "blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+        "ref": "dev",
+        "path": "docs/adr/0016-preset-history-admitted-scratch.md",
+        "start": 0,
+        "end": 4290,
+        "blob_bytes": 4290,
+        "first_line": 1,
+        "last_line": 19,
+        "line_count": 19,
+        "workload": {
+          "bytes": 4290,
+          "lines": 19,
+          "points": 45,
+          "output_bytes": 4357
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4290,
+    "planned_lines": 19,
+    "continuation_dependencies": [],
+    "id": "R3-0113",
+    "predecessor": "R3-0112"
+  },
+  {
+    "phase": "02",
+    "group": "docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6428,
+      "lines": 25,
+      "points": 64,
+      "output_bytes": 6519
+    },
+    "slices": [
+      {
+        "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+        "ref": "dev",
+        "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+        "start": 0,
+        "end": 6428,
+        "blob_bytes": 6428,
+        "first_line": 1,
+        "last_line": 25,
+        "line_count": 25,
+        "workload": {
+          "bytes": 6428,
+          "lines": 25,
+          "points": 64,
+          "output_bytes": 6519
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6428,
+    "planned_lines": 25,
+    "continuation_dependencies": [],
+    "id": "R3-0114",
+    "predecessor": "R3-0113"
+  },
+  {
+    "phase": "02",
+    "group": "docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5260,
+      "lines": 19,
+      "points": 49,
+      "output_bytes": 5327
+    },
+    "slices": [
+      {
+        "blob": "c3fe5be1c3a48654eeed0dccec5af25b18a6b108",
+        "ref": "dev",
+        "path": "docs/adr/0018-portable-ota-manifest-admission.md",
+        "start": 0,
+        "end": 5260,
+        "blob_bytes": 5260,
+        "first_line": 1,
+        "last_line": 19,
+        "line_count": 19,
+        "workload": {
+          "bytes": 5260,
+          "lines": 19,
+          "points": 49,
+          "output_bytes": 5327
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5260,
+    "planned_lines": 19,
+    "continuation_dependencies": [],
+    "id": "R3-0115",
+    "predecessor": "R3-0114"
+  },
+  {
+    "phase": "02",
+    "group": "docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6521,
+      "lines": 25,
+      "points": 64,
+      "output_bytes": 6612
+    },
+    "slices": [
+      {
+        "blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+        "ref": "dev",
+        "path": "docs/adr/0019-same-lease-signed-ota-handoff.md",
+        "start": 0,
+        "end": 6521,
+        "blob_bytes": 6521,
+        "first_line": 1,
+        "last_line": 25,
+        "line_count": 25,
+        "workload": {
+          "bytes": 6521,
+          "lines": 25,
+          "points": 64,
+          "output_bytes": 6612
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6521,
+    "planned_lines": 25,
+    "continuation_dependencies": [],
+    "id": "R3-0116",
+    "predecessor": "R3-0115"
+  },
+  {
+    "phase": "02",
+    "group": "docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5540,
+      "lines": 23,
+      "points": 58,
+      "output_bytes": 5623
+    },
+    "slices": [
+      {
+        "blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+        "ref": "dev",
+        "path": "docs/adr/0020-independent-release-journal.md",
+        "start": 0,
+        "end": 5540,
+        "blob_bytes": 5540,
+        "first_line": 1,
+        "last_line": 23,
+        "line_count": 23,
+        "workload": {
+          "bytes": 5540,
+          "lines": 23,
+          "points": 58,
+          "output_bytes": 5623
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5540,
+    "planned_lines": 23,
+    "continuation_dependencies": [],
+    "id": "R3-0117",
+    "predecessor": "R3-0116"
+  },
+  {
+    "phase": "02",
+    "group": "docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6390,
+      "lines": 25,
+      "points": 64,
+      "output_bytes": 6481
+    },
+    "slices": [
+      {
+        "blob": "1eab093f636844d37e5dbdcf53d19769c18d99f1",
+        "ref": "dev",
+        "path": "docs/adr/0021-bounded-inactive-slot-installer.md",
+        "start": 0,
+        "end": 6390,
+        "blob_bytes": 6390,
+        "first_line": 1,
+        "last_line": 25,
+        "line_count": 25,
+        "workload": {
+          "bytes": 6390,
+          "lines": 25,
+          "points": 64,
+          "output_bytes": 6481
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6390,
+    "planned_lines": 25,
+    "continuation_dependencies": [],
+    "id": "R3-0118",
+    "predecessor": "R3-0117"
+  },
+  {
+    "phase": "02",
+    "group": "docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5042,
+      "lines": 21,
+      "points": 50,
+      "output_bytes": 5117
+    },
+    "slices": [
+      {
+        "blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+        "ref": "dev",
+        "path": "docs/adr/0022-selected-boot-reconciliation.md",
+        "start": 0,
+        "end": 5042,
+        "blob_bytes": 5042,
+        "first_line": 1,
+        "last_line": 21,
+        "line_count": 21,
+        "workload": {
+          "bytes": 5042,
+          "lines": 21,
+          "points": 50,
+          "output_bytes": 5117
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5042,
+    "planned_lines": 21,
+    "continuation_dependencies": [],
+    "id": "R3-0119",
+    "predecessor": "R3-0118"
+  },
+  {
+    "phase": "02",
+    "group": "docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9013,
+      "lines": 42,
+      "points": 98,
+      "output_bytes": 9163
+    },
+    "slices": [
+      {
+        "blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+        "ref": "dev",
+        "path": "docs/adr/0023-durable-original-install-intent.md",
+        "start": 0,
+        "end": 6805,
+        "blob_bytes": 6805,
+        "first_line": 1,
+        "last_line": 25,
+        "line_count": 25,
+        "workload": {
+          "bytes": 6805,
+          "lines": 25,
+          "points": 66,
+          "output_bytes": 6896
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "e9ede6e9d9fd06633b70c3dd95e85251f3c2b144",
+        "ref": "dev",
+        "path": "docs/adr/0024-retired-ready-observation.md",
+        "start": 0,
+        "end": 2208,
+        "blob_bytes": 2208,
+        "first_line": 1,
+        "last_line": 17,
+        "line_count": 17,
+        "workload": {
+          "bytes": 2208,
+          "lines": 17,
+          "points": 32,
+          "output_bytes": 2267
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9013,
+    "planned_lines": 42,
+    "continuation_dependencies": [],
+    "id": "R3-0120",
+    "predecessor": "R3-0119"
+  }
+]

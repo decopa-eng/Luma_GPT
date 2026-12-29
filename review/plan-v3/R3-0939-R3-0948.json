@@ -1,0 +1,430 @@
+[
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 10325,
+      "lines": 60,
+      "points": 185,
+      "output_bytes": 10685
+    },
+    "slices": [
+      {
+        "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+        "ref": "dev",
+        "path": "docs/research/28-37-ui-ux-web-application.md",
+        "start": 194610,
+        "end": 204935,
+        "blob_bytes": 204935,
+        "first_line": 1326,
+        "last_line": 1385,
+        "line_count": 60,
+        "workload": {
+          "bytes": 10325,
+          "lines": 60,
+          "points": 185,
+          "output_bytes": 10685
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 22,
+        "parts": 22,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 10325,
+    "planned_lines": 60,
+    "continuation_dependencies": [
+      "R3-0938"
+    ],
+    "id": "R3-0939",
+    "predecessor": "R3-0938"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 12031,
+      "lines": 74,
+      "points": 176,
+      "output_bytes": 12318
+    },
+    "slices": [
+      {
+        "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+        "ref": "dev",
+        "path": "docs/research/38-47-network-automation-integrations.md",
+        "start": 0,
+        "end": 12031,
+        "blob_bytes": 90911,
+        "first_line": 1,
+        "last_line": 74,
+        "line_count": 74,
+        "workload": {
+          "bytes": 12031,
+          "lines": 74,
+          "points": 176,
+          "output_bytes": 12318
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": false,
+        "part": 1,
+        "parts": 9,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 12031,
+    "planned_lines": 74,
+    "continuation_dependencies": [],
+    "id": "R3-0940",
+    "predecessor": "R3-0939"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 10543,
+      "lines": 39,
+      "points": 101,
+      "output_bytes": 10713
+    },
+    "slices": [
+      {
+        "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+        "ref": "dev",
+        "path": "docs/research/38-47-network-automation-integrations.md",
+        "start": 12031,
+        "end": 22574,
+        "blob_bytes": 90911,
+        "first_line": 75,
+        "last_line": 113,
+        "line_count": 39,
+        "workload": {
+          "bytes": 10543,
+          "lines": 39,
+          "points": 101,
+          "output_bytes": 10713
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 2,
+        "parts": 9,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 10543,
+    "planned_lines": 39,
+    "continuation_dependencies": [
+      "R3-0940"
+    ],
+    "id": "R3-0941",
+    "predecessor": "R3-0940"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 10984,
+      "lines": 49,
+      "points": 108,
+      "output_bytes": 11229
+    },
+    "slices": [
+      {
+        "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+        "ref": "dev",
+        "path": "docs/research/38-47-network-automation-integrations.md",
+        "start": 22574,
+        "end": 33558,
+        "blob_bytes": 90911,
+        "first_line": 114,
+        "last_line": 162,
+        "line_count": 49,
+        "workload": {
+          "bytes": 10984,
+          "lines": 49,
+          "points": 108,
+          "output_bytes": 11229
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 3,
+        "parts": 9,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 10984,
+    "planned_lines": 49,
+    "continuation_dependencies": [
+      "R3-0941"
+    ],
+    "id": "R3-0942",
+    "predecessor": "R3-0941"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9460,
+      "lines": 28,
+      "points": 69,
+      "output_bytes": 9600
+    },
+    "slices": [
+      {
+        "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+        "ref": "dev",
+        "path": "docs/research/38-47-network-automation-integrations.md",
+        "start": 33558,
+        "end": 43018,
+        "blob_bytes": 90911,
+        "first_line": 163,
+        "last_line": 190,
+        "line_count": 28,
+        "workload": {
+          "bytes": 9460,
+          "lines": 28,
+          "points": 69,
+          "output_bytes": 9600
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 4,
+        "parts": 9,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9460,
+    "planned_lines": 28,
+    "continuation_dependencies": [
+      "R3-0942"
+    ],
+    "id": "R3-0943",
+    "predecessor": "R3-0942"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9750,
+      "lines": 44,
+      "points": 116,
+      "output_bytes": 9970
+    },
+    "slices": [
+      {
+        "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+        "ref": "dev",
+        "path": "docs/research/38-47-network-automation-integrations.md",
+        "start": 43018,
+        "end": 52768,
+        "blob_bytes": 90911,
+        "first_line": 191,
+        "last_line": 234,
+        "line_count": 44,
+        "workload": {
+          "bytes": 9750,
+          "lines": 44,
+          "points": 116,
+          "output_bytes": 9970
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 5,
+        "parts": 9,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9750,
+    "planned_lines": 44,
+    "continuation_dependencies": [
+      "R3-0943"
+    ],
+    "id": "R3-0944",
+    "predecessor": "R3-0943"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 12081,
+      "lines": 43,
+      "points": 132,
+      "output_bytes": 12296
+    },
+    "slices": [
+      {
+        "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+        "ref": "dev",
+        "path": "docs/research/38-47-network-automation-integrations.md",
+        "start": 52768,
+        "end": 64849,
+        "blob_bytes": 90911,
+        "first_line": 235,
+        "last_line": 277,
+        "line_count": 43,
+        "workload": {
+          "bytes": 12081,
+          "lines": 43,
+          "points": 132,
+          "output_bytes": 12296
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 6,
+        "parts": 9,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 12081,
+    "planned_lines": 43,
+    "continuation_dependencies": [
+      "R3-0944"
+    ],
+    "id": "R3-0945",
+    "predecessor": "R3-0944"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11702,
+      "lines": 52,
+      "points": 142,
+      "output_bytes": 11962
+    },
+    "slices": [
+      {
+        "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+        "ref": "dev",
+        "path": "docs/research/38-47-network-automation-integrations.md",
+        "start": 64849,
+        "end": 76551,
+        "blob_bytes": 90911,
+        "first_line": 278,
+        "last_line": 329,
+        "line_count": 52,
+        "workload": {
+          "bytes": 11702,
+          "lines": 52,
+          "points": 142,
+          "output_bytes": 11962
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 7,
+        "parts": 9,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11702,
+    "planned_lines": 52,
+    "continuation_dependencies": [
+      "R3-0945"
+    ],
+    "id": "R3-0946",
+    "predecessor": "R3-0945"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8108,
+      "lines": 27,
+      "points": 72,
+      "output_bytes": 8243
+    },
+    "slices": [
+      {
+        "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+        "ref": "dev",
+        "path": "docs/research/38-47-network-automation-integrations.md",
+        "start": 76551,
+        "end": 84659,
+        "blob_bytes": 90911,
+        "first_line": 330,
+        "last_line": 356,
+        "line_count": 27,
+        "workload": {
+          "bytes": 8108,
+          "lines": 27,
+          "points": 72,
+          "output_bytes": 8243
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 8,
+        "parts": 9,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8108,
+    "planned_lines": 27,
+    "continuation_dependencies": [
+      "R3-0946"
+    ],
+    "id": "R3-0947",
+    "predecessor": "R3-0946"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6252,
+      "lines": 18,
+      "points": 64,
+      "output_bytes": 6342
+    },
+    "slices": [
+      {
+        "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+        "ref": "dev",
+        "path": "docs/research/38-47-network-automation-integrations.md",
+        "start": 84659,
+        "end": 90911,
+        "blob_bytes": 90911,
+        "first_line": 357,
+        "last_line": 374,
+        "line_count": 18,
+        "workload": {
+          "bytes": 6252,
+          "lines": 18,
+          "points": 64,
+          "output_bytes": 6342
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 9,
+        "parts": 9,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6252,
+    "planned_lines": 18,
+    "continuation_dependencies": [
+      "R3-0947"
+    ],
+    "id": "R3-0948",
+    "predecessor": "R3-0947"
+  }
+]

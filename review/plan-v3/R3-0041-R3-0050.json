@@ -1,0 +1,430 @@
+[
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3602,
+      "lines": 137,
+      "points": 143,
+      "output_bytes": 4287
+    },
+    "slices": [
+      {
+        "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+        "ref": "dev",
+        "path": "docs/planning/work-packages.json",
+        "start": 11770,
+        "end": 15372,
+        "blob_bytes": 36491,
+        "first_line": 414,
+        "last_line": 550,
+        "line_count": 137,
+        "workload": {
+          "bytes": 3602,
+          "lines": 137,
+          "points": 143,
+          "output_bytes": 4287
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 4,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3602,
+    "planned_lines": 137,
+    "continuation_dependencies": [
+      "R3-0040"
+    ],
+    "id": "R3-0041",
+    "predecessor": "R3-0040"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3333,
+      "lines": 139,
+      "points": 141,
+      "output_bytes": 4028
+    },
+    "slices": [
+      {
+        "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+        "ref": "dev",
+        "path": "docs/planning/work-packages.json",
+        "start": 15372,
+        "end": 18705,
+        "blob_bytes": 36491,
+        "first_line": 551,
+        "last_line": 689,
+        "line_count": 139,
+        "workload": {
+          "bytes": 3333,
+          "lines": 139,
+          "points": 141,
+          "output_bytes": 4028
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 5,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3333,
+    "planned_lines": 139,
+    "continuation_dependencies": [
+      "R3-0041"
+    ],
+    "id": "R3-0042",
+    "predecessor": "R3-0041"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3588,
+      "lines": 140,
+      "points": 144,
+      "output_bytes": 4288
+    },
+    "slices": [
+      {
+        "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+        "ref": "dev",
+        "path": "docs/planning/work-packages.json",
+        "start": 18705,
+        "end": 22293,
+        "blob_bytes": 36491,
+        "first_line": 690,
+        "last_line": 829,
+        "line_count": 140,
+        "workload": {
+          "bytes": 3588,
+          "lines": 140,
+          "points": 144,
+          "output_bytes": 4288
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 6,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3588,
+    "planned_lines": 140,
+    "continuation_dependencies": [
+      "R3-0042"
+    ],
+    "id": "R3-0043",
+    "predecessor": "R3-0042"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3498,
+      "lines": 139,
+      "points": 142,
+      "output_bytes": 4193
+    },
+    "slices": [
+      {
+        "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+        "ref": "dev",
+        "path": "docs/planning/work-packages.json",
+        "start": 22293,
+        "end": 25791,
+        "blob_bytes": 36491,
+        "first_line": 830,
+        "last_line": 968,
+        "line_count": 139,
+        "workload": {
+          "bytes": 3498,
+          "lines": 139,
+          "points": 142,
+          "output_bytes": 4193
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 7,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3498,
+    "planned_lines": 139,
+    "continuation_dependencies": [
+      "R3-0043"
+    ],
+    "id": "R3-0044",
+    "predecessor": "R3-0043"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4066,
+      "lines": 139,
+      "points": 144,
+      "output_bytes": 4869
+    },
+    "slices": [
+      {
+        "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+        "ref": "dev",
+        "path": "docs/planning/work-packages.json",
+        "start": 25791,
+        "end": 29857,
+        "blob_bytes": 36491,
+        "first_line": 969,
+        "last_line": 1107,
+        "line_count": 139,
+        "workload": {
+          "bytes": 4066,
+          "lines": 139,
+          "points": 144,
+          "output_bytes": 4869
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 8,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4066,
+    "planned_lines": 139,
+    "continuation_dependencies": [
+      "R3-0044"
+    ],
+    "id": "R3-0045",
+    "predecessor": "R3-0044"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3270,
+      "lines": 135,
+      "points": 139,
+      "output_bytes": 4080
+    },
+    "slices": [
+      {
+        "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+        "ref": "dev",
+        "path": "docs/planning/work-packages.json",
+        "start": 29857,
+        "end": 33127,
+        "blob_bytes": 36491,
+        "first_line": 1108,
+        "last_line": 1242,
+        "line_count": 135,
+        "workload": {
+          "bytes": 3270,
+          "lines": 135,
+          "points": 139,
+          "output_bytes": 4080
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 9,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3270,
+    "planned_lines": 135,
+    "continuation_dependencies": [
+      "R3-0045"
+    ],
+    "id": "R3-0046",
+    "predecessor": "R3-0045"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3364,
+      "lines": 115,
+      "points": 119,
+      "output_bytes": 4054
+    },
+    "slices": [
+      {
+        "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+        "ref": "dev",
+        "path": "docs/planning/work-packages.json",
+        "start": 33127,
+        "end": 36491,
+        "blob_bytes": 36491,
+        "first_line": 1243,
+        "last_line": 1357,
+        "line_count": 115,
+        "workload": {
+          "bytes": 3364,
+          "lines": 115,
+          "points": 119,
+          "output_bytes": 4054
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 10,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3364,
+    "planned_lines": 115,
+    "continuation_dependencies": [
+      "R3-0046"
+    ],
+    "id": "R3-0047",
+    "predecessor": "R3-0046"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4402,
+      "lines": 63,
+      "points": 129,
+      "output_bytes": 4645
+    },
+    "slices": [
+      {
+        "blob": "e2fb9ed68337fb6c6b340df3605336cb09532e35",
+        "ref": "dev",
+        "path": "docs/planning/TRACEABILITY_MATRIX.md",
+        "start": 0,
+        "end": 4402,
+        "blob_bytes": 16157,
+        "first_line": 1,
+        "last_line": 63,
+        "line_count": 63,
+        "workload": {
+          "bytes": 4402,
+          "lines": 63,
+          "points": 129,
+          "output_bytes": 4645
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4402,
+    "planned_lines": 63,
+    "continuation_dependencies": [],
+    "id": "R3-0048",
+    "predecessor": "R3-0047"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3671,
+      "lines": 70,
+      "points": 150,
+      "output_bytes": 3985
+    },
+    "slices": [
+      {
+        "blob": "e2fb9ed68337fb6c6b340df3605336cb09532e35",
+        "ref": "dev",
+        "path": "docs/planning/TRACEABILITY_MATRIX.md",
+        "start": 4402,
+        "end": 8073,
+        "blob_bytes": 16157,
+        "first_line": 64,
+        "last_line": 133,
+        "line_count": 70,
+        "workload": {
+          "bytes": 3671,
+          "lines": 70,
+          "points": 150,
+          "output_bytes": 3985
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3671,
+    "planned_lines": 70,
+    "continuation_dependencies": [
+      "R3-0048"
+    ],
+    "id": "R3-0049",
+    "predecessor": "R3-0048"
+  },
+  {
+    "phase": "01",
+    "group": "foundation",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6808,
+      "lines": 70,
+      "points": 127,
+      "output_bytes": 7158
+    },
+    "slices": [
+      {
+        "blob": "e2fb9ed68337fb6c6b340df3605336cb09532e35",
+        "ref": "dev",
+        "path": "docs/planning/TRACEABILITY_MATRIX.md",
+        "start": 8073,
+        "end": 14881,
+        "blob_bytes": 16157,
+        "first_line": 134,
+        "last_line": 203,
+        "line_count": 70,
+        "workload": {
+          "bytes": 6808,
+          "lines": 70,
+          "points": 127,
+          "output_bytes": 7158
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6808,
+    "planned_lines": 70,
+    "continuation_dependencies": [
+      "R3-0049"
+    ],
+    "id": "R3-0050",
+    "predecessor": "R3-0049"
+  }
+]

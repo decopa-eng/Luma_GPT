@@ -1,0 +1,422 @@
+[
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4051,
+      "lines": 54,
+      "points": 134,
+      "output_bytes": 4258
+    },
+    "slices": [
+      {
+        "blob": "e0b67e14df917349977b6b0d862d4029b56257ad",
+        "ref": "dev",
+        "path": "tests/unit/ota_install_handoff_test.cpp",
+        "start": 0,
+        "end": 4051,
+        "blob_bytes": 4051,
+        "first_line": 1,
+        "last_line": 54,
+        "line_count": 54,
+        "workload": {
+          "bytes": 4051,
+          "lines": 54,
+          "points": 134,
+          "output_bytes": 4258
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4051,
+    "planned_lines": 54,
+    "continuation_dependencies": [],
+    "id": "R3-0759",
+    "predecessor": "R3-0758"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5128,
+      "lines": 65,
+      "points": 176,
+      "output_bytes": 5379
+    },
+    "slices": [
+      {
+        "blob": "f956716f0d0381922b005623605ff1dfa2b6ff06",
+        "ref": "dev",
+        "path": "tests/unit/ota_install_test.cpp",
+        "start": 0,
+        "end": 5128,
+        "blob_bytes": 12830,
+        "first_line": 1,
+        "last_line": 65,
+        "line_count": 65,
+        "workload": {
+          "bytes": 5128,
+          "lines": 65,
+          "points": 176,
+          "output_bytes": 5379
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5128,
+    "planned_lines": 65,
+    "continuation_dependencies": [],
+    "id": "R3-0760",
+    "predecessor": "R3-0759"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4117,
+      "lines": 47,
+      "points": 167,
+      "output_bytes": 4318
+    },
+    "slices": [
+      {
+        "blob": "f956716f0d0381922b005623605ff1dfa2b6ff06",
+        "ref": "dev",
+        "path": "tests/unit/ota_install_test.cpp",
+        "start": 5128,
+        "end": 9245,
+        "blob_bytes": 12830,
+        "first_line": 66,
+        "last_line": 112,
+        "line_count": 47,
+        "workload": {
+          "bytes": 4117,
+          "lines": 47,
+          "points": 167,
+          "output_bytes": 4318
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4117,
+    "planned_lines": 47,
+    "continuation_dependencies": [
+      "R3-0760"
+    ],
+    "id": "R3-0761",
+    "predecessor": "R3-0760"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3585,
+      "lines": 35,
+      "points": 110,
+      "output_bytes": 3760
+    },
+    "slices": [
+      {
+        "blob": "f956716f0d0381922b005623605ff1dfa2b6ff06",
+        "ref": "dev",
+        "path": "tests/unit/ota_install_test.cpp",
+        "start": 9245,
+        "end": 12830,
+        "blob_bytes": 12830,
+        "first_line": 113,
+        "last_line": 147,
+        "line_count": 35,
+        "workload": {
+          "bytes": 3585,
+          "lines": 35,
+          "points": 110,
+          "output_bytes": 3760
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3585,
+    "planned_lines": 35,
+    "continuation_dependencies": [
+      "R3-0761"
+    ],
+    "id": "R3-0762",
+    "predecessor": "R3-0761"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3637,
+      "lines": 59,
+      "points": 129,
+      "output_bytes": 3864
+    },
+    "slices": [
+      {
+        "blob": "98d8c04e7a7bcd6b68569809a318de8ded636c79",
+        "ref": "dev",
+        "path": "tests/unit/ota_intent_test.cpp",
+        "start": 0,
+        "end": 3637,
+        "blob_bytes": 9222,
+        "first_line": 1,
+        "last_line": 59,
+        "line_count": 59,
+        "workload": {
+          "bytes": 3637,
+          "lines": 59,
+          "points": 129,
+          "output_bytes": 3864
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3637,
+    "planned_lines": 59,
+    "continuation_dependencies": [],
+    "id": "R3-0763",
+    "predecessor": "R3-0762"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5585,
+      "lines": 62,
+      "points": 187,
+      "output_bytes": 5855
+    },
+    "slices": [
+      {
+        "blob": "98d8c04e7a7bcd6b68569809a318de8ded636c79",
+        "ref": "dev",
+        "path": "tests/unit/ota_intent_test.cpp",
+        "start": 3637,
+        "end": 9222,
+        "blob_bytes": 9222,
+        "first_line": 60,
+        "last_line": 121,
+        "line_count": 62,
+        "workload": {
+          "bytes": 5585,
+          "lines": 62,
+          "points": 187,
+          "output_bytes": 5855
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5585,
+    "planned_lines": 62,
+    "continuation_dependencies": [
+      "R3-0763"
+    ],
+    "id": "R3-0764",
+    "predecessor": "R3-0763"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4669,
+      "lines": 82,
+      "points": 188,
+      "output_bytes": 4988
+    },
+    "slices": [
+      {
+        "blob": "c8aff27d7a5cd074e3635ca13a4c069573e2fc56",
+        "ref": "dev",
+        "path": "tests/unit/output_coordinator_test.cpp",
+        "start": 0,
+        "end": 4669,
+        "blob_bytes": 10790,
+        "first_line": 1,
+        "last_line": 82,
+        "line_count": 82,
+        "workload": {
+          "bytes": 4669,
+          "lines": 82,
+          "points": 188,
+          "output_bytes": 4988
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4669,
+    "planned_lines": 82,
+    "continuation_dependencies": [],
+    "id": "R3-0765",
+    "predecessor": "R3-0764"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4662,
+      "lines": 62,
+      "points": 186,
+      "output_bytes": 4955
+    },
+    "slices": [
+      {
+        "blob": "c8aff27d7a5cd074e3635ca13a4c069573e2fc56",
+        "ref": "dev",
+        "path": "tests/unit/output_coordinator_test.cpp",
+        "start": 4669,
+        "end": 9331,
+        "blob_bytes": 10790,
+        "first_line": 83,
+        "last_line": 144,
+        "line_count": 62,
+        "workload": {
+          "bytes": 4662,
+          "lines": 62,
+          "points": 186,
+          "output_bytes": 4955
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4662,
+    "planned_lines": 62,
+    "continuation_dependencies": [
+      "R3-0765"
+    ],
+    "id": "R3-0766",
+    "predecessor": "R3-0765"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1459,
+      "lines": 20,
+      "points": 63,
+      "output_bytes": 1559
+    },
+    "slices": [
+      {
+        "blob": "c8aff27d7a5cd074e3635ca13a4c069573e2fc56",
+        "ref": "dev",
+        "path": "tests/unit/output_coordinator_test.cpp",
+        "start": 9331,
+        "end": 10790,
+        "blob_bytes": 10790,
+        "first_line": 145,
+        "last_line": 164,
+        "line_count": 20,
+        "workload": {
+          "bytes": 1459,
+          "lines": 20,
+          "points": 63,
+          "output_bytes": 1559
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1459,
+    "planned_lines": 20,
+    "continuation_dependencies": [
+      "R3-0766"
+    ],
+    "id": "R3-0767",
+    "predecessor": "R3-0766"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5575,
+      "lines": 94,
+      "points": 185,
+      "output_bytes": 5942
+    },
+    "slices": [
+      {
+        "blob": "4578e04dcec77a47d00255e21155dffa8b4fdd35",
+        "ref": "dev",
+        "path": "tests/unit/output_driver_test.cpp",
+        "start": 0,
+        "end": 5575,
+        "blob_bytes": 20297,
+        "first_line": 1,
+        "last_line": 94,
+        "line_count": 94,
+        "workload": {
+          "bytes": 5575,
+          "lines": 94,
+          "points": 185,
+          "output_bytes": 5942
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5575,
+    "planned_lines": 94,
+    "continuation_dependencies": [],
+    "id": "R3-0768",
+    "predecessor": "R3-0767"
+  }
+]

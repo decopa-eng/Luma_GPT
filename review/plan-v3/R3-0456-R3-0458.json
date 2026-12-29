@@ -1,0 +1,115 @@
+[
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5420,
+      "lines": 100,
+      "points": 165,
+      "output_bytes": 5920
+    },
+    "slices": [
+      {
+        "blob": "5e9e013ab3bcc4fe8db9884874bd167c3e1606e8",
+        "ref": "dev",
+        "path": "tools/run_transport_research_batch.py",
+        "start": 8283,
+        "end": 13703,
+        "blob_bytes": 19869,
+        "first_line": 154,
+        "last_line": 253,
+        "line_count": 100,
+        "workload": {
+          "bytes": 5420,
+          "lines": 100,
+          "points": 165,
+          "output_bytes": 5920
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5420,
+    "planned_lines": 100,
+    "continuation_dependencies": [
+      "R3-0455"
+    ],
+    "id": "R3-0456",
+    "predecessor": "R3-0455"
+  },
+  {
+    "phase": "05",
+    "group": "tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6166,
+      "lines": 91,
+      "points": 154,
+      "output_bytes": 6621
+    },
+    "slices": [
+      {
+        "blob": "5e9e013ab3bcc4fe8db9884874bd167c3e1606e8",
+        "ref": "dev",
+        "path": "tools/run_transport_research_batch.py",
+        "start": 13703,
+        "end": 19869,
+        "blob_bytes": 19869,
+        "first_line": 254,
+        "last_line": 344,
+        "line_count": 91,
+        "workload": {
+          "bytes": 6166,
+          "lines": 91,
+          "points": 154,
+          "output_bytes": 6621
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6166,
+    "planned_lines": 91,
+    "continuation_dependencies": [
+      "R3-0456"
+    ],
+    "id": "R3-0457",
+    "predecessor": "R3-0456"
+  },
+  {
+    "phase": "05",
+    "group": "phase-gate",
+    "profile": "gate",
+    "kind": "GATE",
+    "planned_bytes": 0,
+    "planned_lines": 0,
+    "workload": {
+      "bytes": 0,
+      "lines": 0,
+      "points": 0,
+      "output_bytes": 0
+    },
+    "slices": [],
+    "continuation_dependencies": [],
+    "input_read_packages": 122,
+    "checks": [
+      "Exact coverage, ordered completion ledger and record hashes.",
+      "Verify phase ledger prefix, exact record blob hashes, package/range/line/byte totals and no omitted work",
+      "Exact toolchain/source/profiles, proof gates, known argv findings",
+      "Qualification versus product build; risk-based regression map",
+      "Record actionable open items, owners/target package or explicit blocker; test status and next pointer",
+      "Use incremental bounded rollups; no source reread. P05/P06 must define output and rollup contracts before P10 freeze."
+    ],
+    "id": "R3-0458",
+    "predecessor": "R3-0457"
+  }
+]

@@ -1,0 +1,442 @@
+[
+  {
+    "phase": "08",
+    "group": "docs/planning",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11118,
+      "lines": 14,
+      "points": 48,
+      "output_bytes": 11188
+    },
+    "slices": [
+      {
+        "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+        "ref": "dev",
+        "path": "docs/planning/PROGRESS.md",
+        "start": 116109,
+        "end": 127227,
+        "blob_bytes": 158697,
+        "first_line": 342,
+        "last_line": 355,
+        "line_count": 14,
+        "workload": {
+          "bytes": 11118,
+          "lines": 14,
+          "points": 48,
+          "output_bytes": 11188
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 11,
+        "parts": 14,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11118,
+    "planned_lines": 14,
+    "continuation_dependencies": [
+      "R3-1039"
+    ],
+    "id": "R3-1040",
+    "predecessor": "R3-1039"
+  },
+  {
+    "phase": "08",
+    "group": "docs/planning",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 10819,
+      "lines": 14,
+      "points": 49,
+      "output_bytes": 10889
+    },
+    "slices": [
+      {
+        "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+        "ref": "dev",
+        "path": "docs/planning/PROGRESS.md",
+        "start": 127227,
+        "end": 138046,
+        "blob_bytes": 158697,
+        "first_line": 356,
+        "last_line": 369,
+        "line_count": 14,
+        "workload": {
+          "bytes": 10819,
+          "lines": 14,
+          "points": 49,
+          "output_bytes": 10889
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 12,
+        "parts": 14,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 10819,
+    "planned_lines": 14,
+    "continuation_dependencies": [
+      "R3-1040"
+    ],
+    "id": "R3-1041",
+    "predecessor": "R3-1040"
+  },
+  {
+    "phase": "08",
+    "group": "docs/planning",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 12280,
+      "lines": 29,
+      "points": 91,
+      "output_bytes": 12425
+    },
+    "slices": [
+      {
+        "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+        "ref": "dev",
+        "path": "docs/planning/PROGRESS.md",
+        "start": 138046,
+        "end": 150326,
+        "blob_bytes": 158697,
+        "first_line": 370,
+        "last_line": 398,
+        "line_count": 29,
+        "workload": {
+          "bytes": 12280,
+          "lines": 29,
+          "points": 91,
+          "output_bytes": 12425
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 13,
+        "parts": 14,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 12280,
+    "planned_lines": 29,
+    "continuation_dependencies": [
+      "R3-1041"
+    ],
+    "id": "R3-1042",
+    "predecessor": "R3-1041"
+  },
+  {
+    "phase": "08",
+    "group": "docs/planning",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8371,
+      "lines": 25,
+      "points": 83,
+      "output_bytes": 8496
+    },
+    "slices": [
+      {
+        "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+        "ref": "dev",
+        "path": "docs/planning/PROGRESS.md",
+        "start": 150326,
+        "end": 158697,
+        "blob_bytes": 158697,
+        "first_line": 399,
+        "last_line": 423,
+        "line_count": 25,
+        "workload": {
+          "bytes": 8371,
+          "lines": 25,
+          "points": 83,
+          "output_bytes": 8496
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 14,
+        "parts": 14,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8371,
+    "planned_lines": 25,
+    "continuation_dependencies": [
+      "R3-1042"
+    ],
+    "id": "R3-1043",
+    "predecessor": "R3-1042"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5046,
+      "lines": 21,
+      "points": 57,
+      "output_bytes": 5121
+    },
+    "slices": [
+      {
+        "blob": "80b57d5583fe2415601affe001041d006aaaf7ae",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-125-xtensa-environment-blocker.md",
+        "start": 0,
+        "end": 5046,
+        "blob_bytes": 5046,
+        "first_line": 1,
+        "last_line": 21,
+        "line_count": 21,
+        "workload": {
+          "bytes": 5046,
+          "lines": 21,
+          "points": 57,
+          "output_bytes": 5121
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5046,
+    "planned_lines": 21,
+    "continuation_dependencies": [],
+    "id": "R3-1044",
+    "predecessor": "R3-1043"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7496,
+      "lines": 41,
+      "points": 93,
+      "output_bytes": 7651
+    },
+    "slices": [
+      {
+        "blob": "3f39dc40d4abe31c50915d19add79933353b22d4",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-126-native-build-response-audit.md",
+        "start": 0,
+        "end": 7496,
+        "blob_bytes": 7496,
+        "first_line": 1,
+        "last_line": 41,
+        "line_count": 41,
+        "workload": {
+          "bytes": 7496,
+          "lines": 41,
+          "points": 93,
+          "output_bytes": 7651
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7496,
+    "planned_lines": 41,
+    "continuation_dependencies": [],
+    "id": "R3-1045",
+    "predecessor": "R3-1044"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9086,
+      "lines": 81,
+      "points": 145,
+      "output_bytes": 9401
+    },
+    "slices": [
+      {
+        "blob": "1a890f90322db2cc026179d0dc60b1821ae30a9d",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-127-native-structural-audit-pass.md",
+        "start": 0,
+        "end": 9086,
+        "blob_bytes": 9086,
+        "first_line": 1,
+        "last_line": 81,
+        "line_count": 81,
+        "workload": {
+          "bytes": 9086,
+          "lines": 81,
+          "points": 145,
+          "output_bytes": 9401
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9086,
+    "planned_lines": 81,
+    "continuation_dependencies": [],
+    "id": "R3-1046",
+    "predecessor": "R3-1045"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 10605,
+      "lines": 78,
+      "points": 151,
+      "output_bytes": 10899
+    },
+    "slices": [
+      {
+        "blob": "5c36b075f408939e2759efcbf213cbabeaaa4fc9",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-128-native-portable-header-pass.md",
+        "start": 0,
+        "end": 5484,
+        "blob_bytes": 5484,
+        "first_line": 1,
+        "last_line": 43,
+        "line_count": 43,
+        "workload": {
+          "bytes": 5484,
+          "lines": 43,
+          "points": 79,
+          "output_bytes": 5647
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "21c76d3099f9db89b93c1013b1bf9457a1e1aacb",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-128-portable-header-qualification-candidate.md",
+        "start": 0,
+        "end": 5121,
+        "blob_bytes": 5121,
+        "first_line": 1,
+        "last_line": 35,
+        "line_count": 35,
+        "workload": {
+          "bytes": 5121,
+          "lines": 35,
+          "points": 72,
+          "output_bytes": 5252
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 10605,
+    "planned_lines": 78,
+    "continuation_dependencies": [],
+    "id": "R3-1047",
+    "predecessor": "R3-1046"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5457,
+      "lines": 20,
+      "points": 60,
+      "output_bytes": 5528
+    },
+    "slices": [
+      {
+        "blob": "90eecad7ec0d8f253f83c2d967653b4b6af77e20",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-129-parallel-qualification-candidates.md",
+        "start": 0,
+        "end": 5457,
+        "blob_bytes": 5457,
+        "first_line": 1,
+        "last_line": 20,
+        "line_count": 20,
+        "workload": {
+          "bytes": 5457,
+          "lines": 20,
+          "points": 60,
+          "output_bytes": 5528
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5457,
+    "planned_lines": 20,
+    "continuation_dependencies": [],
+    "id": "R3-1048",
+    "predecessor": "R3-1047"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7859,
+      "lines": 40,
+      "points": 87,
+      "output_bytes": 8010
+    },
+    "slices": [
+      {
+        "blob": "0b8ef507d95a9e3845719a682e55cf03f4834623",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-129A-owner-batch-pass.md",
+        "start": 0,
+        "end": 7859,
+        "blob_bytes": 7859,
+        "first_line": 1,
+        "last_line": 40,
+        "line_count": 40,
+        "workload": {
+          "bytes": 7859,
+          "lines": 40,
+          "points": 87,
+          "output_bytes": 8010
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7859,
+    "planned_lines": 40,
+    "continuation_dependencies": [],
+    "id": "R3-1049",
+    "predecessor": "R3-1048"
+  }
+]

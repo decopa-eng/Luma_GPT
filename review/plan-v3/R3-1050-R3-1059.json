@@ -1,0 +1,544 @@
+[
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5745,
+      "lines": 18,
+      "points": 53,
+      "output_bytes": 5808
+    },
+    "slices": [
+      {
+        "blob": "c96afad7bef165515cfe8bbb3c71d224ee60befc",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-130-native-evidence-depth-candidate.md",
+        "start": 0,
+        "end": 5745,
+        "blob_bytes": 5745,
+        "first_line": 1,
+        "last_line": 18,
+        "line_count": 18,
+        "workload": {
+          "bytes": 5745,
+          "lines": 18,
+          "points": 53,
+          "output_bytes": 5808
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5745,
+    "planned_lines": 18,
+    "continuation_dependencies": [],
+    "id": "R3-1050",
+    "predecessor": "R3-1049"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6781,
+      "lines": 30,
+      "points": 71,
+      "output_bytes": 6892
+    },
+    "slices": [
+      {
+        "blob": "1404987c7c2b570409e81111228bc58dad396f22",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-130A-owner-native-depth-pass.md",
+        "start": 0,
+        "end": 6781,
+        "blob_bytes": 6781,
+        "first_line": 1,
+        "last_line": 30,
+        "line_count": 30,
+        "workload": {
+          "bytes": 6781,
+          "lines": 30,
+          "points": 71,
+          "output_bytes": 6892
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6781,
+    "planned_lines": 30,
+    "continuation_dependencies": [],
+    "id": "R3-1051",
+    "predecessor": "R3-1050"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9541,
+      "lines": 29,
+      "points": 80,
+      "output_bytes": 9639
+    },
+    "slices": [
+      {
+        "blob": "6fa07ac719203d284c651f4af6dcac066aba6d98",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-131-libc-dsp-runtime-image-candidate.md",
+        "start": 0,
+        "end": 6692,
+        "blob_bytes": 6692,
+        "first_line": 1,
+        "last_line": 19,
+        "line_count": 19,
+        "workload": {
+          "bytes": 6692,
+          "lines": 19,
+          "points": 51,
+          "output_bytes": 6759
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "6f5110fbe506f1dc2e319cfe481bc078931c4822",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-131-managed-component-readiness.md",
+        "start": 0,
+        "end": 2849,
+        "blob_bytes": 2849,
+        "first_line": 1,
+        "last_line": 10,
+        "line_count": 10,
+        "workload": {
+          "bytes": 2849,
+          "lines": 10,
+          "points": 29,
+          "output_bytes": 2880
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9541,
+    "planned_lines": 29,
+    "continuation_dependencies": [],
+    "id": "R3-1052",
+    "predecessor": "R3-1051"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7007,
+      "lines": 42,
+      "points": 88,
+      "output_bytes": 7166
+    },
+    "slices": [
+      {
+        "blob": "2ef5914eed8736e4b107601e81bdc215a6540466",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-131A-owner-libc-dsp-native-pass.md",
+        "start": 0,
+        "end": 7007,
+        "blob_bytes": 7007,
+        "first_line": 1,
+        "last_line": 42,
+        "line_count": 42,
+        "workload": {
+          "bytes": 7007,
+          "lines": 42,
+          "points": 88,
+          "output_bytes": 7166
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7007,
+    "planned_lines": 42,
+    "continuation_dependencies": [],
+    "id": "R3-1053",
+    "predecessor": "R3-1052"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11690,
+      "lines": 49,
+      "points": 115,
+      "output_bytes": 11868
+    },
+    "slices": [
+      {
+        "blob": "f887534b4e40b94896fe10c38f81b5b4f61f8c50",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-132-transport-dsp-host-provenance-candidate.md",
+        "start": 0,
+        "end": 5586,
+        "blob_bytes": 5586,
+        "first_line": 1,
+        "last_line": 28,
+        "line_count": 28,
+        "workload": {
+          "bytes": 5586,
+          "lines": 28,
+          "points": 65,
+          "output_bytes": 5689
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "1be70146e8db8111780895f1ecf5a6e01a75a7d7",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-132A-owner-transport-pass-dsp-blocked.md",
+        "start": 0,
+        "end": 6104,
+        "blob_bytes": 6104,
+        "first_line": 1,
+        "last_line": 21,
+        "line_count": 21,
+        "workload": {
+          "bytes": 6104,
+          "lines": 21,
+          "points": 50,
+          "output_bytes": 6179
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11690,
+    "planned_lines": 49,
+    "continuation_dependencies": [],
+    "id": "R3-1054",
+    "predecessor": "R3-1053"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11217,
+      "lines": 71,
+      "points": 149,
+      "output_bytes": 11483
+    },
+    "slices": [
+      {
+        "blob": "4cdb08a1cf791f1a0701e12f0bc44a54afacc8e1",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-133-dsp-dependency-recheck-reproducibility-candidate.md",
+        "start": 0,
+        "end": 5266,
+        "blob_bytes": 5266,
+        "first_line": 1,
+        "last_line": 29,
+        "line_count": 29,
+        "workload": {
+          "bytes": 5266,
+          "lines": 29,
+          "points": 64,
+          "output_bytes": 5373
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "30aca7a7ca0f28d56755834863e72c3db7fcc9a4",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-133A-owner-dsp-ansi-pass-repeat-byte-difference.md",
+        "start": 0,
+        "end": 5951,
+        "blob_bytes": 5951,
+        "first_line": 1,
+        "last_line": 42,
+        "line_count": 42,
+        "workload": {
+          "bytes": 5951,
+          "lines": 42,
+          "points": 85,
+          "output_bytes": 6110
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11217,
+    "planned_lines": 71,
+    "continuation_dependencies": [],
+    "id": "R3-1055",
+    "predecessor": "R3-1054"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7378,
+      "lines": 36,
+      "points": 76,
+      "output_bytes": 7513
+    },
+    "slices": [
+      {
+        "blob": "a7b2ec8a0f27f71cc632025bdfa634d4cb66349a",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-134-retained-byte-diagnosis-reproducible-profile-candidate.md",
+        "start": 0,
+        "end": 7378,
+        "blob_bytes": 7378,
+        "first_line": 1,
+        "last_line": 36,
+        "line_count": 36,
+        "workload": {
+          "bytes": 7378,
+          "lines": 36,
+          "points": 76,
+          "output_bytes": 7513
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7378,
+    "planned_lines": 36,
+    "continuation_dependencies": [],
+    "id": "R3-1056",
+    "predecessor": "R3-1055"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 10753,
+      "lines": 54,
+      "points": 122,
+      "output_bytes": 10951
+    },
+    "slices": [
+      {
+        "blob": "583096a8c773c84801ead0747a19f4f0a5597c53",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-134A-owner-reproducible-profile-selected-byte-match.md",
+        "start": 0,
+        "end": 5349,
+        "blob_bytes": 5349,
+        "first_line": 1,
+        "last_line": 29,
+        "line_count": 29,
+        "workload": {
+          "bytes": 5349,
+          "lines": 29,
+          "points": 65,
+          "output_bytes": 5456
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "d1dd4b3d3e0ffb2c5023f0efe6bb3c20dcc2a95f",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-135-spectral-parity-optimization-candidate.md",
+        "start": 0,
+        "end": 5404,
+        "blob_bytes": 5404,
+        "first_line": 1,
+        "last_line": 25,
+        "line_count": 25,
+        "workload": {
+          "bytes": 5404,
+          "lines": 25,
+          "points": 57,
+          "output_bytes": 5495
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 10753,
+    "planned_lines": 54,
+    "continuation_dependencies": [],
+    "id": "R3-1057",
+    "predecessor": "R3-1056"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11708,
+      "lines": 58,
+      "points": 140,
+      "output_bytes": 11913
+    },
+    "slices": [
+      {
+        "blob": "1c7366e1a5723ef5d9dad4577e915b3a1386fd4e",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-135A-public-runner-spectral-pass-optimization-guard-fail.md",
+        "start": 0,
+        "end": 4694,
+        "blob_bytes": 4694,
+        "first_line": 1,
+        "last_line": 18,
+        "line_count": 18,
+        "workload": {
+          "bytes": 4694,
+          "lines": 18,
+          "points": 45,
+          "output_bytes": 4757
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "846616fe6674bd3cdeaf7252dde8bddf23f471ab",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-135B-explicit-optimization-guard-repair-candidate.md",
+        "start": 0,
+        "end": 2682,
+        "blob_bytes": 2682,
+        "first_line": 1,
+        "last_line": 11,
+        "line_count": 11,
+        "workload": {
+          "bytes": 2682,
+          "lines": 11,
+          "points": 29,
+          "output_bytes": 2717
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "991863258e85987ef036554432177ed5665b4d8d",
+        "ref": "dev",
+        "path": "docs/validation/EV-ESP32-135BA-public-runner-native-pair-pass-strict-argv-fail.md",
+        "start": 0,
+        "end": 4332,
+        "blob_bytes": 4332,
+        "first_line": 1,
+        "last_line": 29,
+        "line_count": 29,
+        "workload": {
+          "bytes": 4332,
+          "lines": 29,
+          "points": 66,
+          "output_bytes": 4439
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11708,
+    "planned_lines": 58,
+    "continuation_dependencies": [],
+    "id": "R3-1058",
+    "predecessor": "R3-1057"
+  },
+  {
+    "phase": "08",
+    "group": "docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4435,
+      "lines": 29,
+      "points": 59,
+      "output_bytes": 4542
+    },
+    "slices": [
+      {
+        "blob": "ee41f6e9d2dd6538ea87bf1e8848186ad20dd60b",
+        "ref": "dev",
+        "path": "docs/validation/EV-HOST-123-exact-source-recovery.md",
+        "start": 0,
+        "end": 4435,
+        "blob_bytes": 4435,
+        "first_line": 1,
+        "last_line": 29,
+        "line_count": 29,
+        "workload": {
+          "bytes": 4435,
+          "lines": 29,
+          "points": 59,
+          "output_bytes": 4542
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4435,
+    "planned_lines": 29,
+    "continuation_dependencies": [],
+    "id": "R3-1059",
+    "predecessor": "R3-1058"
+  }
+]

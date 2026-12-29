@@ -1,0 +1,199 @@
+[
+  {
+    "phase": "09",
+    "group": "validation-tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6570,
+      "lines": 99,
+      "points": 179,
+      "output_bytes": 7065
+    },
+    "slices": [
+      {
+        "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+        "ref": "validation",
+        "path": "tools/audit_qualification.py",
+        "start": 13105,
+        "end": 19675,
+        "blob_bytes": 20353,
+        "first_line": 263,
+        "last_line": 361,
+        "line_count": 99,
+        "workload": {
+          "bytes": 6570,
+          "lines": 99,
+          "points": 179,
+          "output_bytes": 7065
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 4,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6570,
+    "planned_lines": 99,
+    "continuation_dependencies": [
+      "R3-1360"
+    ],
+    "id": "R3-1361",
+    "predecessor": "R3-1360"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 678,
+      "lines": 16,
+      "points": 22,
+      "output_bytes": 758
+    },
+    "slices": [
+      {
+        "blob": "6302f824592254f9d3b17c262336003ceef8b442",
+        "ref": "validation",
+        "path": "tools/audit_qualification.py",
+        "start": 19675,
+        "end": 20353,
+        "blob_bytes": 20353,
+        "first_line": 362,
+        "last_line": 377,
+        "line_count": 16,
+        "workload": {
+          "bytes": 678,
+          "lines": 16,
+          "points": 22,
+          "output_bytes": 758
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 5,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 678,
+    "planned_lines": 16,
+    "continuation_dependencies": [
+      "R3-1361"
+    ],
+    "id": "R3-1362",
+    "predecessor": "R3-1361"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5100,
+      "lines": 99,
+      "points": 155,
+      "output_bytes": 5487
+    },
+    "slices": [
+      {
+        "blob": "32ad0337132be7a6dc5e9f0ed096e4099e1dacb7",
+        "ref": "validation",
+        "path": "tools/build_qualification.py",
+        "start": 0,
+        "end": 5100,
+        "blob_bytes": 5148,
+        "first_line": 1,
+        "last_line": 99,
+        "line_count": 99,
+        "workload": {
+          "bytes": 5100,
+          "lines": 99,
+          "points": 155,
+          "output_bytes": 5487
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5100,
+    "planned_lines": 99,
+    "continuation_dependencies": [],
+    "id": "R3-1363",
+    "predecessor": "R3-1362"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tools",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 48,
+      "lines": 2,
+      "points": 3,
+      "output_bytes": 58
+    },
+    "slices": [
+      {
+        "blob": "32ad0337132be7a6dc5e9f0ed096e4099e1dacb7",
+        "ref": "validation",
+        "path": "tools/build_qualification.py",
+        "start": 5100,
+        "end": 5148,
+        "blob_bytes": 5148,
+        "first_line": 100,
+        "last_line": 101,
+        "line_count": 2,
+        "workload": {
+          "bytes": 48,
+          "lines": 2,
+          "points": 3,
+          "output_bytes": 58
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 48,
+    "planned_lines": 2,
+    "continuation_dependencies": [
+      "R3-1363"
+    ],
+    "id": "R3-1364",
+    "predecessor": "R3-1363"
+  },
+  {
+    "phase": "09",
+    "group": "phase-gate",
+    "profile": "gate",
+    "kind": "GATE",
+    "planned_bytes": 0,
+    "planned_lines": 0,
+    "workload": {
+      "bytes": 0,
+      "lines": 0,
+      "points": 0,
+      "output_bytes": 0
+    },
+    "slices": [],
+    "continuation_dependencies": [],
+    "input_read_packages": 244,
+    "checks": [
+      "Exact coverage, ordered completion ledger and record hashes.",
+      "Verify phase ledger prefix, exact record blob hashes, package/range/line/byte totals and no omitted work",
+      "All alternate content and distinct path roles, same-path revision context",
+      "Independent MQTT and historical decisions; no assumed equivalence",
+      "Record actionable open items, owners/target package or explicit blocker; test status and next pointer",
+      "Use incremental bounded rollups; no source reread. P05/P06 must define output and rollup contracts before P10 freeze."
+    ],
+    "id": "R3-1365",
+    "predecessor": "R3-1364"
+  }
+]

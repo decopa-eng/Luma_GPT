@@ -1,0 +1,428 @@
+[
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11393,
+      "lines": 66,
+      "points": 153,
+      "output_bytes": 11648
+    },
+    "slices": [
+      {
+        "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+        "ref": "dev",
+        "path": "docs/research/48-57-hardware-electronics.md",
+        "start": 0,
+        "end": 11393,
+        "blob_bytes": 72417,
+        "first_line": 1,
+        "last_line": 66,
+        "line_count": 66,
+        "workload": {
+          "bytes": 11393,
+          "lines": 66,
+          "points": 153,
+          "output_bytes": 11648
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": false,
+        "part": 1,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11393,
+    "planned_lines": 66,
+    "continuation_dependencies": [],
+    "id": "R3-0949",
+    "predecessor": "R3-0948"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 10902,
+      "lines": 55,
+      "points": 122,
+      "output_bytes": 11144
+    },
+    "slices": [
+      {
+        "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+        "ref": "dev",
+        "path": "docs/research/48-57-hardware-electronics.md",
+        "start": 11393,
+        "end": 22295,
+        "blob_bytes": 72417,
+        "first_line": 67,
+        "last_line": 121,
+        "line_count": 55,
+        "workload": {
+          "bytes": 10902,
+          "lines": 55,
+          "points": 122,
+          "output_bytes": 11144
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 2,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 10902,
+    "planned_lines": 55,
+    "continuation_dependencies": [
+      "R3-0949"
+    ],
+    "id": "R3-0950",
+    "predecessor": "R3-0949"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 10967,
+      "lines": 83,
+      "points": 139,
+      "output_bytes": 11382
+    },
+    "slices": [
+      {
+        "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+        "ref": "dev",
+        "path": "docs/research/48-57-hardware-electronics.md",
+        "start": 22295,
+        "end": 33262,
+        "blob_bytes": 72417,
+        "first_line": 122,
+        "last_line": 204,
+        "line_count": 83,
+        "workload": {
+          "bytes": 10967,
+          "lines": 83,
+          "points": 139,
+          "output_bytes": 11382
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 3,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 10967,
+    "planned_lines": 83,
+    "continuation_dependencies": [
+      "R3-0950"
+    ],
+    "id": "R3-0951",
+    "predecessor": "R3-0950"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11847,
+      "lines": 90,
+      "points": 198,
+      "output_bytes": 12297
+    },
+    "slices": [
+      {
+        "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+        "ref": "dev",
+        "path": "docs/research/48-57-hardware-electronics.md",
+        "start": 33262,
+        "end": 45109,
+        "blob_bytes": 72417,
+        "first_line": 205,
+        "last_line": 294,
+        "line_count": 90,
+        "workload": {
+          "bytes": 11847,
+          "lines": 90,
+          "points": 198,
+          "output_bytes": 12297
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 4,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11847,
+    "planned_lines": 90,
+    "continuation_dependencies": [
+      "R3-0951"
+    ],
+    "id": "R3-0952",
+    "predecessor": "R3-0951"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9865,
+      "lines": 60,
+      "points": 143,
+      "output_bytes": 10165
+    },
+    "slices": [
+      {
+        "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+        "ref": "dev",
+        "path": "docs/research/48-57-hardware-electronics.md",
+        "start": 45109,
+        "end": 54974,
+        "blob_bytes": 72417,
+        "first_line": 295,
+        "last_line": 354,
+        "line_count": 60,
+        "workload": {
+          "bytes": 9865,
+          "lines": 60,
+          "points": 143,
+          "output_bytes": 10165
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 5,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9865,
+    "planned_lines": 60,
+    "continuation_dependencies": [
+      "R3-0952"
+    ],
+    "id": "R3-0953",
+    "predecessor": "R3-0952"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8121,
+      "lines": 52,
+      "points": 119,
+      "output_bytes": 8381
+    },
+    "slices": [
+      {
+        "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+        "ref": "dev",
+        "path": "docs/research/48-57-hardware-electronics.md",
+        "start": 54974,
+        "end": 63095,
+        "blob_bytes": 72417,
+        "first_line": 355,
+        "last_line": 406,
+        "line_count": 52,
+        "workload": {
+          "bytes": 8121,
+          "lines": 52,
+          "points": 119,
+          "output_bytes": 8381
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 6,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8121,
+    "planned_lines": 52,
+    "continuation_dependencies": [
+      "R3-0953"
+    ],
+    "id": "R3-0954",
+    "predecessor": "R3-0953"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9322,
+      "lines": 51,
+      "points": 120,
+      "output_bytes": 9577
+    },
+    "slices": [
+      {
+        "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+        "ref": "dev",
+        "path": "docs/research/48-57-hardware-electronics.md",
+        "start": 63095,
+        "end": 72417,
+        "blob_bytes": 72417,
+        "first_line": 407,
+        "last_line": 457,
+        "line_count": 51,
+        "workload": {
+          "bytes": 9322,
+          "lines": 51,
+          "points": 120,
+          "output_bytes": 9577
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 7,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9322,
+    "planned_lines": 51,
+    "continuation_dependencies": [
+      "R3-0954"
+    ],
+    "id": "R3-0955",
+    "predecessor": "R3-0954"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11868,
+      "lines": 45,
+      "points": 145,
+      "output_bytes": 12039
+    },
+    "slices": [
+      {
+        "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+        "ref": "dev",
+        "path": "docs/research/58-67-security-reliability-quality.md",
+        "start": 0,
+        "end": 11868,
+        "blob_bytes": 105613,
+        "first_line": 1,
+        "last_line": 45,
+        "line_count": 45,
+        "workload": {
+          "bytes": 11868,
+          "lines": 45,
+          "points": 145,
+          "output_bytes": 12039
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": false,
+        "part": 1,
+        "parts": 11,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11868,
+    "planned_lines": 45,
+    "continuation_dependencies": [],
+    "id": "R3-0956",
+    "predecessor": "R3-0955"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11656,
+      "lines": 57,
+      "points": 141,
+      "output_bytes": 11887
+    },
+    "slices": [
+      {
+        "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+        "ref": "dev",
+        "path": "docs/research/58-67-security-reliability-quality.md",
+        "start": 11868,
+        "end": 23524,
+        "blob_bytes": 105613,
+        "first_line": 46,
+        "last_line": 102,
+        "line_count": 57,
+        "workload": {
+          "bytes": 11656,
+          "lines": 57,
+          "points": 141,
+          "output_bytes": 11887
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 2,
+        "parts": 11,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11656,
+    "planned_lines": 57,
+    "continuation_dependencies": [
+      "R3-0956"
+    ],
+    "id": "R3-0957",
+    "predecessor": "R3-0956"
+  },
+  {
+    "phase": "07",
+    "group": "research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9972,
+      "lines": 66,
+      "points": 186,
+      "output_bytes": 10302
+    },
+    "slices": [
+      {
+        "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+        "ref": "dev",
+        "path": "docs/research/58-67-security-reliability-quality.md",
+        "start": 23524,
+        "end": 33496,
+        "blob_bytes": 105613,
+        "first_line": 103,
+        "last_line": 168,
+        "line_count": 66,
+        "workload": {
+          "bytes": 9972,
+          "lines": 66,
+          "points": 186,
+          "output_bytes": 10302
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 3,
+        "parts": 11,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9972,
+    "planned_lines": 66,
+    "continuation_dependencies": [
+      "R3-0957"
+    ],
+    "id": "R3-0958",
+    "predecessor": "R3-0957"
+  }
+]

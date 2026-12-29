@@ -1,0 +1,422 @@
+[
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3498,
+      "lines": 139,
+      "points": 142,
+      "output_bytes": 4193
+    },
+    "slices": [
+      {
+        "blob": "951081f5910abecc53012664fb7361da6396f055",
+        "ref": "main",
+        "path": "docs/planning/work-packages.json",
+        "start": 22195,
+        "end": 25693,
+        "blob_bytes": 36327,
+        "first_line": 831,
+        "last_line": 969,
+        "line_count": 139,
+        "workload": {
+          "bytes": 3498,
+          "lines": 139,
+          "points": 142,
+          "output_bytes": 4193
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 7,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3498,
+    "planned_lines": 139,
+    "continuation_dependencies": [
+      "R3-1160"
+    ],
+    "id": "R3-1161",
+    "predecessor": "R3-1160"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4066,
+      "lines": 139,
+      "points": 144,
+      "output_bytes": 4870
+    },
+    "slices": [
+      {
+        "blob": "951081f5910abecc53012664fb7361da6396f055",
+        "ref": "main",
+        "path": "docs/planning/work-packages.json",
+        "start": 25693,
+        "end": 29759,
+        "blob_bytes": 36327,
+        "first_line": 970,
+        "last_line": 1108,
+        "line_count": 139,
+        "workload": {
+          "bytes": 4066,
+          "lines": 139,
+          "points": 144,
+          "output_bytes": 4870
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 8,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4066,
+    "planned_lines": 139,
+    "continuation_dependencies": [
+      "R3-1161"
+    ],
+    "id": "R3-1162",
+    "predecessor": "R3-1161"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3270,
+      "lines": 135,
+      "points": 139,
+      "output_bytes": 4080
+    },
+    "slices": [
+      {
+        "blob": "951081f5910abecc53012664fb7361da6396f055",
+        "ref": "main",
+        "path": "docs/planning/work-packages.json",
+        "start": 29759,
+        "end": 33029,
+        "blob_bytes": 36327,
+        "first_line": 1109,
+        "last_line": 1243,
+        "line_count": 135,
+        "workload": {
+          "bytes": 3270,
+          "lines": 135,
+          "points": 139,
+          "output_bytes": 4080
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 9,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3270,
+    "planned_lines": 135,
+    "continuation_dependencies": [
+      "R3-1162"
+    ],
+    "id": "R3-1163",
+    "predecessor": "R3-1162"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3298,
+      "lines": 111,
+      "points": 115,
+      "output_bytes": 3964
+    },
+    "slices": [
+      {
+        "blob": "951081f5910abecc53012664fb7361da6396f055",
+        "ref": "main",
+        "path": "docs/planning/work-packages.json",
+        "start": 33029,
+        "end": 36327,
+        "blob_bytes": 36327,
+        "first_line": 1244,
+        "last_line": 1354,
+        "line_count": 111,
+        "workload": {
+          "bytes": 3298,
+          "lines": 111,
+          "points": 115,
+          "output_bytes": 3964
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 10,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3298,
+    "planned_lines": 111,
+    "continuation_dependencies": [
+      "R3-1163"
+    ],
+    "id": "R3-1164",
+    "predecessor": "R3-1163"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11494,
+      "lines": 53,
+      "points": 179,
+      "output_bytes": 11697
+    },
+    "slices": [
+      {
+        "blob": "7c73904dedf83c4bec94c7949de8190cb21e3175",
+        "ref": "main",
+        "path": "docs/research/ACCEPTANCE_CRITERIA.md",
+        "start": 0,
+        "end": 11494,
+        "blob_bytes": 11494,
+        "first_line": 1,
+        "last_line": 53,
+        "line_count": 53,
+        "workload": {
+          "bytes": 11494,
+          "lines": 53,
+          "points": 179,
+          "output_bytes": 11697
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11494,
+    "planned_lines": 53,
+    "continuation_dependencies": [],
+    "id": "R3-1165",
+    "predecessor": "R3-1164"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6785,
+      "lines": 35,
+      "points": 100,
+      "output_bytes": 6916
+    },
+    "slices": [
+      {
+        "blob": "9a6c2a3a04d9292d8af97aca1552d834bfd9f727",
+        "ref": "main",
+        "path": "docs/research/ARCHITECTURE_DECISIONS.md",
+        "start": 0,
+        "end": 6785,
+        "blob_bytes": 6785,
+        "first_line": 1,
+        "last_line": 35,
+        "line_count": 35,
+        "workload": {
+          "bytes": 6785,
+          "lines": 35,
+          "points": 100,
+          "output_bytes": 6916
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6785,
+    "planned_lines": 35,
+    "continuation_dependencies": [],
+    "id": "R3-1166",
+    "predecessor": "R3-1165"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6263,
+      "lines": 35,
+      "points": 93,
+      "output_bytes": 6394
+    },
+    "slices": [
+      {
+        "blob": "eb649aff498ed1bb29b5994fadb7d448b9ee265f",
+        "ref": "main",
+        "path": "docs/research/DEVELOPMENT_ROADMAP.md",
+        "start": 0,
+        "end": 6263,
+        "blob_bytes": 6263,
+        "first_line": 1,
+        "last_line": 35,
+        "line_count": 35,
+        "workload": {
+          "bytes": 6263,
+          "lines": 35,
+          "points": 93,
+          "output_bytes": 6394
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6263,
+    "planned_lines": 35,
+    "continuation_dependencies": [],
+    "id": "R3-1167",
+    "predecessor": "R3-1166"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/research",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 422,
+      "lines": 9,
+      "points": 10,
+      "output_bytes": 449
+    },
+    "slices": [
+      {
+        "blob": "cdce3013cbb2da3cfc0c893bfd1cf51c96458898",
+        "ref": "main",
+        "path": "docs/research/DUAL_PARTITIONS_CANDIDATE.csv",
+        "start": 0,
+        "end": 422,
+        "blob_bytes": 422,
+        "first_line": 1,
+        "last_line": 9,
+        "line_count": 9,
+        "workload": {
+          "bytes": 422,
+          "lines": 9,
+          "points": 10,
+          "output_bytes": 449
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 422,
+    "planned_lines": 9,
+    "continuation_dependencies": [],
+    "id": "R3-1168",
+    "predecessor": "R3-1167"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 12170,
+      "lines": 30,
+      "points": 157,
+      "output_bytes": 12281
+    },
+    "slices": [
+      {
+        "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+        "ref": "main",
+        "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+        "start": 0,
+        "end": 12170,
+        "blob_bytes": 45279,
+        "first_line": 1,
+        "last_line": 30,
+        "line_count": 30,
+        "workload": {
+          "bytes": 12170,
+          "lines": 30,
+          "points": 157,
+          "output_bytes": 12281
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 12170,
+    "planned_lines": 30,
+    "continuation_dependencies": [],
+    "id": "R3-1169",
+    "predecessor": "R3-1168"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 11945,
+      "lines": 28,
+      "points": 161,
+      "output_bytes": 12057
+    },
+    "slices": [
+      {
+        "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+        "ref": "main",
+        "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+        "start": 12170,
+        "end": 24115,
+        "blob_bytes": 45279,
+        "first_line": 31,
+        "last_line": 58,
+        "line_count": 28,
+        "workload": {
+          "bytes": 11945,
+          "lines": 28,
+          "points": 161,
+          "output_bytes": 12057
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 11945,
+    "planned_lines": 28,
+    "continuation_dependencies": [
+      "R3-1169"
+    ],
+    "id": "R3-1170",
+    "predecessor": "R3-1169"
+  }
+]

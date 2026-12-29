@@ -1,0 +1,464 @@
+[
+  {
+    "phase": "09",
+    "group": "validation-firmware",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 29,
+      "lines": 1,
+      "points": 1,
+      "output_bytes": 32
+    },
+    "slices": [
+      {
+        "blob": "0d19c34620c43bb627c7509a4fd2e05de105f937",
+        "ref": "validation",
+        "path": "firmware/sdkconfig.defaults.esp32c3",
+        "start": 0,
+        "end": 29,
+        "blob_bytes": 29,
+        "first_line": 1,
+        "last_line": 1,
+        "line_count": 1,
+        "workload": {
+          "bytes": 29,
+          "lines": 1,
+          "points": 1,
+          "output_bytes": 32
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 29,
+    "planned_lines": 1,
+    "continuation_dependencies": [],
+    "id": "R3-1321",
+    "predecessor": "R3-1320"
+  },
+  {
+    "phase": "09",
+    "group": "validation-simulator",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3576,
+      "lines": 81,
+      "points": 130,
+      "output_bytes": 3891
+    },
+    "slices": [
+      {
+        "blob": "dc2dc5b40a1fe686616db7a3755129813a7b593e",
+        "ref": "validation",
+        "path": "simulator/include/luma/simulator/virtual_board.hpp",
+        "start": 0,
+        "end": 3576,
+        "blob_bytes": 3576,
+        "first_line": 1,
+        "last_line": 81,
+        "line_count": 81,
+        "workload": {
+          "bytes": 3576,
+          "lines": 81,
+          "points": 130,
+          "output_bytes": 3891
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3576,
+    "planned_lines": 81,
+    "continuation_dependencies": [],
+    "id": "R3-1322",
+    "predecessor": "R3-1321"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4669,
+      "lines": 67,
+      "points": 139,
+      "output_bytes": 4919
+    },
+    "slices": [
+      {
+        "blob": "a693e4f2a5422d174b79d47b4e2d40e98fcf1078",
+        "ref": "validation",
+        "path": "tests/qualification/CMakeLists.txt",
+        "start": 0,
+        "end": 1816,
+        "blob_bytes": 1816,
+        "first_line": 1,
+        "last_line": 22,
+        "line_count": 22,
+        "workload": {
+          "bytes": 1816,
+          "lines": 22,
+          "points": 38,
+          "output_bytes": 1895
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "3fa791c4526b0a43a25c0f1de80a69a68627375b",
+        "ref": "validation",
+        "path": "tests/qualification/test_audit_mutants.py",
+        "start": 0,
+        "end": 2853,
+        "blob_bytes": 2853,
+        "first_line": 1,
+        "last_line": 45,
+        "line_count": 45,
+        "workload": {
+          "bytes": 2853,
+          "lines": 45,
+          "points": 101,
+          "output_bytes": 3024
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4669,
+    "planned_lines": 67,
+    "continuation_dependencies": [],
+    "id": "R3-1323",
+    "predecessor": "R3-1322"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4308,
+      "lines": 70,
+      "points": 121,
+      "output_bytes": 4570
+    },
+    "slices": [
+      {
+        "blob": "ba76b793b48f42a7cc5e89603cd598b107c14cb5",
+        "ref": "validation",
+        "path": "tests/qualification/test_build_boundary.py",
+        "start": 0,
+        "end": 2327,
+        "blob_bytes": 2327,
+        "first_line": 1,
+        "last_line": 36,
+        "line_count": 36,
+        "workload": {
+          "bytes": 2327,
+          "lines": 36,
+          "points": 60,
+          "output_bytes": 2462
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "5f3a2ca8ca01c9084ccc76070e6256959cd1e912",
+        "ref": "validation",
+        "path": "tests/qualification/test_core_mutants.py",
+        "start": 0,
+        "end": 1981,
+        "blob_bytes": 1981,
+        "first_line": 1,
+        "last_line": 34,
+        "line_count": 34,
+        "workload": {
+          "bytes": 1981,
+          "lines": 34,
+          "points": 61,
+          "output_bytes": 2108
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4308,
+    "planned_lines": 70,
+    "continuation_dependencies": [],
+    "id": "R3-1324",
+    "predecessor": "R3-1323"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3180,
+      "lines": 75,
+      "points": 101,
+      "output_bytes": 3471
+    },
+    "slices": [
+      {
+        "blob": "662c06dae5875beecabec118e90fada619797098",
+        "ref": "validation",
+        "path": "tests/qualification/test_output_audit.py",
+        "start": 0,
+        "end": 3180,
+        "blob_bytes": 24773,
+        "first_line": 1,
+        "last_line": 75,
+        "line_count": 75,
+        "workload": {
+          "bytes": 3180,
+          "lines": 75,
+          "points": 101,
+          "output_bytes": 3471
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3180,
+    "planned_lines": 75,
+    "continuation_dependencies": [],
+    "id": "R3-1325",
+    "predecessor": "R3-1324"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6104,
+      "lines": 95,
+      "points": 162,
+      "output_bytes": 6555
+    },
+    "slices": [
+      {
+        "blob": "662c06dae5875beecabec118e90fada619797098",
+        "ref": "validation",
+        "path": "tests/qualification/test_output_audit.py",
+        "start": 3180,
+        "end": 9284,
+        "blob_bytes": 24773,
+        "first_line": 76,
+        "last_line": 170,
+        "line_count": 95,
+        "workload": {
+          "bytes": 6104,
+          "lines": 95,
+          "points": 162,
+          "output_bytes": 6555
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 2,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6104,
+    "planned_lines": 95,
+    "continuation_dependencies": [
+      "R3-1325"
+    ],
+    "id": "R3-1326",
+    "predecessor": "R3-1325"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6596,
+      "lines": 100,
+      "points": 168,
+      "output_bytes": 7096
+    },
+    "slices": [
+      {
+        "blob": "662c06dae5875beecabec118e90fada619797098",
+        "ref": "validation",
+        "path": "tests/qualification/test_output_audit.py",
+        "start": 9284,
+        "end": 15880,
+        "blob_bytes": 24773,
+        "first_line": 171,
+        "last_line": 270,
+        "line_count": 100,
+        "workload": {
+          "bytes": 6596,
+          "lines": 100,
+          "points": 168,
+          "output_bytes": 7096
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 3,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6596,
+    "planned_lines": 100,
+    "continuation_dependencies": [
+      "R3-1326"
+    ],
+    "id": "R3-1327",
+    "predecessor": "R3-1326"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5135,
+      "lines": 78,
+      "points": 129,
+      "output_bytes": 5525
+    },
+    "slices": [
+      {
+        "blob": "662c06dae5875beecabec118e90fada619797098",
+        "ref": "validation",
+        "path": "tests/qualification/test_output_audit.py",
+        "start": 15880,
+        "end": 21015,
+        "blob_bytes": 24773,
+        "first_line": 271,
+        "last_line": 348,
+        "line_count": 78,
+        "workload": {
+          "bytes": 5135,
+          "lines": 78,
+          "points": 129,
+          "output_bytes": 5525
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 4,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5135,
+    "planned_lines": 78,
+    "continuation_dependencies": [
+      "R3-1327"
+    ],
+    "id": "R3-1328",
+    "predecessor": "R3-1327"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3758,
+      "lines": 56,
+      "points": 97,
+      "output_bytes": 4038
+    },
+    "slices": [
+      {
+        "blob": "662c06dae5875beecabec118e90fada619797098",
+        "ref": "validation",
+        "path": "tests/qualification/test_output_audit.py",
+        "start": 21015,
+        "end": 24773,
+        "blob_bytes": 24773,
+        "first_line": 349,
+        "last_line": 404,
+        "line_count": 56,
+        "workload": {
+          "bytes": 3758,
+          "lines": 56,
+          "points": 97,
+          "output_bytes": 4038
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 5,
+        "parts": 5,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3758,
+    "planned_lines": 56,
+    "continuation_dependencies": [
+      "R3-1328"
+    ],
+    "id": "R3-1329",
+    "predecessor": "R3-1328"
+  },
+  {
+    "phase": "09",
+    "group": "validation-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 7119,
+      "lines": 41,
+      "points": 174,
+      "output_bytes": 7274
+    },
+    "slices": [
+      {
+        "blob": "9c39fb5f2448efd8e2c52b0403e060467c14191d",
+        "ref": "validation",
+        "path": "tests/reference/decision_consistency.js",
+        "start": 0,
+        "end": 7119,
+        "blob_bytes": 7895,
+        "first_line": 1,
+        "last_line": 41,
+        "line_count": 41,
+        "workload": {
+          "bytes": 7119,
+          "lines": 41,
+          "points": 174,
+          "output_bytes": 7274
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 7119,
+    "planned_lines": 41,
+    "continuation_dependencies": [],
+    "id": "R3-1330",
+    "predecessor": "R3-1329"
+  }
+]

@@ -1,0 +1,500 @@
+[
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6013,
+      "lines": 92,
+      "points": 189,
+      "output_bytes": 6363
+    },
+    "slices": [
+      {
+        "blob": "ec53642895b786e7152afbaba0741e341a31ddd4",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_preset_discovery_mutants.py",
+        "start": 0,
+        "end": 2691,
+        "blob_bytes": 2691,
+        "first_line": 1,
+        "last_line": 44,
+        "line_count": 44,
+        "workload": {
+          "bytes": 2691,
+          "lines": 44,
+          "points": 78,
+          "output_bytes": 2858
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "64c1fe95d454216262004b348277f6cc5e861d7e",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_preset_ingress_mutants.py",
+        "start": 0,
+        "end": 3322,
+        "blob_bytes": 3322,
+        "first_line": 1,
+        "last_line": 48,
+        "line_count": 48,
+        "workload": {
+          "bytes": 3322,
+          "lines": 48,
+          "points": 111,
+          "output_bytes": 3505
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6013,
+    "planned_lines": 92,
+    "continuation_dependencies": [],
+    "id": "R3-0839",
+    "predecessor": "R3-0838"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5267,
+      "lines": 78,
+      "points": 171,
+      "output_bytes": 5561
+    },
+    "slices": [
+      {
+        "blob": "b4e6b78b1ea63b6d35e7b4bf7c54e15c7ba656cb",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_preset_publication_mutants.py",
+        "start": 0,
+        "end": 2941,
+        "blob_bytes": 2941,
+        "first_line": 1,
+        "last_line": 39,
+        "line_count": 39,
+        "workload": {
+          "bytes": 2941,
+          "lines": 39,
+          "points": 92,
+          "output_bytes": 3088
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "2c79e55d676f3b204d7cf2e59f3841489b011450",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_publication_mutants.py",
+        "start": 0,
+        "end": 2326,
+        "blob_bytes": 2326,
+        "first_line": 1,
+        "last_line": 39,
+        "line_count": 39,
+        "workload": {
+          "bytes": 2326,
+          "lines": 39,
+          "points": 79,
+          "output_bytes": 2473
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5267,
+    "planned_lines": 78,
+    "continuation_dependencies": [],
+    "id": "R3-0840",
+    "predecessor": "R3-0839"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3873,
+      "lines": 60,
+      "points": 127,
+      "output_bytes": 4104
+    },
+    "slices": [
+      {
+        "blob": "b840ee9c523d865d354a7db32765dbe24c7a96ac",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_refresh_root_mutants.py",
+        "start": 0,
+        "end": 3873,
+        "blob_bytes": 3873,
+        "first_line": 1,
+        "last_line": 60,
+        "line_count": 60,
+        "workload": {
+          "bytes": 3873,
+          "lines": 60,
+          "points": 127,
+          "output_bytes": 4104
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3873,
+    "planned_lines": 60,
+    "continuation_dependencies": [],
+    "id": "R3-0841",
+    "predecessor": "R3-0840"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3172,
+      "lines": 51,
+      "points": 115,
+      "output_bytes": 3367
+    },
+    "slices": [
+      {
+        "blob": "e942b4673208d857600757f9a7856671fddce17d",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_repair_root_mutants.py",
+        "start": 0,
+        "end": 3172,
+        "blob_bytes": 3172,
+        "first_line": 1,
+        "last_line": 51,
+        "line_count": 51,
+        "workload": {
+          "bytes": 3172,
+          "lines": 51,
+          "points": 115,
+          "output_bytes": 3367
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3172,
+    "planned_lines": 51,
+    "continuation_dependencies": [],
+    "id": "R3-0842",
+    "predecessor": "R3-0841"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5760,
+      "lines": 94,
+      "points": 188,
+      "output_bytes": 6118
+    },
+    "slices": [
+      {
+        "blob": "9b5e23c440502ea5443a330e6919a4626eed2708",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_startup_root_mutants.py",
+        "start": 0,
+        "end": 2679,
+        "blob_bytes": 2679,
+        "first_line": 1,
+        "last_line": 43,
+        "line_count": 43,
+        "workload": {
+          "bytes": 2679,
+          "lines": 43,
+          "points": 88,
+          "output_bytes": 2842
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "661e09020b0729a2f3879255640e231cb6e4308c",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_state_refresh_root_mutants.py",
+        "start": 0,
+        "end": 3081,
+        "blob_bytes": 3081,
+        "first_line": 1,
+        "last_line": 51,
+        "line_count": 51,
+        "workload": {
+          "bytes": 3081,
+          "lines": 51,
+          "points": 100,
+          "output_bytes": 3276
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5760,
+    "planned_lines": 94,
+    "continuation_dependencies": [],
+    "id": "R3-0843",
+    "predecessor": "R3-0842"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4791,
+      "lines": 74,
+      "points": 155,
+      "output_bytes": 5069
+    },
+    "slices": [
+      {
+        "blob": "013f67e2c09850b34d9134616fe6822e84f6ac00",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_topics_mutants.py",
+        "start": 0,
+        "end": 2699,
+        "blob_bytes": 2699,
+        "first_line": 1,
+        "last_line": 39,
+        "line_count": 39,
+        "workload": {
+          "bytes": 2699,
+          "lines": 39,
+          "points": 85,
+          "output_bytes": 2846
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "74707a093a5a83f80b53085bb4385a017ad616c9",
+        "ref": "dev",
+        "path": "tests/unit/test_native_output_inbox_mutants.py",
+        "start": 0,
+        "end": 2092,
+        "blob_bytes": 2092,
+        "first_line": 1,
+        "last_line": 35,
+        "line_count": 35,
+        "workload": {
+          "bytes": 2092,
+          "lines": 35,
+          "points": 70,
+          "output_bytes": 2223
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4791,
+    "planned_lines": 74,
+    "continuation_dependencies": [],
+    "id": "R3-0844",
+    "predecessor": "R3-0843"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2845,
+      "lines": 58,
+      "points": 106,
+      "output_bytes": 3068
+    },
+    "slices": [
+      {
+        "blob": "fa2f03528bba5e9edd5919a4241980f380524616",
+        "ref": "dev",
+        "path": "tests/unit/test_ota_admission_mutants.py",
+        "start": 0,
+        "end": 2845,
+        "blob_bytes": 2845,
+        "first_line": 1,
+        "last_line": 58,
+        "line_count": 58,
+        "workload": {
+          "bytes": 2845,
+          "lines": 58,
+          "points": 106,
+          "output_bytes": 3068
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2845,
+    "planned_lines": 58,
+    "continuation_dependencies": [],
+    "id": "R3-0845",
+    "predecessor": "R3-0844"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3566,
+      "lines": 56,
+      "points": 128,
+      "output_bytes": 3781
+    },
+    "slices": [
+      {
+        "blob": "216120decdcefa5c3497ea568a9ee64c1b07f3ff",
+        "ref": "dev",
+        "path": "tests/unit/test_ota_handoff_mutants.py",
+        "start": 0,
+        "end": 3566,
+        "blob_bytes": 3566,
+        "first_line": 1,
+        "last_line": 56,
+        "line_count": 56,
+        "workload": {
+          "bytes": 3566,
+          "lines": 56,
+          "points": 128,
+          "output_bytes": 3781
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3566,
+    "planned_lines": 56,
+    "continuation_dependencies": [],
+    "id": "R3-0846",
+    "predecessor": "R3-0845"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2584,
+      "lines": 49,
+      "points": 95,
+      "output_bytes": 2771
+    },
+    "slices": [
+      {
+        "blob": "30fb2faf65cf899b0a94b66c869e5a2c73ed919b",
+        "ref": "dev",
+        "path": "tests/unit/test_ota_install_handoff_mutants.py",
+        "start": 0,
+        "end": 2584,
+        "blob_bytes": 2584,
+        "first_line": 1,
+        "last_line": 49,
+        "line_count": 49,
+        "workload": {
+          "bytes": 2584,
+          "lines": 49,
+          "points": 95,
+          "output_bytes": 2771
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2584,
+    "planned_lines": 49,
+    "continuation_dependencies": [],
+    "id": "R3-0847",
+    "predecessor": "R3-0846"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3183,
+      "lines": 57,
+      "points": 118,
+      "output_bytes": 3402
+    },
+    "slices": [
+      {
+        "blob": "95b502bc3010ac64a9ca1a99566eef70871441eb",
+        "ref": "dev",
+        "path": "tests/unit/test_ota_install_mutants.py",
+        "start": 0,
+        "end": 3183,
+        "blob_bytes": 3183,
+        "first_line": 1,
+        "last_line": 57,
+        "line_count": 57,
+        "workload": {
+          "bytes": 3183,
+          "lines": 57,
+          "points": 118,
+          "output_bytes": 3402
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3183,
+    "planned_lines": 57,
+    "continuation_dependencies": [],
+    "id": "R3-0848",
+    "predecessor": "R3-0847"
+  }
+]

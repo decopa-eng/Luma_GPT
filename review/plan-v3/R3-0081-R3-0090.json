@@ -1,0 +1,428 @@
+[
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8734,
+      "lines": 25,
+      "points": 82,
+      "output_bytes": 8859
+    },
+    "slices": [
+      {
+        "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+        "ref": "dev",
+        "path": "docs/architecture/MODULE_CONTRACTS.md",
+        "start": 100971,
+        "end": 109705,
+        "blob_bytes": 109705,
+        "first_line": 247,
+        "last_line": 271,
+        "line_count": 25,
+        "workload": {
+          "bytes": 8734,
+          "lines": 25,
+          "points": 82,
+          "output_bytes": 8859
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 13,
+        "parts": 13,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8734,
+    "planned_lines": 25,
+    "continuation_dependencies": [
+      "R3-0080"
+    ],
+    "id": "R3-0081",
+    "predecessor": "R3-0080"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3855,
+      "lines": 59,
+      "points": 72,
+      "output_bytes": 4082
+    },
+    "slices": [
+      {
+        "blob": "02103579e372f51045da1226677bca492c4cc1ed",
+        "ref": "dev",
+        "path": "docs/architecture/MQTT_PROTOCOL.md",
+        "start": 0,
+        "end": 3855,
+        "blob_bytes": 51962,
+        "first_line": 1,
+        "last_line": 59,
+        "line_count": 59,
+        "workload": {
+          "bytes": 3855,
+          "lines": 59,
+          "points": 72,
+          "output_bytes": 4082
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": false,
+        "part": 1,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3855,
+    "planned_lines": 59,
+    "continuation_dependencies": [],
+    "id": "R3-0082",
+    "predecessor": "R3-0081"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8929,
+      "lines": 52,
+      "points": 94,
+      "output_bytes": 9149
+    },
+    "slices": [
+      {
+        "blob": "02103579e372f51045da1226677bca492c4cc1ed",
+        "ref": "dev",
+        "path": "docs/architecture/MQTT_PROTOCOL.md",
+        "start": 3855,
+        "end": 12784,
+        "blob_bytes": 51962,
+        "first_line": 60,
+        "last_line": 111,
+        "line_count": 52,
+        "workload": {
+          "bytes": 8929,
+          "lines": 52,
+          "points": 94,
+          "output_bytes": 9149
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 2,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8929,
+    "planned_lines": 52,
+    "continuation_dependencies": [
+      "R3-0082"
+    ],
+    "id": "R3-0083",
+    "predecessor": "R3-0082"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9125,
+      "lines": 21,
+      "points": 58,
+      "output_bytes": 9230
+    },
+    "slices": [
+      {
+        "blob": "02103579e372f51045da1226677bca492c4cc1ed",
+        "ref": "dev",
+        "path": "docs/architecture/MQTT_PROTOCOL.md",
+        "start": 12784,
+        "end": 21909,
+        "blob_bytes": 51962,
+        "first_line": 112,
+        "last_line": 132,
+        "line_count": 21,
+        "workload": {
+          "bytes": 9125,
+          "lines": 21,
+          "points": 58,
+          "output_bytes": 9230
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 3,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9125,
+    "planned_lines": 21,
+    "continuation_dependencies": [
+      "R3-0083"
+    ],
+    "id": "R3-0084",
+    "predecessor": "R3-0083"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9702,
+      "lines": 24,
+      "points": 65,
+      "output_bytes": 9822
+    },
+    "slices": [
+      {
+        "blob": "02103579e372f51045da1226677bca492c4cc1ed",
+        "ref": "dev",
+        "path": "docs/architecture/MQTT_PROTOCOL.md",
+        "start": 21909,
+        "end": 31611,
+        "blob_bytes": 51962,
+        "first_line": 133,
+        "last_line": 156,
+        "line_count": 24,
+        "workload": {
+          "bytes": 9702,
+          "lines": 24,
+          "points": 65,
+          "output_bytes": 9822
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 4,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9702,
+    "planned_lines": 24,
+    "continuation_dependencies": [
+      "R3-0084"
+    ],
+    "id": "R3-0085",
+    "predecessor": "R3-0084"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9703,
+      "lines": 26,
+      "points": 71,
+      "output_bytes": 9833
+    },
+    "slices": [
+      {
+        "blob": "02103579e372f51045da1226677bca492c4cc1ed",
+        "ref": "dev",
+        "path": "docs/architecture/MQTT_PROTOCOL.md",
+        "start": 31611,
+        "end": 41314,
+        "blob_bytes": 51962,
+        "first_line": 157,
+        "last_line": 182,
+        "line_count": 26,
+        "workload": {
+          "bytes": 9703,
+          "lines": 26,
+          "points": 71,
+          "output_bytes": 9833
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 5,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9703,
+    "planned_lines": 26,
+    "continuation_dependencies": [
+      "R3-0085"
+    ],
+    "id": "R3-0086",
+    "predecessor": "R3-0085"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9547,
+      "lines": 32,
+      "points": 93,
+      "output_bytes": 9707
+    },
+    "slices": [
+      {
+        "blob": "02103579e372f51045da1226677bca492c4cc1ed",
+        "ref": "dev",
+        "path": "docs/architecture/MQTT_PROTOCOL.md",
+        "start": 41314,
+        "end": 50861,
+        "blob_bytes": 51962,
+        "first_line": 183,
+        "last_line": 214,
+        "line_count": 32,
+        "workload": {
+          "bytes": 9547,
+          "lines": 32,
+          "points": 93,
+          "output_bytes": 9707
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 6,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9547,
+    "planned_lines": 32,
+    "continuation_dependencies": [
+      "R3-0086"
+    ],
+    "id": "R3-0087",
+    "predecessor": "R3-0086"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1101,
+      "lines": 2,
+      "points": 8,
+      "output_bytes": 1111
+    },
+    "slices": [
+      {
+        "blob": "02103579e372f51045da1226677bca492c4cc1ed",
+        "ref": "dev",
+        "path": "docs/architecture/MQTT_PROTOCOL.md",
+        "start": 50861,
+        "end": 51962,
+        "blob_bytes": 51962,
+        "first_line": 215,
+        "last_line": 216,
+        "line_count": 2,
+        "workload": {
+          "bytes": 1101,
+          "lines": 2,
+          "points": 8,
+          "output_bytes": 1111
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 7,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1101,
+    "planned_lines": 2,
+    "continuation_dependencies": [
+      "R3-0087"
+    ],
+    "id": "R3-0088",
+    "predecessor": "R3-0087"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9948,
+      "lines": 31,
+      "points": 89,
+      "output_bytes": 10063
+    },
+    "slices": [
+      {
+        "blob": "55743fd0368a0530a49a4f546626164ac3ac284a",
+        "ref": "dev",
+        "path": "docs/architecture/OPERATIONAL_CONTRACTS.md",
+        "start": 0,
+        "end": 9948,
+        "blob_bytes": 16227,
+        "first_line": 1,
+        "last_line": 31,
+        "line_count": 31,
+        "workload": {
+          "bytes": 9948,
+          "lines": 31,
+          "points": 89,
+          "output_bytes": 10063
+        },
+        "end_boundary": "BLANK",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9948,
+    "planned_lines": 31,
+    "continuation_dependencies": [],
+    "id": "R3-0089",
+    "predecessor": "R3-0088"
+  },
+  {
+    "phase": "02",
+    "group": "docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6279,
+      "lines": 15,
+      "points": 53,
+      "output_bytes": 6339
+    },
+    "slices": [
+      {
+        "blob": "55743fd0368a0530a49a4f546626164ac3ac284a",
+        "ref": "dev",
+        "path": "docs/architecture/OPERATIONAL_CONTRACTS.md",
+        "start": 9948,
+        "end": 16227,
+        "blob_bytes": 16227,
+        "first_line": 32,
+        "last_line": 46,
+        "line_count": 15,
+        "workload": {
+          "bytes": 6279,
+          "lines": 15,
+          "points": 53,
+          "output_bytes": 6339
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6279,
+    "planned_lines": 15,
+    "continuation_dependencies": [
+      "R3-0089"
+    ],
+    "id": "R3-0090",
+    "predecessor": "R3-0089"
+  }
+]

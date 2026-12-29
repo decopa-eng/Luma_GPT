@@ -1,0 +1,426 @@
+[
+  {
+    "phase": "05",
+    "group": "architecture_guard",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2589,
+      "lines": 70,
+      "points": 78,
+      "output_bytes": 2860
+    },
+    "slices": [
+      {
+        "blob": "73d377081356ba3b125f9d4c940a1b7c708ad066",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_image_content.py",
+        "start": 0,
+        "end": 2589,
+        "blob_bytes": 15525,
+        "first_line": 1,
+        "last_line": 70,
+        "line_count": 70,
+        "workload": {
+          "bytes": 2589,
+          "lines": 70,
+          "points": 78,
+          "output_bytes": 2860
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2589,
+    "planned_lines": 70,
+    "continuation_dependencies": [],
+    "id": "R3-0346",
+    "predecessor": "R3-0345"
+  },
+  {
+    "phase": "05",
+    "group": "architecture_guard",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4438,
+      "lines": 89,
+      "points": 145,
+      "output_bytes": 4854
+    },
+    "slices": [
+      {
+        "blob": "73d377081356ba3b125f9d4c940a1b7c708ad066",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_image_content.py",
+        "start": 2589,
+        "end": 7027,
+        "blob_bytes": 15525,
+        "first_line": 71,
+        "last_line": 159,
+        "line_count": 89,
+        "workload": {
+          "bytes": 4438,
+          "lines": 89,
+          "points": 145,
+          "output_bytes": 4854
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4438,
+    "planned_lines": 89,
+    "continuation_dependencies": [
+      "R3-0346"
+    ],
+    "id": "R3-0347",
+    "predecessor": "R3-0346"
+  },
+  {
+    "phase": "05",
+    "group": "architecture_guard",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5534,
+      "lines": 93,
+      "points": 152,
+      "output_bytes": 5999
+    },
+    "slices": [
+      {
+        "blob": "73d377081356ba3b125f9d4c940a1b7c708ad066",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_image_content.py",
+        "start": 7027,
+        "end": 12561,
+        "blob_bytes": 15525,
+        "first_line": 160,
+        "last_line": 252,
+        "line_count": 93,
+        "workload": {
+          "bytes": 5534,
+          "lines": 93,
+          "points": 152,
+          "output_bytes": 5999
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5534,
+    "planned_lines": 93,
+    "continuation_dependencies": [
+      "R3-0347"
+    ],
+    "id": "R3-0348",
+    "predecessor": "R3-0347"
+  },
+  {
+    "phase": "05",
+    "group": "architecture_guard",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2964,
+      "lines": 47,
+      "points": 81,
+      "output_bytes": 3199
+    },
+    "slices": [
+      {
+        "blob": "73d377081356ba3b125f9d4c940a1b7c708ad066",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_image_content.py",
+        "start": 12561,
+        "end": 15525,
+        "blob_bytes": 15525,
+        "first_line": 253,
+        "last_line": 299,
+        "line_count": 47,
+        "workload": {
+          "bytes": 2964,
+          "lines": 47,
+          "points": 81,
+          "output_bytes": 3199
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2964,
+    "planned_lines": 47,
+    "continuation_dependencies": [
+      "R3-0348"
+    ],
+    "id": "R3-0349",
+    "predecessor": "R3-0348"
+  },
+  {
+    "phase": "05",
+    "group": "architecture_guard",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3239,
+      "lines": 84,
+      "points": 108,
+      "output_bytes": 3566
+    },
+    "slices": [
+      {
+        "blob": "0985faa3c0d323390d886854badd6fe62d04a96c",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_runtime_archives.py",
+        "start": 0,
+        "end": 3239,
+        "blob_bytes": 17092,
+        "first_line": 1,
+        "last_line": 84,
+        "line_count": 84,
+        "workload": {
+          "bytes": 3239,
+          "lines": 84,
+          "points": 108,
+          "output_bytes": 3566
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3239,
+    "planned_lines": 84,
+    "continuation_dependencies": [],
+    "id": "R3-0350",
+    "predecessor": "R3-0349"
+  },
+  {
+    "phase": "05",
+    "group": "architecture_guard",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5079,
+      "lines": 93,
+      "points": 147,
+      "output_bytes": 5529
+    },
+    "slices": [
+      {
+        "blob": "0985faa3c0d323390d886854badd6fe62d04a96c",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_runtime_archives.py",
+        "start": 3239,
+        "end": 8318,
+        "blob_bytes": 17092,
+        "first_line": 85,
+        "last_line": 177,
+        "line_count": 93,
+        "workload": {
+          "bytes": 5079,
+          "lines": 93,
+          "points": 147,
+          "output_bytes": 5529
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5079,
+    "planned_lines": 93,
+    "continuation_dependencies": [
+      "R3-0350"
+    ],
+    "id": "R3-0351",
+    "predecessor": "R3-0350"
+  },
+  {
+    "phase": "05",
+    "group": "architecture_guard",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6702,
+      "lines": 98,
+      "points": 179,
+      "output_bytes": 7192
+    },
+    "slices": [
+      {
+        "blob": "0985faa3c0d323390d886854badd6fe62d04a96c",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_runtime_archives.py",
+        "start": 8318,
+        "end": 15020,
+        "blob_bytes": 17092,
+        "first_line": 178,
+        "last_line": 275,
+        "line_count": 98,
+        "workload": {
+          "bytes": 6702,
+          "lines": 98,
+          "points": 179,
+          "output_bytes": 7192
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": true,
+        "part": 3,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6702,
+    "planned_lines": 98,
+    "continuation_dependencies": [
+      "R3-0351"
+    ],
+    "id": "R3-0352",
+    "predecessor": "R3-0351"
+  },
+  {
+    "phase": "05",
+    "group": "architecture_guard",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2072,
+      "lines": 34,
+      "points": 55,
+      "output_bytes": 2242
+    },
+    "slices": [
+      {
+        "blob": "0985faa3c0d323390d886854badd6fe62d04a96c",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_runtime_archives.py",
+        "start": 15020,
+        "end": 17092,
+        "blob_bytes": 17092,
+        "first_line": 276,
+        "last_line": 309,
+        "line_count": 34,
+        "workload": {
+          "bytes": 2072,
+          "lines": 34,
+          "points": 55,
+          "output_bytes": 2242
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 4,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2072,
+    "planned_lines": 34,
+    "continuation_dependencies": [
+      "R3-0352"
+    ],
+    "id": "R3-0353",
+    "predecessor": "R3-0352"
+  },
+  {
+    "phase": "05",
+    "group": "architecture_guard",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3822,
+      "lines": 100,
+      "points": 118,
+      "output_bytes": 4214
+    },
+    "slices": [
+      {
+        "blob": "280a59946b4c0979b42ef757077d74734724745a",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_symbols.py",
+        "start": 0,
+        "end": 3822,
+        "blob_bytes": 19344,
+        "first_line": 1,
+        "last_line": 100,
+        "line_count": 100,
+        "workload": {
+          "bytes": 3822,
+          "lines": 100,
+          "points": 118,
+          "output_bytes": 4214
+        },
+        "end_boundary": "DECLARATION_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3822,
+    "planned_lines": 100,
+    "continuation_dependencies": [],
+    "id": "R3-0354",
+    "predecessor": "R3-0353"
+  },
+  {
+    "phase": "05",
+    "group": "architecture_guard",
+    "profile": "code",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5872,
+      "lines": 98,
+      "points": 178,
+      "output_bytes": 6362
+    },
+    "slices": [
+      {
+        "blob": "280a59946b4c0979b42ef757077d74734724745a",
+        "ref": "dev",
+        "path": "tools/architecture_guard/native_symbols.py",
+        "start": 3822,
+        "end": 9694,
+        "blob_bytes": 19344,
+        "first_line": 101,
+        "last_line": 198,
+        "line_count": 98,
+        "workload": {
+          "bytes": 5872,
+          "lines": 98,
+          "points": 178,
+          "output_bytes": 6362
+        },
+        "end_boundary": "BLANK",
+        "continuation": true,
+        "part": 2,
+        "parts": 4,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5872,
+    "planned_lines": 98,
+    "continuation_dependencies": [
+      "R3-0354"
+    ],
+    "id": "R3-0355",
+    "predecessor": "R3-0354"
+  }
+]

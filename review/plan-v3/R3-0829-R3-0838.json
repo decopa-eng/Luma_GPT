@@ -1,0 +1,458 @@
+[
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3546,
+      "lines": 48,
+      "points": 116,
+      "output_bytes": 3729
+    },
+    "slices": [
+      {
+        "blob": "140ee62731bac7ae39e4498523b315b6f7a0668c",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_bootstrap_mutants.py",
+        "start": 0,
+        "end": 3546,
+        "blob_bytes": 3546,
+        "first_line": 1,
+        "last_line": 48,
+        "line_count": 48,
+        "workload": {
+          "bytes": 3546,
+          "lines": 48,
+          "points": 116,
+          "output_bytes": 3729
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3546,
+    "planned_lines": 48,
+    "continuation_dependencies": [],
+    "id": "R3-0829",
+    "predecessor": "R3-0828"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3498,
+      "lines": 58,
+      "points": 123,
+      "output_bytes": 3721
+    },
+    "slices": [
+      {
+        "blob": "e5c9f2f845facec884e2fe977c20c182e9e6d30c",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_cadence_root_mutants.py",
+        "start": 0,
+        "end": 3498,
+        "blob_bytes": 3498,
+        "first_line": 1,
+        "last_line": 58,
+        "line_count": 58,
+        "workload": {
+          "bytes": 3498,
+          "lines": 58,
+          "points": 123,
+          "output_bytes": 3721
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3498,
+    "planned_lines": 58,
+    "continuation_dependencies": [],
+    "id": "R3-0830",
+    "predecessor": "R3-0829"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6291,
+      "lines": 84,
+      "points": 187,
+      "output_bytes": 6609
+    },
+    "slices": [
+      {
+        "blob": "618950bff6ecada90102b64bd11e5cabac305bf9",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_coherent_startup_mutants.py",
+        "start": 0,
+        "end": 3052,
+        "blob_bytes": 3052,
+        "first_line": 1,
+        "last_line": 44,
+        "line_count": 44,
+        "workload": {
+          "bytes": 3052,
+          "lines": 44,
+          "points": 96,
+          "output_bytes": 3219
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "d8638037d1ce3c4a0241accaa9de3d3ae5da67e9",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_command_fragments_mutants.py",
+        "start": 0,
+        "end": 3239,
+        "blob_bytes": 3239,
+        "first_line": 1,
+        "last_line": 40,
+        "line_count": 40,
+        "workload": {
+          "bytes": 3239,
+          "lines": 40,
+          "points": 91,
+          "output_bytes": 3390
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6291,
+    "planned_lines": 84,
+    "continuation_dependencies": [],
+    "id": "R3-0831",
+    "predecessor": "R3-0830"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3436,
+      "lines": 53,
+      "points": 103,
+      "output_bytes": 3639
+    },
+    "slices": [
+      {
+        "blob": "0ada9dbf44648d1cb1e82a05c6efe9a84fed222c",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_initial_publication_mutants.py",
+        "start": 0,
+        "end": 3436,
+        "blob_bytes": 3436,
+        "first_line": 1,
+        "last_line": 53,
+        "line_count": 53,
+        "workload": {
+          "bytes": 3436,
+          "lines": 53,
+          "points": 103,
+          "output_bytes": 3639
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3436,
+    "planned_lines": 53,
+    "continuation_dependencies": [],
+    "id": "R3-0832",
+    "predecessor": "R3-0831"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3449,
+      "lines": 49,
+      "points": 120,
+      "output_bytes": 3636
+    },
+    "slices": [
+      {
+        "blob": "b941dc6e9b98fcb04f50ba7615c479ca3cc43912",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_light_fragments_mutants.py",
+        "start": 0,
+        "end": 3449,
+        "blob_bytes": 3449,
+        "first_line": 1,
+        "last_line": 49,
+        "line_count": 49,
+        "workload": {
+          "bytes": 3449,
+          "lines": 49,
+          "points": 120,
+          "output_bytes": 3636
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3449,
+    "planned_lines": 49,
+    "continuation_dependencies": [],
+    "id": "R3-0833",
+    "predecessor": "R3-0832"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3192,
+      "lines": 46,
+      "points": 112,
+      "output_bytes": 3367
+    },
+    "slices": [
+      {
+        "blob": "d4d49e34b8674c4b5afd84bf7ace3fb16d1970cf",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_light_ingress_mutants.py",
+        "start": 0,
+        "end": 3192,
+        "blob_bytes": 3192,
+        "first_line": 1,
+        "last_line": 46,
+        "line_count": 46,
+        "workload": {
+          "bytes": 3192,
+          "lines": 46,
+          "points": 112,
+          "output_bytes": 3367
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3192,
+    "planned_lines": 46,
+    "continuation_dependencies": [],
+    "id": "R3-0834",
+    "predecessor": "R3-0833"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2726,
+      "lines": 52,
+      "points": 101,
+      "output_bytes": 2925
+    },
+    "slices": [
+      {
+        "blob": "3f67f0e89d74961a2512eab88a7ee503ac73d736",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_message_deadline_mutants.py",
+        "start": 0,
+        "end": 2726,
+        "blob_bytes": 2726,
+        "first_line": 1,
+        "last_line": 52,
+        "line_count": 52,
+        "workload": {
+          "bytes": 2726,
+          "lines": 52,
+          "points": 101,
+          "output_bytes": 2925
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2726,
+    "planned_lines": 52,
+    "continuation_dependencies": [],
+    "id": "R3-0835",
+    "predecessor": "R3-0834"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5101,
+      "lines": 63,
+      "points": 189,
+      "output_bytes": 5344
+    },
+    "slices": [
+      {
+        "blob": "f9f71064440b43d8b34853c0ce5ada49166af23c",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_native_callback_mutants.py",
+        "start": 0,
+        "end": 5101,
+        "blob_bytes": 7115,
+        "first_line": 1,
+        "last_line": 63,
+        "line_count": 63,
+        "workload": {
+          "bytes": 5101,
+          "lines": 63,
+          "points": 189,
+          "output_bytes": 5344
+        },
+        "end_boundary": "EXACT_LINE_CONTINUATION",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5101,
+    "planned_lines": 63,
+    "continuation_dependencies": [],
+    "id": "R3-0836",
+    "predecessor": "R3-0835"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2014,
+      "lines": 34,
+      "points": 75,
+      "output_bytes": 2150
+    },
+    "slices": [
+      {
+        "blob": "f9f71064440b43d8b34853c0ce5ada49166af23c",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_native_callback_mutants.py",
+        "start": 5101,
+        "end": 7115,
+        "blob_bytes": 7115,
+        "first_line": 64,
+        "last_line": 97,
+        "line_count": 34,
+        "workload": {
+          "bytes": 2014,
+          "lines": 34,
+          "points": 75,
+          "output_bytes": 2150
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2014,
+    "planned_lines": 34,
+    "continuation_dependencies": [
+      "R3-0836"
+    ],
+    "id": "R3-0837",
+    "predecessor": "R3-0836"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5498,
+      "lines": 90,
+      "points": 179,
+      "output_bytes": 5840
+    },
+    "slices": [
+      {
+        "blob": "241bb6a6afce1f6cbab0650f1d0a454dc58e5281",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_native_data_root_mutants.py",
+        "start": 0,
+        "end": 2783,
+        "blob_bytes": 2783,
+        "first_line": 1,
+        "last_line": 45,
+        "line_count": 45,
+        "workload": {
+          "bytes": 2783,
+          "lines": 45,
+          "points": 87,
+          "output_bytes": 2954
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "085eb292b331b6a8b27fd4c96b249ddc47c5caa4",
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_native_fragment_root_mutants.py",
+        "start": 0,
+        "end": 2715,
+        "blob_bytes": 2715,
+        "first_line": 1,
+        "last_line": 45,
+        "line_count": 45,
+        "workload": {
+          "bytes": 2715,
+          "lines": 45,
+          "points": 92,
+          "output_bytes": 2886
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5498,
+    "planned_lines": 90,
+    "continuation_dependencies": [],
+    "id": "R3-0838",
+    "predecessor": "R3-0837"
+  }
+]

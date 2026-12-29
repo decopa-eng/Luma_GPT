@@ -1,0 +1,418 @@
+[
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5270,
+      "lines": 71,
+      "points": 190,
+      "output_bytes": 5545
+    },
+    "slices": [
+      {
+        "blob": "e88e243baf477c599330042ee6b346f4873de4ae",
+        "ref": "dev",
+        "path": "tests/unit/retired_ready_test.cpp",
+        "start": 0,
+        "end": 5270,
+        "blob_bytes": 8576,
+        "first_line": 1,
+        "last_line": 71,
+        "line_count": 71,
+        "workload": {
+          "bytes": 5270,
+          "lines": 71,
+          "points": 190,
+          "output_bytes": 5545
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5270,
+    "planned_lines": 71,
+    "continuation_dependencies": [],
+    "id": "R3-0799",
+    "predecessor": "R3-0798"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3306,
+      "lines": 37,
+      "points": 123,
+      "output_bytes": 3463
+    },
+    "slices": [
+      {
+        "blob": "e88e243baf477c599330042ee6b346f4873de4ae",
+        "ref": "dev",
+        "path": "tests/unit/retired_ready_test.cpp",
+        "start": 5270,
+        "end": 8576,
+        "blob_bytes": 8576,
+        "first_line": 72,
+        "last_line": 108,
+        "line_count": 37,
+        "workload": {
+          "bytes": 3306,
+          "lines": 37,
+          "points": 123,
+          "output_bytes": 3463
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3306,
+    "planned_lines": 37,
+    "continuation_dependencies": [
+      "R3-0799"
+    ],
+    "id": "R3-0800",
+    "predecessor": "R3-0799"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5609,
+      "lines": 70,
+      "points": 173,
+      "output_bytes": 5880
+    },
+    "slices": [
+      {
+        "blob": "f80722efb550c320dae1845fd27d55cdac9e08b3",
+        "ref": "dev",
+        "path": "tests/unit/scene_preset_test.cpp",
+        "start": 0,
+        "end": 5609,
+        "blob_bytes": 5609,
+        "first_line": 1,
+        "last_line": 70,
+        "line_count": 70,
+        "workload": {
+          "bytes": 5609,
+          "lines": 70,
+          "points": 173,
+          "output_bytes": 5880
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5609,
+    "planned_lines": 70,
+    "continuation_dependencies": [],
+    "id": "R3-0801",
+    "predecessor": "R3-0800"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5718,
+      "lines": 82,
+      "points": 180,
+      "output_bytes": 6037
+    },
+    "slices": [
+      {
+        "blob": "9dd793846e0bc081f8e3f46c26ce4129d809431e",
+        "ref": "dev",
+        "path": "tests/unit/segmented_effects_test.cpp",
+        "start": 0,
+        "end": 5718,
+        "blob_bytes": 5718,
+        "first_line": 1,
+        "last_line": 82,
+        "line_count": 82,
+        "workload": {
+          "bytes": 5718,
+          "lines": 82,
+          "points": 180,
+          "output_bytes": 6037
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5718,
+    "planned_lines": 82,
+    "continuation_dependencies": [],
+    "id": "R3-0802",
+    "predecessor": "R3-0801"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4644,
+      "lines": 86,
+      "points": 168,
+      "output_bytes": 4979
+    },
+    "slices": [
+      {
+        "blob": "f539db62f5c390396bc85693add66fff589a55cc",
+        "ref": "dev",
+        "path": "tests/unit/signed_ota_handoff_fixture.hpp",
+        "start": 0,
+        "end": 4644,
+        "blob_bytes": 4644,
+        "first_line": 1,
+        "last_line": 86,
+        "line_count": 86,
+        "workload": {
+          "bytes": 4644,
+          "lines": 86,
+          "points": 168,
+          "output_bytes": 4979
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4644,
+    "planned_lines": 86,
+    "continuation_dependencies": [],
+    "id": "R3-0803",
+    "predecessor": "R3-0802"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4133,
+      "lines": 51,
+      "points": 169,
+      "output_bytes": 4328
+    },
+    "slices": [
+      {
+        "blob": "417cefb4c94452cfdeec62c4b09dcc6f81954776",
+        "ref": "dev",
+        "path": "tests/unit/signed_ota_handoff_test.cpp",
+        "start": 0,
+        "end": 4133,
+        "blob_bytes": 10933,
+        "first_line": 1,
+        "last_line": 51,
+        "line_count": 51,
+        "workload": {
+          "bytes": 4133,
+          "lines": 51,
+          "points": 169,
+          "output_bytes": 4328
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4133,
+    "planned_lines": 51,
+    "continuation_dependencies": [],
+    "id": "R3-0804",
+    "predecessor": "R3-0803"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5142,
+      "lines": 63,
+      "points": 179,
+      "output_bytes": 5409
+    },
+    "slices": [
+      {
+        "blob": "417cefb4c94452cfdeec62c4b09dcc6f81954776",
+        "ref": "dev",
+        "path": "tests/unit/signed_ota_handoff_test.cpp",
+        "start": 4133,
+        "end": 9275,
+        "blob_bytes": 10933,
+        "first_line": 52,
+        "last_line": 114,
+        "line_count": 63,
+        "workload": {
+          "bytes": 5142,
+          "lines": 63,
+          "points": 179,
+          "output_bytes": 5409
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5142,
+    "planned_lines": 63,
+    "continuation_dependencies": [
+      "R3-0804"
+    ],
+    "id": "R3-0805",
+    "predecessor": "R3-0804"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 1658,
+      "lines": 18,
+      "points": 42,
+      "output_bytes": 1748
+    },
+    "slices": [
+      {
+        "blob": "417cefb4c94452cfdeec62c4b09dcc6f81954776",
+        "ref": "dev",
+        "path": "tests/unit/signed_ota_handoff_test.cpp",
+        "start": 9275,
+        "end": 10933,
+        "blob_bytes": 10933,
+        "first_line": 115,
+        "last_line": 132,
+        "line_count": 18,
+        "workload": {
+          "bytes": 1658,
+          "lines": 18,
+          "points": 42,
+          "output_bytes": 1748
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 3,
+        "parts": 3,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 1658,
+    "planned_lines": 18,
+    "continuation_dependencies": [
+      "R3-0805"
+    ],
+    "id": "R3-0806",
+    "predecessor": "R3-0805"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3625,
+      "lines": 57,
+      "points": 101,
+      "output_bytes": 3844
+    },
+    "slices": [
+      {
+        "blob": "e54097a3aa0c0e3a0fa309ec2a5da09abc8fd0d4",
+        "ref": "dev",
+        "path": "tests/unit/test_animated_effects_mutants.py",
+        "start": 0,
+        "end": 3625,
+        "blob_bytes": 3625,
+        "first_line": 1,
+        "last_line": 57,
+        "line_count": 57,
+        "workload": {
+          "bytes": 3625,
+          "lines": 57,
+          "points": 101,
+          "output_bytes": 3844
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3625,
+    "planned_lines": 57,
+    "continuation_dependencies": [],
+    "id": "R3-0807",
+    "predecessor": "R3-0806"
+  },
+  {
+    "phase": "06",
+    "group": "tests/unit",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3206,
+      "lines": 49,
+      "points": 95,
+      "output_bytes": 3393
+    },
+    "slices": [
+      {
+        "blob": "6d7ad29e858d11936c492411b36afaa7310f9632",
+        "ref": "dev",
+        "path": "tests/unit/test_applied_light_observation_mutants.py",
+        "start": 0,
+        "end": 3206,
+        "blob_bytes": 3206,
+        "first_line": 1,
+        "last_line": 49,
+        "line_count": 49,
+        "workload": {
+          "bytes": 3206,
+          "lines": 49,
+          "points": 95,
+          "output_bytes": 3393
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3206,
+    "planned_lines": 49,
+    "continuation_dependencies": [],
+    "id": "R3-0808",
+    "predecessor": "R3-0807"
+  }
+]

@@ -1,0 +1,430 @@
+[
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2324,
+      "lines": 48,
+      "points": 57,
+      "output_bytes": 2564
+    },
+    "slices": [
+      {
+        "blob": "e08b090166701a919b15740656e69cc1dd04927f",
+        "ref": "main",
+        "path": "docs/planning/WORK_PACKAGES.md",
+        "start": 9779,
+        "end": 12103,
+        "blob_bytes": 22127,
+        "first_line": 165,
+        "last_line": 212,
+        "line_count": 48,
+        "workload": {
+          "bytes": 2324,
+          "lines": 48,
+          "points": 57,
+          "output_bytes": 2564
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 4,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2324,
+    "planned_lines": 48,
+    "continuation_dependencies": [
+      "R3-1150"
+    ],
+    "id": "R3-1151",
+    "predecessor": "R3-1150"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3530,
+      "lines": 65,
+      "points": 83,
+      "output_bytes": 3855
+    },
+    "slices": [
+      {
+        "blob": "e08b090166701a919b15740656e69cc1dd04927f",
+        "ref": "main",
+        "path": "docs/planning/WORK_PACKAGES.md",
+        "start": 12103,
+        "end": 15633,
+        "blob_bytes": 22127,
+        "first_line": 213,
+        "last_line": 277,
+        "line_count": 65,
+        "workload": {
+          "bytes": 3530,
+          "lines": 65,
+          "points": 83,
+          "output_bytes": 3855
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 5,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3530,
+    "planned_lines": 65,
+    "continuation_dependencies": [
+      "R3-1151"
+    ],
+    "id": "R3-1152",
+    "predecessor": "R3-1151"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4055,
+      "lines": 64,
+      "points": 83,
+      "output_bytes": 4375
+    },
+    "slices": [
+      {
+        "blob": "e08b090166701a919b15740656e69cc1dd04927f",
+        "ref": "main",
+        "path": "docs/planning/WORK_PACKAGES.md",
+        "start": 15633,
+        "end": 19688,
+        "blob_bytes": 22127,
+        "first_line": 278,
+        "last_line": 341,
+        "line_count": 64,
+        "workload": {
+          "bytes": 4055,
+          "lines": 64,
+          "points": 83,
+          "output_bytes": 4375
+        },
+        "end_boundary": "BEFORE_HEADING",
+        "continuation": true,
+        "part": 6,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4055,
+    "planned_lines": 64,
+    "continuation_dependencies": [
+      "R3-1152"
+    ],
+    "id": "R3-1153",
+    "predecessor": "R3-1152"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2439,
+      "lines": 25,
+      "points": 40,
+      "output_bytes": 2564
+    },
+    "slices": [
+      {
+        "blob": "e08b090166701a919b15740656e69cc1dd04927f",
+        "ref": "main",
+        "path": "docs/planning/WORK_PACKAGES.md",
+        "start": 19688,
+        "end": 22127,
+        "blob_bytes": 22127,
+        "first_line": 342,
+        "last_line": 366,
+        "line_count": 25,
+        "workload": {
+          "bytes": 2439,
+          "lines": 25,
+          "points": 40,
+          "output_bytes": 2564
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 7,
+        "parts": 7,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2439,
+    "planned_lines": 25,
+    "continuation_dependencies": [
+      "R3-1153"
+    ],
+    "id": "R3-1154",
+    "predecessor": "R3-1153"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4120,
+      "lines": 138,
+      "points": 145,
+      "output_bytes": 4702
+    },
+    "slices": [
+      {
+        "blob": "951081f5910abecc53012664fb7361da6396f055",
+        "ref": "main",
+        "path": "docs/planning/work-packages.json",
+        "start": 0,
+        "end": 4120,
+        "blob_bytes": 36327,
+        "first_line": 1,
+        "last_line": 138,
+        "line_count": 138,
+        "workload": {
+          "bytes": 4120,
+          "lines": 138,
+          "points": 145,
+          "output_bytes": 4702
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4120,
+    "planned_lines": 138,
+    "continuation_dependencies": [],
+    "id": "R3-1155",
+    "predecessor": "R3-1154"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3568,
+      "lines": 136,
+      "points": 141,
+      "output_bytes": 4248
+    },
+    "slices": [
+      {
+        "blob": "951081f5910abecc53012664fb7361da6396f055",
+        "ref": "main",
+        "path": "docs/planning/work-packages.json",
+        "start": 4120,
+        "end": 7688,
+        "blob_bytes": 36327,
+        "first_line": 139,
+        "last_line": 274,
+        "line_count": 136,
+        "workload": {
+          "bytes": 3568,
+          "lines": 136,
+          "points": 141,
+          "output_bytes": 4248
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 2,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3568,
+    "planned_lines": 136,
+    "continuation_dependencies": [
+      "R3-1155"
+    ],
+    "id": "R3-1156",
+    "predecessor": "R3-1155"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4055,
+      "lines": 140,
+      "points": 149,
+      "output_bytes": 4755
+    },
+    "slices": [
+      {
+        "blob": "951081f5910abecc53012664fb7361da6396f055",
+        "ref": "main",
+        "path": "docs/planning/work-packages.json",
+        "start": 7688,
+        "end": 11743,
+        "blob_bytes": 36327,
+        "first_line": 275,
+        "last_line": 414,
+        "line_count": 140,
+        "workload": {
+          "bytes": 4055,
+          "lines": 140,
+          "points": 149,
+          "output_bytes": 4755
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 3,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4055,
+    "planned_lines": 140,
+    "continuation_dependencies": [
+      "R3-1156"
+    ],
+    "id": "R3-1157",
+    "predecessor": "R3-1156"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3531,
+      "lines": 137,
+      "points": 142,
+      "output_bytes": 4216
+    },
+    "slices": [
+      {
+        "blob": "951081f5910abecc53012664fb7361da6396f055",
+        "ref": "main",
+        "path": "docs/planning/work-packages.json",
+        "start": 11743,
+        "end": 15274,
+        "blob_bytes": 36327,
+        "first_line": 415,
+        "last_line": 551,
+        "line_count": 137,
+        "workload": {
+          "bytes": 3531,
+          "lines": 137,
+          "points": 142,
+          "output_bytes": 4216
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 4,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3531,
+    "planned_lines": 137,
+    "continuation_dependencies": [
+      "R3-1157"
+    ],
+    "id": "R3-1158",
+    "predecessor": "R3-1157"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3333,
+      "lines": 139,
+      "points": 141,
+      "output_bytes": 4028
+    },
+    "slices": [
+      {
+        "blob": "951081f5910abecc53012664fb7361da6396f055",
+        "ref": "main",
+        "path": "docs/planning/work-packages.json",
+        "start": 15274,
+        "end": 18607,
+        "blob_bytes": 36327,
+        "first_line": 552,
+        "last_line": 690,
+        "line_count": 139,
+        "workload": {
+          "bytes": 3333,
+          "lines": 139,
+          "points": 141,
+          "output_bytes": 4028
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 5,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3333,
+    "planned_lines": 139,
+    "continuation_dependencies": [
+      "R3-1158"
+    ],
+    "id": "R3-1159",
+    "predecessor": "R3-1158"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/planning",
+    "profile": "data",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3588,
+      "lines": 140,
+      "points": 144,
+      "output_bytes": 4288
+    },
+    "slices": [
+      {
+        "blob": "951081f5910abecc53012664fb7361da6396f055",
+        "ref": "main",
+        "path": "docs/planning/work-packages.json",
+        "start": 18607,
+        "end": 22195,
+        "blob_bytes": 36327,
+        "first_line": 691,
+        "last_line": 830,
+        "line_count": 140,
+        "workload": {
+          "bytes": 3588,
+          "lines": 140,
+          "points": 144,
+          "output_bytes": 4288
+        },
+        "end_boundary": "DATA_ENTRY_HINT",
+        "continuation": true,
+        "part": 6,
+        "parts": 10,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3588,
+    "planned_lines": 140,
+    "continuation_dependencies": [
+      "R3-1159"
+    ],
+    "id": "R3-1160",
+    "predecessor": "R3-1159"
+  }
+]

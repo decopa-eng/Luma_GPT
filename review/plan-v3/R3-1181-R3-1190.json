@@ -1,0 +1,436 @@
+[
+  {
+    "phase": "09",
+    "group": "main-docs/research",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 9057,
+      "lines": 70,
+      "points": 185,
+      "output_bytes": 9328
+    },
+    "slices": [
+      {
+        "blob": "b61dc5653710b2b50cd88130a00801a9c3042e4a",
+        "ref": "main",
+        "path": "docs/research/RISK_REGISTER.md",
+        "start": 0,
+        "end": 9057,
+        "blob_bytes": 9057,
+        "first_line": 1,
+        "last_line": 70,
+        "line_count": 70,
+        "workload": {
+          "bytes": 9057,
+          "lines": 70,
+          "points": 185,
+          "output_bytes": 9328
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 9057,
+    "planned_lines": 70,
+    "continuation_dependencies": [],
+    "id": "R3-1181",
+    "predecessor": "R3-1180"
+  },
+  {
+    "phase": "09",
+    "group": "main-docs/validation",
+    "profile": "history",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4138,
+      "lines": 95,
+      "points": 122,
+      "output_bytes": 4509
+    },
+    "slices": [
+      {
+        "blob": "826f462fecc0bc0b0754559bece23e78661769e3",
+        "ref": "main",
+        "path": "docs/validation/EVIDENCE_INDEX.md",
+        "start": 0,
+        "end": 4138,
+        "blob_bytes": 4138,
+        "first_line": 1,
+        "last_line": 95,
+        "line_count": 95,
+        "workload": {
+          "bytes": 4138,
+          "lines": 95,
+          "points": 122,
+          "output_bytes": 4509
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4138,
+    "planned_lines": 95,
+    "continuation_dependencies": [],
+    "id": "R3-1182",
+    "predecessor": "R3-1181"
+  },
+  {
+    "phase": "09",
+    "group": "main-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 6807,
+      "lines": 40,
+      "points": 169,
+      "output_bytes": 6958
+    },
+    "slices": [
+      {
+        "blob": "3b7adc30f43a99fcd3df6720378995f748e03569",
+        "ref": "main",
+        "path": "tests/reference/decision_consistency.js",
+        "start": 0,
+        "end": 6807,
+        "blob_bytes": 7583,
+        "first_line": 1,
+        "last_line": 40,
+        "line_count": 40,
+        "workload": {
+          "bytes": 6807,
+          "lines": 40,
+          "points": 169,
+          "output_bytes": 6958
+        },
+        "end_boundary": "CLOSING_BRACE_HINT",
+        "continuation": false,
+        "part": 1,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 6807,
+    "planned_lines": 40,
+    "continuation_dependencies": [],
+    "id": "R3-1183",
+    "predecessor": "R3-1182"
+  },
+  {
+    "phase": "09",
+    "group": "main-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 776,
+      "lines": 17,
+      "points": 23,
+      "output_bytes": 844
+    },
+    "slices": [
+      {
+        "blob": "3b7adc30f43a99fcd3df6720378995f748e03569",
+        "ref": "main",
+        "path": "tests/reference/decision_consistency.js",
+        "start": 6807,
+        "end": 7583,
+        "blob_bytes": 7583,
+        "first_line": 41,
+        "last_line": 57,
+        "line_count": 17,
+        "workload": {
+          "bytes": 776,
+          "lines": 17,
+          "points": 23,
+          "output_bytes": 844
+        },
+        "end_boundary": "FILE_END",
+        "continuation": true,
+        "part": 2,
+        "parts": 2,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 776,
+    "planned_lines": 17,
+    "continuation_dependencies": [
+      "R3-1183"
+    ],
+    "id": "R3-1184",
+    "predecessor": "R3-1183"
+  },
+  {
+    "phase": "09",
+    "group": "main-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3911,
+      "lines": 49,
+      "points": 142,
+      "output_bytes": 4098
+    },
+    "slices": [
+      {
+        "blob": "e5c608425d8647419345127248435f7a056ea58b",
+        "ref": "main",
+        "path": "tests/reference/operational_contract_models.js",
+        "start": 0,
+        "end": 3911,
+        "blob_bytes": 3911,
+        "first_line": 1,
+        "last_line": 49,
+        "line_count": 49,
+        "workload": {
+          "bytes": 3911,
+          "lines": 49,
+          "points": 142,
+          "output_bytes": 4098
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3911,
+    "planned_lines": 49,
+    "continuation_dependencies": [],
+    "id": "R3-1185",
+    "predecessor": "R3-1184"
+  },
+  {
+    "phase": "09",
+    "group": "main-tests",
+    "profile": "test",
+    "kind": "READ",
+    "workload": {
+      "bytes": 4572,
+      "lines": 41,
+      "points": 108,
+      "output_bytes": 4727
+    },
+    "slices": [
+      {
+        "blob": "e6afea2d4c8d05790b16de81d593e2e1efa49d7d",
+        "ref": "main",
+        "path": "tests/reference/work_plan_consistency.js",
+        "start": 0,
+        "end": 4572,
+        "blob_bytes": 4572,
+        "first_line": 1,
+        "last_line": 41,
+        "line_count": 41,
+        "workload": {
+          "bytes": 4572,
+          "lines": 41,
+          "points": 108,
+          "output_bytes": 4727
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 4572,
+    "planned_lines": 41,
+    "continuation_dependencies": [],
+    "id": "R3-1186",
+    "predecessor": "R3-1185"
+  },
+  {
+    "phase": "09",
+    "group": "validation-AGENTS.md",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 5636,
+      "lines": 17,
+      "points": 46,
+      "output_bytes": 5695
+    },
+    "slices": [
+      {
+        "blob": "59cccd3f37cca653535dc82bb5b4c960d2ee4107",
+        "ref": "validation",
+        "path": "AGENTS.md",
+        "start": 0,
+        "end": 5636,
+        "blob_bytes": 5636,
+        "first_line": 1,
+        "last_line": 17,
+        "line_count": 17,
+        "workload": {
+          "bytes": 5636,
+          "lines": 17,
+          "points": 46,
+          "output_bytes": 5695
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 5636,
+    "planned_lines": 17,
+    "continuation_dependencies": [],
+    "id": "R3-1187",
+    "predecessor": "R3-1186"
+  },
+  {
+    "phase": "09",
+    "group": "validation-README.md",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 3224,
+      "lines": 32,
+      "points": 56,
+      "output_bytes": 3343
+    },
+    "slices": [
+      {
+        "blob": "1b0cc4a37969e3091d6cc08c36b2d819dac1864b",
+        "ref": "validation",
+        "path": "README.md",
+        "start": 0,
+        "end": 3224,
+        "blob_bytes": 3224,
+        "first_line": 1,
+        "last_line": 32,
+        "line_count": 32,
+        "workload": {
+          "bytes": 3224,
+          "lines": 32,
+          "points": 56,
+          "output_bytes": 3343
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 3224,
+    "planned_lines": 32,
+    "continuation_dependencies": [],
+    "id": "R3-1188",
+    "predecessor": "R3-1187"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/adr",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 2470,
+      "lines": 7,
+      "points": 17,
+      "output_bytes": 2491
+    },
+    "slices": [
+      {
+        "blob": "73bb9acfcf3308ec71e08de4cef67c96458ad75f",
+        "ref": "validation",
+        "path": "docs/adr/0060-ack-bound-mqtt-state-repair.md",
+        "start": 0,
+        "end": 2470,
+        "blob_bytes": 2470,
+        "first_line": 1,
+        "last_line": 7,
+        "line_count": 7,
+        "workload": {
+          "bytes": 2470,
+          "lines": 7,
+          "points": 17,
+          "output_bytes": 2491
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 2470,
+    "planned_lines": 7,
+    "continuation_dependencies": [],
+    "id": "R3-1189",
+    "predecessor": "R3-1188"
+  },
+  {
+    "phase": "09",
+    "group": "validation-docs/architecture",
+    "profile": "decision",
+    "kind": "READ",
+    "workload": {
+      "bytes": 8521,
+      "lines": 40,
+      "points": 95,
+      "output_bytes": 8663
+    },
+    "slices": [
+      {
+        "blob": "49c53cd7c7a94010d897f9f04f29f7903eba40ad",
+        "ref": "validation",
+        "path": "docs/architecture/ARCHITECTURE_GUARD.md",
+        "start": 0,
+        "end": 4090,
+        "blob_bytes": 4090,
+        "first_line": 1,
+        "last_line": 16,
+        "line_count": 16,
+        "workload": {
+          "bytes": 4090,
+          "lines": 16,
+          "points": 37,
+          "output_bytes": 4145
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      },
+      {
+        "blob": "e303d853f66d67a86288fcfd923a17ea62c8bde1",
+        "ref": "validation",
+        "path": "docs/architecture/DECISION_AUTHORITY.md",
+        "start": 0,
+        "end": 4431,
+        "blob_bytes": 4431,
+        "first_line": 1,
+        "last_line": 24,
+        "line_count": 24,
+        "workload": {
+          "bytes": 4431,
+          "lines": 24,
+          "points": 58,
+          "output_bytes": 4518
+        },
+        "end_boundary": "FILE_END",
+        "continuation": false,
+        "part": 1,
+        "parts": 1,
+        "alias_paths": []
+      }
+    ],
+    "planned_bytes": 8521,
+    "planned_lines": 40,
+    "continuation_dependencies": [],
+    "id": "R3-1190",
+    "predecessor": "R3-1189"
+  }
+]

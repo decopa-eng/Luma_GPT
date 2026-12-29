@@ -67,6 +67,8 @@ def snapshot(root,n=0):
     from review_transaction import validate_lifecycle
     events=enumerate_rows(root,'events')
     validate_lifecycle(state,rows,attempts,events,lambda p:(root/p).read_bytes())
+    from review_transaction import validate_persisted_history
+    validate_persisted_history(root,state,attempts,events,record)
     return dict(status='PASS',execution_status=state['status'],execution_paused=state['execution_paused'],plan_version=schedule['version'],schedule_sha256=schedule['ordered_sha256'],attempts=attempt_counts,verified=result,forecast=forecast(schedule,rows,len(entries),n)),rows,record
 
 def build_index(rows,record,n):

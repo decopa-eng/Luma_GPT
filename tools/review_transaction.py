@@ -62,7 +62,7 @@ def validate_lifecycle(state,rows,attempts,events,read_draft):
                 require(nonempty(ev.get('authorization')) and nonempty(ev.get('reason')),'explicit takeover authorization required')
                 require(attempt_no<len(attempts),'takeover missing attempt')
                 a=attempts[attempt_no];attempt_no+=1
-                require(a.get('claim_id')==claim['id'] and a['unit_id']==u['id'] and a['outcome']=='BLOCKED' and a.get('reason')==ev['reason'],'abandoned attempt mismatch')
+                require(a.get('claim_id')==claim['id'] and a.get('owner')==claim['owner'] and a['unit_id']==u['id'] and a['outcome']=='BLOCKED' and a.get('reason')==ev['reason'],'abandoned attempt mismatch')
                 require(a.get('checkpoint')==cp,'abandoned checkpoint mismatch')
             used.add(new['id']);claim=new;status='IN_PROGRESS'
         elif action in ('CHECKPOINT','PARTIAL','BLOCKED','DONE'):
@@ -76,7 +76,7 @@ def validate_lifecycle(state,rows,attempts,events,read_draft):
             else:
                 require(attempt_no<len(attempts),'missing attempt')
                 a=attempts[attempt_no];attempt_no+=1
-                require(a['unit_id']==u['id'] and a.get('claim_id')==claim['id'] and a['outcome']==action,'attempt ownership mismatch')
+                require(a['unit_id']==u['id'] and a.get('claim_id')==claim['id'] and a.get('owner')==claim['owner'] and a['outcome']==action,'attempt ownership mismatch')
                 require(a.get('checkpoint')==cp,'attempt checkpoint mismatch')
                 if action=='DONE':
                     require(ev.get('record_sha256')==a['record_sha256'],'DONE event hash')
@@ -95,6 +95,25 @@ def validate_lifecycle(state,rows,attempts,events,read_draft):
     else:
         require(state['status']==status,'state lifecycle status mismatch')
     return dict(revision=revision,claim=claim,checkpoint=cp,used_claim_ids=used)
+
+def validate_persisted_history(root,state,attempts,events,read_record):
+    # All historical draft files are content-bound, even after their unit closes.
+    refs={e['checkpoint']['path'] for e in events if e['action']=='CHECKPOINT'}
+    d=root/EXEC/'drafts'
+    actual={str(p.relative_to(root)) for p in d.iterdir()} if d.exists() else set()
+    require(actual==refs,'orphan or missing draft')
+    for a in attempts:
+        require(nonempty(a.get('owner')) and token(a.get('claim_id')),'attempt owner missing')
+        if a['outcome']=='DONE':
+            raw,_=read_record(a['unit_id'])
+            r=json.loads(raw)
+            require(r.get('claim_id')==a['claim_id'] and r.get('agent')==a['owner'],'persisted record ownership mismatch')
+    if not state['execution_paused']:
+        prep=load(root,'review/preparation/STATE.json')
+        require(prep.get('completed_rounds')==10 and prep.get('execution_paused') is False,'P10 activation required')
+        freeze=load(root,'review/execution/FREEZE.json')
+        require(freeze.get('status')=='ACCEPTED' and freeze.get('schedule_sha256')==state['schedule_sha256'] and freeze.get('schedule_index_blob')==state['schedule_index_blob'] and freeze.get('baseline_commit')==state['baseline_commit'],'freeze binding mismatch')
+    return True
 
 def transaction(root,base_head,request):
     """Load verified snapshot and produce path -> bytes; caller must CAS exact base.

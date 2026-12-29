@@ -15,7 +15,7 @@ class LifecycleTests(unittest.TestCase):
     def claim(self,id='claim-001',owner='agent-a',takeover=False):
         c=dict(id=id,owner=owner,unit_id='A',generation=len(self.events)+1,base_head=self.head)
         if takeover:
-            prev=self.s['claim'];self.at.append(dict(unit_id='A',claim_id=prev['id'],outcome='BLOCKED',reason='owner authorized',checkpoint=self.s['checkpoint']))
+            prev=self.s['claim'];self.at.append(dict(unit_id='A',claim_id=prev['id'],owner=prev['owner'],outcome='BLOCKED',reason='owner authorized',checkpoint=self.s['checkpoint']))
             self.event('TAKEOVER',claim=c,prior_claim=prev['id'],authorization='user request',reason='owner authorized')
         else:self.event('CLAIM',claim=c)
         self.s['claim']=c;self.s['status']='IN_PROGRESS'
@@ -25,7 +25,7 @@ class LifecycleTests(unittest.TestCase):
         cp=dict(unit_id='A',schedule_sha256='s',cursor=d['cursor'],path=path,sha256=sha(raw))
         self.drafts[path]=raw;self.event('CHECKPOINT',claim_id=c['id'],owner=c['owner'],checkpoint=cp);self.s['checkpoint']=cp
     def close(self,outcome):
-        c=self.s['claim'];a=dict(unit_id='A',claim_id=c['id'],outcome=outcome,checkpoint=self.s['checkpoint'])
+        c=self.s['claim'];a=dict(unit_id='A',claim_id=c['id'],owner=c['owner'],outcome=outcome,checkpoint=self.s['checkpoint'])
         if outcome=='DONE':
             a['record_sha256']='h';self.event('DONE',claim_id=c['id'],owner=c['owner'],record_sha256='h')
             self.s['progress']['completed_units']=1;self.s['checkpoint']=None;self.s['status']='READY'

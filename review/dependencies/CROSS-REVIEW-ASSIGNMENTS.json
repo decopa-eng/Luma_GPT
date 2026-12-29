@@ -1,0 +1,1144 @@
+{
+  "schema": 1,
+  "status": "P04_SCOPE_DEFINED_NOT_EXECUTED",
+  "ordering": "review/dependencies/ORDERING.json",
+  "topics": [
+    {
+      "id": "X01",
+      "title": "Board identity, historical C3 and build target",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/adr/0080-corrected-two-esp32-reference-boards.md",
+          "blob": "be1d979d5a07cff6bf5615aad4bf32f5d5e22928",
+          "first_package": "R3-0148",
+          "last_package": "R3-0148",
+          "role": "APPROVED_HARDWARE_CORRECTION"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+          "blob": "d168500d5b2fc8a095ee89a6317e14c829a60fc3",
+          "first_package": "R3-0006",
+          "last_package": "R3-0006",
+          "role": "ACTIVE_BOARD_SCOPE"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/REFERENCE_HARDWARE.json",
+          "blob": "cd2deb4b99763aa047f3fa4b585a295d37ca1f91",
+          "first_package": "R3-1022",
+          "last_package": "R3-1022",
+          "role": "CONTEXT_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/CMakeLists.txt",
+          "blob": "339eb2a0d1c8c9e86480fb0643df7d216d2759e8",
+          "first_package": "R3-0359",
+          "last_package": "R3-0359",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/reference_board_profile.hpp",
+          "blob": "3ca27063713da332f25302277f29bcd1fe1fa043",
+          "first_package": "R3-0160",
+          "last_package": "R3-0160",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0359",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-1022",
+      "eligible_after_execution_position": 363,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X02",
+      "title": "Language, SDK candidates and qualification",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/adr/0002-cpp20-native-esp-idf.md",
+          "blob": "3514b4ef5d9f834330f40eeaed5eb2dc52285e5d",
+          "first_package": "R3-0105",
+          "last_package": "R3-0105",
+          "role": "APPROVED_LANGUAGE"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/adr/0003-sdk6-toolchain-qualification.md",
+          "blob": "136d434c3a3a19c58a56f949288c2153284443ed",
+          "first_package": "R3-0105",
+          "last_package": "R3-0105",
+          "role": "PREFERRED_CANDIDATE"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/TECHNOLOGY_STACK.md",
+          "blob": "c8e92ffbbaeae3af844a72f05543af494dba6884",
+          "first_package": "R3-0004",
+          "last_package": "R3-0005",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/TOOLCHAIN_QUALIFICATION.md",
+          "blob": "0cfe18f7404d11ecf591df1a9661c46241469a9b",
+          "first_package": "R3-0100",
+          "last_package": "R3-0100",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/CMakeLists.txt",
+          "blob": "d8dfe7986932859c0333f0a1cfbbe5b1e3d299fe",
+          "first_package": "R3-0362",
+          "last_package": "R3-0362",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0362",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0362",
+      "eligible_after_execution_position": 366,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X03",
+      "title": "Ownership, state, safe OFF and command commit",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/architecture/RUNTIME_MODEL.md",
+          "blob": "5fb09c9fda7d1d1d27da29abde07aa3ffa01661e",
+          "first_package": "R3-0094",
+          "last_package": "R3-0095",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/OPERATIONAL_CONTRACTS.md",
+          "blob": "55743fd0368a0530a49a4f546626164ac3ac284a",
+          "first_package": "R3-0089",
+          "last_package": "R3-0090",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/runtime_control.hpp",
+          "blob": "ac82ad2df6140feef81ba9405485d265dae95d53",
+          "first_package": "R3-0317",
+          "last_package": "R3-0321",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/runtime_root.hpp",
+          "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+          "first_package": "R3-0322",
+          "last_package": "R3-0327",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/control/include/luma/control/light_intent_owner.hpp",
+          "blob": "601df23c4fb8a6148ed1fbf60ec1fb0871b3b01c",
+          "first_package": "R3-0174",
+          "last_package": "R3-0175",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0327",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0327",
+      "eligible_after_execution_position": 331,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X04",
+      "title": "Resources, budgets, real time and power",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/research/DUAL_RESOURCE_BUDGET.md",
+          "blob": "75b430895542ca40d65b4af34ebfed86274c63be",
+          "first_package": "R3-0011",
+          "last_package": "R3-0011",
+          "role": "UNMEASURED_RESOURCE_TARGETS"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/RESOURCE_MANAGEMENT.md",
+          "blob": "3ccaa550040684486ab8c79425ad9fc0850c1567",
+          "first_package": "R3-0091",
+          "last_package": "R3-0093",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/resources/include/luma/resources/reservation_ledger.hpp",
+          "blob": "4dbb67748680ea42f738694c4dd0647fcadcd87e",
+          "first_package": "R3-0172",
+          "last_package": "R3-0173",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/power_governor.hpp",
+          "blob": "ebc24022e66e216f0eecc9a24678f76ad5e87c59",
+          "first_package": "R3-0191",
+          "last_package": "R3-0192",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/runtime_scheduler.hpp",
+          "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+          "first_package": "R3-0328",
+          "last_package": "R3-0331",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0331",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0331",
+      "eligible_after_execution_position": 335,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X05",
+      "title": "Output leases, driver completion and quarantine",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/architecture/FAULT_ISOLATION.md",
+          "blob": "a14264b02007419ac9ff2b51f4c7bd83ad330f01",
+          "first_package": "R3-0067",
+          "last_package": "R3-0067",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/leased_output_port.hpp",
+          "blob": "2e2abdd4050f0fcbd172ed2ea55d6c67ccb06519",
+          "first_package": "R3-0262",
+          "last_package": "R3-0263",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/output_owner.hpp",
+          "blob": "7dee4ea76437c570d1522b22371eeb55c6f32252",
+          "first_package": "R3-0294",
+          "last_package": "R3-0296",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/contracts/include/luma/contracts/tx_lease.hpp",
+          "blob": "73b903fe2123da11c364241018ff8722a29b6291",
+          "first_package": "R3-0165",
+          "last_package": "R3-0165",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/platform/include/luma/platform/callback_fence.hpp",
+          "blob": "9dc30533365b8eb1a472cf1a8365e3133135569b",
+          "first_package": "R3-0197",
+          "last_package": "R3-0197",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0296",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0296",
+      "eligible_after_execution_position": 300,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X06",
+      "title": "Local microphone consent, stop and DSP",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/architecture/SECURITY_MODEL.md",
+          "blob": "d1ff3f5b1cfd2f9db68b4f9d78ba776afcb043b2",
+          "first_package": "R3-0096",
+          "last_package": "R3-0097",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/local_consent_authority.hpp",
+          "blob": "125cb83b79a2c2d83129d2a51ff3f18eab5abff0",
+          "first_package": "R3-0265",
+          "last_package": "R3-0266",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/restartable_audio_port.hpp",
+          "blob": "92e224195526510aad8eab8161655b3db5386f38",
+          "first_package": "R3-0316",
+          "last_package": "R3-0316",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/audio_ingress.hpp",
+          "blob": "4f258bef73bf7c4b4ad142a1ed164fa6a2da9baf",
+          "first_package": "R3-0258",
+          "last_package": "R3-0260",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/audio_dsp/include/luma/audio_dsp/stream_window.hpp",
+          "blob": "38cb6ea2a04f37e610c52be445fc0a870f82697d",
+          "first_package": "R3-0196",
+          "last_package": "R3-0196",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/audio_dsp/include/luma/audio_dsp/reference_fft.hpp",
+          "blob": "1fa5aa3f6e23e4bed92975936211312f14c46985",
+          "first_package": "R3-0194",
+          "last_package": "R3-0195",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0316",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0316",
+      "eligible_after_execution_position": 320,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X07",
+      "title": "Effects, geometry and render path",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/research/LUMA_EFFECT_ENGINE_VISION.md",
+          "blob": "8437fc22742f1b434ede27d54bb8d8fb1e10a4db",
+          "first_package": "R3-0012",
+          "last_package": "R3-0014",
+          "role": "CONTEXT_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+          "blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+          "first_package": "R3-0179",
+          "last_package": "R3-0181",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/domain/include/luma/domain/strip_mapping.hpp",
+          "blob": "7e208cc8fe54f76fa51be3e3f62605f8c1110165",
+          "first_package": "R3-0168",
+          "last_package": "R3-0168",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/output_coordinator.hpp",
+          "blob": "4fa32396555be95a31ecec3fcb93c1ffe15be910",
+          "first_package": "R3-0188",
+          "last_package": "R3-0190",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/render/include/luma/render/frame_pacer.hpp",
+          "blob": "031664c2159d430290e9837158f9b34c0db20644",
+          "first_package": "R3-0185",
+          "last_package": "R3-0185",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0190",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0190",
+      "eligible_after_execution_position": 194,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X08",
+      "title": "HA/MQTT sessions, retained state and native reception",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/architecture/HOME_ASSISTANT_INTEGRATION.md",
+          "blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+          "first_package": "R3-0067",
+          "last_package": "R3-0067",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/MQTT_PROTOCOL.md",
+          "blob": "02103579e372f51045da1226677bca492c4cc1ed",
+          "first_package": "R3-0082",
+          "last_package": "R3-0088",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/adr/0060-ack-bound-mqtt-state-repair.md",
+          "blob": "4e3bf9d2d2963852da1d92e19e0cc86bd5612d41",
+          "first_package": "R3-0134",
+          "last_package": "R3-0134",
+          "role": "IMPLEMENTATION_CANDIDATE_ADR"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+          "first_package": "R3-0203",
+          "last_package": "R3-0208",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/mqtt_native_receive.hpp",
+          "blob": "2e5be47617208a1fbedaa81cac34ee44aa0ee480",
+          "first_package": "R3-0283",
+          "last_package": "R3-0286",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0286",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0286",
+      "eligible_after_execution_position": 290,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X09",
+      "title": "Preset catalog, durable history and scene admission",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/architecture/MODULE_CONTRACTS.md",
+          "blob": "057a33b93547cc0e8558ff0a44b36cfe750d0887",
+          "first_package": "R3-0069",
+          "last_package": "R3-0081",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/preset_store.hpp",
+          "blob": "37be70fdafdc9e16d62f4067c4d814a922f4228c",
+          "first_package": "R3-0228",
+          "last_package": "R3-0230",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+          "blob": "ac4f367c67c879ec7583bb00907884e195439588",
+          "first_package": "R3-0224",
+          "last_package": "R3-0227",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/preset_catalog_access.hpp",
+          "blob": "5173a522cdab66ec713dce543156f12f78119772",
+          "first_package": "R3-0300",
+          "last_package": "R3-0304",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/scene_reference_commit.hpp",
+          "blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+          "first_package": "R3-0332",
+          "last_package": "R3-0332",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0332",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0332",
+      "eligible_after_execution_position": 336,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X10",
+      "title": "OTA authorization, journal and rollback",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/architecture/VERSIONING_MIGRATION.md",
+          "blob": "4188517392d9a8df62606af272cc3feedb413cc3",
+          "first_package": "R3-0101",
+          "last_package": "R3-0101",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+          "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+          "first_package": "R3-0240",
+          "last_package": "R3-0242",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+          "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+          "first_package": "R3-0246",
+          "last_package": "R3-0249",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+          "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+          "first_package": "R3-0235",
+          "last_package": "R3-0239",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+          "blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+          "first_package": "R3-0253",
+          "last_package": "R3-0253",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0253",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0253",
+      "eligible_after_execution_position": 257,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X11",
+      "title": "Actual native composition and missing adapters",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "firmware/CMakeLists.txt",
+          "blob": "339eb2a0d1c8c9e86480fb0643df7d216d2759e8",
+          "first_package": "R3-0359",
+          "last_package": "R3-0359",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/qualification_main.cpp",
+          "blob": "2384ed1e651da9e6b08b8073eb9bec177193415f",
+          "first_package": "R3-0309",
+          "last_package": "R3-0309",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/qualification_core.cpp",
+          "blob": "1b2bf710f60b8d3c65fe819024dbf60762a768bf",
+          "first_package": "R3-0305",
+          "last_package": "R3-0307",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/runtime_root.hpp",
+          "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+          "first_package": "R3-0322",
+          "last_package": "R3-0327",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/FEATURE_DECISIONS.md",
+          "blob": "f33cad1fb0ad6e9088770d91a1c4f52ec6cb0454",
+          "first_package": "R3-0007",
+          "last_package": "R3-0008",
+          "role": "FEATURE_SCOPE"
+        }
+      ],
+      "eligible_after": "R3-0359",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0359",
+      "eligible_after_execution_position": 363,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X12",
+      "title": "Architecture design vs actual build and guards",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/architecture/dependency-policy.json",
+          "blob": "d29ade0e61c0cd529bccd2f512cd7dc9aff81be4",
+          "first_package": "R3-0103",
+          "last_package": "R3-0103",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/ARCHITECTURE_GUARD.md",
+          "blob": "1a99045f8243209c791754372b96fe78c3200b87",
+          "first_package": "R3-0061",
+          "last_package": "R3-0061",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "tools/architecture_guard/host_includes.py",
+          "blob": "ec55a1a2f7d3587d16efc979775465169923088d",
+          "first_package": "R3-0338",
+          "last_package": "R3-0339",
+          "role": "TOOL_OR_QUALIFICATION"
+        },
+        {
+          "ref": "dev",
+          "path": "tools/architecture_guard/native_direct_edges.py",
+          "blob": "41cdaa8e406f20b96445e14363d379311205029f",
+          "first_package": "R3-0343",
+          "last_package": "R3-0345",
+          "role": "TOOL_OR_QUALIFICATION"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/CMakeLists.txt",
+          "blob": "d8dfe7986932859c0333f0a1cfbbe5b1e3d299fe",
+          "first_package": "R3-0362",
+          "last_package": "R3-0362",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "eligible_after": "R3-0362",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0362",
+      "eligible_after_execution_position": 366,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X13",
+      "title": "Test oracle reliability and coverage",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/adr/0079-bounded-host-mutation-regression.md",
+          "blob": "99e6a676800a0088f3ca259cf467fecf166a7a0d",
+          "first_package": "R3-0148",
+          "last_package": "R3-0148",
+          "role": "IMPLEMENTATION_CANDIDATE_ADR"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/TEST_STRATEGY.md",
+          "blob": "e7cc099f9ab42bcb186acc525db402faeaa08eb1",
+          "first_package": "R3-0098",
+          "last_package": "R3-0099",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "tests/unit/CMakeLists.txt",
+          "blob": "f2beef6c90b258b058befa59a9558cd2be8b2a97",
+          "first_package": "R3-0699",
+          "last_package": "R3-0705",
+          "role": "TEST_OR_HOST_MODEL"
+        },
+        {
+          "ref": "dev",
+          "path": "tests/qualification/CMakeLists.txt",
+          "blob": "e9efacce27b98a11eecbbbee403cea076394233d",
+          "first_package": "R3-0612",
+          "last_package": "R3-0612",
+          "role": "TEST_OR_HOST_MODEL"
+        },
+        {
+          "ref": "dev",
+          "path": "tools/run_host_qualification.py",
+          "blob": "bb4d1a49bf5cb19305229b212f542c5bcd6bedb5",
+          "first_package": "R3-0430",
+          "last_package": "R3-0433",
+          "role": "TOOL_OR_QUALIFICATION"
+        }
+      ],
+      "eligible_after": "R3-0705",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0705",
+      "eligible_after_execution_position": 709,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X14",
+      "title": "Task status, gates, risks and evidence",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/adr/0006-focused-development-execution.md",
+          "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+          "first_package": "R3-0107",
+          "last_package": "R3-0107",
+          "role": "APPROVED_EXECUTION_ONLY"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/planning/work-packages.json",
+          "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+          "first_package": "R3-0038",
+          "last_package": "R3-0047",
+          "role": "STATIC_TASK_DEPENDENCIES"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/planning/TRACEABILITY_MATRIX.md",
+          "blob": "e2fb9ed68337fb6c6b340df3605336cb09532e35",
+          "first_package": "R3-0048",
+          "last_package": "R3-0051",
+          "role": "PLAN_OR_PROVENANCE"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/planning/PROGRESS.md",
+          "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+          "first_package": "R3-1030",
+          "last_package": "R3-1043",
+          "role": "TASK_STATUS"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/planning/BLOCKERS.md",
+          "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+          "first_package": "R3-0052",
+          "last_package": "R3-0056",
+          "role": "BLOCKER_STATUS"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "first_package": "R3-1062",
+          "last_package": "R3-1113",
+          "role": "EVIDENCE_AUTHORITY"
+        }
+      ],
+      "eligible_after": "R3-1113",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-1113",
+      "eligible_after_execution_position": 1113,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X15",
+      "title": "Optimization profile and SDK evidence",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/architecture/TOOLCHAIN_QUALIFICATION.md",
+          "blob": "0cfe18f7404d11ecf591df1a9661c46241469a9b",
+          "first_package": "R3-0100",
+          "last_package": "R3-0100",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "tools/run_optimization_comparison.py",
+          "blob": "f17dc8328bba43ea5fe5b0a126084e81a897b9f1",
+          "first_package": "R3-0442",
+          "last_package": "R3-0445",
+          "role": "TOOL_OR_QUALIFICATION"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/validation/EV-ESP32-135BA-public-runner-native-pair-pass-strict-argv-fail.md",
+          "blob": "991863258e85987ef036554432177ed5665b4d8d",
+          "first_package": "R3-1058",
+          "last_package": "R3-1058",
+          "role": "EVIDENCE_RECORD_NOT_NEW_TEST"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "first_package": "R3-1062",
+          "last_package": "R3-1113",
+          "role": "EVIDENCE_AUTHORITY"
+        }
+      ],
+      "eligible_after": "R3-1113",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-1113",
+      "eligible_after_execution_position": 1113,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X16",
+      "title": "Research vs live requirements and WLED evidence",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/research/INDEX.md",
+          "blob": "838b433b30135ca361b8dbd2663e37fb27db2af7",
+          "first_package": "R3-0027",
+          "last_package": "R3-0028",
+          "role": "CONTEXT_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/77-LUMA-MASTER-BLUEPRINT.md",
+          "blob": "106b0412ab33650c54f882b8def775f0d58210fe",
+          "first_package": "R3-0990",
+          "last_package": "R3-0990",
+          "role": "HISTORICAL_RESEARCH"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+          "blob": "6f4607f858eb586d4a6bb3dc7cb2d66766d7aef0",
+          "first_package": "R3-0022",
+          "last_package": "R3-0026",
+          "role": "CONTEXT_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/PLATFORM_PARITY.md",
+          "blob": "3653a8e58b8ffab391efff7aeffdda5952f64699",
+          "first_package": "R3-0015",
+          "last_package": "R3-0015",
+          "role": "CONTEXT_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/ACCEPTANCE_CRITERIA.md",
+          "blob": "52329807cf2e43ffa40175e10d0e39b705271bc7",
+          "first_package": "R3-0009",
+          "last_package": "R3-0010",
+          "role": "ACCEPTANCE_GATES"
+        }
+      ],
+      "eligible_after": "R3-0990",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0990",
+      "eligible_after_execution_position": 994,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X17",
+      "title": "Security, licensing, physical and release authorization",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "AGENTS.md",
+          "blob": "130e216bcbed291bdaf00488647622c8ad572367",
+          "first_package": "R3-0001",
+          "last_package": "R3-0001",
+          "role": "OWNER_WORKING_RULES"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/SECURITY_MODEL.md",
+          "blob": "d1ff3f5b1cfd2f9db68b4f9d78ba776afcb043b2",
+          "first_package": "R3-0096",
+          "last_package": "R3-0097",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/planning/PROVENANCE.md",
+          "blob": "c09cf3195f15b5e8aeda63c3c8b137271f35d0a3",
+          "first_package": "R3-0059",
+          "last_package": "R3-0059",
+          "role": "PLAN_OR_PROVENANCE"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/planning/BLOCKERS.md",
+          "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+          "first_package": "R3-0052",
+          "last_package": "R3-0056",
+          "role": "BLOCKER_STATUS"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/DEFINITION_OF_DONE.md",
+          "blob": "d8ea8895b812c02ff151fd520741926fcc42a994",
+          "first_package": "R3-0066",
+          "last_package": "R3-0066",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        }
+      ],
+      "eligible_after": "R3-0097",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 allocate bounded cross-review from completed notes; no hidden work in READ package",
+      "original_eligible_after": "R3-0097",
+      "eligible_after_execution_position": 106,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X18",
+      "title": "Independent validation branch ACK-repair equivalence",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+          "first_package": "R3-0203",
+          "last_package": "R3-0208",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        },
+        {
+          "ref": "validation",
+          "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+          "blob": "79ce0d5ace16e03d35d3b456f511ff4f69c6c7d2",
+          "first_package": "R3-1287",
+          "last_package": "R3-1292",
+          "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/adr/0060-ack-bound-mqtt-state-repair.md",
+          "blob": "4e3bf9d2d2963852da1d92e19e0cc86bd5612d41",
+          "first_package": "R3-0134",
+          "last_package": "R3-0134",
+          "role": "IMPLEMENTATION_CANDIDATE_ADR"
+        }
+      ],
+      "eligible_after": "R3-1292",
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 bounded cross-review; no equivalence inferred",
+      "original_eligible_after": "R3-1292",
+      "eligible_after_execution_position": 1292,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X19",
+      "title": "Local web/API, UX, automation and timers (including implementation gaps)",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/research/FEATURE_DECISIONS.md",
+          "blob": "f33cad1fb0ad6e9088770d91a1c4f52ec6cb0454",
+          "first_package": "R3-0007",
+          "last_package": "R3-0008",
+          "role": "FEATURE_SCOPE"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/planning/WORK_PACKAGES.md",
+          "blob": "cc84b22a975bef54fa40d8fb01696446203d47b3",
+          "first_package": "R3-0031",
+          "last_package": "R3-0037",
+          "role": "PLAN_OR_PROVENANCE"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/OPERATIONAL_CONTRACTS.md",
+          "blob": "55743fd0368a0530a49a4f546626164ac3ac284a",
+          "first_package": "R3-0089",
+          "last_package": "R3-0090",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/SECURITY_MODEL.md",
+          "blob": "d1ff3f5b1cfd2f9db68b4f9d78ba776afcb043b2",
+          "first_package": "R3-0096",
+          "last_package": "R3-0097",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "firmware/main/runtime_control.hpp",
+          "blob": "ac82ad2df6140feef81ba9405485d265dae95d53",
+          "first_package": "R3-0317",
+          "last_package": "R3-0321",
+          "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+        }
+      ],
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 explicit bounded cross-review unit(s)",
+      "original_eligible_after": null,
+      "eligible_after": "R3-0321",
+      "eligible_after_execution_position": 325,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X20",
+      "title": "Physical, HIL, benchmark and final product qualification",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/research/DUAL_PLATFORM_TEST_PLAN.md",
+          "blob": "81d5941bb8896181499dd80ba3c8d33cff3af8bf",
+          "first_package": "R3-1015",
+          "last_package": "R3-1015",
+          "role": "ACTIVE_TEST_PLAN"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/ACCEPTANCE_CRITERIA.md",
+          "blob": "52329807cf2e43ffa40175e10d0e39b705271bc7",
+          "first_package": "R3-0009",
+          "last_package": "R3-0010",
+          "role": "ACCEPTANCE_GATES"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/DUAL_RESOURCE_BUDGET.md",
+          "blob": "75b430895542ca40d65b4af34ebfed86274c63be",
+          "first_package": "R3-0011",
+          "last_package": "R3-0011",
+          "role": "UNMEASURED_RESOURCE_TARGETS"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/planning/BLOCKERS.md",
+          "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+          "first_package": "R3-0052",
+          "last_package": "R3-0056",
+          "role": "BLOCKER_STATUS"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/validation/EVIDENCE_INDEX.md",
+          "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+          "first_package": "R3-1062",
+          "last_package": "R3-1113",
+          "role": "EVIDENCE_AUTHORITY"
+        }
+      ],
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 explicit bounded cross-review unit(s)",
+      "original_eligible_after": null,
+      "eligible_after": "R3-1113",
+      "eligible_after_execution_position": 1113,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X21",
+      "title": "Shared product parity, deferred and rejected features",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/research/FEATURE_DECISIONS.md",
+          "blob": "f33cad1fb0ad6e9088770d91a1c4f52ec6cb0454",
+          "first_package": "R3-0007",
+          "last_package": "R3-0008",
+          "role": "FEATURE_SCOPE"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/PLATFORM_PARITY.md",
+          "blob": "3653a8e58b8ffab391efff7aeffdda5952f64699",
+          "first_package": "R3-0015",
+          "last_package": "R3-0015",
+          "role": "CONTEXT_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/research/DEVELOPMENT_ROADMAP.md",
+          "blob": "999651e4417c8ac47fb6d19a6542546f2948e592",
+          "first_package": "R3-0016",
+          "last_package": "R3-0016",
+          "role": "CONTEXT_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/planning/work-packages.json",
+          "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+          "first_package": "R3-0038",
+          "last_package": "R3-0047",
+          "role": "STATIC_TASK_DEPENDENCIES"
+        }
+      ],
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 explicit bounded cross-review unit(s)",
+      "original_eligible_after": null,
+      "eligible_after": "R3-0047",
+      "eligible_after_execution_position": 56,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    },
+    {
+      "id": "X22",
+      "title": "Virtual device, diagnostics and real recovery boundary",
+      "anchors": [
+        {
+          "ref": "dev",
+          "path": "docs/architecture/VIRTUAL_DEVICE.md",
+          "blob": "0d74e20b2d2dc16aecbf4c8f9cad42e96e2150f3",
+          "first_package": "R3-0102",
+          "last_package": "R3-0102",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/FAULT_ISOLATION.md",
+          "blob": "a14264b02007419ac9ff2b51f4c7bd83ad330f01",
+          "first_package": "R3-0067",
+          "last_package": "R3-0067",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        },
+        {
+          "ref": "dev",
+          "path": "simulator/include/luma/simulator/virtual_board.hpp",
+          "blob": "de7d9b1bb3e9aeaf99353fb9801ff87e69cb1fcc",
+          "first_package": "R3-0604",
+          "last_package": "R3-0604",
+          "role": "TEST_OR_HOST_MODEL"
+        },
+        {
+          "ref": "dev",
+          "path": "simulator/include/luma/simulator/virtual_network.hpp",
+          "blob": "44e993e4eecaf45c59ef64cd0f0b5ad113943b14",
+          "first_package": "R3-0609",
+          "last_package": "R3-0610",
+          "role": "TEST_OR_HOST_MODEL"
+        },
+        {
+          "ref": "dev",
+          "path": "simulator/include/luma/simulator/virtual_storage.hpp",
+          "blob": "d3ba742ca84dbb4854212b75687d5a1eea17fffc",
+          "first_package": "R3-0611",
+          "last_package": "R3-0611",
+          "role": "TEST_OR_HOST_MODEL"
+        },
+        {
+          "ref": "dev",
+          "path": "docs/architecture/TEST_STRATEGY.md",
+          "blob": "e7cc099f9ab42bcb186acc525db402faeaa08eb1",
+          "first_package": "R3-0098",
+          "last_package": "R3-0099",
+          "role": "CONTRACT_OR_DESIGN_REVIEW"
+        }
+      ],
+      "status": "PLANNED_NOT_REVIEWED",
+      "execution_assignment": "P05/P06 explicit bounded cross-review unit(s)",
+      "original_eligible_after": null,
+      "eligible_after": "R3-0611",
+      "eligible_after_execution_position": 615,
+      "eligibility_rule": "All anchor source packages covered; source notes and unresolved questions available. P05/P06 assign bounded CROSS units; no DONE credit."
+    }
+  ],
+  "closure_rule": "Every X topic needs explicit bounded execution assignment and disposition before final acceptance. Critical discovered links get Q-ID and deterministic owner/review stage. Navigation mentions are not separate mandatory traversals. No hidden workload after freeze."
+}

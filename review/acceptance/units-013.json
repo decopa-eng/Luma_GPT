@@ -1,0 +1,554 @@
+[
+  {
+    "id": "R3-0312",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 50,
+    "source_bytes": 2248,
+    "source_package": "R3-0312",
+    "continuation_dependencies": [
+      "R3-0311"
+    ],
+    "ordinal": 385,
+    "predecessor": "R3-0311",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0313",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 78,
+    "source_bytes": 4483,
+    "source_package": "R3-0313",
+    "continuation_dependencies": [],
+    "ordinal": 386,
+    "predecessor": "R3-0312",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0314",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 50,
+    "source_bytes": 2227,
+    "source_package": "R3-0314",
+    "continuation_dependencies": [
+      "R3-0313"
+    ],
+    "ordinal": 387,
+    "predecessor": "R3-0313",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0315",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 93,
+    "source_bytes": 6402,
+    "source_package": "R3-0315",
+    "continuation_dependencies": [],
+    "ordinal": 388,
+    "predecessor": "R3-0314",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0316",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 95,
+    "source_bytes": 5061,
+    "source_package": "R3-0316",
+    "continuation_dependencies": [],
+    "ordinal": 389,
+    "predecessor": "R3-0315",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0317",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 91,
+    "source_bytes": 5651,
+    "source_package": "R3-0317",
+    "continuation_dependencies": [],
+    "ordinal": 390,
+    "predecessor": "R3-0316",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0318",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 75,
+    "source_bytes": 4880,
+    "source_package": "R3-0318",
+    "continuation_dependencies": [
+      "R3-0317"
+    ],
+    "ordinal": 391,
+    "predecessor": "R3-0317",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0319",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 61,
+    "source_bytes": 3884,
+    "source_package": "R3-0319",
+    "continuation_dependencies": [
+      "R3-0318"
+    ],
+    "ordinal": 392,
+    "predecessor": "R3-0318",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0320",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 89,
+    "source_bytes": 4645,
+    "source_package": "R3-0320",
+    "continuation_dependencies": [
+      "R3-0319"
+    ],
+    "ordinal": 393,
+    "predecessor": "R3-0319",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0321",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 23,
+    "source_bytes": 1150,
+    "source_package": "R3-0321",
+    "continuation_dependencies": [
+      "R3-0320"
+    ],
+    "ordinal": 394,
+    "predecessor": "R3-0320",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0322",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 73,
+    "source_bytes": 3701,
+    "source_package": "R3-0322",
+    "continuation_dependencies": [],
+    "ordinal": 395,
+    "predecessor": "R3-0321",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0323",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 98,
+    "source_bytes": 5903,
+    "source_package": "R3-0323",
+    "continuation_dependencies": [
+      "R3-0322"
+    ],
+    "ordinal": 396,
+    "predecessor": "R3-0322",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0324",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 59,
+    "source_bytes": 4592,
+    "source_package": "R3-0324",
+    "continuation_dependencies": [
+      "R3-0323"
+    ],
+    "ordinal": 397,
+    "predecessor": "R3-0323",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0325",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 84,
+    "source_bytes": 5443,
+    "source_package": "R3-0325",
+    "continuation_dependencies": [
+      "R3-0324"
+    ],
+    "ordinal": 398,
+    "predecessor": "R3-0324",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0326",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 71,
+    "source_bytes": 4933,
+    "source_package": "R3-0326",
+    "continuation_dependencies": [
+      "R3-0325"
+    ],
+    "ordinal": 399,
+    "predecessor": "R3-0325",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0327",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 75,
+    "source_bytes": 4031,
+    "source_package": "R3-0327",
+    "continuation_dependencies": [
+      "R3-0326"
+    ],
+    "ordinal": 400,
+    "predecessor": "R3-0326",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0328",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 99,
+    "source_bytes": 5350,
+    "source_package": "R3-0328",
+    "continuation_dependencies": [],
+    "ordinal": 401,
+    "predecessor": "R3-0327",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0329",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 83,
+    "source_bytes": 4608,
+    "source_package": "R3-0329",
+    "continuation_dependencies": [
+      "R3-0328"
+    ],
+    "ordinal": 402,
+    "predecessor": "R3-0328",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0330",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 62,
+    "source_bytes": 3606,
+    "source_package": "R3-0330",
+    "continuation_dependencies": [
+      "R3-0329"
+    ],
+    "ordinal": 403,
+    "predecessor": "R3-0329",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0331",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 62,
+    "source_bytes": 3259,
+    "source_package": "R3-0331",
+    "continuation_dependencies": [
+      "R3-0330"
+    ],
+    "ordinal": 404,
+    "predecessor": "R3-0330",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0332",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 42,
+    "source_bytes": 2139,
+    "source_package": "R3-0332",
+    "continuation_dependencies": [],
+    "ordinal": 405,
+    "predecessor": "R3-0331",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0333",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 77,
+    "source_bytes": 4517,
+    "source_package": "R3-0333",
+    "continuation_dependencies": [],
+    "ordinal": 406,
+    "predecessor": "R3-0332",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0334",
+    "kind": "READ",
+    "phase": "04",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 38,
+    "source_bytes": 1933,
+    "source_package": "R3-0334",
+    "continuation_dependencies": [
+      "R3-0333"
+    ],
+    "ordinal": 407,
+    "predecessor": "R3-0333",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X03-001",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0089",
+      "R3-0090",
+      "R3-0094",
+      "R3-0095",
+      "R3-0174",
+      "R3-0175"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X03",
+    "question": "Trace command admission, sole owner, epoch/fence, protection OFF and scene commit.",
+    "ordinal": 408,
+    "predecessor": "R3-0334",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X03-002",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0317",
+      "R3-0318",
+      "R3-0319",
+      "R3-0320",
+      "R3-0321",
+      "R3-0322"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X03",
+    "question": "Trace command admission, sole owner, epoch/fence, protection OFF and scene commit.",
+    "ordinal": 409,
+    "predecessor": "C-X03-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X03-003",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0323",
+      "R3-0324",
+      "R3-0325",
+      "R3-0326",
+      "R3-0327"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X03",
+    "question": "Trace command admission, sole owner, epoch/fence, protection OFF and scene commit.",
+    "ordinal": 410,
+    "predecessor": "C-X03-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X03-004",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "C-X03-001",
+      "C-X03-002",
+      "C-X03-003"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X03",
+    "question": "Trace command admission, sole owner, epoch/fence, protection OFF and scene commit.",
+    "ordinal": 411,
+    "predecessor": "C-X03-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X04-001",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0011",
+      "R3-0091",
+      "R3-0092",
+      "R3-0093",
+      "R3-0172",
+      "R3-0173"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X04",
+    "question": "Trace reservation and release, peak budgets, pacing, power admission and unmeasured limits.",
+    "ordinal": 412,
+    "predecessor": "C-X03-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X04-002",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0191",
+      "R3-0192",
+      "R3-0328",
+      "R3-0329",
+      "R3-0330",
+      "R3-0331"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X04",
+    "question": "Trace reservation and release, peak budgets, pacing, power admission and unmeasured limits.",
+    "ordinal": 413,
+    "predecessor": "C-X04-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X04-003",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "C-X04-001",
+      "C-X04-002"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X04",
+    "question": "Trace reservation and release, peak budgets, pacing, power admission and unmeasured limits.",
+    "ordinal": 414,
+    "predecessor": "C-X04-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X05-001",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0067",
+      "R3-0165",
+      "R3-0197",
+      "R3-0262",
+      "R3-0263",
+      "R3-0294"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X05",
+    "question": "Trace lease ownership, DMA/RMT stop/ACK, stale completion, quarantine and physical proof.",
+    "ordinal": 415,
+    "predecessor": "C-X04-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X05-002",
+    "kind": "CROSS",
+    "phase": "04",
+    "inputs": [
+      "R3-0295",
+      "R3-0296"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X05",
+    "question": "Trace lease ownership, DMA/RMT stop/ACK, stale completion, quarantine and physical proof.",
+    "ordinal": 416,
+    "predecessor": "C-X05-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

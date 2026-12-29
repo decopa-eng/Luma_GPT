@@ -1,0 +1,651 @@
+[
+  {
+    "id": "C-X14-016",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "C-X14-001",
+      "C-X14-002",
+      "C-X14-003",
+      "C-X14-004",
+      "C-X14-005",
+      "C-X14-006"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1409,
+    "predecessor": "C-X14-015",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-017",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "C-X14-007",
+      "C-X14-008",
+      "C-X14-009",
+      "C-X14-010",
+      "C-X14-011",
+      "C-X14-012"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1410,
+    "predecessor": "C-X14-016",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-018",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "C-X14-013",
+      "C-X14-014",
+      "C-X14-015"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1411,
+    "predecessor": "C-X14-017",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-019",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "C-X14-016",
+      "C-X14-017",
+      "C-X14-018"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1412,
+    "predecessor": "C-X14-018",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-001",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-0100",
+      "R3-0442",
+      "R3-0443",
+      "R3-0444",
+      "R3-0445",
+      "R3-1058"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1413,
+    "predecessor": "C-X14-019",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-002",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1062",
+      "R3-1063",
+      "R3-1064",
+      "R3-1065",
+      "R3-1066",
+      "R3-1067"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1414,
+    "predecessor": "C-X15-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-003",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1068",
+      "R3-1069",
+      "R3-1070",
+      "R3-1071",
+      "R3-1072",
+      "R3-1073"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1415,
+    "predecessor": "C-X15-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-004",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1074",
+      "R3-1075",
+      "R3-1076",
+      "R3-1077",
+      "R3-1078",
+      "R3-1079"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1416,
+    "predecessor": "C-X15-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-005",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1080",
+      "R3-1081",
+      "R3-1082",
+      "R3-1083",
+      "R3-1084",
+      "R3-1085"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1417,
+    "predecessor": "C-X15-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-006",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1086",
+      "R3-1087",
+      "R3-1088",
+      "R3-1089",
+      "R3-1090",
+      "R3-1091"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1418,
+    "predecessor": "C-X15-005",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-007",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1092",
+      "R3-1093",
+      "R3-1094",
+      "R3-1095",
+      "R3-1096",
+      "R3-1097"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1419,
+    "predecessor": "C-X15-006",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-008",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1098",
+      "R3-1099",
+      "R3-1100",
+      "R3-1101",
+      "R3-1102",
+      "R3-1103"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1420,
+    "predecessor": "C-X15-007",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-009",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1104",
+      "R3-1105",
+      "R3-1106",
+      "R3-1107",
+      "R3-1108",
+      "R3-1109"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1421,
+    "predecessor": "C-X15-008",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-010",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1110",
+      "R3-1111",
+      "R3-1112",
+      "R3-1113"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1422,
+    "predecessor": "C-X15-009",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-011",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "C-X15-001",
+      "C-X15-002",
+      "C-X15-003",
+      "C-X15-004",
+      "C-X15-005",
+      "C-X15-006"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1423,
+    "predecessor": "C-X15-010",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-012",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "C-X15-007",
+      "C-X15-008",
+      "C-X15-009",
+      "C-X15-010"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1424,
+    "predecessor": "C-X15-011",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X15-013",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "C-X15-011",
+      "C-X15-012"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X15",
+    "question": "Compare SDK/profile/argv proofs, reproducibility, size results and unmeasured target performance.",
+    "ordinal": 1425,
+    "predecessor": "C-X15-012",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-001",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1015",
+      "R3-0009",
+      "R3-0010",
+      "R3-0011",
+      "R3-0052",
+      "R3-0053"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1426,
+    "predecessor": "C-X15-013",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-002",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-0054",
+      "R3-0055",
+      "R3-0056",
+      "R3-1062",
+      "R3-1063",
+      "R3-1064"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1427,
+    "predecessor": "C-X20-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-003",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1065",
+      "R3-1066",
+      "R3-1067",
+      "R3-1068",
+      "R3-1069",
+      "R3-1070"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1428,
+    "predecessor": "C-X20-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-004",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1071",
+      "R3-1072",
+      "R3-1073",
+      "R3-1074",
+      "R3-1075",
+      "R3-1076"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1429,
+    "predecessor": "C-X20-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-005",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1077",
+      "R3-1078",
+      "R3-1079",
+      "R3-1080",
+      "R3-1081",
+      "R3-1082"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1430,
+    "predecessor": "C-X20-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-006",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1083",
+      "R3-1084",
+      "R3-1085",
+      "R3-1086",
+      "R3-1087",
+      "R3-1088"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1431,
+    "predecessor": "C-X20-005",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-007",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1089",
+      "R3-1090",
+      "R3-1091",
+      "R3-1092",
+      "R3-1093",
+      "R3-1094"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1432,
+    "predecessor": "C-X20-006",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-008",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1095",
+      "R3-1096",
+      "R3-1097",
+      "R3-1098",
+      "R3-1099",
+      "R3-1100"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1433,
+    "predecessor": "C-X20-007",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-009",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1101",
+      "R3-1102",
+      "R3-1103",
+      "R3-1104",
+      "R3-1105",
+      "R3-1106"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1434,
+    "predecessor": "C-X20-008",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-010",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1107",
+      "R3-1108",
+      "R3-1109",
+      "R3-1110",
+      "R3-1111",
+      "R3-1112"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1435,
+    "predecessor": "C-X20-009",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-011",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "C-X20-001",
+      "C-X20-002",
+      "C-X20-003",
+      "C-X20-004",
+      "C-X20-005",
+      "C-X20-006"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1436,
+    "predecessor": "C-X20-010",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-012",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "C-X20-007",
+      "C-X20-008",
+      "C-X20-009",
+      "C-X20-010",
+      "R3-1113"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1437,
+    "predecessor": "C-X20-011",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X20-013",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "C-X20-011",
+      "C-X20-012"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X20",
+    "question": "Separate host/native/physical HIL, benchmark, resource targets and final qualification.",
+    "ordinal": 1438,
+    "predecessor": "C-X20-012",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A08-001",
+    "kind": "ROLLUP",
+    "phase": "08",
+    "inputs": [
+      "R3-1030",
+      "R3-1031",
+      "R3-1032",
+      "R3-1033",
+      "R3-1034",
+      "R3-1035"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1439,
+    "predecessor": "C-X20-013",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A08-002",
+    "kind": "ROLLUP",
+    "phase": "08",
+    "inputs": [
+      "R3-1036",
+      "R3-1037",
+      "R3-1038",
+      "R3-1039",
+      "R3-1040",
+      "R3-1041"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 1440,
+    "predecessor": "A08-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

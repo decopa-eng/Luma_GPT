@@ -1,0 +1,590 @@
+[
+  {
+    "id": "R3-1103",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 15,
+    "source_bytes": 11031,
+    "source_package": "R3-1103",
+    "continuation_dependencies": [
+      "R3-1102"
+    ],
+    "ordinal": 1377,
+    "predecessor": "R3-1102",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1104",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 16,
+    "source_bytes": 12250,
+    "source_package": "R3-1104",
+    "continuation_dependencies": [
+      "R3-1103"
+    ],
+    "ordinal": 1378,
+    "predecessor": "R3-1103",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1105",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 18,
+    "source_bytes": 11871,
+    "source_package": "R3-1105",
+    "continuation_dependencies": [
+      "R3-1104"
+    ],
+    "ordinal": 1379,
+    "predecessor": "R3-1104",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1106",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 16,
+    "source_bytes": 11953,
+    "source_package": "R3-1106",
+    "continuation_dependencies": [
+      "R3-1105"
+    ],
+    "ordinal": 1380,
+    "predecessor": "R3-1105",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1107",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 28,
+    "source_bytes": 10799,
+    "source_package": "R3-1107",
+    "continuation_dependencies": [
+      "R3-1106"
+    ],
+    "ordinal": 1381,
+    "predecessor": "R3-1106",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1108",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 27,
+    "source_bytes": 10061,
+    "source_package": "R3-1108",
+    "continuation_dependencies": [
+      "R3-1107"
+    ],
+    "ordinal": 1382,
+    "predecessor": "R3-1107",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1109",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 27,
+    "source_bytes": 11474,
+    "source_package": "R3-1109",
+    "continuation_dependencies": [
+      "R3-1108"
+    ],
+    "ordinal": 1383,
+    "predecessor": "R3-1108",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1110",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 22,
+    "source_bytes": 12054,
+    "source_package": "R3-1110",
+    "continuation_dependencies": [
+      "R3-1109"
+    ],
+    "ordinal": 1384,
+    "predecessor": "R3-1109",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1111",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 21,
+    "source_bytes": 12005,
+    "source_package": "R3-1111",
+    "continuation_dependencies": [
+      "R3-1110"
+    ],
+    "ordinal": 1385,
+    "predecessor": "R3-1110",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1112",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 56,
+    "source_bytes": 11705,
+    "source_package": "R3-1112",
+    "continuation_dependencies": [
+      "R3-1111"
+    ],
+    "ordinal": 1386,
+    "predecessor": "R3-1111",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1113",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "history",
+    "inputs": [],
+    "source_credit": 35,
+    "source_bytes": 7696,
+    "source_package": "R3-1113",
+    "continuation_dependencies": [
+      "R3-1112"
+    ],
+    "ordinal": 1387,
+    "predecessor": "R3-1112",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1114",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 45,
+    "source_bytes": 1845,
+    "source_package": "R3-1114",
+    "continuation_dependencies": [],
+    "ordinal": 1388,
+    "predecessor": "R3-1113",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1115",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 32,
+    "source_bytes": 1365,
+    "source_package": "R3-1115",
+    "continuation_dependencies": [],
+    "ordinal": 1389,
+    "predecessor": "R3-1114",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1116",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "data",
+    "inputs": [],
+    "source_credit": 5,
+    "source_bytes": 74,
+    "source_package": "R3-1116",
+    "continuation_dependencies": [],
+    "ordinal": 1390,
+    "predecessor": "R3-1115",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1117",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 2,
+    "source_bytes": 66,
+    "source_package": "R3-1117",
+    "continuation_dependencies": [],
+    "ordinal": 1391,
+    "predecessor": "R3-1116",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1118",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "data",
+    "inputs": [],
+    "source_credit": 5,
+    "source_bytes": 75,
+    "source_package": "R3-1118",
+    "continuation_dependencies": [],
+    "ordinal": 1392,
+    "predecessor": "R3-1117",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-1119",
+    "kind": "READ",
+    "phase": "08",
+    "profile": "code",
+    "inputs": [],
+    "source_credit": 11,
+    "source_bytes": 753,
+    "source_package": "R3-1119",
+    "continuation_dependencies": [],
+    "ordinal": 1393,
+    "predecessor": "R3-1118",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-001",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-0107",
+      "R3-0038",
+      "R3-0039",
+      "R3-0040",
+      "R3-0041",
+      "R3-0042"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1394,
+    "predecessor": "R3-1119",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-002",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-0043",
+      "R3-0044",
+      "R3-0045",
+      "R3-0046",
+      "R3-0047",
+      "R3-0048"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1395,
+    "predecessor": "C-X14-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-003",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-0049",
+      "R3-0050",
+      "R3-0051",
+      "R3-0052",
+      "R3-0053",
+      "R3-0054"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1396,
+    "predecessor": "C-X14-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-004",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-0055",
+      "R3-0056",
+      "R3-1030",
+      "R3-1031",
+      "R3-1032",
+      "R3-1033"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1397,
+    "predecessor": "C-X14-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-005",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1034",
+      "R3-1035",
+      "R3-1036",
+      "R3-1037",
+      "R3-1038",
+      "R3-1039"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1398,
+    "predecessor": "C-X14-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-006",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1040",
+      "R3-1041",
+      "R3-1042",
+      "R3-1043",
+      "R3-1062",
+      "R3-1063"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1399,
+    "predecessor": "C-X14-005",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-007",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1064",
+      "R3-1065",
+      "R3-1066",
+      "R3-1067",
+      "R3-1068",
+      "R3-1069"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1400,
+    "predecessor": "C-X14-006",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-008",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1070",
+      "R3-1071",
+      "R3-1072",
+      "R3-1073",
+      "R3-1074",
+      "R3-1075"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1401,
+    "predecessor": "C-X14-007",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-009",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1076",
+      "R3-1077",
+      "R3-1078",
+      "R3-1079",
+      "R3-1080",
+      "R3-1081"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1402,
+    "predecessor": "C-X14-008",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-010",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1082",
+      "R3-1083",
+      "R3-1084",
+      "R3-1085",
+      "R3-1086",
+      "R3-1087"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1403,
+    "predecessor": "C-X14-009",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-011",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1088",
+      "R3-1089",
+      "R3-1090",
+      "R3-1091",
+      "R3-1092",
+      "R3-1093"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1404,
+    "predecessor": "C-X14-010",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-012",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1094",
+      "R3-1095",
+      "R3-1096",
+      "R3-1097",
+      "R3-1098",
+      "R3-1099"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1405,
+    "predecessor": "C-X14-011",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-013",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1100",
+      "R3-1101",
+      "R3-1102",
+      "R3-1103",
+      "R3-1104",
+      "R3-1105"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1406,
+    "predecessor": "C-X14-012",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-014",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1106",
+      "R3-1107",
+      "R3-1108",
+      "R3-1109",
+      "R3-1110",
+      "R3-1111"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1407,
+    "predecessor": "C-X14-013",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X14-015",
+    "kind": "CROSS",
+    "phase": "08",
+    "inputs": [
+      "R3-1112",
+      "R3-1113"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X14",
+    "question": "Reconcile task scope, status, blockers, risk, gate and evidence authority without false closure.",
+    "ordinal": 1408,
+    "predecessor": "C-X14-014",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

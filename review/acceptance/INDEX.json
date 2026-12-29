@@ -1,0 +1,565 @@
+{
+  "schema": 1,
+  "status": "PROVISIONAL_PAUSED",
+  "version": "LGRP-P05-ACCEPTANCE",
+  "base_plan": "LGRP-003",
+  "base_plan_hash": "4053850e683e540eb75efc298d4c176b930539fd2832c15a234e9cb5e60d66ad",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "total_units": 1761,
+  "counts": {
+    "READ": 1356,
+    "CROSS": 107,
+    "ROLLUP": 288,
+    "GATE": 9,
+    "RECONCILE": 1
+  },
+  "unique_blobs": 669,
+  "lines": 78932,
+  "bytes": 7559471,
+  "source_slices": 1460,
+  "topic_roots": {
+    "X21": "C-X21-004",
+    "X17": "C-X17-003",
+    "X07": "C-X07-003",
+    "X10": "C-X10-004",
+    "X03": "C-X03-004",
+    "X04": "C-X04-003",
+    "X05": "C-X05-003",
+    "X06": "C-X06-003",
+    "X08": "C-X08-004",
+    "X09": "C-X09-006",
+    "X19": "C-X19-004",
+    "X01": "C-X01-001",
+    "X02": "C-X02-001",
+    "X11": "C-X11-003",
+    "X12": "C-X12-003",
+    "X13": "C-X13-004",
+    "X22": "C-X22-003",
+    "X16": "C-X16-003",
+    "X14": "C-X14-019",
+    "X15": "C-X15-013",
+    "X20": "C-X20-013",
+    "X18": "C-X18-003"
+  },
+  "phase_rows": [
+    {
+      "phase": "01",
+      "first_ordinal": 1,
+      "last_ordinal": 88,
+      "counts": {
+        "READ": 68,
+        "CROSS": 4,
+        "ROLLUP": 15,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "02",
+      "first_ordinal": 89,
+      "last_ordinal": 193,
+      "counts": {
+        "READ": 83,
+        "CROSS": 3,
+        "ROLLUP": 18,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "03",
+      "first_ordinal": 194,
+      "last_ordinal": 327,
+      "counts": {
+        "READ": 104,
+        "CROSS": 7,
+        "ROLLUP": 22,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "04",
+      "first_ordinal": 328,
+      "last_ordinal": 454,
+      "counts": {
+        "READ": 80,
+        "CROSS": 27,
+        "ROLLUP": 19,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "05",
+      "first_ordinal": 455,
+      "last_ordinal": 611,
+      "counts": {
+        "READ": 122,
+        "CROSS": 8,
+        "ROLLUP": 26,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "06",
+      "first_ordinal": 612,
+      "last_ordinal": 1135,
+      "counts": {
+        "READ": 429,
+        "CROSS": 7,
+        "ROLLUP": 87,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "07",
+      "first_ordinal": 1136,
+      "last_ordinal": 1303,
+      "counts": {
+        "READ": 136,
+        "CROSS": 3,
+        "ROLLUP": 28,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "08",
+      "first_ordinal": 1304,
+      "last_ordinal": 1459,
+      "counts": {
+        "READ": 90,
+        "CROSS": 45,
+        "ROLLUP": 20,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "09",
+      "first_ordinal": 1460,
+      "last_ordinal": 1757,
+      "counts": {
+        "READ": 244,
+        "CROSS": 3,
+        "ROLLUP": 50,
+        "GATE": 1
+      }
+    },
+    {
+      "phase": "10",
+      "first_ordinal": 1758,
+      "last_ordinal": 1761,
+      "counts": {
+        "ROLLUP": 3,
+        "RECONCILE": 1
+      }
+    }
+  ],
+  "fan_in": 6,
+  "capsule_bytes": 1000,
+  "max_capsule_input_bytes": 6000,
+  "ordered_sha256": "d28f5c8abc82739834ed66532fd1510ca970a1d1556136c7b3d31e4b07c751be",
+  "shards": [
+    {
+      "path": "review/acceptance/units-001.json",
+      "count": 32,
+      "first_ordinal": 1,
+      "last_ordinal": 32,
+      "sha256": "5d1a9d3fed10a250bb91a2073ce7fc55ff7dccda8a01becff1674b1d8b8ad199"
+    },
+    {
+      "path": "review/acceptance/units-002.json",
+      "count": 32,
+      "first_ordinal": 33,
+      "last_ordinal": 64,
+      "sha256": "a2b2846f40d38bed11f749a58501daa7661364c8a08bd6e170c008702661a24e"
+    },
+    {
+      "path": "review/acceptance/units-003.json",
+      "count": 32,
+      "first_ordinal": 65,
+      "last_ordinal": 96,
+      "sha256": "5de9cc4644f90178a43642aa9fb851a88994ca6c671a7a458ff5052d148400a8"
+    },
+    {
+      "path": "review/acceptance/units-004.json",
+      "count": 32,
+      "first_ordinal": 97,
+      "last_ordinal": 128,
+      "sha256": "7ddab28bec9421d63bdd9b0fd904d3d14790ac693bb1b1d144a5ca82f74f3a11"
+    },
+    {
+      "path": "review/acceptance/units-005.json",
+      "count": 32,
+      "first_ordinal": 129,
+      "last_ordinal": 160,
+      "sha256": "944bf1f606c1b7fb54ae02aed4934576817602c658295c8c68c8e1d7597685c9"
+    },
+    {
+      "path": "review/acceptance/units-006.json",
+      "count": 32,
+      "first_ordinal": 161,
+      "last_ordinal": 192,
+      "sha256": "f9edd3b3ef2cb3cd92c49103021e2c4be614b60a61822fa2c87fa26b5402de9a"
+    },
+    {
+      "path": "review/acceptance/units-007.json",
+      "count": 32,
+      "first_ordinal": 193,
+      "last_ordinal": 224,
+      "sha256": "b70aa08adaa42e5e6adc5233b023157398282ad4c5019b9dcf23f3d8ca29a0ee"
+    },
+    {
+      "path": "review/acceptance/units-008.json",
+      "count": 32,
+      "first_ordinal": 225,
+      "last_ordinal": 256,
+      "sha256": "cea322d400202c63cd425153a351f84a48ece26fb2e3900e21e960d39eed1fca"
+    },
+    {
+      "path": "review/acceptance/units-009.json",
+      "count": 32,
+      "first_ordinal": 257,
+      "last_ordinal": 288,
+      "sha256": "7d21e5654bf6b48c462aaca3e24497f445887d1b00b629fda7760710b4fbfacf"
+    },
+    {
+      "path": "review/acceptance/units-010.json",
+      "count": 32,
+      "first_ordinal": 289,
+      "last_ordinal": 320,
+      "sha256": "35e60d535e3af562e186bc18d6ab2436cc38282a6f4ad05cc23af079735e6080"
+    },
+    {
+      "path": "review/acceptance/units-011.json",
+      "count": 32,
+      "first_ordinal": 321,
+      "last_ordinal": 352,
+      "sha256": "af3a6d3733953ce6318c9d5806ad316c4a7c03822bec3a403d2fb5c09d408111"
+    },
+    {
+      "path": "review/acceptance/units-012.json",
+      "count": 32,
+      "first_ordinal": 353,
+      "last_ordinal": 384,
+      "sha256": "94d1920209b5083854361089d5b88ed596ebfd4181540d2ce3e9c6708788cc6f"
+    },
+    {
+      "path": "review/acceptance/units-013.json",
+      "count": 32,
+      "first_ordinal": 385,
+      "last_ordinal": 416,
+      "sha256": "f1ceab8ee036e28a79d5a6222e3bbbf2f930301a491f749326764f08b84e0367"
+    },
+    {
+      "path": "review/acceptance/units-014.json",
+      "count": 32,
+      "first_ordinal": 417,
+      "last_ordinal": 448,
+      "sha256": "0f634af14ce7e79ffe819a23237c7f2d17746aff302a24e6f780491a3b3f47dc"
+    },
+    {
+      "path": "review/acceptance/units-015.json",
+      "count": 32,
+      "first_ordinal": 449,
+      "last_ordinal": 480,
+      "sha256": "4a4893b83b797ce6ed1c16693a60e0a53891058abc2a5101e2e60cfe0af73578"
+    },
+    {
+      "path": "review/acceptance/units-016.json",
+      "count": 32,
+      "first_ordinal": 481,
+      "last_ordinal": 512,
+      "sha256": "112b93ed73db1adb43ca80f0c0c4e5042061df2b6b2b9ea42434e6bb0cfd5ce5"
+    },
+    {
+      "path": "review/acceptance/units-017.json",
+      "count": 32,
+      "first_ordinal": 513,
+      "last_ordinal": 544,
+      "sha256": "e3433e39874e785bad726cbc32331f2d26a3df0a8213a0512df1005410888baf"
+    },
+    {
+      "path": "review/acceptance/units-018.json",
+      "count": 32,
+      "first_ordinal": 545,
+      "last_ordinal": 576,
+      "sha256": "a4a3b99845d0820f5f8dd2f7db7c777036ee0a7fb9b2976bb708151714112eb1"
+    },
+    {
+      "path": "review/acceptance/units-019.json",
+      "count": 32,
+      "first_ordinal": 577,
+      "last_ordinal": 608,
+      "sha256": "15363924d60dfcccfeaffc4fe29ccb88e6c60659d55b15019d3e1cfcbca65de0"
+    },
+    {
+      "path": "review/acceptance/units-020.json",
+      "count": 32,
+      "first_ordinal": 609,
+      "last_ordinal": 640,
+      "sha256": "3557d2228d3942d529f8f23a1867c84ea502bd697dafe1b20018b6dd399dadda"
+    },
+    {
+      "path": "review/acceptance/units-021.json",
+      "count": 32,
+      "first_ordinal": 641,
+      "last_ordinal": 672,
+      "sha256": "7ef8e7be78669b335ec05fca69d04ff117c8225dd2183ccd613ca86b6693064d"
+    },
+    {
+      "path": "review/acceptance/units-022.json",
+      "count": 32,
+      "first_ordinal": 673,
+      "last_ordinal": 704,
+      "sha256": "3722fddf3cf21f8fd86b7e80efb8457bc8823364e2ddf1460862ee1bfc33d252"
+    },
+    {
+      "path": "review/acceptance/units-023.json",
+      "count": 32,
+      "first_ordinal": 705,
+      "last_ordinal": 736,
+      "sha256": "346421849ee6449069725c9616e9a9c1fd8717f7843cdd28f81256c6958a17e4"
+    },
+    {
+      "path": "review/acceptance/units-024.json",
+      "count": 32,
+      "first_ordinal": 737,
+      "last_ordinal": 768,
+      "sha256": "dbcb57492aa39215ea4b26b9f7ca6dbe8946a5b3494cbb8c01ec066d9105769a"
+    },
+    {
+      "path": "review/acceptance/units-025.json",
+      "count": 32,
+      "first_ordinal": 769,
+      "last_ordinal": 800,
+      "sha256": "471cbde2a2553092e4a7fb52bec0de900d174eef6d98c8cfa4fd064c964b1eeb"
+    },
+    {
+      "path": "review/acceptance/units-026.json",
+      "count": 32,
+      "first_ordinal": 801,
+      "last_ordinal": 832,
+      "sha256": "378bb9d64122287d2a444725325929ed8dc45ce5e79bbe3c1079f7940032902e"
+    },
+    {
+      "path": "review/acceptance/units-027.json",
+      "count": 32,
+      "first_ordinal": 833,
+      "last_ordinal": 864,
+      "sha256": "0c63544ad7e8622194413b31ca3d2e6d71c1ab216409660e00a989ac8cebf9c2"
+    },
+    {
+      "path": "review/acceptance/units-028.json",
+      "count": 32,
+      "first_ordinal": 865,
+      "last_ordinal": 896,
+      "sha256": "00333fa9efc2f6911ab178e93ef11ea3b256ab8288495931f7b6ff515bd1bc9d"
+    },
+    {
+      "path": "review/acceptance/units-029.json",
+      "count": 32,
+      "first_ordinal": 897,
+      "last_ordinal": 928,
+      "sha256": "1f842b80a44a09f490a7f919316e5ba6b26727e35acf3e09b9e402010dc0355d"
+    },
+    {
+      "path": "review/acceptance/units-030.json",
+      "count": 32,
+      "first_ordinal": 929,
+      "last_ordinal": 960,
+      "sha256": "f67c21e163cd99c54bde7700c1518327d0ea653cd7d39b1062b121fc958bb6eb"
+    },
+    {
+      "path": "review/acceptance/units-031.json",
+      "count": 32,
+      "first_ordinal": 961,
+      "last_ordinal": 992,
+      "sha256": "9f219b6f21634da4064384ada9a50f97829fa7af570da3c4e5a688316ac597d7"
+    },
+    {
+      "path": "review/acceptance/units-032.json",
+      "count": 32,
+      "first_ordinal": 993,
+      "last_ordinal": 1024,
+      "sha256": "55fbaf2ad6e312d4e1a4ace9f647dc28475446271cbb28ba71d434a92220f8ac"
+    },
+    {
+      "path": "review/acceptance/units-033.json",
+      "count": 32,
+      "first_ordinal": 1025,
+      "last_ordinal": 1056,
+      "sha256": "6a278eca6a1b4d9db984477b35ee13c3f734eaefe2f27c95335fce0890d7f45d"
+    },
+    {
+      "path": "review/acceptance/units-034.json",
+      "count": 32,
+      "first_ordinal": 1057,
+      "last_ordinal": 1088,
+      "sha256": "f32d84480e7f131bfcb17cf1cd5358f79819de87265fd87d97baee85a86b7ea0"
+    },
+    {
+      "path": "review/acceptance/units-035.json",
+      "count": 32,
+      "first_ordinal": 1089,
+      "last_ordinal": 1120,
+      "sha256": "7ef450c4e7d93c54be0141e7d8b4035edd1bd5f86e17a2e42855a745764431eb"
+    },
+    {
+      "path": "review/acceptance/units-036.json",
+      "count": 32,
+      "first_ordinal": 1121,
+      "last_ordinal": 1152,
+      "sha256": "4d01e3cc622cb3a91930ca7916ab38564183ec9e073bfff7f685fe9ba734b4fe"
+    },
+    {
+      "path": "review/acceptance/units-037.json",
+      "count": 32,
+      "first_ordinal": 1153,
+      "last_ordinal": 1184,
+      "sha256": "46a8e1db692dc43d620291d64014d0b177aeb0d8b1a0e51466a202a38b7d7029"
+    },
+    {
+      "path": "review/acceptance/units-038.json",
+      "count": 32,
+      "first_ordinal": 1185,
+      "last_ordinal": 1216,
+      "sha256": "3b4dcfed093bd54c02643e6101a50667a52f0318ffd0b8cba9fbb2ce976011e5"
+    },
+    {
+      "path": "review/acceptance/units-039.json",
+      "count": 32,
+      "first_ordinal": 1217,
+      "last_ordinal": 1248,
+      "sha256": "67c292b2f20d5bc51629570de0796cb133b00e6ce493af323e925dba31673263"
+    },
+    {
+      "path": "review/acceptance/units-040.json",
+      "count": 32,
+      "first_ordinal": 1249,
+      "last_ordinal": 1280,
+      "sha256": "d8afebc6a408dba1edaea41bd52172bcc0c14280f79bc7e40caea9d68527ff34"
+    },
+    {
+      "path": "review/acceptance/units-041.json",
+      "count": 32,
+      "first_ordinal": 1281,
+      "last_ordinal": 1312,
+      "sha256": "0908867c44f032ee297572c2eea7e4543ad43180e0212500fc7857691a6facd6"
+    },
+    {
+      "path": "review/acceptance/units-042.json",
+      "count": 32,
+      "first_ordinal": 1313,
+      "last_ordinal": 1344,
+      "sha256": "8448525c71189e87d3e7e876296572816105d341509c8deba7a9df50c810c5d3"
+    },
+    {
+      "path": "review/acceptance/units-043.json",
+      "count": 32,
+      "first_ordinal": 1345,
+      "last_ordinal": 1376,
+      "sha256": "da98c5529ee1e5a0f50780055694d4c7afd58ad1d403f32b273c9298689b51af"
+    },
+    {
+      "path": "review/acceptance/units-044.json",
+      "count": 32,
+      "first_ordinal": 1377,
+      "last_ordinal": 1408,
+      "sha256": "5e107000b579182f4a7df11a83ef8ea0da1fe78e9f13fff2896ca353d28239b7"
+    },
+    {
+      "path": "review/acceptance/units-045.json",
+      "count": 32,
+      "first_ordinal": 1409,
+      "last_ordinal": 1440,
+      "sha256": "794bec5d0e2d64ba3af0edb1bf665ac8b190803af9ff6ac92e08eecd3926c84d"
+    },
+    {
+      "path": "review/acceptance/units-046.json",
+      "count": 32,
+      "first_ordinal": 1441,
+      "last_ordinal": 1472,
+      "sha256": "fbd3ce8eb330e7dda170c902fa1a92be3b0fca0b64c42e3900b5a310b8151aa7"
+    },
+    {
+      "path": "review/acceptance/units-047.json",
+      "count": 32,
+      "first_ordinal": 1473,
+      "last_ordinal": 1504,
+      "sha256": "40e20a166eb2b19775766826ca80c97fb28c0f1c0833ee47c6618572fae6a7c3"
+    },
+    {
+      "path": "review/acceptance/units-048.json",
+      "count": 32,
+      "first_ordinal": 1505,
+      "last_ordinal": 1536,
+      "sha256": "2fd26ea3ef87bbca17917297c130c4d1de8b60c04979ec2a36c0f1501876a545"
+    },
+    {
+      "path": "review/acceptance/units-049.json",
+      "count": 32,
+      "first_ordinal": 1537,
+      "last_ordinal": 1568,
+      "sha256": "06321099713798a5995ff3d7a928b60980120dceeaec31fe5539d90ba8104057"
+    },
+    {
+      "path": "review/acceptance/units-050.json",
+      "count": 32,
+      "first_ordinal": 1569,
+      "last_ordinal": 1600,
+      "sha256": "fcf983345c01e6b94f5b07a779b6e03cee618025b31818ea6bd84f73160f6135"
+    },
+    {
+      "path": "review/acceptance/units-051.json",
+      "count": 32,
+      "first_ordinal": 1601,
+      "last_ordinal": 1632,
+      "sha256": "1ed1e539f1ee56d87dfe0cd9d7de60d33d092d1d9663880a8a7865ead79dab43"
+    },
+    {
+      "path": "review/acceptance/units-052.json",
+      "count": 32,
+      "first_ordinal": 1633,
+      "last_ordinal": 1664,
+      "sha256": "973aa4d24f467bf1289778e8a2898e6b790f075a108a6a87979d35e74e2a640d"
+    },
+    {
+      "path": "review/acceptance/units-053.json",
+      "count": 32,
+      "first_ordinal": 1665,
+      "last_ordinal": 1696,
+      "sha256": "d753c0a468b8d50d96972b19171cc87c00e168872edc52ea0b3fa64ab7d85c86"
+    },
+    {
+      "path": "review/acceptance/units-054.json",
+      "count": 32,
+      "first_ordinal": 1697,
+      "last_ordinal": 1728,
+      "sha256": "5dfdec4cc57b5ab24a15b4447446bfe5fba4d55191d0d13ba7220a2fb6068ecf"
+    },
+    {
+      "path": "review/acceptance/units-055.json",
+      "count": 32,
+      "first_ordinal": 1729,
+      "last_ordinal": 1760,
+      "sha256": "0dee68f68a07d52520141caec08e6ba0688bc9ab4319cb2721da6955b359b273"
+    },
+    {
+      "path": "review/acceptance/units-056.json",
+      "count": 1,
+      "first_ordinal": 1761,
+      "last_ordinal": 1761,
+      "sha256": "f49681bfba4ace7d7da35fbc4c6830fa73dc9d976eeac3878ade13c867a04fe8"
+    }
+  ],
+  "related_files": [
+    {
+      "path": "review/acceptance/TOPICS.json",
+      "sha256": "e76bb3acc5adbec8a8604b87172c47c6e1569cefe245425acbb0398aac51c900"
+    },
+    {
+      "path": "review/acceptance/RUBRICS.json",
+      "sha256": "8f1343b5351ffc16a534248d169eeea1984dd9b3ba4ee6edebecd47250d3966e"
+    }
+  ],
+  "semantic_credit": 0,
+  "source_executed": false
+}

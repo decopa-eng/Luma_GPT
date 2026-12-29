@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "rubrics": {
+    "code": [
+      "purpose_interface",
+      "algorithm_state",
+      "invariants_bounds",
+      "ownership_lifetime",
+      "failure_safety",
+      "dependencies_integration",
+      "evidence_limits"
+    ],
+    "test": [
+      "subject_contract",
+      "setup_inputs",
+      "oracle_assertions",
+      "negative_boundary_cases",
+      "registration_environment",
+      "coverage_limitations",
+      "execution_evidence"
+    ],
+    "decision": [
+      "authority_scope",
+      "normative_requirements",
+      "supersession_conflict",
+      "implementation_mapping",
+      "acceptance_limits"
+    ],
+    "history": [
+      "provenance_context",
+      "claims_assumptions",
+      "active_vs_historical",
+      "evidence_scope",
+      "remaining_questions"
+    ],
+    "data": [
+      "schema_fields_units",
+      "validation_constraints",
+      "identity_authority",
+      "consumers_dependencies",
+      "candidate_vs_measured",
+      "compatibility_errors"
+    ]
+  },
+  "dispositions": [
+    "SUPPORTED_IN_SCOPE",
+    "CONTRADICTED",
+    "MISSING_EVIDENCE",
+    "UNRESOLVED_CONFLICT",
+    "NOT_APPLICABLE"
+  ],
+  "evidence_classes": [
+    "DESIGN",
+    "STATIC_SOURCE",
+    "HISTORICAL_HOST",
+    "HISTORICAL_NATIVE_BUILD",
+    "HISTORICAL_PHYSICAL",
+    "OWNER_REPORT",
+    "MISSING",
+    "UNKNOWN"
+  ],
+  "capsule_max_bytes": 1000,
+  "input_max_count": 6,
+  "input_capsules_max_bytes": 6000,
+  "supplemental_context_max_bytes": 4096,
+  "semantic_attestation_required": true,
+  "tests": "NOT_RUN"
+}

@@ -1,0 +1,562 @@
+[
+  {
+    "id": "R3-0056",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 19,
+    "source_bytes": 3998,
+    "source_package": "R3-0056",
+    "continuation_dependencies": [
+      "R3-0055"
+    ],
+    "ordinal": 65,
+    "predecessor": "R3-0055",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0057",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 25,
+    "source_bytes": 9414,
+    "source_package": "R3-0057",
+    "continuation_dependencies": [],
+    "ordinal": 66,
+    "predecessor": "R3-0056",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0058",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 41,
+    "source_bytes": 9321,
+    "source_package": "R3-0058",
+    "continuation_dependencies": [
+      "R3-0057"
+    ],
+    "ordinal": 67,
+    "predecessor": "R3-0057",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0059",
+    "kind": "READ",
+    "phase": "01",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 50,
+    "source_bytes": 6396,
+    "source_package": "R3-0059",
+    "continuation_dependencies": [],
+    "ordinal": 68,
+    "predecessor": "R3-0058",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X21-001",
+    "kind": "CROSS",
+    "phase": "01",
+    "inputs": [
+      "R3-0007",
+      "R3-0008",
+      "R3-0015",
+      "R3-0016",
+      "R3-0038",
+      "R3-0039"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X21",
+    "question": "Map feature priority, parity, deferred/rejected scope and work-package ownership.",
+    "ordinal": 69,
+    "predecessor": "R3-0059",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X21-002",
+    "kind": "CROSS",
+    "phase": "01",
+    "inputs": [
+      "R3-0040",
+      "R3-0041",
+      "R3-0042",
+      "R3-0043",
+      "R3-0044",
+      "R3-0045"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X21",
+    "question": "Map feature priority, parity, deferred/rejected scope and work-package ownership.",
+    "ordinal": 70,
+    "predecessor": "C-X21-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X21-003",
+    "kind": "CROSS",
+    "phase": "01",
+    "inputs": [
+      "R3-0046",
+      "R3-0047"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "topic": "X21",
+    "question": "Map feature priority, parity, deferred/rejected scope and work-package ownership.",
+    "ordinal": 71,
+    "predecessor": "C-X21-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "C-X21-004",
+    "kind": "CROSS",
+    "phase": "01",
+    "inputs": [
+      "C-X21-001",
+      "C-X21-002",
+      "C-X21-003"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "topic": "X21",
+    "question": "Map feature priority, parity, deferred/rejected scope and work-package ownership.",
+    "ordinal": 72,
+    "predecessor": "C-X21-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-001",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0001",
+      "R3-0002",
+      "R3-0003",
+      "R3-0105",
+      "R3-0107",
+      "R3-0148"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 73,
+    "predecessor": "C-X21-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-002",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0004",
+      "R3-0005",
+      "R3-0100",
+      "R3-0006",
+      "R3-1022",
+      "R3-1014"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 74,
+    "predecessor": "A01-001",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-003",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-1015",
+      "R3-0103",
+      "R3-1023",
+      "R3-0007",
+      "R3-0008",
+      "R3-0009"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 75,
+    "predecessor": "A01-002",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-004",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0010",
+      "R3-0011",
+      "R3-0012",
+      "R3-0013",
+      "R3-0014",
+      "R3-0015"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 76,
+    "predecessor": "A01-003",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-005",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0016",
+      "R3-0017",
+      "R3-0018",
+      "R3-0019",
+      "R3-0020",
+      "R3-0021"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 77,
+    "predecessor": "A01-004",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-006",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0022",
+      "R3-0023",
+      "R3-0024",
+      "R3-0025",
+      "R3-0026",
+      "R3-0027"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 78,
+    "predecessor": "A01-005",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-007",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0028",
+      "R3-0029",
+      "R3-0030",
+      "R3-0031",
+      "R3-0032",
+      "R3-0033"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 79,
+    "predecessor": "A01-006",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-008",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0034",
+      "R3-0035",
+      "R3-0036",
+      "R3-0037",
+      "R3-0038",
+      "R3-0039"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 80,
+    "predecessor": "A01-007",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-009",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0040",
+      "R3-0041",
+      "R3-0042",
+      "R3-0043",
+      "R3-0044",
+      "R3-0045"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 81,
+    "predecessor": "A01-008",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-010",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0046",
+      "R3-0047",
+      "R3-0048",
+      "R3-0049",
+      "R3-0050",
+      "R3-0051"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 82,
+    "predecessor": "A01-009",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-011",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0052",
+      "R3-0053",
+      "R3-0054",
+      "R3-0055",
+      "R3-0056",
+      "R3-0057"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 83,
+    "predecessor": "A01-010",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-012",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "R3-0058",
+      "R3-0059",
+      "C-X21-004"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 84,
+    "predecessor": "A01-011",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-013",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "A01-001",
+      "A01-002",
+      "A01-003",
+      "A01-004",
+      "A01-005",
+      "A01-006"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 85,
+    "predecessor": "A01-012",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-014",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "A01-007",
+      "A01-008",
+      "A01-009",
+      "A01-010",
+      "A01-011",
+      "A01-012"
+    ],
+    "root": false,
+    "source_credit": 0,
+    "ordinal": 86,
+    "predecessor": "A01-013",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "A01-015",
+    "kind": "ROLLUP",
+    "phase": "01",
+    "inputs": [
+      "A01-013",
+      "A01-014"
+    ],
+    "root": true,
+    "source_credit": 0,
+    "ordinal": 87,
+    "predecessor": "A01-014",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0060",
+    "kind": "GATE",
+    "phase": "01",
+    "inputs": [
+      "A01-015"
+    ],
+    "source_credit": 0,
+    "phase_read_count": 68,
+    "phase_cross_topics": [
+      "X21"
+    ],
+    "ordinal": 88,
+    "predecessor": "A01-015",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0061",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 23,
+    "source_bytes": 6147,
+    "source_package": "R3-0061",
+    "continuation_dependencies": [],
+    "ordinal": 89,
+    "predecessor": "R3-0060",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0062",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 37,
+    "source_bytes": 5619,
+    "source_package": "R3-0062",
+    "continuation_dependencies": [],
+    "ordinal": 90,
+    "predecessor": "R3-0061",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0063",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 70,
+    "source_bytes": 1867,
+    "source_package": "R3-0063",
+    "continuation_dependencies": [],
+    "ordinal": 91,
+    "predecessor": "R3-0062",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0064",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 52,
+    "source_bytes": 9323,
+    "source_package": "R3-0064",
+    "continuation_dependencies": [
+      "R3-0063"
+    ],
+    "ordinal": 92,
+    "predecessor": "R3-0063",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0065",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 6,
+    "source_bytes": 1785,
+    "source_package": "R3-0065",
+    "continuation_dependencies": [
+      "R3-0064"
+    ],
+    "ordinal": 93,
+    "predecessor": "R3-0064",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0066",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 63,
+    "source_bytes": 3872,
+    "source_package": "R3-0066",
+    "continuation_dependencies": [],
+    "ordinal": 94,
+    "predecessor": "R3-0065",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0067",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 41,
+    "source_bytes": 4863,
+    "source_package": "R3-0067",
+    "continuation_dependencies": [],
+    "ordinal": 95,
+    "predecessor": "R3-0066",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  },
+  {
+    "id": "R3-0068",
+    "kind": "READ",
+    "phase": "02",
+    "profile": "decision",
+    "inputs": [],
+    "source_credit": 62,
+    "source_bytes": 4822,
+    "source_package": "R3-0068",
+    "continuation_dependencies": [],
+    "ordinal": 96,
+    "predecessor": "R3-0067",
+    "capsule_max_bytes": 1000,
+    "supplemental_context_max_bytes": 4096
+  }
+]

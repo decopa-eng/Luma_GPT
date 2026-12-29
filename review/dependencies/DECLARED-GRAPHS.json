@@ -1,0 +1,620 @@
+{
+  "design_graph": {
+    "contracts": [],
+    "domain": [
+      "contracts"
+    ],
+    "effects": [
+      "contracts",
+      "domain"
+    ],
+    "audio_dsp": [
+      "contracts",
+      "domain"
+    ],
+    "render": [
+      "contracts",
+      "domain",
+      "effects"
+    ],
+    "control": [
+      "contracts",
+      "domain"
+    ],
+    "resources": [
+      "contracts"
+    ],
+    "lifecycle": [
+      "contracts"
+    ],
+    "storage": [
+      "contracts"
+    ],
+    "security": [
+      "contracts"
+    ],
+    "network": [
+      "contracts"
+    ],
+    "transport_adapters": [
+      "contracts"
+    ],
+    "platform": [
+      "contracts"
+    ],
+    "diagnostics": [
+      "contracts"
+    ],
+    "app": [
+      "contracts",
+      "domain",
+      "effects",
+      "audio_dsp",
+      "render",
+      "control",
+      "resources",
+      "lifecycle",
+      "storage",
+      "security",
+      "network",
+      "transport_adapters",
+      "platform",
+      "diagnostics"
+    ]
+  },
+  "design_status": "design-not-implemented",
+  "design_nodes": 15,
+  "design_edges": 32,
+  "cmake_component_checks": [
+    {
+      "module": "audio_dsp",
+      "declared": [
+        "contracts",
+        "domain"
+      ],
+      "cmake_requires": [
+        "contracts",
+        "domain"
+      ],
+      "match": true
+    },
+    {
+      "module": "contracts",
+      "declared": [],
+      "cmake_requires": [],
+      "match": true
+    },
+    {
+      "module": "control",
+      "declared": [
+        "contracts",
+        "domain"
+      ],
+      "cmake_requires": [
+        "contracts",
+        "domain"
+      ],
+      "match": true
+    },
+    {
+      "module": "domain",
+      "declared": [
+        "contracts"
+      ],
+      "cmake_requires": [
+        "contracts"
+      ],
+      "match": true
+    },
+    {
+      "module": "effects",
+      "declared": [
+        "contracts",
+        "domain"
+      ],
+      "cmake_requires": [
+        "contracts",
+        "domain"
+      ],
+      "match": true
+    },
+    {
+      "module": "lifecycle",
+      "declared": [
+        "contracts"
+      ],
+      "cmake_requires": [
+        "contracts"
+      ],
+      "match": true
+    },
+    {
+      "module": "network",
+      "declared": [
+        "contracts"
+      ],
+      "cmake_requires": [
+        "contracts"
+      ],
+      "match": true
+    },
+    {
+      "module": "platform",
+      "declared": [
+        "contracts"
+      ],
+      "cmake_requires": [
+        "contracts"
+      ],
+      "match": true
+    },
+    {
+      "module": "render",
+      "declared": [
+        "contracts",
+        "domain",
+        "effects"
+      ],
+      "cmake_requires": [
+        "contracts",
+        "domain",
+        "effects"
+      ],
+      "match": true
+    },
+    {
+      "module": "resources",
+      "declared": [
+        "contracts"
+      ],
+      "cmake_requires": [
+        "contracts"
+      ],
+      "match": true
+    },
+    {
+      "module": "storage",
+      "declared": [
+        "contracts"
+      ],
+      "cmake_requires": [
+        "contracts"
+      ],
+      "match": true
+    }
+  ],
+  "lexical_include_edges": [
+    {
+      "from": "app",
+      "to": "audio_dsp",
+      "occurrences": 8,
+      "in_design_policy": true
+    },
+    {
+      "from": "app",
+      "to": "contracts",
+      "occurrences": 31,
+      "in_design_policy": true
+    },
+    {
+      "from": "app",
+      "to": "control",
+      "occurrences": 16,
+      "in_design_policy": true
+    },
+    {
+      "from": "app",
+      "to": "domain",
+      "occurrences": 3,
+      "in_design_policy": true
+    },
+    {
+      "from": "app",
+      "to": "effects",
+      "occurrences": 6,
+      "in_design_policy": true
+    },
+    {
+      "from": "app",
+      "to": "lifecycle",
+      "occurrences": 9,
+      "in_design_policy": true
+    },
+    {
+      "from": "app",
+      "to": "network",
+      "occurrences": 16,
+      "in_design_policy": true
+    },
+    {
+      "from": "app",
+      "to": "platform",
+      "occurrences": 10,
+      "in_design_policy": true
+    },
+    {
+      "from": "app",
+      "to": "render",
+      "occurrences": 9,
+      "in_design_policy": true
+    },
+    {
+      "from": "app",
+      "to": "resources",
+      "occurrences": 7,
+      "in_design_policy": true
+    },
+    {
+      "from": "app",
+      "to": "storage",
+      "occurrences": 6,
+      "in_design_policy": true
+    },
+    {
+      "from": "audio_dsp",
+      "to": "contracts",
+      "occurrences": 4,
+      "in_design_policy": true
+    },
+    {
+      "from": "control",
+      "to": "contracts",
+      "occurrences": 4,
+      "in_design_policy": true
+    },
+    {
+      "from": "domain",
+      "to": "contracts",
+      "occurrences": 3,
+      "in_design_policy": true
+    },
+    {
+      "from": "effects",
+      "to": "contracts",
+      "occurrences": 1,
+      "in_design_policy": true
+    },
+    {
+      "from": "effects",
+      "to": "domain",
+      "occurrences": 2,
+      "in_design_policy": true
+    },
+    {
+      "from": "lifecycle",
+      "to": "contracts",
+      "occurrences": 1,
+      "in_design_policy": true
+    },
+    {
+      "from": "network",
+      "to": "contracts",
+      "occurrences": 2,
+      "in_design_policy": true
+    },
+    {
+      "from": "platform",
+      "to": "contracts",
+      "occurrences": 4,
+      "in_design_policy": true
+    },
+    {
+      "from": "render",
+      "to": "contracts",
+      "occurrences": 10,
+      "in_design_policy": true
+    },
+    {
+      "from": "resources",
+      "to": "contracts",
+      "occurrences": 2,
+      "in_design_policy": true
+    },
+    {
+      "from": "storage",
+      "to": "contracts",
+      "occurrences": 4,
+      "in_design_policy": true
+    }
+  ],
+  "work_package_graph": {
+    "WP01": [],
+    "WP02": [
+      "WP01"
+    ],
+    "WP03": [
+      "WP01",
+      "WP02"
+    ],
+    "WP04": [
+      "WP01",
+      "WP02",
+      "WP03"
+    ],
+    "WP05": [
+      "WP01"
+    ],
+    "WP06": [
+      "WP02",
+      "WP03"
+    ],
+    "WP07": [
+      "WP02",
+      "WP03"
+    ],
+    "WP08": [
+      "WP03",
+      "WP04"
+    ],
+    "WP09": [
+      "WP04",
+      "WP06",
+      "WP08"
+    ],
+    "WP10": [
+      "WP04",
+      "WP06",
+      "WP08"
+    ],
+    "WP11": [
+      "WP03",
+      "WP08"
+    ],
+    "WP12": [
+      "WP02",
+      "WP04",
+      "WP08"
+    ],
+    "WP13": [
+      "WP05",
+      "WP06",
+      "WP07",
+      "WP09",
+      "WP10",
+      "WP11",
+      "WP12"
+    ],
+    "WP14": [
+      "WP13"
+    ],
+    "WP15": [
+      "WP13",
+      "WP14"
+    ],
+    "WP16": [
+      "WP01"
+    ]
+  },
+  "work_package_dependency_semantics": "Prerequisite contract or minimum deliverable ready for implementation; not whole-package completion; explicit acceptance/physical interlocks remain. WP16 continuous.",
+  "work_package_count": 16,
+  "task_count": 225,
+  "work_package_edges": 35,
+  "task_ids": [
+    "WP01.01",
+    "WP01.02",
+    "WP01.03",
+    "WP01.04",
+    "WP01.05",
+    "WP01.06",
+    "WP01.07",
+    "WP01.08",
+    "WP01.09",
+    "WP01.10",
+    "WP01.11",
+    "WP01.12",
+    "WP02.01",
+    "WP02.02",
+    "WP02.03",
+    "WP02.04",
+    "WP02.05",
+    "WP02.06",
+    "WP02.07",
+    "WP02.08",
+    "WP02.09",
+    "WP02.10",
+    "WP02.11",
+    "WP02.12",
+    "WP02.13",
+    "WP02.14",
+    "WP02.15",
+    "WP03.01",
+    "WP03.02",
+    "WP03.03",
+    "WP03.04",
+    "WP03.05",
+    "WP03.06",
+    "WP03.07",
+    "WP03.08",
+    "WP03.09",
+    "WP03.10",
+    "WP03.11",
+    "WP03.12",
+    "WP03.13",
+    "WP03.14",
+    "WP03.15",
+    "WP04.01",
+    "WP04.02",
+    "WP04.03",
+    "WP04.04",
+    "WP04.05",
+    "WP04.06",
+    "WP04.07",
+    "WP04.08",
+    "WP04.09",
+    "WP04.10",
+    "WP04.11",
+    "WP04.12",
+    "WP04.13",
+    "WP04.14",
+    "WP05.01",
+    "WP05.02",
+    "WP05.03",
+    "WP05.04",
+    "WP05.05",
+    "WP05.06",
+    "WP05.07",
+    "WP05.08",
+    "WP05.09",
+    "WP05.10",
+    "WP06.01",
+    "WP06.02",
+    "WP06.03",
+    "WP06.04",
+    "WP06.05",
+    "WP06.06",
+    "WP06.07",
+    "WP06.08",
+    "WP06.09",
+    "WP06.10",
+    "WP06.11",
+    "WP06.12",
+    "WP06.13",
+    "WP06.14",
+    "WP06.15",
+    "WP06.16",
+    "WP06.17",
+    "WP06.18",
+    "WP07.01",
+    "WP07.02",
+    "WP07.03",
+    "WP07.04",
+    "WP07.05",
+    "WP07.06",
+    "WP07.07",
+    "WP07.08",
+    "WP07.09",
+    "WP07.10",
+    "WP07.11",
+    "WP07.12",
+    "WP07.13",
+    "WP07.14",
+    "WP07.15",
+    "WP07.16",
+    "WP07.17",
+    "WP07.18",
+    "WP08.01",
+    "WP08.02",
+    "WP08.03",
+    "WP08.04",
+    "WP08.05",
+    "WP08.06",
+    "WP08.07",
+    "WP08.08",
+    "WP08.09",
+    "WP08.10",
+    "WP08.11",
+    "WP08.12",
+    "WP08.13",
+    "WP08.14",
+    "WP08.15",
+    "WP09.01",
+    "WP09.02",
+    "WP09.03",
+    "WP09.04",
+    "WP09.05",
+    "WP09.06",
+    "WP09.07",
+    "WP09.08",
+    "WP09.09",
+    "WP09.10",
+    "WP09.11",
+    "WP09.12",
+    "WP09.13",
+    "WP09.14",
+    "WP09.15",
+    "WP09.16",
+    "WP09.17",
+    "WP10.01",
+    "WP10.02",
+    "WP10.03",
+    "WP10.04",
+    "WP10.05",
+    "WP10.06",
+    "WP10.07",
+    "WP10.08",
+    "WP10.09",
+    "WP10.10",
+    "WP10.11",
+    "WP10.12",
+    "WP10.13",
+    "WP10.14",
+    "WP10.15",
+    "WP10.16",
+    "WP10.17",
+    "WP10.18",
+    "WP11.01",
+    "WP11.02",
+    "WP11.03",
+    "WP11.04",
+    "WP11.05",
+    "WP11.06",
+    "WP11.07",
+    "WP11.08",
+    "WP12.01",
+    "WP12.02",
+    "WP12.03",
+    "WP12.04",
+    "WP12.05",
+    "WP12.06",
+    "WP12.07",
+    "WP12.08",
+    "WP12.09",
+    "WP12.10",
+    "WP12.11",
+    "WP12.12",
+    "WP12.13",
+    "WP12.14",
+    "WP12.15",
+    "WP13.01",
+    "WP13.02",
+    "WP13.03",
+    "WP13.04",
+    "WP13.05",
+    "WP13.06",
+    "WP13.07",
+    "WP13.08",
+    "WP13.09",
+    "WP13.10",
+    "WP13.11",
+    "WP13.12",
+    "WP13.13",
+    "WP13.14",
+    "WP14.01",
+    "WP14.02",
+    "WP14.03",
+    "WP14.04",
+    "WP14.05",
+    "WP14.06",
+    "WP14.07",
+    "WP14.08",
+    "WP14.09",
+    "WP14.10",
+    "WP14.11",
+    "WP14.12",
+    "WP14.13",
+    "WP14.14",
+    "WP15.01",
+    "WP15.02",
+    "WP15.03",
+    "WP15.04",
+    "WP15.05",
+    "WP15.06",
+    "WP15.07",
+    "WP15.08",
+    "WP15.09",
+    "WP15.10",
+    "WP15.11",
+    "WP15.12",
+    "WP16.01",
+    "WP16.02",
+    "WP16.03",
+    "WP16.04",
+    "WP16.05",
+    "WP16.06",
+    "WP16.07",
+    "WP16.08",
+    "WP16.09",
+    "WP16.10"
+  ],
+  "note": "DAG checks apply to declared graphs, not complete dynamic code dependencies. No compiler trace or product evidence generated."
+}

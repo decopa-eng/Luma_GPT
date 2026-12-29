@@ -1,0 +1,4108 @@
+[
+  {
+    "ref": "dev",
+    "path": "firmware/main/qualification_core.cpp",
+    "blob": "1b2bf710f60b8d3c65fe819024dbf60762a768bf",
+    "first_package": "R3-0305",
+    "last_package": "R3-0307",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/preset_catalog.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0305"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/preset_catalog.hpp",
+            "blob": "dd8f6045f80961a9025436066531960976b69aa7",
+            "first_package": "R3-0158",
+            "last_package": "R3-0159",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "dd8f6045f80961a9025436066531960976b69aa7",
+            "eligible_after": "R3-0305",
+            "target_last_package": "R3-0159"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/effects/basic_effects.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0305"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+            "blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+            "first_package": "R3-0179",
+            "last_package": "R3-0181",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+            "eligible_after": "R3-0305",
+            "target_last_package": "R3-0181"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/render/power_governor.hpp",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0305"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/render/include/luma/render/power_governor.hpp",
+            "blob": "ebc24022e66e216f0eecc9a24678f76ad5e87c59",
+            "first_package": "R3-0191",
+            "last_package": "R3-0192",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ebc24022e66e216f0eecc9a24678f76ad5e87c59",
+            "eligible_after": "R3-0305",
+            "target_last_package": "R3-0192"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "qualification_core.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0305"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/qualification_core.hpp",
+            "blob": "b8022cb0693b21e72df990e90658c844902ca438",
+            "first_package": "R3-0308",
+            "last_package": "R3-0308",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b8022cb0693b21e72df990e90658c844902ca438",
+            "eligible_after": "R3-0308",
+            "target_last_package": "R3-0308"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "runtime_root.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0305"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/runtime_root.hpp",
+            "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+            "first_package": "R3-0322",
+            "last_package": "R3-0327",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+            "eligible_after": "R3-0327",
+            "target_last_package": "R3-0327"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/qualification_core.hpp",
+    "blob": "b8022cb0693b21e72df990e90658c844902ca438",
+    "first_package": "R3-0308",
+    "last_package": "R3-0308",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/device_capabilities.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0308"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/device_capabilities.hpp",
+            "blob": "7c412aec13173f49de12e57c7f9e77e151109042",
+            "first_package": "R3-0154",
+            "last_package": "R3-0154",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7c412aec13173f49de12e57c7f9e77e151109042",
+            "eligible_after": "R3-0308",
+            "target_last_package": "R3-0154"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/scene_preset.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0308"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+            "blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+            "first_package": "R3-0162",
+            "last_package": "R3-0163",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+            "eligible_after": "R3-0308",
+            "target_last_package": "R3-0163"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/qualification_main.cpp",
+    "blob": "2384ed1e651da9e6b08b8073eb9bec177193415f",
+    "first_package": "R3-0309",
+    "last_package": "R3-0309",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cinttypes",
+        "lines": [
+          12
+        ],
+        "source_packages": [
+          "R3-0309"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "esp_log.h",
+        "lines": [
+          11
+        ],
+        "source_packages": [
+          "R3-0309"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/reference_board_profile.hpp",
+        "lines": [
+          9
+        ],
+        "source_packages": [
+          "R3-0309"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/reference_board_profile.hpp",
+            "blob": "3ca27063713da332f25302277f29bcd1fe1fa043",
+            "first_package": "R3-0160",
+            "last_package": "R3-0160",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3ca27063713da332f25302277f29bcd1fe1fa043",
+            "eligible_after": "R3-0309",
+            "target_last_package": "R3-0160"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "qualification_core.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0309"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/qualification_core.hpp",
+            "blob": "b8022cb0693b21e72df990e90658c844902ca438",
+            "first_package": "R3-0308",
+            "last_package": "R3-0308",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b8022cb0693b21e72df990e90658c844902ca438",
+            "eligible_after": "R3-0309",
+            "target_last_package": "R3-0308"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "qualification_portable_headers.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0309"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/qualification_portable_headers.hpp",
+            "blob": "d679cb243deabde37b2a77774eb7c82bf8fc6392",
+            "first_package": "R3-0310",
+            "last_package": "R3-0310",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d679cb243deabde37b2a77774eb7c82bf8fc6392",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0310"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "qualification_sdk_abi.inc",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0309"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/qualification_sdk_abi.inc",
+            "blob": "82411187779d86d7aa122ccc4552aafcde1cb2cd",
+            "first_package": "R3-0311",
+            "last_package": "R3-0312",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "82411187779d86d7aa122ccc4552aafcde1cb2cd",
+            "eligible_after": "R3-0312",
+            "target_last_package": "R3-0312"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "qualification_sdk_abi_newlib.inc",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0309"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/qualification_sdk_abi_newlib.inc",
+            "blob": "a55b8092677e1d2760f243a233733c6af0030514",
+            "first_package": "R3-0313",
+            "last_package": "R3-0314",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a55b8092677e1d2760f243a233733c6af0030514",
+            "eligible_after": "R3-0314",
+            "target_last_package": "R3-0314"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "qualification_sdk_apis.inc",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0309"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/qualification_sdk_apis.inc",
+            "blob": "015050394e70d42ae27629d92f9e5adca7bd0271",
+            "first_package": "R3-0315",
+            "last_package": "R3-0315",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "015050394e70d42ae27629d92f9e5adca7bd0271",
+            "eligible_after": "R3-0315",
+            "target_last_package": "R3-0315"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "sdkconfig.h",
+        "lines": [
+          10
+        ],
+        "source_packages": [
+          "R3-0309"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/qualification_portable_headers.hpp",
+    "blob": "d679cb243deabde37b2a77774eb7c82bf8fc6392",
+    "first_package": "R3-0310",
+    "last_package": "R3-0310",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "applied_light_observation.hpp",
+        "lines": [
+          70
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/applied_light_observation.hpp",
+            "blob": "d838af0414d4629102a69ccf245cb059e3cfe75f",
+            "first_package": "R3-0255",
+            "last_package": "R3-0255",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d838af0414d4629102a69ccf245cb059e3cfe75f",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0255"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "audio_feature_consumer.hpp",
+        "lines": [
+          71
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/audio_feature_consumer.hpp",
+            "blob": "e5b045f2890a15ba34c4532df67fa06d63ca0ca7",
+            "first_package": "R3-0256",
+            "last_package": "R3-0256",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e5b045f2890a15ba34c4532df67fa06d63ca0ca7",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0256"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "audio_feature_mailbox.hpp",
+        "lines": [
+          72
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/audio_feature_mailbox.hpp",
+            "blob": "a76f7dce13f7910f9531d46151d7f0e1e70ea622",
+            "first_package": "R3-0257",
+            "last_package": "R3-0257",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a76f7dce13f7910f9531d46151d7f0e1e70ea622",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0257"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "audio_ingress.hpp",
+        "lines": [
+          73
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/audio_ingress.hpp",
+            "blob": "4f258bef73bf7c4b4ad142a1ed164fa6a2da9baf",
+            "first_package": "R3-0258",
+            "last_package": "R3-0260",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "4f258bef73bf7c4b4ad142a1ed164fa6a2da9baf",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0260"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "audio_start_grant.hpp",
+        "lines": [
+          74
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/audio_start_grant.hpp",
+            "blob": "2b1c979d9a8cd99b74a1a3405c280fae297f1d27",
+            "first_package": "R3-0261",
+            "last_package": "R3-0261",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "2b1c979d9a8cd99b74a1a3405c280fae297f1d27",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0261"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "basic_effect_wire.hpp",
+        "lines": [
+          75
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/basic_effect_wire.hpp",
+            "blob": "25a53a59f04332e1afe4b69d49eade59447bf709",
+            "first_package": "R3-0261",
+            "last_package": "R3-0261",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "25a53a59f04332e1afe4b69d49eade59447bf709",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0261"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "leased_output_port.hpp",
+        "lines": [
+          76
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/leased_output_port.hpp",
+            "blob": "2e2abdd4050f0fcbd172ed2ea55d6c67ccb06519",
+            "first_package": "R3-0262",
+            "last_package": "R3-0263",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "2e2abdd4050f0fcbd172ed2ea55d6c67ccb06519",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0263"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "ledger_light_commit.hpp",
+        "lines": [
+          77
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/ledger_light_commit.hpp",
+            "blob": "615b295424615dcc454f22de4ad8c050a7cb6984",
+            "first_package": "R3-0264",
+            "last_package": "R3-0264",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "615b295424615dcc454f22de4ad8c050a7cb6984",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0264"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "local_consent_authority.hpp",
+        "lines": [
+          78
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/local_consent_authority.hpp",
+            "blob": "125cb83b79a2c2d83129d2a51ff3f18eab5abff0",
+            "first_package": "R3-0265",
+            "last_package": "R3-0266",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "125cb83b79a2c2d83129d2a51ff3f18eab5abff0",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0266"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/audio_dsp/audio_levels.hpp",
+        "lines": [
+          8
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/audio_dsp/include/luma/audio_dsp/audio_levels.hpp",
+            "blob": "ddfaa446367616b91615344090d8c569fad9813b",
+            "first_package": "R3-0193",
+            "last_package": "R3-0193",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ddfaa446367616b91615344090d8c569fad9813b",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0193"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/audio_dsp/filter_candidate.hpp",
+        "lines": [
+          9
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/audio_dsp/include/luma/audio_dsp/filter_candidate.hpp",
+            "blob": "e0c4273b94816d00c6f6b29c34266cc61dc77b97",
+            "first_package": "R3-0193",
+            "last_package": "R3-0193",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e0c4273b94816d00c6f6b29c34266cc61dc77b97",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0193"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/audio_dsp/reference_fft.hpp",
+        "lines": [
+          10
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/audio_dsp/include/luma/audio_dsp/reference_fft.hpp",
+            "blob": "1fa5aa3f6e23e4bed92975936211312f14c46985",
+            "first_package": "R3-0194",
+            "last_package": "R3-0195",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1fa5aa3f6e23e4bed92975936211312f14c46985",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0195"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/audio_dsp/stream_window.hpp",
+        "lines": [
+          11
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/audio_dsp/include/luma/audio_dsp/stream_window.hpp",
+            "blob": "38cb6ea2a04f37e610c52be445fc0a870f82697d",
+            "first_package": "R3-0196",
+            "last_package": "R3-0196",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "38cb6ea2a04f37e610c52be445fc0a870f82697d",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0196"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/applied_light_report.hpp",
+        "lines": [
+          12
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/applied_light_report.hpp",
+            "blob": "deb925175bc24e84464645abba1d6e3285a36a2c",
+            "first_package": "R3-0150",
+            "last_package": "R3-0150",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "deb925175bc24e84464645abba1d6e3285a36a2c",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0150"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/audio_block.hpp",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/audio_block.hpp",
+            "blob": "aabefeea02534b70c2ddd6a25de24f8e37ee21b0",
+            "first_package": "R3-0150",
+            "last_package": "R3-0150",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "aabefeea02534b70c2ddd6a25de24f8e37ee21b0",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0150"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/bounded_queue.hpp",
+        "lines": [
+          14
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/bounded_queue.hpp",
+            "blob": "3277004d5ee90e8f8c9aa749b979e323b19b2d80",
+            "first_package": "R3-0151",
+            "last_package": "R3-0151",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3277004d5ee90e8f8c9aa749b979e323b19b2d80",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0151"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/checked_arithmetic.hpp",
+        "lines": [
+          15
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/checked_arithmetic.hpp",
+            "blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+            "first_package": "R3-0151",
+            "last_package": "R3-0151",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0151"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/compact_light_patch.hpp",
+        "lines": [
+          16
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/compact_light_patch.hpp",
+            "blob": "9a88e020d62f07be2fc7e1b2416cfdd27947aed3",
+            "first_package": "R3-0152",
+            "last_package": "R3-0152",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9a88e020d62f07be2fc7e1b2416cfdd27947aed3",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0152"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/control_stamp.hpp",
+        "lines": [
+          17
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/control_stamp.hpp",
+            "blob": "93064b47d911446b11615c55d887839c7a273c1d",
+            "first_package": "R3-0153",
+            "last_package": "R3-0153",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "93064b47d911446b11615c55d887839c7a273c1d",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0153"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/device_capabilities.hpp",
+        "lines": [
+          18
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/device_capabilities.hpp",
+            "blob": "7c412aec13173f49de12e57c7f9e77e151109042",
+            "first_package": "R3-0154",
+            "last_package": "R3-0154",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7c412aec13173f49de12e57c7f9e77e151109042",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0154"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/final_rgb8.hpp",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/final_rgb8.hpp",
+            "blob": "75fc5be62f945a590491de3ccc10d5e47aa3722a",
+            "first_package": "R3-0154",
+            "last_package": "R3-0154",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "75fc5be62f945a590491de3ccc10d5e47aa3722a",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0154"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/geometry.hpp",
+        "lines": [
+          20
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/geometry.hpp",
+            "blob": "9ead96c9fbafaf09bb4fdeac6f1aae0f7f7e3826",
+            "first_package": "R3-0155",
+            "last_package": "R3-0155",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9ead96c9fbafaf09bb4fdeac6f1aae0f7f7e3826",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0155"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/light_patch.hpp",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/light_patch.hpp",
+            "blob": "25c56c97228447fc5ecd94cc3ee320227dc87784",
+            "first_package": "R3-0156",
+            "last_package": "R3-0157",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "25c56c97228447fc5ecd94cc3ee320227dc87784",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0157"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/preset_catalog.hpp",
+        "lines": [
+          22
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/preset_catalog.hpp",
+            "blob": "dd8f6045f80961a9025436066531960976b69aa7",
+            "first_package": "R3-0158",
+            "last_package": "R3-0159",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "dd8f6045f80961a9025436066531960976b69aa7",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0159"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/preset_reference.hpp",
+        "lines": [
+          23
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/preset_reference.hpp",
+            "blob": "133bd3248dd4c636e03f8ad3cfde580dd29557fd",
+            "first_package": "R3-0160",
+            "last_package": "R3-0160",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "133bd3248dd4c636e03f8ad3cfde580dd29557fd",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0160"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/reference_board_profile.hpp",
+        "lines": [
+          24
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/reference_board_profile.hpp",
+            "blob": "3ca27063713da332f25302277f29bcd1fe1fa043",
+            "first_package": "R3-0160",
+            "last_package": "R3-0160",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3ca27063713da332f25302277f29bcd1fe1fa043",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0160"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/result.hpp",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/result.hpp",
+            "blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+            "first_package": "R3-0161",
+            "last_package": "R3-0161",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0161"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/scene_preset.hpp",
+        "lines": [
+          26
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+            "blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+            "first_package": "R3-0162",
+            "last_package": "R3-0163",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0163"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/storage_record.hpp",
+        "lines": [
+          27
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/storage_record.hpp",
+            "blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+            "first_package": "R3-0164",
+            "last_package": "R3-0164",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0164"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/tx_lease.hpp",
+        "lines": [
+          28
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/tx_lease.hpp",
+            "blob": "73b903fe2123da11c364241018ff8722a29b6291",
+            "first_package": "R3-0165",
+            "last_package": "R3-0165",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "73b903fe2123da11c364241018ff8722a29b6291",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0165"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/control/light_intent_owner.hpp",
+        "lines": [
+          29
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/control/include/luma/control/light_intent_owner.hpp",
+            "blob": "601df23c4fb8a6148ed1fbf60ec1fb0871b3b01c",
+            "first_package": "R3-0174",
+            "last_package": "R3-0175",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "601df23c4fb8a6148ed1fbf60ec1fb0871b3b01c",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0175"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/control/light_scene_owner.hpp",
+        "lines": [
+          30
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/control/include/luma/control/light_scene_owner.hpp",
+            "blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+            "first_package": "R3-0176",
+            "last_package": "R3-0178",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0178"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/domain/linear_color.hpp",
+        "lines": [
+          31
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/domain/include/luma/domain/linear_color.hpp",
+            "blob": "aea4661b664ed5b7e2815f460735429603368f7b",
+            "first_package": "R3-0166",
+            "last_package": "R3-0166",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "aea4661b664ed5b7e2815f460735429603368f7b",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0166"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/domain/palette.hpp",
+        "lines": [
+          32
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/domain/include/luma/domain/palette.hpp",
+            "blob": "156b856942e46106aff063272574aff037d31f22",
+            "first_package": "R3-0167",
+            "last_package": "R3-0167",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "156b856942e46106aff063272574aff037d31f22",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0167"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/domain/strip_mapping.hpp",
+        "lines": [
+          33
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/domain/include/luma/domain/strip_mapping.hpp",
+            "blob": "7e208cc8fe54f76fa51be3e3f62605f8c1110165",
+            "first_package": "R3-0168",
+            "last_package": "R3-0168",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7e208cc8fe54f76fa51be3e3f62605f8c1110165",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0168"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/effects/basic_effects.hpp",
+        "lines": [
+          34
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+            "blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+            "first_package": "R3-0179",
+            "last_package": "R3-0181",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0181"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/effects/registry.hpp",
+        "lines": [
+          35
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/effects/include/luma/effects/registry.hpp",
+            "blob": "58f3f15710c5deb72340c7ef9232d04f6ef5830f",
+            "first_package": "R3-0182",
+            "last_package": "R3-0182",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "58f3f15710c5deb72340c7ef9232d04f6ef5830f",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0182"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/install_intent.hpp",
+        "lines": [
+          36
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+            "blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+            "first_package": "R3-0231",
+            "last_package": "R3-0233",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0233"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/install_intent_record.hpp",
+        "lines": [
+          37
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent_record.hpp",
+            "blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+            "first_package": "R3-0234",
+            "last_package": "R3-0234",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0234"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/intent_journal.hpp",
+        "lines": [
+          38
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+            "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+            "first_package": "R3-0235",
+            "last_package": "R3-0239",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0239"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_admission.hpp",
+        "lines": [
+          39
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+            "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "first_package": "R3-0240",
+            "last_package": "R3-0242",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0242"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_handoff.hpp",
+        "lines": [
+          40
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_handoff.hpp",
+            "blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+            "first_package": "R3-0243",
+            "last_package": "R3-0245",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0245"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_install.hpp",
+        "lines": [
+          41
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+            "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+            "first_package": "R3-0246",
+            "last_package": "R3-0249",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0249"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/release_journal.hpp",
+        "lines": [
+          42
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/release_journal.hpp",
+            "blob": "6ce77ec2cf3e3ab635f3163c81729d346d8d19f9",
+            "first_package": "R3-0250",
+            "last_package": "R3-0250",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "6ce77ec2cf3e3ab635f3163c81729d346d8d19f9",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0250"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/retired_ready.hpp",
+        "lines": [
+          43
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+            "blob": "6a47d039886bacd2366e67068a5dbc945a4039a9",
+            "first_package": "R3-0251",
+            "last_package": "R3-0252",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "6a47d039886bacd2366e67068a5dbc945a4039a9",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0252"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/signed_ota_handoff.hpp",
+        "lines": [
+          44
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+            "blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+            "first_package": "R3-0253",
+            "last_package": "R3-0253",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0253"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_bootstrap.hpp",
+        "lines": [
+          45
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+            "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+            "first_package": "R3-0203",
+            "last_package": "R3-0208",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0208"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_light_discovery.hpp",
+        "lines": [
+          46
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/network/include/luma/network/mqtt_light_discovery.hpp",
+            "blob": "f673808105d49d69deed3690a1a225941bb73d9e",
+            "first_package": "R3-0209",
+            "last_package": "R3-0209",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f673808105d49d69deed3690a1a225941bb73d9e",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0209"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_light_state.hpp",
+        "lines": [
+          47
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/network/include/luma/network/mqtt_light_state.hpp",
+            "blob": "b2c305447628ac4185c47dabd5151ab6ca220d8c",
+            "first_package": "R3-0210",
+            "last_package": "R3-0210",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b2c305447628ac4185c47dabd5151ab6ca220d8c",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0210"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_preset_discovery.hpp",
+        "lines": [
+          48
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/network/include/luma/network/mqtt_preset_discovery.hpp",
+            "blob": "8b47fd6603cf066499b043b7c24e758eadcd0c58",
+            "first_package": "R3-0211",
+            "last_package": "R3-0211",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "8b47fd6603cf066499b043b7c24e758eadcd0c58",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0211"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_publication.hpp",
+        "lines": [
+          49
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/network/include/luma/network/mqtt_publication.hpp",
+            "blob": "db48ac6b060215f1016e2b9f721f5635cbfa50ee",
+            "first_package": "R3-0212",
+            "last_package": "R3-0213",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "db48ac6b060215f1016e2b9f721f5635cbfa50ee",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0213"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_topics.hpp",
+        "lines": [
+          50
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/network/include/luma/network/mqtt_topics.hpp",
+            "blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+            "first_package": "R3-0214",
+            "last_package": "R3-0215",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0215"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/platform/callback_fence.hpp",
+        "lines": [
+          51
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/platform/include/luma/platform/callback_fence.hpp",
+            "blob": "9dc30533365b8eb1a472cf1a8365e3133135569b",
+            "first_package": "R3-0197",
+            "last_package": "R3-0197",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9dc30533365b8eb1a472cf1a8365e3133135569b",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0197"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/platform/native_output_inbox.hpp",
+        "lines": [
+          52
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/platform/include/luma/platform/native_output_inbox.hpp",
+            "blob": "688afa7f3d25924128f2215eae47daaae647d73a",
+            "first_package": "R3-0198",
+            "last_package": "R3-0198",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "688afa7f3d25924128f2215eae47daaae647d73a",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0198"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/platform/output_wire_driver.hpp",
+        "lines": [
+          53
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/platform/include/luma/platform/output_wire_driver.hpp",
+            "blob": "d82572e41b68a64f5013e3f549ad29bb6bcb801e",
+            "first_package": "R3-0199",
+            "last_package": "R3-0200",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d82572e41b68a64f5013e3f549ad29bb6bcb801e",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0200"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/platform/ws2812_wire.hpp",
+        "lines": [
+          54
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/platform/include/luma/platform/ws2812_wire.hpp",
+            "blob": "eb2ed8634193f80658ce53b274d893f568bff0a7",
+            "first_package": "R3-0201",
+            "last_package": "R3-0202",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "eb2ed8634193f80658ce53b274d893f568bff0a7",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0202"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/render/audio_modulation.hpp",
+        "lines": [
+          55
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/render/include/luma/render/audio_modulation.hpp",
+            "blob": "4130b97f366a0899e80d6f3c181fb5431757cf2b",
+            "first_package": "R3-0183",
+            "last_package": "R3-0184",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "4130b97f366a0899e80d6f3c181fb5431757cf2b",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0184"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/render/frame_pacer.hpp",
+        "lines": [
+          56
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/render/include/luma/render/frame_pacer.hpp",
+            "blob": "031664c2159d430290e9837158f9b34c0db20644",
+            "first_package": "R3-0185",
+            "last_package": "R3-0185",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "031664c2159d430290e9837158f9b34c0db20644",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0185"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/render/frame_slot.hpp",
+        "lines": [
+          57
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/render/include/luma/render/frame_slot.hpp",
+            "blob": "13c7f423243981ac9e979f882508982e80fc7dcd",
+            "first_package": "R3-0186",
+            "last_package": "R3-0187",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "13c7f423243981ac9e979f882508982e80fc7dcd",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0187"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/render/output_coordinator.hpp",
+        "lines": [
+          58
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/render/include/luma/render/output_coordinator.hpp",
+            "blob": "4fa32396555be95a31ecec3fcb93c1ffe15be910",
+            "first_package": "R3-0188",
+            "last_package": "R3-0190",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "4fa32396555be95a31ecec3fcb93c1ffe15be910",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0190"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/render/power_governor.hpp",
+        "lines": [
+          59
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/render/include/luma/render/power_governor.hpp",
+            "blob": "ebc24022e66e216f0eecc9a24678f76ad5e87c59",
+            "first_package": "R3-0191",
+            "last_package": "R3-0192",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ebc24022e66e216f0eecc9a24678f76ad5e87c59",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0192"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/resources/exclusive_lease.hpp",
+        "lines": [
+          60
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/resources/include/luma/resources/exclusive_lease.hpp",
+            "blob": "7181a6a57a8d733bb3620199add8b42e6509725a",
+            "first_package": "R3-0169",
+            "last_package": "R3-0170",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7181a6a57a8d733bb3620199add8b42e6509725a",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0170"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/resources/fixed_byte_pool.hpp",
+        "lines": [
+          61
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/resources/include/luma/resources/fixed_byte_pool.hpp",
+            "blob": "07e01013ff7b663fdf9a8581c2d7cbb616a444c7",
+            "first_package": "R3-0171",
+            "last_package": "R3-0171",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "07e01013ff7b663fdf9a8581c2d7cbb616a444c7",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0171"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/resources/reservation_ledger.hpp",
+        "lines": [
+          62
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/resources/include/luma/resources/reservation_ledger.hpp",
+            "blob": "4dbb67748680ea42f738694c4dd0647fcadcd87e",
+            "first_package": "R3-0172",
+            "last_package": "R3-0173",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "4dbb67748680ea42f738694c4dd0647fcadcd87e",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0173"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/storage/history_checkpoint.hpp",
+        "lines": [
+          63
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/storage/include/luma/storage/history_checkpoint.hpp",
+            "blob": "5996623517e2987eada762d7bbadccbf1ba2389c",
+            "first_package": "R3-0216",
+            "last_package": "R3-0219",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5996623517e2987eada762d7bbadccbf1ba2389c",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0219"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/storage/history_floor.hpp",
+        "lines": [
+          64
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/storage/include/luma/storage/history_floor.hpp",
+            "blob": "0840c286dac570536d164411aa3fd987eeecf3a1",
+            "first_package": "R3-0220",
+            "last_package": "R3-0220",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "0840c286dac570536d164411aa3fd987eeecf3a1",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0220"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/storage/preset_history.hpp",
+        "lines": [
+          65
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/storage/include/luma/storage/preset_history.hpp",
+            "blob": "053f9dce2c0f26118f0a3c5710e07aeabb2d1d31",
+            "first_package": "R3-0221",
+            "last_package": "R3-0223",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "053f9dce2c0f26118f0a3c5710e07aeabb2d1d31",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0223"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/storage/preset_history_port.hpp",
+        "lines": [
+          66
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+            "blob": "ac4f367c67c879ec7583bb00907884e195439588",
+            "first_package": "R3-0224",
+            "last_package": "R3-0227",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ac4f367c67c879ec7583bb00907884e195439588",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0227"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/storage/preset_store.hpp",
+        "lines": [
+          67
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/storage/include/luma/storage/preset_store.hpp",
+            "blob": "37be70fdafdc9e16d62f4067c4d814a922f4228c",
+            "first_package": "R3-0228",
+            "last_package": "R3-0230",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "37be70fdafdc9e16d62f4067c4d814a922f4228c",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0230"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "maintenance_interlock.hpp",
+        "lines": [
+          79
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/maintenance_interlock.hpp",
+            "blob": "9391ddb9ecec4bb4eceab0b459897e1bde404116",
+            "first_package": "R3-0267",
+            "last_package": "R3-0269",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9391ddb9ecec4bb4eceab0b459897e1bde404116",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0269"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "mqtt_coherent_startup.hpp",
+        "lines": [
+          80
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/mqtt_coherent_startup.hpp",
+            "blob": "ed0b79d55a499934a3020298cbdbe21a044af713",
+            "first_package": "R3-0270",
+            "last_package": "R3-0273",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ed0b79d55a499934a3020298cbdbe21a044af713",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0273"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "mqtt_command_fragments.hpp",
+        "lines": [
+          81
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/mqtt_command_fragments.hpp",
+            "blob": "c26db42063777ea81b63c0e4d7c838284f0950da",
+            "first_package": "R3-0274",
+            "last_package": "R3-0274",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c26db42063777ea81b63c0e4d7c838284f0950da",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0274"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "mqtt_initial_publication.hpp",
+        "lines": [
+          82
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/mqtt_initial_publication.hpp",
+            "blob": "360191229d12cd8150377a0a4f48cfa3cf112173",
+            "first_package": "R3-0275",
+            "last_package": "R3-0276",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "360191229d12cd8150377a0a4f48cfa3cf112173",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0276"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "mqtt_light_fragments.hpp",
+        "lines": [
+          83
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/mqtt_light_fragments.hpp",
+            "blob": "b30432c3eeb7f2777c0d0a58f1cbda9a55c20395",
+            "first_package": "R3-0277",
+            "last_package": "R3-0279",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b30432c3eeb7f2777c0d0a58f1cbda9a55c20395",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0279"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "mqtt_light_ingress.hpp",
+        "lines": [
+          84
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/mqtt_light_ingress.hpp",
+            "blob": "5f320aa110f1540a517021f678b074d50935242d",
+            "first_package": "R3-0280",
+            "last_package": "R3-0282",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5f320aa110f1540a517021f678b074d50935242d",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0282"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "mqtt_native_receive.hpp",
+        "lines": [
+          85
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/mqtt_native_receive.hpp",
+            "blob": "2e5be47617208a1fbedaa81cac34ee44aa0ee480",
+            "first_package": "R3-0283",
+            "last_package": "R3-0286",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "2e5be47617208a1fbedaa81cac34ee44aa0ee480",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0286"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "mqtt_preset_ingress.hpp",
+        "lines": [
+          86
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/mqtt_preset_ingress.hpp",
+            "blob": "43e0a7f54d0a7559f382f55dc15bd455c42e65fc",
+            "first_package": "R3-0287",
+            "last_package": "R3-0287",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "43e0a7f54d0a7559f382f55dc15bd455c42e65fc",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0287"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "mqtt_preset_publication.hpp",
+        "lines": [
+          87
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/mqtt_preset_publication.hpp",
+            "blob": "8dce870cb19332aadb02e9706ff5e98c6c12b94f",
+            "first_package": "R3-0288",
+            "last_package": "R3-0289",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "8dce870cb19332aadb02e9706ff5e98c6c12b94f",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0289"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "mqtt_startup_commands.hpp",
+        "lines": [
+          88
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/mqtt_startup_commands.hpp",
+            "blob": "e5beb4da8c615960a863ee148a6a3f2d24864377",
+            "first_package": "R3-0290",
+            "last_package": "R3-0293",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e5beb4da8c615960a863ee148a6a3f2d24864377",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0293"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "output_owner.hpp",
+        "lines": [
+          89
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/output_owner.hpp",
+            "blob": "7dee4ea76437c570d1522b22371eeb55c6f32252",
+            "first_package": "R3-0294",
+            "last_package": "R3-0296",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7dee4ea76437c570d1522b22371eeb55c6f32252",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0296"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "owner_command_admission.hpp",
+        "lines": [
+          90
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/owner_command_admission.hpp",
+            "blob": "794ff1bc6ad29228620ed484ee2108b9d6fbf4df",
+            "first_package": "R3-0297",
+            "last_package": "R3-0299",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "794ff1bc6ad29228620ed484ee2108b9d6fbf4df",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0299"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "preset_catalog_access.hpp",
+        "lines": [
+          91
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/preset_catalog_access.hpp",
+            "blob": "5173a522cdab66ec713dce543156f12f78119772",
+            "first_package": "R3-0300",
+            "last_package": "R3-0304",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5173a522cdab66ec713dce543156f12f78119772",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0304"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "qualification_core.hpp",
+        "lines": [
+          92
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/qualification_core.hpp",
+            "blob": "b8022cb0693b21e72df990e90658c844902ca438",
+            "first_package": "R3-0308",
+            "last_package": "R3-0308",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b8022cb0693b21e72df990e90658c844902ca438",
+            "eligible_after": "R3-0310",
+            "target_last_package": "R3-0308"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "restartable_audio_port.hpp",
+        "lines": [
+          93
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/restartable_audio_port.hpp",
+            "blob": "92e224195526510aad8eab8161655b3db5386f38",
+            "first_package": "R3-0316",
+            "last_package": "R3-0316",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "92e224195526510aad8eab8161655b3db5386f38",
+            "eligible_after": "R3-0316",
+            "target_last_package": "R3-0316"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "runtime_control.hpp",
+        "lines": [
+          94
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/runtime_control.hpp",
+            "blob": "ac82ad2df6140feef81ba9405485d265dae95d53",
+            "first_package": "R3-0317",
+            "last_package": "R3-0321",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ac82ad2df6140feef81ba9405485d265dae95d53",
+            "eligible_after": "R3-0321",
+            "target_last_package": "R3-0321"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "runtime_root.hpp",
+        "lines": [
+          95
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/runtime_root.hpp",
+            "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+            "first_package": "R3-0322",
+            "last_package": "R3-0327",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+            "eligible_after": "R3-0327",
+            "target_last_package": "R3-0327"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "runtime_scheduler.hpp",
+        "lines": [
+          96
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/runtime_scheduler.hpp",
+            "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+            "first_package": "R3-0328",
+            "last_package": "R3-0331",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+            "eligible_after": "R3-0331",
+            "target_last_package": "R3-0331"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "scene_reference_commit.hpp",
+        "lines": [
+          97
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/scene_reference_commit.hpp",
+            "blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+            "first_package": "R3-0332",
+            "last_package": "R3-0332",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+            "eligible_after": "R3-0332",
+            "target_last_package": "R3-0332"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "scoped_request_admission.hpp",
+        "lines": [
+          98
+        ],
+        "source_packages": [
+          "R3-0310"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/scoped_request_admission.hpp",
+            "blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+            "first_package": "R3-0333",
+            "last_package": "R3-0334",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+            "eligible_after": "R3-0334",
+            "target_last_package": "R3-0334"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/qualification_sdk_abi.inc",
+    "blob": "82411187779d86d7aa122ccc4552aafcde1cb2cd",
+    "first_package": "R3-0311",
+    "last_package": "R3-0312",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "bit",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cerrno",
+        "lines": [
+          20
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "climits",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstddef",
+        "lines": [
+          22
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdint",
+        "lines": [
+          23
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          24
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdlib",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstring",
+        "lines": [
+          26
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "ctime",
+        "lines": [
+          27
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "picolibc.h",
+        "lines": [
+          18
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "sdkconfig.h",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "sys/types.h",
+        "lines": [
+          28
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "type_traits",
+        "lines": [
+          29
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "utility",
+        "lines": [
+          30
+        ],
+        "source_packages": [
+          "R3-0311"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/qualification_sdk_abi_newlib.inc",
+    "blob": "a55b8092677e1d2760f243a233733c6af0030514",
+    "first_package": "R3-0313",
+    "last_package": "R3-0314",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "bit",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cerrno",
+        "lines": [
+          20
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "climits",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstddef",
+        "lines": [
+          22
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdint",
+        "lines": [
+          23
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          24
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdlib",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstring",
+        "lines": [
+          26
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "ctime",
+        "lines": [
+          27
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "newlib.h",
+        "lines": [
+          18
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "sdkconfig.h",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "sys/types.h",
+        "lines": [
+          28
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "type_traits",
+        "lines": [
+          29
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "utility",
+        "lines": [
+          30
+        ],
+        "source_packages": [
+          "R3-0313"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/qualification_sdk_apis.inc",
+    "blob": "015050394e70d42ae27629d92f9e5adca7bd0271",
+    "first_package": "R3-0315",
+    "last_package": "R3-0315",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstddef",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-0315"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdint",
+        "lines": [
+          20
+        ],
+        "source_packages": [
+          "R3-0315"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "driver/i2s_common.h",
+        "lines": [
+          16
+        ],
+        "source_packages": [
+          "R3-0315"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "driver/i2s_std.h",
+        "lines": [
+          17
+        ],
+        "source_packages": [
+          "R3-0315"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "driver/rmt_common.h",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0315"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "driver/rmt_encoder.h",
+        "lines": [
+          15
+        ],
+        "source_packages": [
+          "R3-0315"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "driver/rmt_tx.h",
+        "lines": [
+          14
+        ],
+        "source_packages": [
+          "R3-0315"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "sdkconfig.h",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0315"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "soc/soc_caps.h",
+        "lines": [
+          12
+        ],
+        "source_packages": [
+          "R3-0315"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "type_traits",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-0315"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/restartable_audio_port.hpp",
+    "blob": "92e224195526510aad8eab8161655b3db5386f38",
+    "first_package": "R3-0316",
+    "last_package": "R3-0316",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "audio_ingress.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0316"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/audio_ingress.hpp",
+            "blob": "4f258bef73bf7c4b4ad142a1ed164fa6a2da9baf",
+            "first_package": "R3-0258",
+            "last_package": "R3-0260",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "4f258bef73bf7c4b4ad142a1ed164fa6a2da9baf",
+            "eligible_after": "R3-0316",
+            "target_last_package": "R3-0260"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "optional",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0316"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/runtime_control.hpp",
+    "blob": "ac82ad2df6140feef81ba9405485d265dae95d53",
+    "first_package": "R3-0317",
+    "last_package": "R3-0321",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "ledger_light_commit.hpp",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0317"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/ledger_light_commit.hpp",
+            "blob": "615b295424615dcc454f22de4ad8c050a7cb6984",
+            "first_package": "R3-0264",
+            "last_package": "R3-0264",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "615b295424615dcc454f22de4ad8c050a7cb6984",
+            "eligible_after": "R3-0317",
+            "target_last_package": "R3-0264"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "local_consent_authority.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0317"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/local_consent_authority.hpp",
+            "blob": "125cb83b79a2c2d83129d2a51ff3f18eab5abff0",
+            "first_package": "R3-0265",
+            "last_package": "R3-0266",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "125cb83b79a2c2d83129d2a51ff3f18eab5abff0",
+            "eligible_after": "R3-0317",
+            "target_last_package": "R3-0266"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/control/light_scene_owner.hpp",
+        "lines": [
+          8
+        ],
+        "source_packages": [
+          "R3-0317"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/control/include/luma/control/light_scene_owner.hpp",
+            "blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+            "first_package": "R3-0176",
+            "last_package": "R3-0178",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+            "eligible_after": "R3-0317",
+            "target_last_package": "R3-0178"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "runtime_scheduler.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0317"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/runtime_scheduler.hpp",
+            "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+            "first_package": "R3-0328",
+            "last_package": "R3-0331",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+            "eligible_after": "R3-0331",
+            "target_last_package": "R3-0331"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "scene_reference_commit.hpp",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0317"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/scene_reference_commit.hpp",
+            "blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+            "first_package": "R3-0332",
+            "last_package": "R3-0332",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+            "eligible_after": "R3-0332",
+            "target_last_package": "R3-0332"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "scoped_request_admission.hpp",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0317"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/scoped_request_admission.hpp",
+            "blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+            "first_package": "R3-0333",
+            "last_package": "R3-0334",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1ca5528f6ba7144c5941e01d4fea61b211bfef9f",
+            "eligible_after": "R3-0334",
+            "target_last_package": "R3-0334"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/runtime_root.hpp",
+    "blob": "849e029c4945f9eecfc3b591f61b6496e6f06da7",
+    "first_package": "R3-0322",
+    "last_package": "R3-0327",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "applied_light_observation.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0322"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/applied_light_observation.hpp",
+            "blob": "d838af0414d4629102a69ccf245cb059e3cfe75f",
+            "first_package": "R3-0255",
+            "last_package": "R3-0255",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d838af0414d4629102a69ccf245cb059e3cfe75f",
+            "eligible_after": "R3-0322",
+            "target_last_package": "R3-0255"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "audio_feature_consumer.hpp",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0322"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/audio_feature_consumer.hpp",
+            "blob": "e5b045f2890a15ba34c4532df67fa06d63ca0ca7",
+            "first_package": "R3-0256",
+            "last_package": "R3-0256",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e5b045f2890a15ba34c4532df67fa06d63ca0ca7",
+            "eligible_after": "R3-0322",
+            "target_last_package": "R3-0256"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/scene_preset.hpp",
+        "lines": [
+          8
+        ],
+        "source_packages": [
+          "R3-0322"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/scene_preset.hpp",
+            "blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+            "first_package": "R3-0162",
+            "last_package": "R3-0163",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b57a75956f21bdd214d2d0410980b4a3ba54593e",
+            "eligible_after": "R3-0322",
+            "target_last_package": "R3-0163"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/effects/basic_effects.hpp",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0322"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+            "blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+            "first_package": "R3-0179",
+            "last_package": "R3-0181",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+            "eligible_after": "R3-0322",
+            "target_last_package": "R3-0181"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "memory",
+        "lines": [
+          9
+        ],
+        "source_packages": [
+          "R3-0322"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "new",
+        "lines": [
+          10
+        ],
+        "source_packages": [
+          "R3-0322"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "restartable_audio_port.hpp",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0322"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/restartable_audio_port.hpp",
+            "blob": "92e224195526510aad8eab8161655b3db5386f38",
+            "first_package": "R3-0316",
+            "last_package": "R3-0316",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "92e224195526510aad8eab8161655b3db5386f38",
+            "eligible_after": "R3-0322",
+            "target_last_package": "R3-0316"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "runtime_control.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0322"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/runtime_control.hpp",
+            "blob": "ac82ad2df6140feef81ba9405485d265dae95d53",
+            "first_package": "R3-0317",
+            "last_package": "R3-0321",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ac82ad2df6140feef81ba9405485d265dae95d53",
+            "eligible_after": "R3-0322",
+            "target_last_package": "R3-0321"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/runtime_scheduler.hpp",
+    "blob": "094f5b9e60b3ed1db2343cc9e8cb371a07edcb8d",
+    "first_package": "R3-0328",
+    "last_package": "R3-0331",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "atomic",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0328"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "audio_start_grant.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0328"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/audio_start_grant.hpp",
+            "blob": "2b1c979d9a8cd99b74a1a3405c280fae297f1d27",
+            "first_package": "R3-0261",
+            "last_package": "R3-0261",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "2b1c979d9a8cd99b74a1a3405c280fae297f1d27",
+            "eligible_after": "R3-0328",
+            "target_last_package": "R3-0261"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "leased_output_port.hpp",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0328"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/leased_output_port.hpp",
+            "blob": "2e2abdd4050f0fcbd172ed2ea55d6c67ccb06519",
+            "first_package": "R3-0262",
+            "last_package": "R3-0263",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "2e2abdd4050f0fcbd172ed2ea55d6c67ccb06519",
+            "eligible_after": "R3-0328",
+            "target_last_package": "R3-0263"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "limits",
+        "lines": [
+          8
+        ],
+        "source_packages": [
+          "R3-0328"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/checked_arithmetic.hpp",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0328"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/checked_arithmetic.hpp",
+            "blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+            "first_package": "R3-0151",
+            "last_package": "R3-0151",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+            "eligible_after": "R3-0328",
+            "target_last_package": "R3-0151"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "output_owner.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0328"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/output_owner.hpp",
+            "blob": "7dee4ea76437c570d1522b22371eeb55c6f32252",
+            "first_package": "R3-0294",
+            "last_package": "R3-0296",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7dee4ea76437c570d1522b22371eeb55c6f32252",
+            "eligible_after": "R3-0328",
+            "target_last_package": "R3-0296"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/main/scene_reference_commit.hpp",
+    "blob": "f385b1405cf571d1e7ae2ba4ce3b29bca1778cc8",
+    "first_package": "R3-0332",
+    "last_package": "R3-0332",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/control/light_scene_owner.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0332"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/control/include/luma/control/light_scene_owner.hpp",
+            "blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+            "first_package": "R3-0176",
+            "last_package": "R3-0178",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+            "eligible_after": "R3-0332",
+            "target_last_package": "R3-0178"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "owner_command_admission.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0332"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/main/owner_command_admission.hpp",
+            "blob": "794ff1bc6ad29228620ed484ee2108b9d6fbf4df",
+            "first_package": "R3-0297",
+            "last_package": "R3-0299",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "794ff1bc6ad29228620ed484ee2108b9d6fbf4df",
+            "eligible_after": "R3-0332",
+            "target_last_package": "R3-0299"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,939 @@
+[
+  {
+    "ref": "validation",
+    "path": "tests/unit/light_scene_owner_test.cpp",
+    "blob": "42d4770f1633c25840b48f98b17422796d94ef8a",
+    "first_package": "R3-0740",
+    "last_package": "R3-0741",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/light_scene_owner_test.cpp",
+        "blob": "42d4770f1633c25840b48f98b17422796d94ef8a",
+        "first_package": "R3-0740",
+        "last_package": "R3-0741",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0741"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0740"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/control/light_scene_owner.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0740"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/control/include/luma/control/light_scene_owner.hpp",
+            "blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+            "first_package": "R3-0176",
+            "last_package": "R3-0178",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a7a4438ead82863593b2eddddde9b62838012cb7",
+            "eligible_after": "R3-0740",
+            "target_last_package": "R3-0178"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "type_traits",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0740"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/mqtt_bootstrap_test.cpp",
+    "blob": "d4b0b16646c35c5831dd4a770727a2b73dd30db5",
+    "first_package": "R3-1341",
+    "last_package": "R3-1344",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/mqtt_bootstrap_test.cpp",
+        "blob": "b0794cdb035e377ab487394c3b9c2ff493dadd01",
+        "first_package": "R3-0742",
+        "last_package": "R3-0745",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-1344"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-1341"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_bootstrap.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1341"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+            "blob": "79ce0d5ace16e03d35d3b456f511ff4f69c6c7d2",
+            "first_package": "R3-1287",
+            "last_package": "R3-1292",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "79ce0d5ace16e03d35d3b456f511ff4f69c6c7d2",
+            "eligible_after": "R3-1341",
+            "target_last_package": "R3-1292"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/mqtt_publication_test.cpp",
+    "blob": "fe55c5ffa171fafd4095ecf3c8aa026b8d7c7063",
+    "first_package": "R3-0746",
+    "last_package": "R3-0747",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/mqtt_publication_test.cpp",
+        "blob": "fe55c5ffa171fafd4095ecf3c8aa026b8d7c7063",
+        "first_package": "R3-0746",
+        "last_package": "R3-0747",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0747"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0746"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdlib",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0746"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstring",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0746"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_publication.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0746"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/network/include/luma/network/mqtt_publication.hpp",
+            "blob": "4db243e0883f7364a94c1ab9f01aa06542ca2396",
+            "first_package": "R3-1293",
+            "last_package": "R3-1294",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "4db243e0883f7364a94c1ab9f01aa06542ca2396",
+            "eligible_after": "R3-1294",
+            "target_last_package": "R3-1294"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/mqtt_topics_test.cpp",
+    "blob": "d39fff0cf6052adbdf4ee5eb4681ea1d7c80ee95",
+    "first_package": "R3-0748",
+    "last_package": "R3-0749",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/mqtt_topics_test.cpp",
+        "blob": "d39fff0cf6052adbdf4ee5eb4681ea1d7c80ee95",
+        "first_package": "R3-0748",
+        "last_package": "R3-0749",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0749"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0748"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_topics.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0748"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/network/include/luma/network/mqtt_topics.hpp",
+            "blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+            "first_package": "R3-0214",
+            "last_package": "R3-0215",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+            "eligible_after": "R3-0748",
+            "target_last_package": "R3-0215"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/native_output_inbox_test.cpp",
+    "blob": "0f63cbd2a835afa5ff19d5519cc4efbdebe912ef",
+    "first_package": "R3-0750",
+    "last_package": "R3-0751",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/native_output_inbox_test.cpp",
+        "blob": "0f63cbd2a835afa5ff19d5519cc4efbdebe912ef",
+        "first_package": "R3-0750",
+        "last_package": "R3-0751",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0751"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0750"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/platform/native_output_inbox.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0750"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/platform/include/luma/platform/native_output_inbox.hpp",
+            "blob": "688afa7f3d25924128f2215eae47daaae647d73a",
+            "first_package": "R3-0198",
+            "last_package": "R3-0198",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "688afa7f3d25924128f2215eae47daaae647d73a",
+            "eligible_after": "R3-0750",
+            "target_last_package": "R3-0198"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/platform/output_wire_driver.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0750"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/platform/include/luma/platform/output_wire_driver.hpp",
+            "blob": "d82572e41b68a64f5013e3f549ad29bb6bcb801e",
+            "first_package": "R3-0199",
+            "last_package": "R3-0200",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d82572e41b68a64f5013e3f549ad29bb6bcb801e",
+            "eligible_after": "R3-0750",
+            "target_last_package": "R3-0200"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "thread",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0750"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "type_traits",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0750"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/ota_admission_test.cpp",
+    "blob": "2c196d4e13c336c82c72427c9152d226ac0d3422",
+    "first_package": "R3-0752",
+    "last_package": "R3-0753",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/ota_admission_test.cpp",
+        "blob": "2c196d4e13c336c82c72427c9152d226ac0d3422",
+        "first_package": "R3-0752",
+        "last_package": "R3-0753",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0753"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0752"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_admission.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0752"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+            "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "first_package": "R3-0240",
+            "last_package": "R3-0242",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "eligible_after": "R3-0752",
+            "target_last_package": "R3-0242"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/ota_handoff_fixture.hpp",
+    "blob": "0333938227d0e4fc6aa93592ad65efd4dac7c105",
+    "first_package": "R3-0754",
+    "last_package": "R3-0755",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/ota_handoff_fixture.hpp",
+        "blob": "0333938227d0e4fc6aa93592ad65efd4dac7c105",
+        "first_package": "R3-0754",
+        "last_package": "R3-0755",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0755"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0754"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_handoff.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0754"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_handoff.hpp",
+            "blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+            "first_package": "R3-0243",
+            "last_package": "R3-0245",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+            "eligible_after": "R3-0754",
+            "target_last_package": "R3-0245"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/storage/history_floor.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0754"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/storage/include/luma/storage/history_floor.hpp",
+            "blob": "0840c286dac570536d164411aa3fd987eeecf3a1",
+            "first_package": "R3-0220",
+            "last_package": "R3-0220",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "0840c286dac570536d164411aa3fd987eeecf3a1",
+            "eligible_after": "R3-0754",
+            "target_last_package": "R3-0220"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/ota_handoff_test.cpp",
+    "blob": "53ef1ff7c26258e8cd46708b8873f1b9e8eb16d5",
+    "first_package": "R3-0756",
+    "last_package": "R3-0757",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/ota_handoff_test.cpp",
+        "blob": "53ef1ff7c26258e8cd46708b8873f1b9e8eb16d5",
+        "first_package": "R3-0756",
+        "last_package": "R3-0757",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0757"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "ota_handoff_fixture.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0756"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "tests/unit/ota_handoff_fixture.hpp",
+            "blob": "0333938227d0e4fc6aa93592ad65efd4dac7c105",
+            "first_package": "R3-0754",
+            "last_package": "R3-0755",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "0333938227d0e4fc6aa93592ad65efd4dac7c105",
+            "eligible_after": "R3-0756",
+            "target_last_package": "R3-0755"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/ota_install_handoff_fixture.hpp",
+    "blob": "f5dc18e4068303ab4010f577561f643f1134122b",
+    "first_package": "R3-0758",
+    "last_package": "R3-0758",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/ota_install_handoff_fixture.hpp",
+        "blob": "f5dc18e4068303ab4010f577561f643f1134122b",
+        "first_package": "R3-0758",
+        "last_package": "R3-0758",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0758"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_install.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0758"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+            "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+            "first_package": "R3-0246",
+            "last_package": "R3-0249",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+            "eligible_after": "R3-0758",
+            "target_last_package": "R3-0249"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "signed_ota_handoff_fixture.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0758"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "tests/unit/signed_ota_handoff_fixture.hpp",
+            "blob": "f539db62f5c390396bc85693add66fff589a55cc",
+            "first_package": "R3-0803",
+            "last_package": "R3-0803",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f539db62f5c390396bc85693add66fff589a55cc",
+            "eligible_after": "R3-0803",
+            "target_last_package": "R3-0803"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/ota_install_handoff_test.cpp",
+    "blob": "e0b67e14df917349977b6b0d862d4029b56257ad",
+    "first_package": "R3-0759",
+    "last_package": "R3-0759",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/ota_install_handoff_test.cpp",
+        "blob": "e0b67e14df917349977b6b0d862d4029b56257ad",
+        "first_package": "R3-0759",
+        "last_package": "R3-0759",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0759"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "ota_install_handoff_fixture.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0759"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "tests/unit/ota_install_handoff_fixture.hpp",
+            "blob": "f5dc18e4068303ab4010f577561f643f1134122b",
+            "first_package": "R3-0758",
+            "last_package": "R3-0758",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f5dc18e4068303ab4010f577561f643f1134122b",
+            "eligible_after": "R3-0759",
+            "target_last_package": "R3-0758"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "unbound_install_fixture.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0759"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "tests/unit/unbound_install_fixture.hpp",
+            "blob": "e31ff1b33693972ba10c18e1ac7d6f01db08b262",
+            "first_package": "R3-0877",
+            "last_package": "R3-0877",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e31ff1b33693972ba10c18e1ac7d6f01db08b262",
+            "eligible_after": "R3-0877",
+            "target_last_package": "R3-0877"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/ota_install_test.cpp",
+    "blob": "f956716f0d0381922b005623605ff1dfa2b6ff06",
+    "first_package": "R3-0760",
+    "last_package": "R3-0762",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/ota_install_test.cpp",
+        "blob": "f956716f0d0381922b005623605ff1dfa2b6ff06",
+        "first_package": "R3-0760",
+        "last_package": "R3-0762",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0762"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0760"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_install.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0760"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+            "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+            "first_package": "R3-0246",
+            "last_package": "R3-0249",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+            "eligible_after": "R3-0760",
+            "target_last_package": "R3-0249"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "unbound_install_fixture.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0760"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "tests/unit/unbound_install_fixture.hpp",
+            "blob": "e31ff1b33693972ba10c18e1ac7d6f01db08b262",
+            "first_package": "R3-0877",
+            "last_package": "R3-0877",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e31ff1b33693972ba10c18e1ac7d6f01db08b262",
+            "eligible_after": "R3-0877",
+            "target_last_package": "R3-0877"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/ota_intent_test.cpp",
+    "blob": "98d8c04e7a7bcd6b68569809a318de8ded636c79",
+    "first_package": "R3-0763",
+    "last_package": "R3-0764",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/ota_intent_test.cpp",
+        "blob": "98d8c04e7a7bcd6b68569809a318de8ded636c79",
+        "first_package": "R3-0763",
+        "last_package": "R3-0764",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0764"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/install_intent.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0763"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+            "blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+            "first_package": "R3-0231",
+            "last_package": "R3-0233",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+            "eligible_after": "R3-0763",
+            "target_last_package": "R3-0233"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "ota_install_handoff_fixture.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0763"
+        ],
+        "resolution": "RELATIVE",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "tests/unit/ota_install_handoff_fixture.hpp",
+            "blob": "f5dc18e4068303ab4010f577561f643f1134122b",
+            "first_package": "R3-0758",
+            "last_package": "R3-0758",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f5dc18e4068303ab4010f577561f643f1134122b",
+            "eligible_after": "R3-0763",
+            "target_last_package": "R3-0758"
+          }
+        ]
+      }
+    ]
+  }
+]

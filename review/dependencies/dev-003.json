@@ -1,0 +1,1015 @@
+[
+  {
+    "ref": "dev",
+    "path": "docs/adr/0022-selected-boot-reconciliation.md",
+    "blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+    "first_package": "R3-0119",
+    "last_package": "R3-0119",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0119"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0119",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0017",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0119"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+            "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "first_package": "R3-0114",
+            "last_package": "R3-0114",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "eligible_after": "R3-0119",
+            "target_last_package": "R3-0114"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0021",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0119"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0021-bounded-inactive-slot-installer.md",
+            "blob": "1eab093f636844d37e5dbdcf53d19769c18d99f1",
+            "first_package": "R3-0118",
+            "last_package": "R3-0118",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1eab093f636844d37e5dbdcf53d19769c18d99f1",
+            "eligible_after": "R3-0119",
+            "target_last_package": "R3-0118"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0023",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-0119"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0023-durable-original-install-intent.md",
+            "blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+            "first_package": "R3-0120",
+            "last_package": "R3-0120",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+            "eligible_after": "R3-0120",
+            "target_last_package": "R3-0120"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          15
+        ],
+        "source_packages": [
+          "R3-0119"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "0023-durable-original-install-intent.md",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-0119"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0023-durable-original-install-intent.md",
+            "blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+            "first_package": "R3-0120",
+            "last_package": "R3-0120",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+            "eligible_after": "R3-0120",
+            "target_last_package": "R3-0120"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-064",
+        "lines": [
+          3,
+          15
+        ],
+        "source_packages": [
+          "R3-0119"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0023-durable-original-install-intent.md",
+    "blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+    "first_package": "R3-0120",
+    "last_package": "R3-0120",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0120"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0120",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0017",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0120"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+            "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "first_package": "R3-0114",
+            "last_package": "R3-0114",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "eligible_after": "R3-0120",
+            "target_last_package": "R3-0114"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0022",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0120"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0022-selected-boot-reconciliation.md",
+            "blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+            "first_package": "R3-0119",
+            "last_package": "R3-0119",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+            "eligible_after": "R3-0120",
+            "target_last_package": "R3-0119"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          17
+        ],
+        "source_packages": [
+          "R3-0120"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-065",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-0120"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0024-retired-ready-observation.md",
+    "blob": "e9ede6e9d9fd06633b70c3dd95e85251f3c2b144",
+    "first_package": "R3-0120",
+    "last_package": "R3-0120",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0120"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-066",
+        "lines": [
+          3,
+          13
+        ],
+        "source_packages": [
+          "R3-0120"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0025-rotating-intent-journal.md",
+    "blob": "d3183ec32df5898fff84dd774c3702a938097bd8",
+    "first_package": "R3-0121",
+    "last_package": "R3-0121",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0023",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0121"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0023-durable-original-install-intent.md",
+            "blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+            "first_package": "R3-0120",
+            "last_package": "R3-0120",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+            "eligible_after": "R3-0121",
+            "target_last_package": "R3-0120"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0024",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0121"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0024-retired-ready-observation.md",
+            "blob": "e9ede6e9d9fd06633b70c3dd95e85251f3c2b144",
+            "first_package": "R3-0120",
+            "last_package": "R3-0120",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e9ede6e9d9fd06633b70c3dd95e85251f3c2b144",
+            "eligible_after": "R3-0121",
+            "target_last_package": "R3-0120"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-067",
+        "lines": [
+          3,
+          11,
+          15
+        ],
+        "source_packages": [
+          "R3-0121"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0026-forward-catalog-continuity.md",
+    "blob": "4d8da137983d4061f5bd74bd5683b51bccbbbb2c",
+    "first_package": "R3-0121",
+    "last_package": "R3-0121",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0025",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0121"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0025-rotating-intent-journal.md",
+            "blob": "d3183ec32df5898fff84dd774c3702a938097bd8",
+            "first_package": "R3-0121",
+            "last_package": "R3-0121",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d3183ec32df5898fff84dd774c3702a938097bd8",
+            "eligible_after": "R3-0121",
+            "target_last_package": "R3-0121"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          17
+        ],
+        "source_packages": [
+          "R3-0121"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-068",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-0121"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0027-committed-catalog-owner-continuity.md",
+    "blob": "a329e1e86930186c4d459bf1ba1e13b4a5982511",
+    "first_package": "R3-0121",
+    "last_package": "R3-0121",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0026",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0121"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0026-forward-catalog-continuity.md",
+            "blob": "4d8da137983d4061f5bd74bd5683b51bccbbbb2c",
+            "first_package": "R3-0121",
+            "last_package": "R3-0121",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "4d8da137983d4061f5bd74bd5683b51bccbbbb2c",
+            "eligible_after": "R3-0121",
+            "target_last_package": "R3-0121"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-069",
+        "lines": [
+          3,
+          15
+        ],
+        "source_packages": [
+          "R3-0121"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0028-bounded-catalog-checkpoint.md",
+    "blob": "98a13b9187fe59c9ca2ee1d9a529f488ef9fd363",
+    "first_package": "R3-0122",
+    "last_package": "R3-0122",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0026",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0122"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0026-forward-catalog-continuity.md",
+            "blob": "4d8da137983d4061f5bd74bd5683b51bccbbbb2c",
+            "first_package": "R3-0121",
+            "last_package": "R3-0121",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "4d8da137983d4061f5bd74bd5683b51bccbbbb2c",
+            "eligible_after": "R3-0122",
+            "target_last_package": "R3-0121"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0027",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0122"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0027-committed-catalog-owner-continuity.md",
+            "blob": "a329e1e86930186c4d459bf1ba1e13b4a5982511",
+            "first_package": "R3-0121",
+            "last_package": "R3-0121",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a329e1e86930186c4d459bf1ba1e13b4a5982511",
+            "eligible_after": "R3-0122",
+            "target_last_package": "R3-0121"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          17
+        ],
+        "source_packages": [
+          "R3-0122"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-070",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-0122"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0029-checkpoint-scope-rotation.md",
+    "blob": "ea0c2b488bbe72ec9e1cc3ba644c157f0a2c833f",
+    "first_package": "R3-0122",
+    "last_package": "R3-0122",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0028",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0122"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0028-bounded-catalog-checkpoint.md",
+            "blob": "98a13b9187fe59c9ca2ee1d9a529f488ef9fd363",
+            "first_package": "R3-0122",
+            "last_package": "R3-0122",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "98a13b9187fe59c9ca2ee1d9a529f488ef9fd363",
+            "eligible_after": "R3-0122",
+            "target_last_package": "R3-0122"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-071",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-0122"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0030-group-run-effect-rendering.md",
+    "blob": "fcda246920fbd7b1302fe56434c3ea6e45114ae8",
+    "first_package": "R3-0123",
+    "last_package": "R3-0123",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-072",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0123"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0031-native-qualification-project.md",
+    "blob": "7593bf44f4fc42981edc8974ca0fe355f8f0a436",
+    "first_package": "R3-0123",
+    "last_package": "R3-0123",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0003",
+        "lines": [
+          15
+        ],
+        "source_packages": [
+          "R3-0123"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0003-sdk6-toolchain-qualification.md",
+            "blob": "136d434c3a3a19c58a56f949288c2153284443ed",
+            "first_package": "R3-0105",
+            "last_package": "R3-0105",
+            "role": "PREFERRED_CANDIDATE"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "136d434c3a3a19c58a56f949288c2153284443ed",
+            "eligible_after": "R3-0123",
+            "target_last_package": "R3-0105"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-073",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0123"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP02",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0123"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0032-qualification-output-evidence.md",
+    "blob": "42b8453301519136ec4979192214c9d109376560",
+    "first_package": "R3-0124",
+    "last_package": "R3-0124",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0031",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0124"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0031-native-qualification-project.md",
+            "blob": "7593bf44f4fc42981edc8974ca0fe355f8f0a436",
+            "first_package": "R3-0123",
+            "last_package": "R3-0123",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7593bf44f4fc42981edc8974ca0fe355f8f0a436",
+            "eligible_after": "R3-0124",
+            "target_last_package": "R3-0123"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-074",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-0124"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP02",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0124"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0033-tagged-catalog-reference-bridge.md",
+    "blob": "291b9c121d63b9e49fedef3365497a959b2a03a0",
+    "first_package": "R3-0124",
+    "last_package": "R3-0124",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0011",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0124"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0011-authorized-preset-catalog-access.md",
+            "blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+            "first_package": "R3-0110",
+            "last_package": "R3-0110",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+            "eligible_after": "R3-0124",
+            "target_last_package": "R3-0110"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0012",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0124"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0012-owned-preset-reference.md",
+            "blob": "9e79375e3607267f63e037919234c1bb53e510cc",
+            "first_package": "R3-0110",
+            "last_package": "R3-0110",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9e79375e3607267f63e037919234c1bb53e510cc",
+            "eligible_after": "R3-0124",
+            "target_last_package": "R3-0110"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0013",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0124"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0013-aligned-compact-command-storage.md",
+            "blob": "770e421f58c18e0831385570359722cf4e9a7148",
+            "first_package": "R3-0111",
+            "last_package": "R3-0111",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "770e421f58c18e0831385570359722cf4e9a7148",
+            "eligible_after": "R3-0124",
+            "target_last_package": "R3-0111"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-075",
+        "lines": [
+          3,
+          19
+        ],
+        "source_packages": [
+          "R3-0124"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_initial_publication_mutants.py",
+    "blob": "0ada9dbf44648d1cb1e82a05c6efe9a84fed222c",
+    "first_package": "R3-0832",
+    "last_package": "R3-0832",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_initial_publication_mutants.py",
+        "blob": "0ada9dbf44648d1cb1e82a05c6efe9a84fed222c",
+        "first_package": "R3-0832",
+        "last_package": "R3-0832",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0832"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_light_fragments_mutants.py",
+    "blob": "d997a04207bf7fd05f4c9832b519979c68dcdb16",
+    "first_package": "R3-1350",
+    "last_package": "R3-1350",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_light_fragments_mutants.py",
+        "blob": "b941dc6e9b98fcb04f50ba7615c479ca3cc43912",
+        "first_package": "R3-0833",
+        "last_package": "R3-0833",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-1350"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_light_ingress_mutants.py",
+    "blob": "d4d49e34b8674c4b5afd84bf7ace3fb16d1970cf",
+    "first_package": "R3-0834",
+    "last_package": "R3-0834",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_light_ingress_mutants.py",
+        "blob": "d4d49e34b8674c4b5afd84bf7ace3fb16d1970cf",
+        "first_package": "R3-0834",
+        "last_package": "R3-0834",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0834"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_message_deadline_mutants.py",
+    "blob": "3f67f0e89d74961a2512eab88a7ee503ac73d736",
+    "first_package": "R3-0835",
+    "last_package": "R3-0835",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_message_deadline_mutants.py",
+        "blob": "3f67f0e89d74961a2512eab88a7ee503ac73d736",
+        "first_package": "R3-0835",
+        "last_package": "R3-0835",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0835"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_preset_discovery_mutants.py",
+    "blob": "ec53642895b786e7152afbaba0741e341a31ddd4",
+    "first_package": "R3-0839",
+    "last_package": "R3-0839",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_preset_discovery_mutants.py",
+        "blob": "ec53642895b786e7152afbaba0741e341a31ddd4",
+        "first_package": "R3-0839",
+        "last_package": "R3-0839",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0839"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_preset_ingress_mutants.py",
+    "blob": "64c1fe95d454216262004b348277f6cc5e861d7e",
+    "first_package": "R3-0839",
+    "last_package": "R3-0839",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_preset_ingress_mutants.py",
+        "blob": "64c1fe95d454216262004b348277f6cc5e861d7e",
+        "first_package": "R3-0839",
+        "last_package": "R3-0839",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0839"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_preset_publication_mutants.py",
+    "blob": "b4e6b78b1ea63b6d35e7b4bf7c54e15c7ba656cb",
+    "first_package": "R3-0840",
+    "last_package": "R3-0840",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_preset_publication_mutants.py",
+        "blob": "b4e6b78b1ea63b6d35e7b4bf7c54e15c7ba656cb",
+        "first_package": "R3-0840",
+        "last_package": "R3-0840",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0840"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_publication_mutants.py",
+    "blob": "2c79e55d676f3b204d7cf2e59f3841489b011450",
+    "first_package": "R3-0840",
+    "last_package": "R3-0840",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_publication_mutants.py",
+        "blob": "2c79e55d676f3b204d7cf2e59f3841489b011450",
+        "first_package": "R3-0840",
+        "last_package": "R3-0840",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0840"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_refresh_root_mutants.py",
+    "blob": "078d1684b239e801836b6b5a4f22fe245747173d",
+    "first_package": "R3-1351",
+    "last_package": "R3-1351",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_refresh_root_mutants.py",
+        "blob": "b840ee9c523d865d354a7db32765dbe24c7a96ac",
+        "first_package": "R3-0841",
+        "last_package": "R3-0841",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-1351"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_repair_root_mutants.py",
+    "blob": "e16b630f25ef597e6465d2dac84833ba8979431e",
+    "first_package": "R3-1352",
+    "last_package": "R3-1352",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_repair_root_mutants.py",
+        "blob": "e942b4673208d857600757f9a7856671fddce17d",
+        "first_package": "R3-0842",
+        "last_package": "R3-0842",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-1352"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_startup_root_mutants.py",
+    "blob": "03a041a9af7c742ec4c2bb08771b7ba6122f13f4",
+    "first_package": "R3-1353",
+    "last_package": "R3-1353",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_startup_root_mutants.py",
+        "blob": "9b5e23c440502ea5443a330e6919a4626eed2708",
+        "first_package": "R3-0843",
+        "last_package": "R3-0843",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-1353"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_state_refresh_root_mutants.py",
+    "blob": "661e09020b0729a2f3879255640e231cb6e4308c",
+    "first_package": "R3-0843",
+    "last_package": "R3-0843",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_state_refresh_root_mutants.py",
+        "blob": "661e09020b0729a2f3879255640e231cb6e4308c",
+        "first_package": "R3-0843",
+        "last_package": "R3-0843",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0843"
+    },
+    "edges": []
+  }
+]

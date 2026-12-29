@@ -1,0 +1,797 @@
+[
+  {
+    "ref": "dev",
+    "path": "docs/research/archive/DUAL_RESOURCE_BUDGET_ESP32_C3_V5_2026-12-16.md",
+    "blob": "c7c7735060575ab7ea4feec5233e260602ca3784",
+    "first_package": "R3-1027",
+    "last_package": "R3-1028",
+    "role": "HISTORICAL_RESEARCH",
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/HOME_ASSISTANT_INTEGRATION.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1027"
+        ],
+        "resolution": "UNRESOLVED_RELATIVE",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/README.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1027"
+        ],
+        "resolution": "UNRESOLVED_RELATIVE",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/RESOURCE_MANAGEMENT.md",
+        "lines": [
+          75
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "UNRESOLVED_RELATIVE",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/TOOLCHAIN_QUALIFICATION.md",
+        "lines": [
+          77
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "UNRESOLVED_RELATIVE",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PARTITIONS_CANDIDATE.csv",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-1027"
+        ],
+        "resolution": "UNRESOLVED_RELATIVE",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-1027"
+        ],
+        "resolution": "UNRESOLVED_RELATIVE",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_MODEL_RESULTS.md",
+        "lines": [
+          60
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "UNRESOLVED_RELATIVE",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-024",
+        "lines": [
+          80
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-025",
+        "lines": [
+          83
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-026",
+        "lines": [
+          86
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-027",
+        "lines": [
+          89
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-028",
+        "lines": [
+          92
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-029",
+        "lines": [
+          95
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-030",
+        "lines": [
+          98
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-031",
+        "lines": [
+          101
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-032",
+        "lines": [
+          104,
+          107
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-033",
+        "lines": [
+          107
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-034",
+        "lines": [
+          110
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-035",
+        "lines": [
+          113
+        ],
+        "source_packages": [
+          "R3-1028"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-125-xtensa-environment-blocker.md",
+    "blob": "80b57d5583fe2415601affe001041d006aaaf7ae",
+    "first_package": "R3-1044",
+    "last_package": "R3-1044",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-125",
+        "lines": [
+          1,
+          7
+        ],
+        "source_packages": [
+          "R3-1044"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-123",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1044"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-126-native-build-response-audit.md",
+    "blob": "3f39dc40d4abe31c50915d19add79933353b22d4",
+    "first_package": "R3-1045",
+    "last_package": "R3-1045",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-125",
+        "lines": [
+          22
+        ],
+        "source_packages": [
+          "R3-1045"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-126",
+        "lines": [
+          1,
+          7,
+          22
+        ],
+        "source_packages": [
+          "R3-1045"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-123",
+        "lines": [
+          34
+        ],
+        "source_packages": [
+          "R3-1045"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-124",
+        "lines": [
+          38
+        ],
+        "source_packages": [
+          "R3-1045"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-127-native-structural-audit-pass.md",
+    "blob": "1a890f90322db2cc026179d0dc60b1821ae30a9d",
+    "first_package": "R3-1046",
+    "last_package": "R3-1046",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-126",
+        "lines": [
+          16
+        ],
+        "source_packages": [
+          "R3-1046"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-127",
+        "lines": [
+          1,
+          7
+        ],
+        "source_packages": [
+          "R3-1046"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-123",
+        "lines": [
+          24
+        ],
+        "source_packages": [
+          "R3-1046"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP01.07",
+        "lines": [
+          81
+        ],
+        "source_packages": [
+          "R3-1046"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP02.01",
+        "lines": [
+          81
+        ],
+        "source_packages": [
+          "R3-1046"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-128-native-portable-header-pass.md",
+    "blob": "5c36b075f408939e2759efcbf213cbabeaaa4fc9",
+    "first_package": "R3-1047",
+    "last_package": "R3-1047",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-128",
+        "lines": [
+          1,
+          3
+        ],
+        "source_packages": [
+          "R3-1047"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-128-portable-header-qualification-candidate.md",
+    "blob": "21c76d3099f9db89b93c1013b1bf9457a1e1aacb",
+    "first_package": "R3-1047",
+    "last_package": "R3-1047",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0080",
+        "lines": [
+          10
+        ],
+        "source_packages": [
+          "R3-1047"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0080-corrected-two-esp32-reference-boards.md",
+            "blob": "be1d979d5a07cff6bf5615aad4bf32f5d5e22928",
+            "first_package": "R3-0148",
+            "last_package": "R3-0148",
+            "role": "APPROVED_HARDWARE_CORRECTION"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "be1d979d5a07cff6bf5615aad4bf32f5d5e22928",
+            "eligible_after": "R3-1047",
+            "target_last_package": "R3-0148"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-127",
+        "lines": [
+          3,
+          35
+        ],
+        "source_packages": [
+          "R3-1047"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-128",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1047"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-123",
+        "lines": [
+          16
+        ],
+        "source_packages": [
+          "R3-1047"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-129-parallel-qualification-candidates.md",
+    "blob": "90eecad7ec0d8f253f83c2d967653b4b6af77e20",
+    "first_package": "R3-1048",
+    "last_package": "R3-1048",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-128A",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1048"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-129",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1048"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-129A-owner-batch-pass.md",
+    "blob": "0b8ef507d95a9e3845719a682e55cf03f4834623",
+    "first_package": "R3-1049",
+    "last_package": "R3-1049",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-129A",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1049"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-130-native-evidence-depth-candidate.md",
+    "blob": "c96afad7bef165515cfe8bbb3c71d224ee60befc",
+    "first_package": "R3-1050",
+    "last_package": "R3-1050",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-130",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1050"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-130A-owner-native-depth-pass.md",
+    "blob": "1404987c7c2b570409e81111228bc58dad396f22",
+    "first_package": "R3-1051",
+    "last_package": "R3-1051",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-130A",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1051"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-131-libc-dsp-runtime-image-candidate.md",
+    "blob": "6fa07ac719203d284c651f4af6dcac066aba6d98",
+    "first_package": "R3-1052",
+    "last_package": "R3-1052",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "EV-ESP32-131-managed-component-readiness.md",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-1052"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EV-ESP32-131-managed-component-readiness.md",
+            "blob": "6f5110fbe506f1dc2e319cfe481bc078931c4822",
+            "first_package": "R3-1052",
+            "last_package": "R3-1052",
+            "role": "EVIDENCE_RECORD_NOT_NEW_TEST"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "6f5110fbe506f1dc2e319cfe481bc078931c4822",
+            "eligible_after": "R3-1052",
+            "target_last_package": "R3-1052"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-131",
+        "lines": [
+          1,
+          19
+        ],
+        "source_packages": [
+          "R3-1052"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP02.07",
+        "lines": [
+          9
+        ],
+        "source_packages": [
+          "R3-1052"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP02.10",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-1052"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP02.11",
+        "lines": [
+          8
+        ],
+        "source_packages": [
+          "R3-1052"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP02.12",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-1052"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP02.13",
+        "lines": [
+          10
+        ],
+        "source_packages": [
+          "R3-1052"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/validation/EV-ESP32-131-managed-component-readiness.md",
+    "blob": "6f5110fbe506f1dc2e319cfe481bc078931c4822",
+    "first_package": "R3-1052",
+    "last_package": "R3-1052",
+    "role": "EVIDENCE_RECORD_NOT_NEW_TEST",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-ESP32-131",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1052"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP02.12",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1052"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  }
+]

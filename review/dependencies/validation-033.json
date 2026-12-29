@@ -1,0 +1,254 @@
+[
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_mqtt_topics_mutants.py",
+    "blob": "013f67e2c09850b34d9134616fe6822e84f6ac00",
+    "first_package": "R3-0844",
+    "last_package": "R3-0844",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_mqtt_topics_mutants.py",
+        "blob": "013f67e2c09850b34d9134616fe6822e84f6ac00",
+        "first_package": "R3-0844",
+        "last_package": "R3-0844",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0844"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_native_output_inbox_mutants.py",
+    "blob": "74707a093a5a83f80b53085bb4385a017ad616c9",
+    "first_package": "R3-0844",
+    "last_package": "R3-0844",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_native_output_inbox_mutants.py",
+        "blob": "74707a093a5a83f80b53085bb4385a017ad616c9",
+        "first_package": "R3-0844",
+        "last_package": "R3-0844",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0844"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_ota_admission_mutants.py",
+    "blob": "fa2f03528bba5e9edd5919a4241980f380524616",
+    "first_package": "R3-0845",
+    "last_package": "R3-0845",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_ota_admission_mutants.py",
+        "blob": "fa2f03528bba5e9edd5919a4241980f380524616",
+        "first_package": "R3-0845",
+        "last_package": "R3-0845",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0845"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_ota_handoff_mutants.py",
+    "blob": "216120decdcefa5c3497ea568a9ee64c1b07f3ff",
+    "first_package": "R3-0846",
+    "last_package": "R3-0846",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_ota_handoff_mutants.py",
+        "blob": "216120decdcefa5c3497ea568a9ee64c1b07f3ff",
+        "first_package": "R3-0846",
+        "last_package": "R3-0846",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0846"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_ota_install_handoff_mutants.py",
+    "blob": "30fb2faf65cf899b0a94b66c869e5a2c73ed919b",
+    "first_package": "R3-0847",
+    "last_package": "R3-0847",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_ota_install_handoff_mutants.py",
+        "blob": "30fb2faf65cf899b0a94b66c869e5a2c73ed919b",
+        "first_package": "R3-0847",
+        "last_package": "R3-0847",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0847"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_ota_install_mutants.py",
+    "blob": "95b502bc3010ac64a9ca1a99566eef70871441eb",
+    "first_package": "R3-0848",
+    "last_package": "R3-0848",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_ota_install_mutants.py",
+        "blob": "95b502bc3010ac64a9ca1a99566eef70871441eb",
+        "first_package": "R3-0848",
+        "last_package": "R3-0848",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0848"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_ota_intent_mutants.py",
+    "blob": "a1f836dc2f65424dfd80f85dbe8e99d97b6618ce",
+    "first_package": "R3-0849",
+    "last_package": "R3-0849",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_ota_intent_mutants.py",
+        "blob": "a1f836dc2f65424dfd80f85dbe8e99d97b6618ce",
+        "first_package": "R3-0849",
+        "last_package": "R3-0849",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0849"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_output_coordinator_mutants.py",
+    "blob": "68b3414f40919efd56124617d8db4d371c469d6d",
+    "first_package": "R3-1353",
+    "last_package": "R3-1353",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_output_coordinator_mutants.py",
+        "blob": "1bc2fd5c225b683426e4f522d49d1126a2713be9",
+        "first_package": "R3-0849",
+        "last_package": "R3-0849",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-1353"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_output_owner_mutants.py",
+    "blob": "4dc5715cb63149d8bfaf3e44f27d56fbb702d5a8",
+    "first_package": "R3-0850",
+    "last_package": "R3-0850",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_output_owner_mutants.py",
+        "blob": "4dc5715cb63149d8bfaf3e44f27d56fbb702d5a8",
+        "first_package": "R3-0850",
+        "last_package": "R3-0850",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0850"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_output_wire_driver_mutants.py",
+    "blob": "b9a8cc0f19609852ca166c23aafb889a2992204a",
+    "first_package": "R3-0850",
+    "last_package": "R3-0850",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_output_wire_driver_mutants.py",
+        "blob": "b9a8cc0f19609852ca166c23aafb889a2992204a",
+        "first_package": "R3-0850",
+        "last_package": "R3-0850",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0850"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_power_governor_mutants.py",
+    "blob": "2fa7ea581fbd71d8c444f9ecc511755cb5421c47",
+    "first_package": "R3-0851",
+    "last_package": "R3-0851",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_power_governor_mutants.py",
+        "blob": "2fa7ea581fbd71d8c444f9ecc511755cb5421c47",
+        "first_package": "R3-0851",
+        "last_package": "R3-0851",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0851"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "tests/unit/test_preset_catalog_access_mutants.py",
+    "blob": "a147a21cb89eed771b4f07d58bcd2c3f01b59932",
+    "first_package": "R3-0852",
+    "last_package": "R3-0852",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "tests/unit/test_preset_catalog_access_mutants.py",
+        "blob": "a147a21cb89eed771b4f07d58bcd2c3f01b59932",
+        "first_package": "R3-0852",
+        "last_package": "R3-0852",
+        "role": "TEST_OR_HOST_MODEL"
+      },
+      "eligible_after": "R3-0852"
+    },
+    "edges": []
+  }
+]

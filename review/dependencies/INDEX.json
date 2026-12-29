@@ -1,0 +1,956 @@
+{
+  "schema": 1,
+  "status": "P04_NAVIGATION_VERIFIED_NOT_SEMANTIC",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "plan_version": "LGRP-003",
+  "plan_ordered_sha256": "4053850e683e540eb75efc298d4c176b930539fd2832c15a234e9cb5e60d66ad",
+  "plan_packages": 1366,
+  "paths": 1086,
+  "unique_blobs": 669,
+  "aliases": 417,
+  "adr_count": 80,
+  "counts": {
+    "ADR_MENTION": 828,
+    "DIFFERENT_BLOB_SAME_PATH": 126,
+    "DOC_LINK": 2142,
+    "EVIDENCE_ID": 1964,
+    "INCLUDE": 1412,
+    "SAME_BLOB_DIFFERENT_CONTEXT": 387,
+    "WORK_ID": 4168
+  },
+  "unresolved": {
+    "EXTERNAL_OR_UNRESOLVED": 592,
+    "UNRESOLVED_RELATIVE": 42
+  },
+  "schedule_relationships": {
+    "ALREADY_SCHEDULED": 2159,
+    "FORWARD": 1385
+  },
+  "declared_design_nodes": 15,
+  "declared_design_edges": 32,
+  "implemented_component_dirs": [
+    "audio_dsp",
+    "contracts",
+    "control",
+    "domain",
+    "effects",
+    "lifecycle",
+    "network",
+    "platform",
+    "render",
+    "resources",
+    "storage"
+  ],
+  "design_roles_without_component_dir": [
+    "diagnostics",
+    "security",
+    "transport_adapters"
+  ],
+  "cmake_component_matches": 11,
+  "cmake_components": 11,
+  "declared_work_packages": 16,
+  "declared_work_edges": 35,
+  "declared_tasks": 225,
+  "cross_review_topics": 18,
+  "authority_anchors": [
+    {
+      "ref": "dev",
+      "path": "AGENTS.md",
+      "blob": "130e216bcbed291bdaf00488647622c8ad572367",
+      "first_package": "R3-0001",
+      "last_package": "R3-0001",
+      "role": "OWNER_WORKING_RULES"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/architecture/DECISION_AUTHORITY.md",
+      "blob": "3d25f07a9c09987685321ef63fcd0e9d83401901",
+      "first_package": "R3-0002",
+      "last_package": "R3-0002",
+      "role": "PRECEDENCE"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/architecture/ARCHITECTURE_CONSTITUTION.md",
+      "blob": "1b79fd46dbc5b71cd1a9123f12fcf9b722c83ef9",
+      "first_package": "R3-0003",
+      "last_package": "R3-0003",
+      "role": "CONSTITUTION"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/adr/0001-lma2-modular-architecture-ha-p0.md",
+      "blob": "97ae16657095956e386615bd582831aedf15698e",
+      "first_package": "R3-0105",
+      "last_package": "R3-0105",
+      "role": "APPROVED_DESIGN"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/adr/0002-cpp20-native-esp-idf.md",
+      "blob": "3514b4ef5d9f834330f40eeaed5eb2dc52285e5d",
+      "first_package": "R3-0105",
+      "last_package": "R3-0105",
+      "role": "APPROVED_LANGUAGE"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/adr/0003-sdk6-toolchain-qualification.md",
+      "blob": "136d434c3a3a19c58a56f949288c2153284443ed",
+      "first_package": "R3-0105",
+      "last_package": "R3-0105",
+      "role": "PREFERRED_CANDIDATE"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/adr/0006-focused-development-execution.md",
+      "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+      "first_package": "R3-0107",
+      "last_package": "R3-0107",
+      "role": "APPROVED_EXECUTION_ONLY"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/adr/0080-corrected-two-esp32-reference-boards.md",
+      "blob": "be1d979d5a07cff6bf5615aad4bf32f5d5e22928",
+      "first_package": "R3-0148",
+      "last_package": "R3-0148",
+      "role": "APPROVED_HARDWARE_CORRECTION"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+      "blob": "d168500d5b2fc8a095ee89a6317e14c829a60fc3",
+      "first_package": "R3-0006",
+      "last_package": "R3-0006",
+      "role": "ACTIVE_BOARD_SCOPE"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/research/FEATURE_DECISIONS.md",
+      "blob": "f33cad1fb0ad6e9088770d91a1c4f52ec6cb0454",
+      "first_package": "R3-0007",
+      "last_package": "R3-0008",
+      "role": "FEATURE_SCOPE"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/research/ACCEPTANCE_CRITERIA.md",
+      "blob": "52329807cf2e43ffa40175e10d0e39b705271bc7",
+      "first_package": "R3-0009",
+      "last_package": "R3-0010",
+      "role": "ACCEPTANCE_GATES"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/research/DUAL_RESOURCE_BUDGET.md",
+      "blob": "75b430895542ca40d65b4af34ebfed86274c63be",
+      "first_package": "R3-0011",
+      "last_package": "R3-0011",
+      "role": "UNMEASURED_RESOURCE_TARGETS"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/planning/work-packages.json",
+      "blob": "24fee4dd17cee8fd9e4666127b0baa0684c95f0d",
+      "first_package": "R3-0038",
+      "last_package": "R3-0047",
+      "role": "STATIC_TASK_DEPENDENCIES"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/planning/PROGRESS.md",
+      "blob": "3ba517d012c97a2258023b9eeedcf919f4b191ea",
+      "first_package": "R3-1030",
+      "last_package": "R3-1043",
+      "role": "TASK_STATUS"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/planning/BLOCKERS.md",
+      "blob": "0f65aa2a64ce2700877b5e3b86f3e2776a019165",
+      "first_package": "R3-0052",
+      "last_package": "R3-0056",
+      "role": "BLOCKER_STATUS"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/research/RISK_REGISTER.md",
+      "blob": "0157c10299d00c11e80d9c04cc7ae0d86c279c01",
+      "first_package": "R3-0017",
+      "last_package": "R3-0021",
+      "role": "RISK_STATUS"
+    },
+    {
+      "ref": "dev",
+      "path": "docs/validation/EVIDENCE_INDEX.md",
+      "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+      "first_package": "R3-1062",
+      "last_package": "R3-1113",
+      "role": "EVIDENCE_AUTHORITY"
+    }
+  ],
+  "shards": [
+    {
+      "path": "review/dependencies/dev-001.json",
+      "ref": "dev",
+      "first_path": ".github/workflows/ev135-isolated-research.yml",
+      "last_path": "docs/adr/0009-preset-store-owner-port.md",
+      "count": 12,
+      "sha256": "0b8421f1a76ee956b2e9f8fb24e9ee2b4aa4093a80f8fa10634866bbb9ce87a1"
+    },
+    {
+      "path": "review/dependencies/dev-002.json",
+      "ref": "dev",
+      "first_path": "docs/adr/0010-preset-noop-and-encoded-lookup.md",
+      "last_path": "docs/adr/0021-bounded-inactive-slot-installer.md",
+      "count": 12,
+      "sha256": "91b0634a40d386f1d21c1173a80e07d772df7890a11f652041095782e27b5210"
+    },
+    {
+      "path": "review/dependencies/dev-003.json",
+      "ref": "dev",
+      "first_path": "docs/adr/0022-selected-boot-reconciliation.md",
+      "last_path": "docs/adr/0033-tagged-catalog-reference-bridge.md",
+      "count": 12,
+      "sha256": "14bcfa7f24910ee08bd2b2c9617e3b1ab138869a8bafdb34c5432117dcc49db6"
+    },
+    {
+      "path": "review/dependencies/dev-004.json",
+      "ref": "dev",
+      "first_path": "docs/adr/0034-applied-scene-preset-association.md",
+      "last_path": "docs/adr/0045-coherent-initial-mqtt-publication.md",
+      "count": 12,
+      "sha256": "988bcf22c7bb96f4210075f621a040bd50205aec41839eb6b1046bdd7bd8b681"
+    },
+    {
+      "path": "review/dependencies/dev-005.json",
+      "ref": "dev",
+      "first_path": "docs/adr/0046-registry-driven-light-discovery.md",
+      "last_path": "docs/adr/0057-state-only-mqtt-refresh.md",
+      "count": 12,
+      "sha256": "619789e611811ed0fc6c7442937be68ff79f687d930280caeb01249cbbf4862b"
+    },
+    {
+      "path": "review/dependencies/dev-006.json",
+      "ref": "dev",
+      "first_path": "docs/adr/0058-bounded-mqtt-cadence-deadline.md",
+      "last_path": "docs/adr/0069-native-discard-lease-exact-floor.md",
+      "count": 12,
+      "sha256": "c6066840d806bf6394548ca7553a6b2e3aa78251f9d456c0bfbaf905ee58a565"
+    },
+    {
+      "path": "review/dependencies/dev-007.json",
+      "ref": "dev",
+      "first_path": "docs/adr/0070-native-receipt-assembly-coherence.md",
+      "last_path": "docs/architecture/ARCHITECTURE_CONSTITUTION.md",
+      "count": 12,
+      "sha256": "71bf43796c2710aaf15ec223d7198917b4b4b50ff63154b8e979faa064e95618"
+    },
+    {
+      "path": "review/dependencies/dev-008.json",
+      "ref": "dev",
+      "first_path": "docs/architecture/ARCHITECTURE_GUARD.md",
+      "last_path": "docs/architecture/MQTT_PROTOCOL.md",
+      "count": 12,
+      "sha256": "42bad5af1aade1d32a4a190db55d7bbf83b75981232ccbe7efb4c80960d747b7"
+    },
+    {
+      "path": "review/dependencies/dev-009.json",
+      "ref": "dev",
+      "first_path": "docs/architecture/OPERATIONAL_CONTRACTS.md",
+      "last_path": "docs/architecture/toolchain-candidates.json",
+      "count": 12,
+      "sha256": "1160002825f9f77567bea8272344d2f4cda516fe1a32d3f137ebe3be95f99f89"
+    },
+    {
+      "path": "review/dependencies/dev-010.json",
+      "ref": "dev",
+      "first_path": "docs/planning/BLOCKERS.md",
+      "last_path": "docs/research/04-wled-effects-usermods.md",
+      "count": 12,
+      "sha256": "f18c7105ccbbb1e12aa134add11fe63f77a4e0b709e0649ad89872f02779d3ba"
+    },
+    {
+      "path": "review/dependencies/dev-011.json",
+      "ref": "dev",
+      "first_path": "docs/research/05-wled-hardware.md",
+      "last_path": "docs/research/77-LUMA-MASTER-BLUEPRINT.md",
+      "count": 12,
+      "sha256": "5fa104770151ca2b4836405fbf336094d1f847f798a42c83dcd839632542499b"
+    },
+    {
+      "path": "review/dependencies/dev-012.json",
+      "ref": "dev",
+      "first_path": "docs/research/78-92-inmp441-i2s-dsp-audio-reactive.md",
+      "last_path": "docs/research/HW394_BASELINE.md",
+      "count": 12,
+      "sha256": "de2d7eb8e0ad835c59107866bdd21b11ec37df370fb97dd6580b1360984d5678"
+    },
+    {
+      "path": "review/dependencies/dev-013.json",
+      "ref": "dev",
+      "first_path": "docs/research/HW394_DESIGN_CHECKS.md",
+      "last_path": "docs/research/archive/DUAL_PLATFORM_TEST_PLAN_ESP32_C3_V5_2026-12-16.md",
+      "count": 12,
+      "sha256": "bee1d96c8b0af5ed0c98e5531f39ddf4d39a8d5f823cc118a49e8d9934a3785b"
+    },
+    {
+      "path": "review/dependencies/dev-014.json",
+      "ref": "dev",
+      "first_path": "docs/research/archive/DUAL_RESOURCE_BUDGET_ESP32_C3_V5_2026-12-16.md",
+      "last_path": "docs/validation/EV-ESP32-131-managed-component-readiness.md",
+      "count": 12,
+      "sha256": "1a7eebfc61a45227b74b5468128a0e3e59f5f833a44d43e2d19095fd4d95fdaa"
+    },
+    {
+      "path": "review/dependencies/dev-015.json",
+      "ref": "dev",
+      "first_path": "docs/validation/EV-ESP32-131A-owner-libc-dsp-native-pass.md",
+      "last_path": "docs/validation/EV-HOST-123-exact-source-recovery.md",
+      "count": 12,
+      "sha256": "aa2a079c6231b6d0a3b993c2139e6369641b1efe0fead09ee682d127e17f662b"
+    },
+    {
+      "path": "review/dependencies/dev-016.json",
+      "ref": "dev",
+      "first_path": "docs/validation/EV-HOST-124-gcc-adr0080-regression.md",
+      "last_path": "docs/validation/evidence/host04/result-negative.log",
+      "count": 12,
+      "sha256": "bc3461ff396ccd7e4a882698b46372c6444d153b894c509ddd1803e047fe8fb9"
+    },
+    {
+      "path": "review/dependencies/dev-017.json",
+      "ref": "dev",
+      "first_path": "firmware/CMakeLists.txt",
+      "last_path": "firmware/components/contracts/include/luma/contracts/checked_arithmetic.hpp",
+      "count": 12,
+      "sha256": "ed2f447ebc7fc74b7599f30195b8a94c28bde93d49dafed4b9786c394d94fd4a"
+    },
+    {
+      "path": "review/dependencies/dev-018.json",
+      "ref": "dev",
+      "first_path": "firmware/components/contracts/include/luma/contracts/compact_light_patch.hpp",
+      "last_path": "firmware/components/contracts/include/luma/contracts/storage_record.hpp",
+      "count": 12,
+      "sha256": "49e7d16b03bb56ed82e149634dcceeb275f2229c794bdb91520a05fdaff1d918"
+    },
+    {
+      "path": "review/dependencies/dev-019.json",
+      "ref": "dev",
+      "first_path": "firmware/components/contracts/include/luma/contracts/tx_lease.hpp",
+      "last_path": "firmware/components/lifecycle/CMakeLists.txt",
+      "count": 12,
+      "sha256": "7240a0afda2ed544e6db7868a4adca5d3d95bcdc888b1b0b32a35f09c9c3de86"
+    },
+    {
+      "path": "review/dependencies/dev-020.json",
+      "ref": "dev",
+      "first_path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+      "last_path": "firmware/components/network/include/luma/network/mqtt_light_discovery.hpp",
+      "count": 12,
+      "sha256": "35e8a70a65f9408072e5c58ed268414ee9f596901f8ba5cca20e5028927fa943"
+    },
+    {
+      "path": "review/dependencies/dev-021.json",
+      "ref": "dev",
+      "first_path": "firmware/components/network/include/luma/network/mqtt_light_state.hpp",
+      "last_path": "firmware/components/render/include/luma/render/frame_pacer.hpp",
+      "count": 12,
+      "sha256": "c2a2362e4c670335c5f9f3a9d602b60e3ff425dff8b119a059cb717504f7bb70"
+    },
+    {
+      "path": "review/dependencies/dev-022.json",
+      "ref": "dev",
+      "first_path": "firmware/components/render/include/luma/render/frame_slot.hpp",
+      "last_path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+      "count": 12,
+      "sha256": "e1cf9e39254cb73c047d2648c845df2cc1cdd904dbd986810476e359a9b595e8"
+    },
+    {
+      "path": "review/dependencies/dev-023.json",
+      "ref": "dev",
+      "first_path": "firmware/components/storage/include/luma/storage/preset_store.hpp",
+      "last_path": "firmware/main/maintenance_interlock.hpp",
+      "count": 12,
+      "sha256": "54ec6669575004161a3211206e175e290143ae13a12ee573972b0aaddd9d01cc"
+    },
+    {
+      "path": "review/dependencies/dev-024.json",
+      "ref": "dev",
+      "first_path": "firmware/main/mqtt_coherent_startup.hpp",
+      "last_path": "firmware/main/preset_catalog_access.hpp",
+      "count": 12,
+      "sha256": "b69d3a25e71043fd6212cb329ed3f0d0163c0938cc199b82e5449bd58858694d"
+    },
+    {
+      "path": "review/dependencies/dev-025.json",
+      "ref": "dev",
+      "first_path": "firmware/main/qualification_core.cpp",
+      "last_path": "firmware/main/scene_reference_commit.hpp",
+      "count": 12,
+      "sha256": "42bef3239751f1ffaed4803734de0168aa42afbe26207060333ae8984c2610be"
+    },
+    {
+      "path": "review/dependencies/dev-026.json",
+      "ref": "dev",
+      "first_path": "firmware/main/scoped_request_admission.hpp",
+      "last_path": "firmware/main/tests/effect_scene_transaction_test.cpp",
+      "count": 12,
+      "sha256": "3776ab4ac45f03e985dbdb600ea6088b793dd7daa237dd811eb8e0b4f0f22c64"
+    },
+    {
+      "path": "review/dependencies/dev-027.json",
+      "ref": "dev",
+      "first_path": "firmware/main/tests/leased_output_port_test.cpp",
+      "last_path": "firmware/main/tests/mqtt_native_receive_test.cpp",
+      "count": 12,
+      "sha256": "6ffb4db2732f20ce3d23588fa1293aff85af03087755219e5cca8f82c2094b38"
+    },
+    {
+      "path": "review/dependencies/dev-028.json",
+      "ref": "dev",
+      "first_path": "firmware/main/tests/mqtt_preset_ingress_test.cpp",
+      "last_path": "firmware/main/tests/runtime_scheduler_test.cpp",
+      "count": 12,
+      "sha256": "5e1711f4c008b21038feee351ac3e74c71fd4d8b6f6dbdffcf648b7d18232823"
+    },
+    {
+      "path": "review/dependencies/dev-029.json",
+      "ref": "dev",
+      "first_path": "firmware/main/tests/scene_reference_commit_test.cpp",
+      "last_path": "qualification/esp-dsp/CMakeLists.txt",
+      "count": 12,
+      "sha256": "97652a12d508b6166f91c4ad40f0e6a025553805233deb8698463a1277f6dbcc"
+    },
+    {
+      "path": "review/dependencies/dev-030.json",
+      "ref": "dev",
+      "first_path": "qualification/esp-dsp/main/CMakeLists.txt",
+      "last_path": "research/README.md",
+      "count": 12,
+      "sha256": "73beacc5cbdb6bec378afde50cbc5397b1f957ae45bd4500a12b15b479d7db60"
+    },
+    {
+      "path": "review/dependencies/dev-031.json",
+      "ref": "dev",
+      "first_path": "simulator/include/luma/simulator/allocation_fault.hpp",
+      "last_path": "tests/qualification/test_build_boundary.py",
+      "count": 12,
+      "sha256": "6996f8e894376590295ec78fae2a98c00907b4a61f5b726d9daa8f24a72847aa"
+    },
+    {
+      "path": "review/dependencies/dev-032.json",
+      "ref": "dev",
+      "first_path": "tests/qualification/test_core_mutants.py",
+      "last_path": "tests/qualification/test_native_header_manifest.py",
+      "count": 12,
+      "sha256": "e3b1affedb602d4f80ac60e02aa2b4b1c7f817dfcd3122f0786db2e09a4af07e"
+    },
+    {
+      "path": "review/dependencies/dev-033.json",
+      "ref": "dev",
+      "first_path": "tests/qualification/test_native_image_content.py",
+      "last_path": "tests/qualification/test_sdk_abi_probe.py",
+      "count": 12,
+      "sha256": "fb0e49f60a49e0005ab5e0d9e2d5a16e195ed97fe36de7d0d2ff5ea96166c9b3"
+    },
+    {
+      "path": "review/dependencies/dev-034.json",
+      "ref": "dev",
+      "first_path": "tests/qualification/test_sdk_transport_qualification.py",
+      "last_path": "tests/unit/bounded_queue_test.cpp",
+      "count": 12,
+      "sha256": "173c38d67bf0ccb5c2013fa628d5afffb91f6307fa36fcbea7f712bc9aed66ca"
+    },
+    {
+      "path": "review/dependencies/dev-035.json",
+      "ref": "dev",
+      "first_path": "tests/unit/checked_arithmetic_test.cpp",
+      "last_path": "tests/unit/intent_journal_fixture.hpp",
+      "count": 12,
+      "sha256": "2a810e269d18c95984d0470e0be2a96d105aba34863bcb820c976f61ef31d2d6"
+    },
+    {
+      "path": "review/dependencies/dev-036.json",
+      "ref": "dev",
+      "first_path": "tests/unit/intent_journal_ota_fixture.hpp",
+      "last_path": "tests/unit/ota_handoff_test.cpp",
+      "count": 12,
+      "sha256": "d0d31ca5b6464c0fa7957f3a79f56f72448816a66b166bd39a9743a094164480"
+    },
+    {
+      "path": "review/dependencies/dev-037.json",
+      "ref": "dev",
+      "first_path": "tests/unit/ota_install_handoff_fixture.hpp",
+      "last_path": "tests/unit/preset_history_test.cpp",
+      "count": 12,
+      "sha256": "09699df4fa7ff56d2c76016318807189e1ddc640d5805dd43349ccc57eb2d4cd"
+    },
+    {
+      "path": "review/dependencies/dev-038.json",
+      "ref": "dev",
+      "first_path": "tests/unit/preset_storage_test.cpp",
+      "last_path": "tests/unit/test_animated_effects_mutants.py",
+      "count": 12,
+      "sha256": "ff6bb487d15432e2dc27a5b7385095daad82bf90e625d222b004467f87d8ffa3"
+    },
+    {
+      "path": "review/dependencies/dev-039.json",
+      "ref": "dev",
+      "first_path": "tests/unit/test_applied_light_observation_mutants.py",
+      "last_path": "tests/unit/test_effect_scene_transaction_mutants.py",
+      "count": 12,
+      "sha256": "2ecd36b881bc2ef702507850bbca50f26ebbe56f1ef2661a253a4459f5f11697"
+    },
+    {
+      "path": "review/dependencies/dev-040.json",
+      "ref": "dev",
+      "first_path": "tests/unit/test_fixed_byte_pool_mutants.py",
+      "last_path": "tests/unit/test_mqtt_ack_repair_root_mutants.py",
+      "count": 12,
+      "sha256": "734d4fbb4c2dd6b519227a7315685f15cdc75571522dfb9135274182895eaca1"
+    },
+    {
+      "path": "review/dependencies/dev-041.json",
+      "ref": "dev",
+      "first_path": "tests/unit/test_mqtt_arrival_mutants.py",
+      "last_path": "tests/unit/test_mqtt_native_data_root_mutants.py",
+      "count": 12,
+      "sha256": "9dd1b2c31e7690eb272b3d183eb1113feeeecc933b140ad5a20dbf6181e7a882"
+    },
+    {
+      "path": "review/dependencies/dev-042.json",
+      "ref": "dev",
+      "first_path": "tests/unit/test_mqtt_native_fragment_root_mutants.py",
+      "last_path": "tests/unit/test_ota_admission_mutants.py",
+      "count": 12,
+      "sha256": "72a2ed7c3193d461f084be8a07d0ca97b6294dc95d24a37b621f6ae1d1fd0440"
+    },
+    {
+      "path": "review/dependencies/dev-043.json",
+      "ref": "dev",
+      "first_path": "tests/unit/test_ota_handoff_mutants.py",
+      "last_path": "tests/unit/test_preset_history_mutants.py",
+      "count": 12,
+      "sha256": "deb99b127b0522f50b10175ee756af8599250c0700409337bf582a2a04b02816"
+    },
+    {
+      "path": "review/dependencies/dev-044.json",
+      "ref": "dev",
+      "first_path": "tests/unit/test_preset_history_port_mutants.py",
+      "last_path": "tests/unit/test_scene_reference_commit_mutants.py",
+      "count": 12,
+      "sha256": "0e743b452e309583a2ace6192dfe57d0fc91a967f4e4a301d808e46345243d5f"
+    },
+    {
+      "path": "review/dependencies/dev-045.json",
+      "ref": "dev",
+      "first_path": "tests/unit/test_scoped_transaction_mutants.py",
+      "last_path": "tests/unit/virtual_board_test.cpp",
+      "count": 12,
+      "sha256": "6f4746d43b483087dfd0a2575c0f547119f5ea1c1a3731a6442057298f74b943"
+    },
+    {
+      "path": "review/dependencies/dev-046.json",
+      "ref": "dev",
+      "first_path": "tests/unit/virtual_clock_test.cpp",
+      "last_path": "tools/architecture_guard/native_runtime_archives.py",
+      "count": 12,
+      "sha256": "482682f3de004aa07937d5e8c9d1bfb682b9b4cb2638ad1673076cc11c0bf7df"
+    },
+    {
+      "path": "review/dependencies/dev-047.json",
+      "ref": "dev",
+      "first_path": "tools/architecture_guard/native_symbols.py",
+      "last_path": "tools/run_dsp_optimization_research_batch.py",
+      "count": 12,
+      "sha256": "d1c8782759c9040811ef60784e548dfbde4fa6d7956e4a1a3ac755bbd29dbb2d"
+    },
+    {
+      "path": "review/dependencies/dev-048.json",
+      "ref": "dev",
+      "first_path": "tools/run_dsp_recheck_batch.py",
+      "last_path": "tools/run_transport_research_batch.py",
+      "count": 9,
+      "sha256": "003e2cd4105a0d076029e70ec944a5581c509ecb3e6738d1414f3a42e6f844bd"
+    },
+    {
+      "path": "review/dependencies/main-001.json",
+      "ref": "main",
+      "first_path": "AGENTS.md",
+      "last_path": "docs/architecture/DEPENDENCY_MATRIX.md",
+      "count": 12,
+      "sha256": "0ad412c5eee5eda29252a08b63d47412e90e5326e38951b6c49b17b64796f293"
+    },
+    {
+      "path": "review/dependencies/main-002.json",
+      "ref": "main",
+      "first_path": "docs/architecture/FAULT_ISOLATION.md",
+      "last_path": "docs/architecture/TECHNOLOGY_STACK.md",
+      "count": 12,
+      "sha256": "4a0c6256ed022451c32e97e5855839d8a6d9c5bb6d0eb3f0189eb6192a16b8b1"
+    },
+    {
+      "path": "review/dependencies/main-003.json",
+      "ref": "main",
+      "first_path": "docs/architecture/TEST_STRATEGY.md",
+      "last_path": "docs/planning/work-packages.json",
+      "count": 12,
+      "sha256": "6859ff9edc53eed6d3d4db070f68712aeadc5c15fff0db10ec1c096aed00c3e7"
+    },
+    {
+      "path": "review/dependencies/main-004.json",
+      "ref": "main",
+      "first_path": "docs/research/01-wled-overview.md",
+      "last_path": "docs/research/48-57-hardware-electronics.md",
+      "count": 12,
+      "sha256": "e1da911656d414d1dadd1e683ed4c0de4629d1da19e665286e0e1be1e53e66dc"
+    },
+    {
+      "path": "review/dependencies/main-005.json",
+      "ref": "main",
+      "first_path": "docs/research/58-67-security-reliability-quality.md",
+      "last_path": "docs/research/DUAL_PLATFORM_TEST_PLAN.md",
+      "count": 12,
+      "sha256": "d1a42bfb5546890e69366093534081cd2aa00fd46f28fd49d15b81c54eab77be"
+    },
+    {
+      "path": "review/dependencies/main-006.json",
+      "ref": "main",
+      "first_path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+      "last_path": "docs/research/REFERENCE_HARDWARE.json",
+      "count": 12,
+      "sha256": "a4c3439756ea15bbc386eb039f4122dc7c8a3b55f79f87b1126251f1345d28d5"
+    },
+    {
+      "path": "review/dependencies/main-007.json",
+      "ref": "main",
+      "first_path": "docs/research/RISK_REGISTER.md",
+      "last_path": "tests/reference/work_plan_consistency.js",
+      "count": 7,
+      "sha256": "6c377fe909114ccf5b8b8773c45c2c2177014e89f01d3eca456135be189c6c88"
+    },
+    {
+      "path": "review/dependencies/validation-001.json",
+      "ref": "validation",
+      "first_path": "AGENTS.md",
+      "last_path": "docs/adr/0010-preset-noop-and-encoded-lookup.md",
+      "count": 12,
+      "sha256": "32a5eff59e39e10140e061dc67ad61f24097782896a7b15938aeabc5589ccafa"
+    },
+    {
+      "path": "review/dependencies/validation-002.json",
+      "ref": "validation",
+      "first_path": "docs/adr/0011-authorized-preset-catalog-access.md",
+      "last_path": "docs/adr/0022-selected-boot-reconciliation.md",
+      "count": 12,
+      "sha256": "f41b652064debfd2adf57a8ed47e9e4589730c9acec6441083b973de30bffcc7"
+    },
+    {
+      "path": "review/dependencies/validation-003.json",
+      "ref": "validation",
+      "first_path": "docs/adr/0023-durable-original-install-intent.md",
+      "last_path": "docs/adr/0034-applied-scene-preset-association.md",
+      "count": 12,
+      "sha256": "4d4def0012b829a00c6ac7292fe6b54a7239e0ef08e7b8723c33f1563b3ffb43"
+    },
+    {
+      "path": "review/dependencies/validation-004.json",
+      "ref": "validation",
+      "first_path": "docs/adr/0035-cold-preset-association-reconciliation.md",
+      "last_path": "docs/adr/0046-registry-driven-light-discovery.md",
+      "count": 12,
+      "sha256": "fd3ae8c82c7f22880c9ec560717b6451102e1cdd131e009861e5e236da023743"
+    },
+    {
+      "path": "review/dependencies/validation-005.json",
+      "ref": "validation",
+      "first_path": "docs/adr/0047-shared-immutable-mqtt-request.md",
+      "last_path": "docs/adr/0058-bounded-mqtt-cadence-deadline.md",
+      "count": 12,
+      "sha256": "224523ab585c7b4ffa79e8e7142fb0db5dc7973ad5541b25e760d86e7b7e8c14"
+    },
+    {
+      "path": "review/dependencies/validation-006.json",
+      "ref": "validation",
+      "first_path": "docs/adr/0059-unsent-mqtt-state-repair.md",
+      "last_path": "docs/architecture/MODULAR_ARCHITECTURE.md",
+      "count": 12,
+      "sha256": "e698c6d1c5919b579d8842775bbeef5bb40dd4bac3625b145d81332f0eb1d545"
+    },
+    {
+      "path": "review/dependencies/validation-007.json",
+      "ref": "validation",
+      "first_path": "docs/architecture/MODULE_CATALOG.md",
+      "last_path": "docs/architecture/VERSIONING_MIGRATION.md",
+      "count": 12,
+      "sha256": "6ab774c7110d3ef1469b58f650a248e0078e78ccc109ff6f68fb56c2fb848ff3"
+    },
+    {
+      "path": "review/dependencies/validation-008.json",
+      "ref": "validation",
+      "first_path": "docs/architecture/VIRTUAL_DEVICE.md",
+      "last_path": "docs/research/02-wled-source-architecture.md",
+      "count": 12,
+      "sha256": "ec0804870093ae46e97340117fcb7f7edca4c6b0871baa56b9ab0b9ccb0166f5"
+    },
+    {
+      "path": "review/dependencies/validation-009.json",
+      "ref": "validation",
+      "first_path": "docs/research/03-wled-security-reliability.md",
+      "last_path": "docs/research/68-75-product-strategy-innovation.md",
+      "count": 12,
+      "sha256": "a9d1d67356952cf88588cf1935fd2e9fb9e077bd0bfd27ac59e27e10337c7046"
+    },
+    {
+      "path": "review/dependencies/validation-010.json",
+      "ref": "validation",
+      "first_path": "docs/research/76-independent-technical-audit.md",
+      "last_path": "docs/research/DUAL_RESOURCE_BUDGET.md",
+      "count": 12,
+      "sha256": "afa1e33ac5307e5b5532e4aa7042d4eb5d3d288007dd2faac95b5299f2d87bd5"
+    },
+    {
+      "path": "review/dependencies/validation-011.json",
+      "ref": "validation",
+      "first_path": "docs/research/FEATURE_DECISIONS.md",
+      "last_path": "docs/validation/EVIDENCE_INDEX.md",
+      "count": 12,
+      "sha256": "f13189b181bc7638fff475a3b54bc05d7cc1f4987b07a5e88b617236468debeb"
+    },
+    {
+      "path": "review/dependencies/validation-012.json",
+      "ref": "validation",
+      "first_path": "docs/validation/evidence/host04/arithmetic-mutant.log",
+      "last_path": "firmware/components/audio_dsp/include/luma/audio_dsp/filter_candidate.hpp",
+      "count": 12,
+      "sha256": "1c29b929d8a459915d549e8d70609e8eb78cbb2861ea0906bd5bbe3c994a324c"
+    },
+    {
+      "path": "review/dependencies/validation-013.json",
+      "ref": "validation",
+      "first_path": "firmware/components/audio_dsp/include/luma/audio_dsp/reference_fft.hpp",
+      "last_path": "firmware/components/contracts/include/luma/contracts/geometry.hpp",
+      "count": 12,
+      "sha256": "71e70fad49b1bedafe96b4ead5c39620575363461ec261c60ebbafcf956eb0b6"
+    },
+    {
+      "path": "review/dependencies/validation-014.json",
+      "ref": "validation",
+      "first_path": "firmware/components/contracts/include/luma/contracts/light_patch.hpp",
+      "last_path": "firmware/components/domain/include/luma/domain/palette.hpp",
+      "count": 12,
+      "sha256": "494112045dec4051916a40a36d1bfb2f35fc6e7a0554f466881cc71647fc3166"
+    },
+    {
+      "path": "review/dependencies/validation-015.json",
+      "ref": "validation",
+      "first_path": "firmware/components/domain/include/luma/domain/strip_mapping.hpp",
+      "last_path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+      "count": 12,
+      "sha256": "4b40c3e1eedf4e29587794e1d4a4b375178a91621031bd67791fc66a8749ba0f"
+    },
+    {
+      "path": "review/dependencies/validation-016.json",
+      "ref": "validation",
+      "first_path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+      "last_path": "firmware/components/render/CMakeLists.txt",
+      "count": 12,
+      "sha256": "657217c364dfb4a49b685722314ec79ef59c9fdfb251cecac507556aada27d77"
+    },
+    {
+      "path": "review/dependencies/validation-017.json",
+      "ref": "validation",
+      "first_path": "firmware/components/render/include/luma/render/audio_modulation.hpp",
+      "last_path": "firmware/components/storage/include/luma/storage/preset_history_port.hpp",
+      "count": 12,
+      "sha256": "7f5cd1abc8131d48198e7dfc129611306e9b58b0d9419901639a912b0fb94626"
+    },
+    {
+      "path": "review/dependencies/validation-018.json",
+      "ref": "validation",
+      "first_path": "firmware/components/storage/include/luma/storage/preset_store.hpp",
+      "last_path": "firmware/main/maintenance_interlock.hpp",
+      "count": 12,
+      "sha256": "85587ea3b2aa26b47cd3eaaf8327465438131f5f80e72f7cb6d86068bc71dd95"
+    },
+    {
+      "path": "review/dependencies/validation-019.json",
+      "ref": "validation",
+      "first_path": "firmware/main/mqtt_coherent_startup.hpp",
+      "last_path": "firmware/main/qualification_core.cpp",
+      "count": 12,
+      "sha256": "a4569bd6cd2ab1adae1c6a9b56878dd0aa9b697fc4b40ffc762e2909dec54b24"
+    },
+    {
+      "path": "review/dependencies/validation-020.json",
+      "ref": "validation",
+      "first_path": "firmware/main/qualification_core.hpp",
+      "last_path": "firmware/main/tests/audio_dispatch_test.cpp",
+      "count": 12,
+      "sha256": "fda706ee816d01a59e57d5c69a7d04a544c664c1108fa399670a7c39b7b07e26"
+    },
+    {
+      "path": "review/dependencies/validation-021.json",
+      "ref": "validation",
+      "first_path": "firmware/main/tests/audio_ingress_test.cpp",
+      "last_path": "firmware/main/tests/mqtt_coherent_startup_test.cpp",
+      "count": 12,
+      "sha256": "78dd23e80ce970e4a69dd66bf48410c8d99f599a014fd878f237fb7f503755bf"
+    },
+    {
+      "path": "review/dependencies/validation-022.json",
+      "ref": "validation",
+      "first_path": "firmware/main/tests/mqtt_initial_publication_test.cpp",
+      "last_path": "firmware/main/tests/qualification_core_test.cpp",
+      "count": 12,
+      "sha256": "183555588288883f8780d4263bb849dc46c0d8b9ae282dcdfc9fc88405d8001f"
+    },
+    {
+      "path": "review/dependencies/validation-023.json",
+      "ref": "validation",
+      "first_path": "firmware/main/tests/runtime_control_test.cpp",
+      "last_path": "simulator/include/luma/simulator/virtual_clock.hpp",
+      "count": 12,
+      "sha256": "06a8101c31940f0edde75380e91ffbe7d233523d0a6d1764fe4d983fce83594c"
+    },
+    {
+      "path": "review/dependencies/validation-024.json",
+      "ref": "validation",
+      "first_path": "simulator/include/luma/simulator/virtual_led.hpp",
+      "last_path": "tests/reference/decision_consistency.js",
+      "count": 12,
+      "sha256": "58618fb958ada3d877ebcd370a61449b8abe69eded9d203c0f6ac4857f3e993d"
+    },
+    {
+      "path": "review/dependencies/validation-025.json",
+      "ref": "validation",
+      "first_path": "tests/reference/dual_platform_models.js",
+      "last_path": "tests/unit/device_capabilities_test.cpp",
+      "count": 12,
+      "sha256": "6b3c2458d6fe62faa3a00eb6d16ebd177dd5e7894a237366e55f4643df860603"
+    },
+    {
+      "path": "review/dependencies/validation-026.json",
+      "ref": "validation",
+      "first_path": "tests/unit/fixed_byte_pool_test.cpp",
+      "last_path": "tests/unit/light_intent_owner_test.cpp",
+      "count": 12,
+      "sha256": "6d5814bc9e08684b9d70a2f87fe356a2551d104c0d29ad4d51a53ccc78f485fc"
+    },
+    {
+      "path": "review/dependencies/validation-027.json",
+      "ref": "validation",
+      "first_path": "tests/unit/light_scene_owner_test.cpp",
+      "last_path": "tests/unit/ota_intent_test.cpp",
+      "count": 12,
+      "sha256": "72291d24f5fd158f829dc162e344f3e67c6588a778f80b301dd6716de3f271fb"
+    },
+    {
+      "path": "review/dependencies/validation-028.json",
+      "ref": "validation",
+      "first_path": "tests/unit/output_coordinator_test.cpp",
+      "last_path": "tests/unit/reservation_ledger_test.cpp",
+      "count": 12,
+      "sha256": "c7277534029213db46a7bb206315203ed361161f7d1b8a9d84fad95a653f6003"
+    },
+    {
+      "path": "review/dependencies/validation-029.json",
+      "ref": "validation",
+      "first_path": "tests/unit/result_test.cpp",
+      "last_path": "tests/unit/test_audio_restart_mutants.py",
+      "count": 12,
+      "sha256": "030afd0ce0fc7cb1d4c31865849b7d72e8417ea214d88cb821f3d184979effed"
+    },
+    {
+      "path": "review/dependencies/validation-030.json",
+      "ref": "validation",
+      "first_path": "tests/unit/test_audio_spectral_mutants.py",
+      "last_path": "tests/unit/test_grouped_render_mutants.py",
+      "count": 12,
+      "sha256": "44ec8d8a95c6b99f705f806ce3b3b4993f433f23a9f74ebc505ecb6e47a9fd2d"
+    },
+    {
+      "path": "review/dependencies/validation-031.json",
+      "ref": "validation",
+      "first_path": "tests/unit/test_history_checkpoint_mutants.py",
+      "last_path": "tests/unit/test_mqtt_command_fragments_mutants.py",
+      "count": 12,
+      "sha256": "1a9e6eb816cc77db5efddcf7d015a8d0a9aa349cc01c9c3bd610b4b0884f262e"
+    },
+    {
+      "path": "review/dependencies/validation-032.json",
+      "ref": "validation",
+      "first_path": "tests/unit/test_mqtt_initial_publication_mutants.py",
+      "last_path": "tests/unit/test_mqtt_state_refresh_root_mutants.py",
+      "count": 12,
+      "sha256": "7a1e1f841542fa6a3dda1557e3a51153ec9857b2c460a6e35f4a6c27afdcf7b2"
+    },
+    {
+      "path": "review/dependencies/validation-033.json",
+      "ref": "validation",
+      "first_path": "tests/unit/test_mqtt_topics_mutants.py",
+      "last_path": "tests/unit/test_preset_catalog_access_mutants.py",
+      "count": 12,
+      "sha256": "9e7746b1cd4654d8e382367ae2f37ffd88d43c82795e11b81883b5161a9e0940"
+    },
+    {
+      "path": "review/dependencies/validation-034.json",
+      "ref": "validation",
+      "first_path": "tests/unit/test_preset_catalog_mutants.py",
+      "last_path": "tests/unit/test_runtime_root_mutants.py",
+      "count": 12,
+      "sha256": "3d980160e72d38aed2dd750c6e838d8f9bd07364ff8d1ad18fc9715414c1d34f"
+    },
+    {
+      "path": "review/dependencies/validation-035.json",
+      "ref": "validation",
+      "first_path": "tests/unit/test_runtime_scheduler_mutants.py",
+      "last_path": "tests/unit/test_ws2812_wire_mutants.py",
+      "count": 12,
+      "sha256": "127c848ac33b2e3e0695ceb2937421e576d9926cfffe4e591e70d24895a7d585"
+    },
+    {
+      "path": "review/dependencies/validation-036.json",
+      "ref": "validation",
+      "first_path": "tests/unit/tx_lease_test.cpp",
+      "last_path": "tools/audit_qualification.py",
+      "count": 12,
+      "sha256": "a5c96cb693433fdedbf3a2ae93267933d3b243c53d827e3434048e13a89c850f"
+    },
+    {
+      "path": "review/dependencies/validation-037.json",
+      "ref": "validation",
+      "first_path": "tools/build_qualification.py",
+      "last_path": "tools/recover_host_checkout.py",
+      "count": 2,
+      "sha256": "fe746ccc2665e94bd358b497aaaab206bb5f20b6336e70815b760f54d8ccdbd9"
+    }
+  ],
+  "related_files": [
+    {
+      "path": "review/dependencies/ADR.json",
+      "sha256": "4d223d2374936a903d128ebbc93884952aac6b7b4991c109cdfd42a79ed1cb14"
+    },
+    {
+      "path": "review/dependencies/CROSS-REVIEW.json",
+      "sha256": "54f8d97fbbb90128154b43350d877471ab2a5d120ae0820532f5d6fd4447b3cc"
+    },
+    {
+      "path": "review/dependencies/PACKAGE-NAVIGATION.json",
+      "sha256": "f68bb5d28d619176a1a89f3781296724acef12b49eb745083be66e7cf068536a"
+    },
+    {
+      "path": "review/dependencies/DECLARED-GRAPHS.json",
+      "sha256": "d56a7a6232ba348716e36d8dbf08746ed972155d12407df218e917bca08c41c0"
+    }
+  ],
+  "limitations": [
+    "Navigation is lexical; not full semantic dependencies, compiler include search or test coverage. ADR mentions do not imply replacement. Evidence/ task ID mentions do not prove completion. Relative link anchors are not checked. External or unresolved targets are recorded, not assumed errors.",
+    "All paths and roles have assigned canonical source packages. The predecessor schedule is unchanged; forward links are deferred to eligible later package, not hard edges causing cycles. P05/P06 allocate bounded explicit cross-review and gate units."
+  ],
+  "source_executed": false,
+  "semantic_credit": 0
+}

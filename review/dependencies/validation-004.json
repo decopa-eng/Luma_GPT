@@ -1,0 +1,979 @@
+[
+  {
+    "ref": "validation",
+    "path": "docs/adr/0035-cold-preset-association-reconciliation.md",
+    "blob": "5bbf6d153ef6dc060ffc5b46d8174f9580d3a9c6",
+    "first_package": "R3-0125",
+    "last_package": "R3-0125",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0035-cold-preset-association-reconciliation.md",
+        "blob": "5bbf6d153ef6dc060ffc5b46d8174f9580d3a9c6",
+        "first_package": "R3-0125",
+        "last_package": "R3-0125",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0125"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0034",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0125"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0034-applied-scene-preset-association.md",
+            "blob": "54aaa9a85f4a9c8d8b1cd56779d4207df090b0f5",
+            "first_package": "R3-0125",
+            "last_package": "R3-0125",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "54aaa9a85f4a9c8d8b1cd56779d4207df090b0f5",
+            "eligible_after": "R3-0125",
+            "target_last_package": "R3-0125"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-076",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0125"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-077",
+        "lines": [
+          3,
+          13
+        ],
+        "source_packages": [
+          "R3-0125"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0036-runtime-preset-transaction.md",
+    "blob": "f12a545a9d5e2fa85d8f316f17e0208dad76f513",
+    "first_package": "R3-0126",
+    "last_package": "R3-0126",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0036-runtime-preset-transaction.md",
+        "blob": "f12a545a9d5e2fa85d8f316f17e0208dad76f513",
+        "first_package": "R3-0126",
+        "last_package": "R3-0126",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0126"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0033",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0126"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0033-tagged-catalog-reference-bridge.md",
+            "blob": "291b9c121d63b9e49fedef3365497a959b2a03a0",
+            "first_package": "R3-0124",
+            "last_package": "R3-0124",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "291b9c121d63b9e49fedef3365497a959b2a03a0",
+            "eligible_after": "R3-0126",
+            "target_last_package": "R3-0124"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0035",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0126"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0035-cold-preset-association-reconciliation.md",
+            "blob": "5bbf6d153ef6dc060ffc5b46d8174f9580d3a9c6",
+            "first_package": "R3-0125",
+            "last_package": "R3-0125",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5bbf6d153ef6dc060ffc5b46d8174f9580d3a9c6",
+            "eligible_after": "R3-0126",
+            "target_last_package": "R3-0125"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-078",
+        "lines": [
+          3,
+          13
+        ],
+        "source_packages": [
+          "R3-0126"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0037-runtime-root-preset-association.md",
+    "blob": "31a003cfcf6d42920cce92ac1e44ca1dcf452c13",
+    "first_package": "R3-0126",
+    "last_package": "R3-0126",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0037-runtime-root-preset-association.md",
+        "blob": "31a003cfcf6d42920cce92ac1e44ca1dcf452c13",
+        "first_package": "R3-0126",
+        "last_package": "R3-0126",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0126"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0034",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0126"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0034-applied-scene-preset-association.md",
+            "blob": "54aaa9a85f4a9c8d8b1cd56779d4207df090b0f5",
+            "first_package": "R3-0125",
+            "last_package": "R3-0125",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "54aaa9a85f4a9c8d8b1cd56779d4207df090b0f5",
+            "eligible_after": "R3-0126",
+            "target_last_package": "R3-0125"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0036",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0126"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0036-runtime-preset-transaction.md",
+            "blob": "f12a545a9d5e2fa85d8f316f17e0208dad76f513",
+            "first_package": "R3-0126",
+            "last_package": "R3-0126",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f12a545a9d5e2fa85d8f316f17e0208dad76f513",
+            "eligible_after": "R3-0126",
+            "target_last_package": "R3-0126"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-079",
+        "lines": [
+          3,
+          15
+        ],
+        "source_packages": [
+          "R3-0126"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0038-runtime-manual-catalog-observation.md",
+    "blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+    "first_package": "R3-0126",
+    "last_package": "R3-0126",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0038-runtime-manual-catalog-observation.md",
+        "blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+        "first_package": "R3-0126",
+        "last_package": "R3-0126",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0126"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0033",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0126"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0033-tagged-catalog-reference-bridge.md",
+            "blob": "291b9c121d63b9e49fedef3365497a959b2a03a0",
+            "first_package": "R3-0124",
+            "last_package": "R3-0124",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "291b9c121d63b9e49fedef3365497a959b2a03a0",
+            "eligible_after": "R3-0126",
+            "target_last_package": "R3-0124"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0037",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0126"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0037-runtime-root-preset-association.md",
+            "blob": "31a003cfcf6d42920cce92ac1e44ca1dcf452c13",
+            "first_package": "R3-0126",
+            "last_package": "R3-0126",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "31a003cfcf6d42920cce92ac1e44ca1dcf452c13",
+            "eligible_after": "R3-0126",
+            "target_last_package": "R3-0126"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-080",
+        "lines": [
+          3,
+          11
+        ],
+        "source_packages": [
+          "R3-0126"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0039-mqtt-publication-lane.md",
+    "blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+    "first_package": "R3-0127",
+    "last_package": "R3-0127",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0039-mqtt-publication-lane.md",
+        "blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+        "first_package": "R3-0127",
+        "last_package": "R3-0127",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0127"
+    },
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-081",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0127"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0040-cold-mqtt-preset-publication.md",
+    "blob": "b81d02b48b9579f0387bdba55cf766886c476926",
+    "first_package": "R3-0127",
+    "last_package": "R3-0127",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0040-cold-mqtt-preset-publication.md",
+        "blob": "b81d02b48b9579f0387bdba55cf766886c476926",
+        "first_package": "R3-0127",
+        "last_package": "R3-0127",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0127"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0038",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0127"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0038-runtime-manual-catalog-observation.md",
+            "blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+            "first_package": "R3-0126",
+            "last_package": "R3-0126",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+            "eligible_after": "R3-0127",
+            "target_last_package": "R3-0126"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0039",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0127"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0039-mqtt-publication-lane.md",
+            "blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+            "first_package": "R3-0127",
+            "last_package": "R3-0127",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+            "eligible_after": "R3-0127",
+            "target_last_package": "R3-0127"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-082",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0127"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0041-mqtt-identity-topic-boundary.md",
+    "blob": "2d934cb1af63c316f86a992404305cf3c36a43d6",
+    "first_package": "R3-0127",
+    "last_package": "R3-0127",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0041-mqtt-identity-topic-boundary.md",
+        "blob": "2d934cb1af63c316f86a992404305cf3c36a43d6",
+        "first_package": "R3-0127",
+        "last_package": "R3-0127",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0127"
+    },
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-083",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0127"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0042-bounded-preset-discovery-publication.md",
+    "blob": "c43cbe9f96b6c3706e87fdd364f2e8f49afe2565",
+    "first_package": "R3-0128",
+    "last_package": "R3-0128",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0042-bounded-preset-discovery-publication.md",
+        "blob": "c43cbe9f96b6c3706e87fdd364f2e8f49afe2565",
+        "first_package": "R3-0128",
+        "last_package": "R3-0128",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0128"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0038",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0128"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0038-runtime-manual-catalog-observation.md",
+            "blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+            "first_package": "R3-0126",
+            "last_package": "R3-0126",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+            "eligible_after": "R3-0128",
+            "target_last_package": "R3-0126"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0041",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0128"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0041-mqtt-identity-topic-boundary.md",
+            "blob": "2d934cb1af63c316f86a992404305cf3c36a43d6",
+            "first_package": "R3-0127",
+            "last_package": "R3-0127",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "2d934cb1af63c316f86a992404305cf3c36a43d6",
+            "eligible_after": "R3-0128",
+            "target_last_package": "R3-0127"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-084",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0128"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0043-initial-mqtt-availability-sequence.md",
+    "blob": "1a76111e885fb92bb7de011ad38d62fff319609d",
+    "first_package": "R3-0128",
+    "last_package": "R3-0128",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0043-initial-mqtt-availability-sequence.md",
+        "blob": "1a76111e885fb92bb7de011ad38d62fff319609d",
+        "first_package": "R3-0128",
+        "last_package": "R3-0128",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0128"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0039",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0128"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0039-mqtt-publication-lane.md",
+            "blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+            "first_package": "R3-0127",
+            "last_package": "R3-0127",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+            "eligible_after": "R3-0128",
+            "target_last_package": "R3-0127"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0042",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0128"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0042-bounded-preset-discovery-publication.md",
+            "blob": "c43cbe9f96b6c3706e87fdd364f2e8f49afe2565",
+            "first_package": "R3-0128",
+            "last_package": "R3-0128",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c43cbe9f96b6c3706e87fdd364f2e8f49afe2565",
+            "eligible_after": "R3-0128",
+            "target_last_package": "R3-0128"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-085",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0128"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0044-applied-logical-light-observation.md",
+    "blob": "ae5c8df43531e380dacde088c30aa298c8c73ae3",
+    "first_package": "R3-0128",
+    "last_package": "R3-0128",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0044-applied-logical-light-observation.md",
+        "blob": "ae5c8df43531e380dacde088c30aa298c8c73ae3",
+        "first_package": "R3-0128",
+        "last_package": "R3-0128",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0128"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0038",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0128"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0038-runtime-manual-catalog-observation.md",
+            "blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+            "first_package": "R3-0126",
+            "last_package": "R3-0126",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+            "eligible_after": "R3-0128",
+            "target_last_package": "R3-0126"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0043",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0128"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0043-initial-mqtt-availability-sequence.md",
+            "blob": "1a76111e885fb92bb7de011ad38d62fff319609d",
+            "first_package": "R3-0128",
+            "last_package": "R3-0128",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1a76111e885fb92bb7de011ad38d62fff319609d",
+            "eligible_after": "R3-0128",
+            "target_last_package": "R3-0128"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-086",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0128"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0045-coherent-initial-mqtt-publication.md",
+    "blob": "e60151d061c5ee883bf06c6e93a228ec36b1d468",
+    "first_package": "R3-0129",
+    "last_package": "R3-0129",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0045-coherent-initial-mqtt-publication.md",
+        "blob": "e60151d061c5ee883bf06c6e93a228ec36b1d468",
+        "first_package": "R3-0129",
+        "last_package": "R3-0129",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0129"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0039",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0129"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0039-mqtt-publication-lane.md",
+            "blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+            "first_package": "R3-0127",
+            "last_package": "R3-0127",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+            "eligible_after": "R3-0129",
+            "target_last_package": "R3-0127"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0044",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0129"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0044-applied-logical-light-observation.md",
+            "blob": "ae5c8df43531e380dacde088c30aa298c8c73ae3",
+            "first_package": "R3-0128",
+            "last_package": "R3-0128",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ae5c8df43531e380dacde088c30aa298c8c73ae3",
+            "eligible_after": "R3-0129",
+            "target_last_package": "R3-0128"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-087",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0129"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0046-registry-driven-light-discovery.md",
+    "blob": "cc17303fbd71b14398f98ec0f96f27995872099a",
+    "first_package": "R3-0129",
+    "last_package": "R3-0129",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0046-registry-driven-light-discovery.md",
+        "blob": "cc17303fbd71b14398f98ec0f96f27995872099a",
+        "first_package": "R3-0129",
+        "last_package": "R3-0129",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0129"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0039",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0129"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0039-mqtt-publication-lane.md",
+            "blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+            "first_package": "R3-0127",
+            "last_package": "R3-0127",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+            "eligible_after": "R3-0129",
+            "target_last_package": "R3-0127"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0045",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0129"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0045-coherent-initial-mqtt-publication.md",
+            "blob": "e60151d061c5ee883bf06c6e93a228ec36b1d468",
+            "first_package": "R3-0129",
+            "last_package": "R3-0129",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e60151d061c5ee883bf06c6e93a228ec36b1d468",
+            "eligible_after": "R3-0129",
+            "target_last_package": "R3-0129"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-088",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0129"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  }
+]

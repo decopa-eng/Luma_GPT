@@ -1,0 +1,391 @@
+[
+  {
+    "ref": "dev",
+    "path": "qualification/esp-dsp/main/CMakeLists.txt",
+    "blob": "4bf85159b5496aac0ccb5654867f1bf223f25c72",
+    "first_package": "R3-0371",
+    "last_package": "R3-0371",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "qualification/esp-dsp/main/dsp_qualification.cpp",
+    "blob": "19620e6db04924c9c3e4cde3ff8d5806f37cc4b2",
+    "first_package": "R3-0372",
+    "last_package": "R3-0372",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstddef",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0372"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdint",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0372"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "dsps_fft2r.h",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0372"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "sdkconfig.h",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0372"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "type_traits",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0372"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "qualification/esp-dsp/sdkconfig.defaults",
+    "blob": "c050c3c32042aab0c39d234efc86331d030ffb8e",
+    "first_package": "R3-0372",
+    "last_package": "R3-0372",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "qualification/managed-components/CMakeLists.txt",
+    "blob": "48d3a85ba688c981c1e3d9674ee71e55685e8131",
+    "first_package": "R3-0373",
+    "last_package": "R3-0373",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "qualification/managed-components/main/CMakeLists.txt",
+    "blob": "7f459dc7d474dac775bdf1eaaef86090015bfd60",
+    "first_package": "R3-0373",
+    "last_package": "R3-0373",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "qualification/managed-components/main/managed_qualification.cpp",
+    "blob": "e3ac5136b7ca1e16477c8f99dbc40c5f383c3497",
+    "first_package": "R3-0374",
+    "last_package": "R3-0374",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cJSON.h",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0374"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstddef",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0374"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdint",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0374"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "mqtt_client.h",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0374"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "sdkconfig.h",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0374"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "type_traits",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0374"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "qualification/managed-components/sdkconfig.defaults",
+    "blob": "49a4c0087b6d09132763f6cb18f108a0ea79c082",
+    "first_package": "R3-0374",
+    "last_package": "R3-0374",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "qualification/sdk-transport/CMakeLists.txt",
+    "blob": "5ac287a5006d9aa70a138e1acf57a9b004f7ae06",
+    "first_package": "R3-0375",
+    "last_package": "R3-0375",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "qualification/sdk-transport/main/CMakeLists.txt",
+    "blob": "5769d32817dbe8ee3e22df780386ed54ff067563",
+    "first_package": "R3-0375",
+    "last_package": "R3-0375",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "qualification/sdk-transport/main/sdk_transport_qualification.cpp",
+    "blob": "a0e84d9ed0f998c4c01c911df93116d2c3ee33a8",
+    "first_package": "R3-0375",
+    "last_package": "R3-0375",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "esp_http_server.h",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0375"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "esp_https_server.h",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0375"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "esp_tls.h",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0375"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "psa/crypto.h",
+        "lines": [
+          8
+        ],
+        "source_packages": [
+          "R3-0375"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "sdkconfig.h",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0375"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "type_traits",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0375"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "qualification/sdk-transport/sdkconfig.defaults",
+    "blob": "15af0fd762b57fed558fc3cf13e3899f1458e267",
+    "first_package": "R3-0376",
+    "last_package": "R3-0376",
+    "role": "TOOL_OR_QUALIFICATION",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "research/README.md",
+    "blob": "3159c0105c002bfd68eb02898098d4abaac8ea0b",
+    "first_package": "R3-0001",
+    "last_package": "R3-0001",
+    "role": "CONTEXT_REVIEW",
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "../docs/research/DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0001"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "d168500d5b2fc8a095ee89a6317e14c829a60fc3",
+            "first_package": "R3-0006",
+            "last_package": "R3-0006",
+            "role": "ACTIVE_BOARD_SCOPE"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d168500d5b2fc8a095ee89a6317e14c829a60fc3",
+            "eligible_after": "R3-0006",
+            "target_last_package": "R3-0006"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../docs/research/INDEX.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0001"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/research/INDEX.md",
+            "blob": "838b433b30135ca361b8dbd2663e37fb27db2af7",
+            "first_package": "R3-0027",
+            "last_package": "R3-0028",
+            "role": "CONTEXT_REVIEW"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "838b433b30135ca361b8dbd2663e37fb27db2af7",
+            "eligible_after": "R3-0028",
+            "target_last_package": "R3-0028"
+          }
+        ]
+      }
+    ]
+  }
+]

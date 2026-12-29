@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "title": "# ADR 0001 — LMA 2.0 / Home Assistant P0",
+    "ref": "dev",
+    "path": "docs/adr/0001-lma2-modular-architecture-ha-p0.md",
+    "blob": "97ae16657095956e386615bd582831aedf15698e",
+    "first_package": "R3-0105",
+    "last_package": "R3-0105",
+    "role": "APPROVED_DESIGN"
+  },
+  {
+    "id": 2,
+    "title": "# ADR 0002 — Modern C++20 + Native ESP-IDF",
+    "ref": "dev",
+    "path": "docs/adr/0002-cpp20-native-esp-idf.md",
+    "blob": "3514b4ef5d9f834330f40eeaed5eb2dc52285e5d",
+    "first_package": "R3-0105",
+    "last_package": "R3-0105",
+    "role": "APPROVED_LANGUAGE"
+  },
+  {
+    "id": 3,
+    "title": "# ADR 0003 — SDK6 qualification and measured optimization",
+    "ref": "dev",
+    "path": "docs/adr/0003-sdk6-toolchain-qualification.md",
+    "blob": "136d434c3a3a19c58a56f949288c2153284443ed",
+    "first_package": "R3-0105",
+    "last_package": "R3-0105",
+    "role": "PREFERRED_CANDIDATE"
+  },
+  {
+    "id": 4,
+    "title": "# ADR 0004 — Compact owned command storage (portable implementation candidate)",
+    "ref": "dev",
+    "path": "docs/adr/0004-compact-owned-command-storage.md",
+    "blob": "ff286441ae1a6a13908db468b4e2425d07656eac",
+    "first_package": "R3-0106",
+    "last_package": "R3-0106",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 5,
+    "title": "# ADR 0005 — Independent segment style in one atomic scene (portable candidate)",
+    "ref": "dev",
+    "path": "docs/adr/0005-independent-segment-style.md",
+    "blob": "299824c02b4b7287872498c81ed0d0679153d7bb",
+    "first_package": "R3-0106",
+    "last_package": "R3-0106",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 6,
+    "title": "# ADR 0006 — Focused development execution",
+    "ref": "dev",
+    "path": "docs/adr/0006-focused-development-execution.md",
+    "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+    "first_package": "R3-0107",
+    "last_package": "R3-0107",
+    "role": "APPROVED_EXECUTION_ONLY"
+  },
+  {
+    "id": 7,
+    "title": "# ADR 0007 — Bounded data-only scene preset codec (portable candidate)",
+    "ref": "dev",
+    "path": "docs/adr/0007-scene-preset-codec-candidate.md",
+    "blob": "c050fb57d4317c98407ae4c5890b6e5cacedb110",
+    "first_package": "R3-0108",
+    "last_package": "R3-0108",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 8,
+    "title": "# ADR 0008 — Bounded preset catalog staging candidate",
+    "ref": "dev",
+    "path": "docs/adr/0008-preset-catalog-candidate.md",
+    "blob": "eb4eb417f1abb9abb0b5aa966b3d6b9ec8fa48e1",
+    "first_package": "R3-0108",
+    "last_package": "R3-0108",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 9,
+    "title": "# ADR 0009 — Generation-bound preset storage owner and trusted port",
+    "ref": "dev",
+    "path": "docs/adr/0009-preset-store-owner-port.md",
+    "blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+    "first_package": "R3-0109",
+    "last_package": "R3-0109",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 10,
+    "title": "# ADR 0010 — Exact preset no-op coalescing and canonical encoded lookup",
+    "ref": "dev",
+    "path": "docs/adr/0010-preset-noop-and-encoded-lookup.md",
+    "blob": "811b38e60d4ed5e625096cdce47bf022ef34921b",
+    "first_package": "R3-0109",
+    "last_package": "R3-0109",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 11,
+    "title": "# ADR 0011 — Authorized preset catalog access candidate",
+    "ref": "dev",
+    "path": "docs/adr/0011-authorized-preset-catalog-access.md",
+    "blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+    "first_package": "R3-0110",
+    "last_package": "R3-0110",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 12,
+    "title": "# ADR 0012 — Owned preset reference through command admission",
+    "ref": "dev",
+    "path": "docs/adr/0012-owned-preset-reference.md",
+    "blob": "9e79375e3607267f63e037919234c1bb53e510cc",
+    "first_package": "R3-0110",
+    "last_package": "R3-0110",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 13,
+    "title": "# ADR 0013 — Aligned compact command and second-style storage",
+    "ref": "dev",
+    "path": "docs/adr/0013-aligned-compact-command-storage.md",
+    "blob": "770e421f58c18e0831385570359722cf4e9a7148",
+    "first_package": "R3-0111",
+    "last_package": "R3-0111",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 14,
+    "title": "# ADR 0014 — Lineage-bound retained preset history selector",
+    "ref": "dev",
+    "path": "docs/adr/0014-preset-history-selector.md",
+    "blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+    "first_package": "R3-0111",
+    "last_package": "R3-0111",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 15,
+    "title": "# ADR 0015 — Serialized preset history port and independent floor journal",
+    "ref": "dev",
+    "path": "docs/adr/0015-preset-history-port-floor-journal.md",
+    "blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+    "first_package": "R3-0112",
+    "last_package": "R3-0112",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 16,
+    "title": "# ADR 0016 — Caller-owned admitted history workspace and exact in-place comparison",
+    "ref": "dev",
+    "path": "docs/adr/0016-preset-history-admitted-scratch.md",
+    "blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+    "first_package": "R3-0113",
+    "last_package": "R3-0113",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 17,
+    "title": "# ADR 0017 — Portable image/schema-bound OTA handoff",
+    "ref": "dev",
+    "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+    "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+    "first_package": "R3-0114",
+    "last_package": "R3-0114",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 18,
+    "title": "# ADR 0018 — Portable signed-manifest and pending-boot admission candidate",
+    "ref": "dev",
+    "path": "docs/adr/0018-portable-ota-manifest-admission.md",
+    "blob": "c3fe5be1c3a48654eeed0dccec5af25b18a6b108",
+    "first_package": "R3-0115",
+    "last_package": "R3-0115",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 19,
+    "title": "# ADR 0019 — Same-lease signed OTA handoff and valid-image recovery",
+    "ref": "dev",
+    "path": "docs/adr/0019-same-lease-signed-ota-handoff.md",
+    "blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+    "first_package": "R3-0116",
+    "last_package": "R3-0116",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 20,
+    "title": "# ADR 0020 — Independent release journal and exact committed-release recovery",
+    "ref": "dev",
+    "path": "docs/adr/0020-independent-release-journal.md",
+    "blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+    "first_package": "R3-0117",
+    "last_package": "R3-0117",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 21,
+    "title": "# ADR 0021 — Bounded signed inactive-slot installer",
+    "ref": "dev",
+    "path": "docs/adr/0021-bounded-inactive-slot-installer.md",
+    "blob": "1eab093f636844d37e5dbdcf53d19769c18d99f1",
+    "first_package": "R3-0118",
+    "last_package": "R3-0118",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 22,
+    "title": "# ADR 0022 — Read-only selected boot reconciliation and shared installer/handoff fixture",
+    "ref": "dev",
+    "path": "docs/adr/0022-selected-boot-reconciliation.md",
+    "blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+    "first_package": "R3-0119",
+    "last_package": "R3-0119",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 23,
+    "title": "# ADR 0023 — Durable exact original install intent (single-transaction candidate)",
+    "ref": "dev",
+    "path": "docs/adr/0023-durable-original-install-intent.md",
+    "blob": "b741b673eb0644f4e646efb738578d7e9245b787",
+    "first_package": "R3-0120",
+    "last_package": "R3-0120",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 24,
+    "title": "# ADR 0024 — Retired-ticket ready observation",
+    "ref": "dev",
+    "path": "docs/adr/0024-retired-ready-observation.md",
+    "blob": "e9ede6e9d9fd06633b70c3dd95e85251f3c2b144",
+    "first_package": "R3-0120",
+    "last_package": "R3-0120",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 25,
+    "title": "# ADR 0025 — Rotating exact original install intent",
+    "ref": "dev",
+    "path": "docs/adr/0025-rotating-intent-journal.md",
+    "blob": "d3183ec32df5898fff84dd774c3702a938097bd8",
+    "first_package": "R3-0121",
+    "last_package": "R3-0121",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 26,
+    "title": "# ADR 0026 — Forward catalog continuity after retirement",
+    "ref": "dev",
+    "path": "docs/adr/0026-forward-catalog-continuity.md",
+    "blob": "4d8da137983d4061f5bd74bd5683b51bccbbbb2c",
+    "first_package": "R3-0121",
+    "last_package": "R3-0121",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 27,
+    "title": "# ADR 0027 — Committed catalog owner and adjacent history continuity",
+    "ref": "dev",
+    "path": "docs/adr/0027-committed-catalog-owner-continuity.md",
+    "blob": "a329e1e86930186c4d459bf1ba1e13b4a5982511",
+    "first_package": "R3-0121",
+    "last_package": "R3-0121",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 28,
+    "title": "# ADR 0028 — Bounded catalog continuity checkpoint",
+    "ref": "dev",
+    "path": "docs/adr/0028-bounded-catalog-checkpoint.md",
+    "blob": "98a13b9187fe59c9ca2ee1d9a529f488ef9fd363",
+    "first_package": "R3-0122",
+    "last_package": "R3-0122",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 29,
+    "title": "# ADR 0029 — Explicit checkpoint scope rotation",
+    "ref": "dev",
+    "path": "docs/adr/0029-checkpoint-scope-rotation.md",
+    "blob": "ea0c2b488bbe72ec9e1cc3ba644c157f0a2c833f",
+    "first_package": "R3-0122",
+    "last_package": "R3-0122",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 30,
+    "title": "# ADR 0030 — Group-run effect rendering",
+    "ref": "dev",
+    "path": "docs/adr/0030-group-run-effect-rendering.md",
+    "blob": "fcda246920fbd7b1302fe56434c3ea6e45114ae8",
+    "first_package": "R3-0123",
+    "last_package": "R3-0123",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 31,
+    "title": "# ADR 0031 — Explicit native qualification project",
+    "ref": "dev",
+    "path": "docs/adr/0031-native-qualification-project.md",
+    "blob": "7593bf44f4fc42981edc8974ca0fe355f8f0a436",
+    "first_package": "R3-0123",
+    "last_package": "R3-0123",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 32,
+    "title": "# ADR 0032 — Qualification build output evidence",
+    "ref": "dev",
+    "path": "docs/adr/0032-qualification-output-evidence.md",
+    "blob": "42b8453301519136ec4979192214c9d109376560",
+    "first_package": "R3-0124",
+    "last_package": "R3-0124",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 33,
+    "title": "# ADR 0033 — Bounded tagged catalog reference bridge",
+    "ref": "dev",
+    "path": "docs/adr/0033-tagged-catalog-reference-bridge.md",
+    "blob": "291b9c121d63b9e49fedef3365497a959b2a03a0",
+    "first_package": "R3-0124",
+    "last_package": "R3-0124",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 34,
+    "title": "# ADR 0034 — Applied scene preset association",
+    "ref": "dev",
+    "path": "docs/adr/0034-applied-scene-preset-association.md",
+    "blob": "54aaa9a85f4a9c8d8b1cd56779d4207df090b0f5",
+    "first_package": "R3-0125",
+    "last_package": "R3-0125",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 35,
+    "title": "# ADR 0035 — Cold preset association reconciliation",
+    "ref": "dev",
+    "path": "docs/adr/0035-cold-preset-association-reconciliation.md",
+    "blob": "5bbf6d153ef6dc060ffc5b46d8174f9580d3a9c6",
+    "first_package": "R3-0125",
+    "last_package": "R3-0125",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 36,
+    "title": "# ADR 0036 — RuntimeControl tagged scene transaction",
+    "ref": "dev",
+    "path": "docs/adr/0036-runtime-preset-transaction.md",
+    "blob": "f12a545a9d5e2fa85d8f316f17e0208dad76f513",
+    "first_package": "R3-0126",
+    "last_package": "R3-0126",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 37,
+    "title": "# ADR 0037 — RuntimeRoot preset association",
+    "ref": "dev",
+    "path": "docs/adr/0037-runtime-root-preset-association.md",
+    "blob": "31a003cfcf6d42920cce92ac1e44ca1dcf452c13",
+    "first_package": "R3-0126",
+    "last_package": "R3-0126",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 38,
+    "title": "# ADR 0038 — Runtime Manual and catalog observation",
+    "ref": "dev",
+    "path": "docs/adr/0038-runtime-manual-catalog-observation.md",
+    "blob": "fb1f3ec3410c02623b4eaf4937dd95ca2e36de8e",
+    "first_package": "R3-0126",
+    "last_package": "R3-0126",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 39,
+    "title": "# ADR 0039 — Portable MQTT publication ownership and ACK fencing",
+    "ref": "dev",
+    "path": "docs/adr/0039-mqtt-publication-lane.md",
+    "blob": "f2514286a04bc2fdba42bbaaf8e839e1696344e9",
+    "first_package": "R3-0127",
+    "last_package": "R3-0127",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 40,
+    "title": "# ADR 0040 — Cold MQTT preset-state publication bridge",
+    "ref": "dev",
+    "path": "docs/adr/0040-cold-mqtt-preset-publication.md",
+    "blob": "b81d02b48b9579f0387bdba55cf766886c476926",
+    "first_package": "R3-0127",
+    "last_package": "R3-0127",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 41,
+    "title": "# ADR 0041 — Exact MQTT identity and topic boundary",
+    "ref": "dev",
+    "path": "docs/adr/0041-mqtt-identity-topic-boundary.md",
+    "blob": "2d934cb1af63c316f86a992404305cf3c36a43d6",
+    "first_package": "R3-0127",
+    "last_package": "R3-0127",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 42,
+    "title": "# ADR 0042 — Bounded cold preset discovery publication",
+    "ref": "dev",
+    "path": "docs/adr/0042-bounded-preset-discovery-publication.md",
+    "blob": "c43cbe9f96b6c3706e87fdd364f2e8f49afe2565",
+    "first_package": "R3-0128",
+    "last_package": "R3-0128",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 43,
+    "title": "# ADR 0043 — Initial MQTT availability sequence",
+    "ref": "dev",
+    "path": "docs/adr/0043-initial-mqtt-availability-sequence.md",
+    "blob": "1a76111e885fb92bb7de011ad38d62fff319609d",
+    "first_package": "R3-0128",
+    "last_package": "R3-0128",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 44,
+    "title": "# ADR 0044 — Cold applied logical-light observation and bounded state JSON",
+    "ref": "dev",
+    "path": "docs/adr/0044-applied-logical-light-observation.md",
+    "blob": "ae5c8df43531e380dacde088c30aa298c8c73ae3",
+    "first_package": "R3-0128",
+    "last_package": "R3-0128",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 45,
+    "title": "# ADR 0045 — Coherent initial applied-light/catalog observation and publication",
+    "ref": "dev",
+    "path": "docs/adr/0045-coherent-initial-mqtt-publication.md",
+    "blob": "e60151d061c5ee883bf06c6e93a228ec36b1d468",
+    "first_package": "R3-0129",
+    "last_package": "R3-0129",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 46,
+    "title": "# ADR 0046 — Registry-driven light discovery and typed initial publication",
+    "ref": "dev",
+    "path": "docs/adr/0046-registry-driven-light-discovery.md",
+    "blob": "cc17303fbd71b14398f98ec0f96f27995872099a",
+    "first_package": "R3-0129",
+    "last_package": "R3-0129",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 47,
+    "title": "# ADR 0047 — Shared immutable MQTT preset request",
+    "ref": "dev",
+    "path": "docs/adr/0047-shared-immutable-mqtt-request.md",
+    "blob": "76643604428dbbdc5413b84d60d82e3cd8140ff4",
+    "first_package": "R3-0129",
+    "last_package": "R3-0129",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 48,
+    "title": "# ADR 0048 — Bootstrap clock handoff continuity",
+    "ref": "dev",
+    "path": "docs/adr/0048-bootstrap-clock-continuity.md",
+    "blob": "4f9b2c76c605c36432d060eba12b95f07bab2bda",
+    "first_package": "R3-0130",
+    "last_package": "R3-0130",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 49,
+    "title": "# ADR 0049 — Bounded MQTT light command ingress",
+    "ref": "dev",
+    "path": "docs/adr/0049-bounded-mqtt-light-ingress.md",
+    "blob": "fd070ce91febce2911885d7ededd2dc76497c291",
+    "first_package": "R3-0130",
+    "last_package": "R3-0130",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 50,
+    "title": "# ADR 0050 — Bounded fragmented MQTT light admission",
+    "ref": "dev",
+    "path": "docs/adr/0050-bounded-fragmented-mqtt-light-admission.md",
+    "blob": "ee20177fa55014ca43f7bb4b0a36b273090b8c02",
+    "first_package": "R3-0130",
+    "last_package": "R3-0130",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 51,
+    "title": "# ADR 0051 — Checked MQTT preset ingress",
+    "ref": "dev",
+    "path": "docs/adr/0051-checked-mqtt-preset-ingress.md",
+    "blob": "316582c4f92ac7f95fb2a0b2970ec179e1bbeda3",
+    "first_package": "R3-0131",
+    "last_package": "R3-0131",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 52,
+    "title": "# ADR 0052 — Light arrival continuity and actual catalog integration evidence",
+    "ref": "dev",
+    "path": "docs/adr/0052-light-arrival-continuity.md",
+    "blob": "a646309eda93ad1642e2e0e11fd8389c3e047050",
+    "first_package": "R3-0131",
+    "last_package": "R3-0131",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 53,
+    "title": "# ADR 0053 — Shared bounded light and preset assembly",
+    "ref": "dev",
+    "path": "docs/adr/0053-shared-mqtt-command-assembly.md",
+    "blob": "118596ef39a3c975610e701ff53b64a9f5842fea",
+    "first_package": "R3-0131",
+    "last_package": "R3-0131",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 54,
+    "title": "# ADR 0054 — Shared command clock floor continuity",
+    "ref": "dev",
+    "path": "docs/adr/0054-shared-command-clock-floor.md",
+    "blob": "895078a6249b9bedd3d1b4183a20afc4814a5d1d",
+    "first_package": "R3-0132",
+    "last_package": "R3-0132",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 55,
+    "title": "# ADR 0055 — Root startup and checked command composition",
+    "ref": "dev",
+    "path": "docs/adr/0055-root-startup-command-composition.md",
+    "blob": "f6be2893cf0d28e3bb3786fbcc66d27b4d26b9d5",
+    "first_package": "R3-0132",
+    "last_package": "R3-0132",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 56,
+    "title": "# ADR 0056 — Bounded explicit MQTT session refresh",
+    "ref": "dev",
+    "path": "docs/adr/0056-bounded-mqtt-session-refresh.md",
+    "blob": "ca7077536b747b91cfcefce94a6c2106c2317a70",
+    "first_package": "R3-0132",
+    "last_package": "R3-0132",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 57,
+    "title": "# ADR 0057 — State-only MQTT refresh within the bounded session",
+    "ref": "dev",
+    "path": "docs/adr/0057-state-only-mqtt-refresh.md",
+    "blob": "09e1c9666da9e38b5354e869c69314fa294581bb",
+    "first_package": "R3-0133",
+    "last_package": "R3-0133",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 58,
+    "title": "# ADR 0058 — Bounded MQTT publication cadence and outgoing deadline",
+    "ref": "dev",
+    "path": "docs/adr/0058-bounded-mqtt-cadence-deadline.md",
+    "blob": "b19232d553c4c65dfe48a3e0257f4a91a00761e0",
+    "first_package": "R3-0133",
+    "last_package": "R3-0133",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 59,
+    "title": "# ADR 0059 — Bounded unsent MQTT state repair",
+    "ref": "dev",
+    "path": "docs/adr/0059-unsent-mqtt-state-repair.md",
+    "blob": "a1ea0810808cded0d98be8496a81143c66b2ea51",
+    "first_package": "R3-0133",
+    "last_package": "R3-0133",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 60,
+    "title": "# ADR 0060 — ACK-bound MQTT state repair with native retirement proof",
+    "ref": "dev",
+    "path": "docs/adr/0060-ack-bound-mqtt-state-repair.md",
+    "blob": "4e3bf9d2d2963852da1d92e19e0cc86bd5612d41",
+    "first_package": "R3-0134",
+    "last_package": "R3-0134",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 61,
+    "title": "# ADR 0061 — Coalesced HA birth republish in the bounded session",
+    "ref": "dev",
+    "path": "docs/adr/0061-coalesced-ha-birth.md",
+    "blob": "819f6738de39190fa43c7495b1a75045b8f43a51",
+    "first_package": "R3-0134",
+    "last_package": "R3-0134",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 62,
+    "title": "# ADR 0062 — Native-shaped MQTT continuation topic normalization",
+    "ref": "dev",
+    "path": "docs/adr/0062-mqtt-native-continuation-topic.md",
+    "blob": "1e8c22519a6ab51366696b373c79bc3e5c60aad7",
+    "first_package": "R3-0134",
+    "last_package": "R3-0134",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 63,
+    "title": "# ADR 0063 — Checked signed native MQTT data boundary",
+    "ref": "dev",
+    "path": "docs/adr/0063-mqtt-signed-native-data-boundary.md",
+    "blob": "d24d6688a3bb99b6a99f409ff3a7f1533c12cd7a",
+    "first_package": "R3-0135",
+    "last_package": "R3-0135",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 64,
+    "title": "# ADR 0064 — Synchronous MQTT native receive capture candidate",
+    "ref": "dev",
+    "path": "docs/adr/0064-mqtt-synchronous-native-capture.md",
+    "blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+    "first_package": "R3-0135",
+    "last_package": "R3-0135",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 65,
+    "title": "# ADR 0065 — Complete HA birth capture on the shared native MQTT receive floor",
+    "ref": "dev",
+    "path": "docs/adr/0065-complete-native-ha-birth-capture.md",
+    "blob": "d5465c69861aac867eb3ddd3cfda306408b707db",
+    "first_package": "R3-0136",
+    "last_package": "R3-0136",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 66,
+    "title": "# ADR 0066 — Native callback local retirement and exact-session close latch",
+    "ref": "dev",
+    "path": "docs/adr/0066-native-callback-local-retirement.md",
+    "blob": "e17b8e26deeae4aae57214a096d96fc35a55caea",
+    "first_package": "R3-0136",
+    "last_package": "R3-0136",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 67,
+    "title": "# ADR 0067 — Guard synchronous MQTT native callback reentry and revocation",
+    "ref": "dev",
+    "path": "docs/adr/0067-native-callback-reentry-guard.md",
+    "blob": "14bc632875883b631596f0d3739e05b6d72a147f",
+    "first_package": "R3-0137",
+    "last_package": "R3-0137",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 68,
+    "title": "# ADR 0068 — Exact receive-floor postcondition for synchronous native MQTT command admission",
+    "ref": "dev",
+    "path": "docs/adr/0068-native-command-floor-postcondition.md",
+    "blob": "4716e987d7cb1dd53221c63ba9004782706acd14",
+    "first_package": "R3-0138",
+    "last_package": "R3-0138",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 69,
+    "title": "# ADR 0069 — Verify native MQTT discard lease against the single fragment receive floor",
+    "ref": "dev",
+    "path": "docs/adr/0069-native-discard-lease-exact-floor.md",
+    "blob": "94889cd33c2d0abddd3ce416eb182c82127676ce",
+    "first_package": "R3-0139",
+    "last_package": "R3-0139",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 70,
+    "title": "# ADR 0070 — Native MQTT command receipt / assembly lifetime coherence",
+    "ref": "dev",
+    "path": "docs/adr/0070-native-receipt-assembly-coherence.md",
+    "blob": "3ee45fa7eedef20542e5ea14391f80851b134228",
+    "first_package": "R3-0140",
+    "last_package": "R3-0140",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 71,
+    "title": "# ADR 0071 — Require captured immutable arrival before native command push",
+    "ref": "dev",
+    "path": "docs/adr/0071-immutable-native-arrival-capture.md",
+    "blob": "ba2add5750c2dc6e01296cadd913acc962b5bc22",
+    "first_package": "R3-0141",
+    "last_package": "R3-0141",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 72,
+    "title": "# ADR 0072 — Native MQTT arrival-observation assembly lease",
+    "ref": "dev",
+    "path": "docs/adr/0072-native-arrival-observation-assembly-lease.md",
+    "blob": "ba8f05afdd86abec498629e5bf7c1c613f04be13",
+    "first_package": "R3-0142",
+    "last_package": "R3-0142",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 73,
+    "title": "# ADR 0073 — Reject failed native HA birth callbacks with changed fragment ownership",
+    "ref": "dev",
+    "path": "docs/adr/0073-native-birth-failure-ownership-veto.md",
+    "blob": "1b93e155812d30ee68fe53658db0dfefde98fecd",
+    "first_package": "R3-0143",
+    "last_package": "R3-0143",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 74,
+    "title": "# ADR 0074 — Correct native HA birth retry regression oracle against the live receive floor",
+    "ref": "dev",
+    "path": "docs/adr/0074-native-birth-retry-root-regression-oracle.md",
+    "blob": "49568fcd2e6dc5ed0a816a2eaa0ca179a2505562",
+    "first_package": "R3-0144",
+    "last_package": "R3-0144",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 75,
+    "title": "# ADR 0075 — Native callback owner: adversarial reentrancy host test extension",
+    "ref": "dev",
+    "path": "docs/adr/0075-native-callback-adversarial-host-regression.md",
+    "blob": "a638fb08ffd7aa4e20cae9e39c7f7bbe1d735171",
+    "first_package": "R3-0144",
+    "last_package": "R3-0144",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 76,
+    "title": "# ADR 0076 — Terminal native receive closure must self-retire before invoking the external hook",
+    "ref": "dev",
+    "path": "docs/adr/0076-native-receive-terminal-self-retirement.md",
+    "blob": "ccea7e8454647d73febc058bf38ec16717b5ec4d",
+    "first_package": "R3-0145",
+    "last_package": "R3-0145",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 77,
+    "title": "# ADR 0077 — Fragment owner closure permanently retires native receive capture",
+    "ref": "dev",
+    "path": "docs/adr/0077-fragment-owner-closure-native-capture.md",
+    "blob": "1b3f5d7165d93bcb550bdc47b8fddae884f62ff3",
+    "first_package": "R3-0146",
+    "last_package": "R3-0146",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 78,
+    "title": "# ADR 0078 — Retain private app boundary for native owner tests; execute full-source host checkpoint",
+    "ref": "dev",
+    "path": "docs/adr/0078-native-owner-test-boundary-full-host-qualification.md",
+    "blob": "cd7274fbe82363159e9a321cebe5a90344040fcb",
+    "first_package": "R3-0147",
+    "last_package": "R3-0147",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 79,
+    "title": "# ADR 0079 — Bounded full-source host mutation requalification without reducing test gates",
+    "ref": "dev",
+    "path": "docs/adr/0079-bounded-host-mutation-regression.md",
+    "blob": "99e6a676800a0088f3ca259cf467fecf166a7a0d",
+    "first_package": "R3-0148",
+    "last_package": "R3-0148",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR"
+  },
+  {
+    "id": 80,
+    "title": "# ADR 0080 — Correct DEV-02 to ESP32-D0WD-V3 rev3.0",
+    "ref": "dev",
+    "path": "docs/adr/0080-corrected-two-esp32-reference-boards.md",
+    "blob": "be1d979d5a07cff6bf5615aad4bf32f5d5e22928",
+    "first_package": "R3-0148",
+    "last_package": "R3-0148",
+    "role": "APPROVED_HARDWARE_CORRECTION"
+  }
+]

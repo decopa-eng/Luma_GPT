@@ -1,0 +1,511 @@
+[
+  {
+    "ref": "dev",
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent.hpp",
+    "blob": "b836065b670ca47512aecd709c72c78d1d40c73a",
+    "first_package": "R3-0231",
+    "last_package": "R3-0233",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/install_intent_record.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0231"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent_record.hpp",
+            "blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+            "first_package": "R3-0234",
+            "last_package": "R3-0234",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+            "eligible_after": "R3-0234",
+            "target_last_package": "R3-0234"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_install.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0231"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+            "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+            "first_package": "R3-0246",
+            "last_package": "R3-0249",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+            "eligible_after": "R3-0249",
+            "target_last_package": "R3-0249"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/signed_ota_handoff.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0231"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+            "blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+            "first_package": "R3-0253",
+            "last_package": "R3-0253",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+            "eligible_after": "R3-0253",
+            "target_last_package": "R3-0253"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent_record.hpp",
+    "blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+    "first_package": "R3-0234",
+    "last_package": "R3-0234",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_admission.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0234"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+            "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "first_package": "R3-0240",
+            "last_package": "R3-0242",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "eligible_after": "R3-0242",
+            "target_last_package": "R3-0242"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/intent_journal.hpp",
+    "blob": "f3e1e577ca625a989be65da24a7e4b5d600631d1",
+    "first_package": "R3-0235",
+    "last_package": "R3-0239",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/install_intent_record.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0235"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/install_intent_record.hpp",
+            "blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+            "first_package": "R3-0234",
+            "last_package": "R3-0234",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "851c377dcf5ed78fa2b7f6f34e2a822ed9558d74",
+            "eligible_after": "R3-0235",
+            "target_last_package": "R3-0234"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+    "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+    "first_package": "R3-0240",
+    "last_package": "R3-0242",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_handoff.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0240"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_handoff.hpp",
+            "blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+            "first_package": "R3-0243",
+            "last_package": "R3-0245",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+            "eligible_after": "R3-0245",
+            "target_last_package": "R3-0245"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_handoff.hpp",
+    "blob": "3f4d46ca500965496ef15089c87fb741831aab04",
+    "first_package": "R3-0243",
+    "last_package": "R3-0245",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/storage_record.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0243"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/storage_record.hpp",
+            "blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+            "first_package": "R3-0164",
+            "last_package": "R3-0164",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+            "eligible_after": "R3-0243",
+            "target_last_package": "R3-0164"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_install.hpp",
+    "blob": "c06c3e05387f1a16ee63c976bac1de82b4c00cc6",
+    "first_package": "R3-0246",
+    "last_package": "R3-0249",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_admission.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0246"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+            "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "first_package": "R3-0240",
+            "last_package": "R3-0242",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "eligible_after": "R3-0246",
+            "target_last_package": "R3-0242"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/release_journal.hpp",
+    "blob": "6ce77ec2cf3e3ab635f3163c81729d346d8d19f9",
+    "first_package": "R3-0250",
+    "last_package": "R3-0250",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_admission.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0250"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+            "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "first_package": "R3-0240",
+            "last_package": "R3-0242",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "eligible_after": "R3-0250",
+            "target_last_package": "R3-0242"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/retired_ready.hpp",
+    "blob": "6a47d039886bacd2366e67068a5dbc945a4039a9",
+    "first_package": "R3-0251",
+    "last_package": "R3-0252",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_admission.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0251"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+            "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "first_package": "R3-0240",
+            "last_package": "R3-0242",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "eligible_after": "R3-0251",
+            "target_last_package": "R3-0242"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/lifecycle/include/luma/lifecycle/signed_ota_handoff.hpp",
+    "blob": "6efa640037b1d29085d2653c1f3abd8a53694450",
+    "first_package": "R3-0253",
+    "last_package": "R3-0253",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/lifecycle/ota_admission.hpp",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0253"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/lifecycle/include/luma/lifecycle/ota_admission.hpp",
+            "blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "first_package": "R3-0240",
+            "last_package": "R3-0242",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "784bdded28d656a719b53b4806b6cc8c18e0c68e",
+            "eligible_after": "R3-0253",
+            "target_last_package": "R3-0242"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/network/CMakeLists.txt",
+    "blob": "d13c061c250b74e48d60bc90058f49dff43d3f0c",
+    "first_package": "R3-0361",
+    "last_package": "R3-0361",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/network/include/luma/network/mqtt_bootstrap.hpp",
+    "blob": "ee18f802b160f75df43907b05238f6b4c2060999",
+    "first_package": "R3-0203",
+    "last_package": "R3-0208",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_topics.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0203"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/network/include/luma/network/mqtt_topics.hpp",
+            "blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+            "first_package": "R3-0214",
+            "last_package": "R3-0215",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+            "eligible_after": "R3-0215",
+            "target_last_package": "R3-0215"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "utility",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0203"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "firmware/components/network/include/luma/network/mqtt_light_discovery.hpp",
+    "blob": "f673808105d49d69deed3690a1a225941bb73d9e",
+    "first_package": "R3-0209",
+    "last_package": "R3-0209",
+    "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/network/mqtt_topics.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0209"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/network/include/luma/network/mqtt_topics.hpp",
+            "blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+            "first_package": "R3-0214",
+            "last_package": "R3-0215",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1ded95de245209c7a8ed02f8f0a7600bbbbf9d64",
+            "eligible_after": "R3-0215",
+            "target_last_package": "R3-0215"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "span",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0209"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  }
+]

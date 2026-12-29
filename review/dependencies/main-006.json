@@ -1,0 +1,3186 @@
+[
+  {
+    "ref": "main",
+    "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+    "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+    "first_package": "R3-1169",
+    "last_package": "R3-1172",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+        "blob": "6f4607f858eb586d4a6bb3dc7cb2d66766d7aef0",
+        "first_package": "R3-0022",
+        "last_package": "R3-0026",
+        "role": "CONTEXT_REVIEW"
+      },
+      "eligible_after": "R3-1172"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/DECISION_AUDIT_2026-12-13.md",
+        "lines": [
+          114
+        ],
+        "source_packages": [
+          "R3-1172"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/DECISION_AUDIT_2026-12-13.md",
+            "blob": "fd9e031040dbdd19b3efbd7456647504835002d1",
+            "first_package": "R3-0062",
+            "last_package": "R3-0062",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "fd9e031040dbdd19b3efbd7456647504835002d1",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-0062"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/DECISION_AUTHORITY.md",
+        "lines": [
+          114
+        ],
+        "source_packages": [
+          "R3-1172"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/DECISION_AUTHORITY.md",
+            "blob": "d29b8a3e734e2fff94e5ee15252701fbe12a49aa",
+            "first_package": "R3-1124",
+            "last_package": "R3-1124",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d29b8a3e734e2fff94e5ee15252701fbe12a49aa",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1124"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-1169"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1169",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_MODEL_RESULTS.md",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-1169"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_MODEL_RESULTS.md",
+            "blob": "fb6b534c9eb4c1a6c85542a9bca6bcb3472c41ba",
+            "first_package": "R3-1015",
+            "last_package": "R3-1015",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "fb6b534c9eb4c1a6c85542a9bca6bcb3472c41ba",
+            "eligible_after": "R3-1169",
+            "target_last_package": "R3-1015"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_TEST_PLAN.md",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-1169"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_TEST_PLAN.md",
+            "blob": "cfbba311845a15a32c877075b5a042b75bd7044b",
+            "first_package": "R3-1026",
+            "last_package": "R3-1026",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "cfbba311845a15a32c877075b5a042b75bd7044b",
+            "eligible_after": "R3-1169",
+            "target_last_package": "R3-1026"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESOURCE_BUDGET.md",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-1169"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESOURCE_BUDGET.md",
+            "blob": "806a2a5a076efd6ab80b33118c5ea45832a17a27",
+            "first_package": "R3-1173",
+            "last_package": "R3-1174",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "806a2a5a076efd6ab80b33118c5ea45832a17a27",
+            "eligible_after": "R3-1174",
+            "target_last_package": "R3-1174"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/DUAL_RESOURCE_BUDGET.md",
+    "blob": "806a2a5a076efd6ab80b33118c5ea45832a17a27",
+    "first_package": "R3-1173",
+    "last_package": "R3-1174",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/DUAL_RESOURCE_BUDGET.md",
+        "blob": "75b430895542ca40d65b4af34ebfed86274c63be",
+        "first_package": "R3-0011",
+        "last_package": "R3-0011",
+        "role": "UNMEASURED_RESOURCE_TARGETS"
+      },
+      "eligible_after": "R3-1174"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/HOME_ASSISTANT_INTEGRATION.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1173"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/HOME_ASSISTANT_INTEGRATION.md",
+            "blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+            "first_package": "R3-0067",
+            "last_package": "R3-0067",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+            "eligible_after": "R3-1173",
+            "target_last_package": "R3-0067"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/README.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1173"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/README.md",
+            "blob": "a0ef9c75844d7769b8300565b963c9d91a0c9e62",
+            "first_package": "R3-1132",
+            "last_package": "R3-1132",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a0ef9c75844d7769b8300565b963c9d91a0c9e62",
+            "eligible_after": "R3-1173",
+            "target_last_package": "R3-1132"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/RESOURCE_MANAGEMENT.md",
+        "lines": [
+          75
+        ],
+        "source_packages": [
+          "R3-1174"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/RESOURCE_MANAGEMENT.md",
+            "blob": "740c637270b09383127630cc7a3b607b876d164e",
+            "first_package": "R3-1133",
+            "last_package": "R3-1133",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "740c637270b09383127630cc7a3b607b876d164e",
+            "eligible_after": "R3-1174",
+            "target_last_package": "R3-1133"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/TOOLCHAIN_QUALIFICATION.md",
+        "lines": [
+          77
+        ],
+        "source_packages": [
+          "R3-1174"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/TOOLCHAIN_QUALIFICATION.md",
+            "blob": "07c00f14394d6d957a84def58e58513d4e097d7d",
+            "first_package": "R3-1137",
+            "last_package": "R3-1137",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "07c00f14394d6d957a84def58e58513d4e097d7d",
+            "eligible_after": "R3-1174",
+            "target_last_package": "R3-1137"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PARTITIONS_CANDIDATE.csv",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-1173"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PARTITIONS_CANDIDATE.csv",
+            "blob": "cdce3013cbb2da3cfc0c893bfd1cf51c96458898",
+            "first_package": "R3-1168",
+            "last_package": "R3-1168",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "cdce3013cbb2da3cfc0c893bfd1cf51c96458898",
+            "eligible_after": "R3-1173",
+            "target_last_package": "R3-1168"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-1173"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1173",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_MODEL_RESULTS.md",
+        "lines": [
+          60
+        ],
+        "source_packages": [
+          "R3-1174"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_MODEL_RESULTS.md",
+            "blob": "fb6b534c9eb4c1a6c85542a9bca6bcb3472c41ba",
+            "first_package": "R3-1015",
+            "last_package": "R3-1015",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "fb6b534c9eb4c1a6c85542a9bca6bcb3472c41ba",
+            "eligible_after": "R3-1174",
+            "target_last_package": "R3-1015"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/FEATURE_DECISIONS.md",
+    "blob": "a4a962536f9e02b908a311f5f00f33db295f6829",
+    "first_package": "R3-1175",
+    "last_package": "R3-1176",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/FEATURE_DECISIONS.md",
+        "blob": "f33cad1fb0ad6e9088770d91a1c4f52ec6cb0454",
+        "first_package": "R3-0007",
+        "last_package": "R3-0008",
+        "role": "FEATURE_SCOPE"
+      },
+      "eligible_after": "R3-1176"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/HOME_ASSISTANT_INTEGRATION.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1175"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/HOME_ASSISTANT_INTEGRATION.md",
+            "blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+            "first_package": "R3-0067",
+            "last_package": "R3-0067",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+            "eligible_after": "R3-1175",
+            "target_last_package": "R3-0067"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/README.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1175"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/README.md",
+            "blob": "a0ef9c75844d7769b8300565b963c9d91a0c9e62",
+            "first_package": "R3-1132",
+            "last_package": "R3-1132",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a0ef9c75844d7769b8300565b963c9d91a0c9e62",
+            "eligible_after": "R3-1175",
+            "target_last_package": "R3-1132"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../planning/TRACEABILITY_MATRIX.md",
+        "lines": [
+          72
+        ],
+        "source_packages": [
+          "R3-1176"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/planning/TRACEABILITY_MATRIX.md",
+            "blob": "573fa4a959c78e0e30d7527becf5d169a67f2954",
+            "first_package": "R3-1145",
+            "last_package": "R3-1147",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "573fa4a959c78e0e30d7527becf5d169a67f2954",
+            "eligible_after": "R3-1176",
+            "target_last_package": "R3-1147"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "ACCEPTANCE_CRITERIA.md",
+        "lines": [
+          8
+        ],
+        "source_packages": [
+          "R3-1175"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/ACCEPTANCE_CRITERIA.md",
+            "blob": "7c73904dedf83c4bec94c7949de8190cb21e3175",
+            "first_package": "R3-1165",
+            "last_package": "R3-1165",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7c73904dedf83c4bec94c7949de8190cb21e3175",
+            "eligible_after": "R3-1175",
+            "target_last_package": "R3-1165"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-1175"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1175",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-1175"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1175",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "LUMA_EFFECT_ENGINE_VISION.md",
+        "lines": [
+          66
+        ],
+        "source_packages": [
+          "R3-1176"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/LUMA_EFFECT_ENGINE_VISION.md",
+            "blob": "846e82f72effc4534011444dd381603aeab052a0",
+            "first_package": "R3-1177",
+            "last_package": "R3-1178",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "846e82f72effc4534011444dd381603aeab052a0",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-1178"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "PLATFORM_PARITY.md",
+        "lines": [
+          5,
+          63
+        ],
+        "source_packages": [
+          "R3-1175"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/PLATFORM_PARITY.md",
+            "blob": "79c3e2acccf5979f7001f35151b8bec24a852b8c",
+            "first_package": "R3-1179",
+            "last_package": "R3-1179",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "79c3e2acccf5979f7001f35151b8bec24a852b8c",
+            "eligible_after": "R3-1179",
+            "target_last_package": "R3-1179"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/HW394_BASELINE.md",
+    "blob": "a0d97999acb643077f12513dfd945c03fd2a7fce",
+    "first_package": "R3-1016",
+    "last_package": "R3-1017",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/HW394_BASELINE.md",
+        "blob": "a0d97999acb643077f12513dfd945c03fd2a7fce",
+        "first_package": "R3-1016",
+        "last_package": "R3-1017",
+        "role": "CONTEXT_REVIEW"
+      },
+      "eligible_after": "R3-1017"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "77-LUMA-MASTER-BLUEPRINT.md",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-1016"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/77-LUMA-MASTER-BLUEPRINT.md",
+            "blob": "106b0412ab33650c54f882b8def775f0d58210fe",
+            "first_package": "R3-0990",
+            "last_package": "R3-0990",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "106b0412ab33650c54f882b8def775f0d58210fe",
+            "eligible_after": "R3-1016",
+            "target_last_package": "R3-0990"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "ACCEPTANCE_CRITERIA.md",
+        "lines": [
+          106
+        ],
+        "source_packages": [
+          "R3-1017"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/ACCEPTANCE_CRITERIA.md",
+            "blob": "7c73904dedf83c4bec94c7949de8190cb21e3175",
+            "first_package": "R3-1165",
+            "last_package": "R3-1165",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7c73904dedf83c4bec94c7949de8190cb21e3175",
+            "eligible_after": "R3-1165",
+            "target_last_package": "R3-1165"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DEVELOPMENT_ROADMAP.md",
+        "lines": [
+          106
+        ],
+        "source_packages": [
+          "R3-1017"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DEVELOPMENT_ROADMAP.md",
+            "blob": "eb649aff498ed1bb29b5994fadb7d448b9ee265f",
+            "first_package": "R3-1167",
+            "last_package": "R3-1167",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "eb649aff498ed1bb29b5994fadb7d448b9ee265f",
+            "eligible_after": "R3-1167",
+            "target_last_package": "R3-1167"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1016"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1016"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "FEATURE_DECISIONS.md",
+        "lines": [
+          106
+        ],
+        "source_packages": [
+          "R3-1017"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/FEATURE_DECISIONS.md",
+            "blob": "a4a962536f9e02b908a311f5f00f33db295f6829",
+            "first_package": "R3-1175",
+            "last_package": "R3-1176",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a4a962536f9e02b908a311f5f00f33db295f6829",
+            "eligible_after": "R3-1176",
+            "target_last_package": "R3-1176"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_DESIGN_CHECKS.md",
+        "lines": [
+          109
+        ],
+        "source_packages": [
+          "R3-1017"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_DESIGN_CHECKS.md",
+            "blob": "48c471de10d37ae1e0092ffe363aabcc0e2de08b",
+            "first_package": "R3-1018",
+            "last_package": "R3-1018",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "48c471de10d37ae1e0092ffe363aabcc0e2de08b",
+            "eligible_after": "R3-1018",
+            "target_last_package": "R3-1018"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_PARTITIONS_CANDIDATE.csv",
+        "lines": [
+          46
+        ],
+        "source_packages": [
+          "R3-1016"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_PARTITIONS_CANDIDATE.csv",
+            "blob": "3d516f27336b6ef88d0b542d1c485dadf7e111ce",
+            "first_package": "R3-1019",
+            "last_package": "R3-1019",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3d516f27336b6ef88d0b542d1c485dadf7e111ce",
+            "eligible_after": "R3-1019",
+            "target_last_package": "R3-1019"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_PROFILE.json",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-1016"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_PROFILE.json",
+            "blob": "8f7e04e70002485b0014d68a0642d24ca9205783",
+            "first_package": "R3-1019",
+            "last_package": "R3-1019",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "8f7e04e70002485b0014d68a0642d24ca9205783",
+            "eligible_after": "R3-1019",
+            "target_last_package": "R3-1019"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_RESEARCH_CROSSWALK.md",
+        "lines": [
+          106
+        ],
+        "source_packages": [
+          "R3-1017"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_RESEARCH_CROSSWALK.md",
+            "blob": "1eb13ad146321b272eca2ace578fbe00d0f822e9",
+            "first_package": "R3-1020",
+            "last_package": "R3-1021",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1eb13ad146321b272eca2ace578fbe00d0f822e9",
+            "eligible_after": "R3-1021",
+            "target_last_package": "R3-1021"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "REFERENCE_HARDWARE.json",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1016"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/REFERENCE_HARDWARE.json",
+            "blob": "86cb98e1a02d54fb883c6b6fbc3f623b2f28d067",
+            "first_package": "R3-1180",
+            "last_package": "R3-1180",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86cb98e1a02d54fb883c6b6fbc3f623b2f28d067",
+            "eligible_after": "R3-1180",
+            "target_last_package": "R3-1180"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "RISK_REGISTER.md",
+        "lines": [
+          106
+        ],
+        "source_packages": [
+          "R3-1017"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/RISK_REGISTER.md",
+            "blob": "b61dc5653710b2b50cd88130a00801a9c3042e4a",
+            "first_package": "R3-1181",
+            "last_package": "R3-1181",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b61dc5653710b2b50cd88130a00801a9c3042e4a",
+            "eligible_after": "R3-1181",
+            "target_last_package": "R3-1181"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/HW394_DESIGN_CHECKS.md",
+    "blob": "48c471de10d37ae1e0092ffe363aabcc0e2de08b",
+    "first_package": "R3-1018",
+    "last_package": "R3-1018",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/HW394_DESIGN_CHECKS.md",
+        "blob": "48c471de10d37ae1e0092ffe363aabcc0e2de08b",
+        "first_package": "R3-1018",
+        "last_package": "R3-1018",
+        "role": "CONTEXT_REVIEW"
+      },
+      "eligible_after": "R3-1018"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1018"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1018"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "REFERENCE_HARDWARE.json",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1018"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/REFERENCE_HARDWARE.json",
+            "blob": "86cb98e1a02d54fb883c6b6fbc3f623b2f28d067",
+            "first_package": "R3-1180",
+            "last_package": "R3-1180",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86cb98e1a02d54fb883c6b6fbc3f623b2f28d067",
+            "eligible_after": "R3-1180",
+            "target_last_package": "R3-1180"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/HW394_PARTITIONS_CANDIDATE.csv",
+    "blob": "3d516f27336b6ef88d0b542d1c485dadf7e111ce",
+    "first_package": "R3-1019",
+    "last_package": "R3-1019",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/HW394_PARTITIONS_CANDIDATE.csv",
+        "blob": "3d516f27336b6ef88d0b542d1c485dadf7e111ce",
+        "first_package": "R3-1019",
+        "last_package": "R3-1019",
+        "role": "CONTEXT_REVIEW"
+      },
+      "eligible_after": "R3-1019"
+    },
+    "edges": []
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/HW394_PROFILE.json",
+    "blob": "8f7e04e70002485b0014d68a0642d24ca9205783",
+    "first_package": "R3-1019",
+    "last_package": "R3-1019",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/HW394_PROFILE.json",
+        "blob": "8f7e04e70002485b0014d68a0642d24ca9205783",
+        "first_package": "R3-1019",
+        "last_package": "R3-1019",
+        "role": "CONTEXT_REVIEW"
+      },
+      "eligible_after": "R3-1019"
+    },
+    "edges": []
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/HW394_RESEARCH_CROSSWALK.md",
+    "blob": "1eb13ad146321b272eca2ace578fbe00d0f822e9",
+    "first_package": "R3-1020",
+    "last_package": "R3-1021",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/HW394_RESEARCH_CROSSWALK.md",
+        "blob": "1eb13ad146321b272eca2ace578fbe00d0f822e9",
+        "first_package": "R3-1020",
+        "last_package": "R3-1021",
+        "role": "CONTEXT_REVIEW"
+      },
+      "eligible_after": "R3-1021"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1020"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1020"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_BASELINE.md",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-1020"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_BASELINE.md",
+            "blob": "a0d97999acb643077f12513dfd945c03fd2a7fce",
+            "first_package": "R3-1016",
+            "last_package": "R3-1017",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a0d97999acb643077f12513dfd945c03fd2a7fce",
+            "eligible_after": "R3-1020",
+            "target_last_package": "R3-1017"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "REFERENCE_HARDWARE.json",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1020"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/REFERENCE_HARDWARE.json",
+            "blob": "86cb98e1a02d54fb883c6b6fbc3f623b2f28d067",
+            "first_package": "R3-1180",
+            "last_package": "R3-1180",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86cb98e1a02d54fb883c6b6fbc3f623b2f28d067",
+            "eligible_after": "R3-1180",
+            "target_last_package": "R3-1180"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/INDEX.md",
+    "blob": "838b433b30135ca361b8dbd2663e37fb27db2af7",
+    "first_package": "R3-0027",
+    "last_package": "R3-0028",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/INDEX.md",
+        "blob": "838b433b30135ca361b8dbd2663e37fb27db2af7",
+        "first_package": "R3-0027",
+        "last_package": "R3-0028",
+        "role": "CONTEXT_REVIEW"
+      },
+      "eligible_after": "R3-0028"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0001",
+        "lines": [
+          66
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/adr/0001-lma2-modular-architecture-ha-p0.md",
+            "blob": "97ae16657095956e386615bd582831aedf15698e",
+            "first_package": "R3-0105",
+            "last_package": "R3-0105",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "97ae16657095956e386615bd582831aedf15698e",
+            "eligible_after": "R3-0105",
+            "target_last_package": "R3-0105"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../adr/0001-lma2-modular-architecture-ha-p0.md",
+        "lines": [
+          66
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/adr/0001-lma2-modular-architecture-ha-p0.md",
+            "blob": "97ae16657095956e386615bd582831aedf15698e",
+            "first_package": "R3-0105",
+            "last_package": "R3-0105",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "97ae16657095956e386615bd582831aedf15698e",
+            "eligible_after": "R3-0105",
+            "target_last_package": "R3-0105"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/DECISION_AUDIT_2026-12-13.md",
+        "lines": [
+          69
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/DECISION_AUDIT_2026-12-13.md",
+            "blob": "fd9e031040dbdd19b3efbd7456647504835002d1",
+            "first_package": "R3-0062",
+            "last_package": "R3-0062",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "fd9e031040dbdd19b3efbd7456647504835002d1",
+            "eligible_after": "R3-0062",
+            "target_last_package": "R3-0062"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/DECISION_AUTHORITY.md",
+        "lines": [
+          69
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/DECISION_AUTHORITY.md",
+            "blob": "d29b8a3e734e2fff94e5ee15252701fbe12a49aa",
+            "first_package": "R3-1124",
+            "last_package": "R3-1124",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d29b8a3e734e2fff94e5ee15252701fbe12a49aa",
+            "eligible_after": "R3-1124",
+            "target_last_package": "R3-1124"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/HOME_ASSISTANT_INTEGRATION.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/HOME_ASSISTANT_INTEGRATION.md",
+            "blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+            "first_package": "R3-0067",
+            "last_package": "R3-0067",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+            "eligible_after": "R3-0067",
+            "target_last_package": "R3-0067"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/README.md",
+        "lines": [
+          3,
+          66
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/README.md",
+            "blob": "a0ef9c75844d7769b8300565b963c9d91a0c9e62",
+            "first_package": "R3-1132",
+            "last_package": "R3-1132",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a0ef9c75844d7769b8300565b963c9d91a0c9e62",
+            "eligible_after": "R3-1132",
+            "target_last_package": "R3-1132"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../planning/MASTER_WORK_PLAN.md",
+        "lines": [
+          72
+        ],
+        "source_packages": [
+          "R3-0028"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/planning/MASTER_WORK_PLAN.md",
+            "blob": "22007c797d0d10ab042e2de546d39f634a1c74c7",
+            "first_package": "R3-1142",
+            "last_package": "R3-1143",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "22007c797d0d10ab042e2de546d39f634a1c74c7",
+            "eligible_after": "R3-1143",
+            "target_last_package": "R3-1143"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../planning/TRACEABILITY_MATRIX.md",
+        "lines": [
+          72
+        ],
+        "source_packages": [
+          "R3-0028"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/planning/TRACEABILITY_MATRIX.md",
+            "blob": "573fa4a959c78e0e30d7527becf5d169a67f2954",
+            "first_package": "R3-1145",
+            "last_package": "R3-1147",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "573fa4a959c78e0e30d7527becf5d169a67f2954",
+            "eligible_after": "R3-1147",
+            "target_last_package": "R3-1147"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          72
+        ],
+        "source_packages": [
+          "R3-0028"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "826f462fecc0bc0b0754559bece23e78661769e3",
+            "first_package": "R3-1182",
+            "last_package": "R3-1182",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "826f462fecc0bc0b0754559bece23e78661769e3",
+            "eligible_after": "R3-1182",
+            "target_last_package": "R3-1182"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "01-wled-overview.md",
+        "lines": [
+          9
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/01-wled-overview.md",
+            "blob": "eb5e7e08723efe205068a67f7dd0f1e5cbff4a38",
+            "first_package": "R3-0889",
+            "last_package": "R3-0889",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "eb5e7e08723efe205068a67f7dd0f1e5cbff4a38",
+            "eligible_after": "R3-0889",
+            "target_last_package": "R3-0889"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "02-wled-source-architecture.md",
+        "lines": [
+          10
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/02-wled-source-architecture.md",
+            "blob": "397d22ded7f0f5abd7c6682b7fe7f677d0fb92cd",
+            "first_package": "R3-0890",
+            "last_package": "R3-0890",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "397d22ded7f0f5abd7c6682b7fe7f677d0fb92cd",
+            "eligible_after": "R3-0890",
+            "target_last_package": "R3-0890"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "03-wled-security-reliability.md",
+        "lines": [
+          11
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/03-wled-security-reliability.md",
+            "blob": "efffe520315c4609571d4dab7a56dbeaf4e65d7c",
+            "first_package": "R3-0891",
+            "last_package": "R3-0891",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "efffe520315c4609571d4dab7a56dbeaf4e65d7c",
+            "eligible_after": "R3-0891",
+            "target_last_package": "R3-0891"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "04-wled-effects-usermods.md",
+        "lines": [
+          12
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/04-wled-effects-usermods.md",
+            "blob": "151399427d5047e32be350cff2f6eeee278d4f5f",
+            "first_package": "R3-0892",
+            "last_package": "R3-0893",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "151399427d5047e32be350cff2f6eeee278d4f5f",
+            "eligible_after": "R3-0893",
+            "target_last_package": "R3-0893"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "05-wled-hardware.md",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/05-wled-hardware.md",
+            "blob": "d143952387e3d7cd2966fac02ba1ed7b9e66bc0a",
+            "first_package": "R3-0894",
+            "last_package": "R3-0894",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d143952387e3d7cd2966fac02ba1ed7b9e66bc0a",
+            "eligible_after": "R3-0894",
+            "target_last_package": "R3-0894"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "06-luma-design-directions.md",
+        "lines": [
+          14
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/06-luma-design-directions.md",
+            "blob": "64783c359ffdefe123815c5a561463a79628f6c5",
+            "first_package": "R3-0895",
+            "last_package": "R3-0895",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "64783c359ffdefe123815c5a561463a79628f6c5",
+            "eligible_after": "R3-0895",
+            "target_last_package": "R3-0895"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "07-wled-related-projects.md",
+        "lines": [
+          15
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/07-wled-related-projects.md",
+            "blob": "9ec8347919bf66d2aa57aba2c91a01a5c330fb7c",
+            "first_package": "R3-0896",
+            "last_package": "R3-0897",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9ec8347919bf66d2aa57aba2c91a01a5c330fb7c",
+            "eligible_after": "R3-0897",
+            "target_last_package": "R3-0897"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "08-17-firmware-architecture-performance.md",
+        "lines": [
+          17
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/08-17-firmware-architecture-performance.md",
+            "blob": "391e8c8715cc7f041814b2c7de0b878f91c7eb16",
+            "first_package": "R3-0898",
+            "last_package": "R3-0907",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "391e8c8715cc7f041814b2c7de0b878f91c7eb16",
+            "eligible_after": "R3-0907",
+            "target_last_package": "R3-0907"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "18-27-effects-color-rendering.md",
+        "lines": [
+          18
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/18-27-effects-color-rendering.md",
+            "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+            "first_package": "R3-0908",
+            "last_package": "R3-0917",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+            "eligible_after": "R3-0917",
+            "target_last_package": "R3-0917"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "28-37-ui-ux-web-application.md",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/28-37-ui-ux-web-application.md",
+            "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+            "first_package": "R3-0918",
+            "last_package": "R3-0939",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+            "eligible_after": "R3-0939",
+            "target_last_package": "R3-0939"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "38-47-network-automation-integrations.md",
+        "lines": [
+          20
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/38-47-network-automation-integrations.md",
+            "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+            "first_package": "R3-0940",
+            "last_package": "R3-0948",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+            "eligible_after": "R3-0948",
+            "target_last_package": "R3-0948"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "48-57-hardware-electronics.md",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/48-57-hardware-electronics.md",
+            "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+            "first_package": "R3-0949",
+            "last_package": "R3-0955",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+            "eligible_after": "R3-0955",
+            "target_last_package": "R3-0955"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "58-67-security-reliability-quality.md",
+        "lines": [
+          22
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/58-67-security-reliability-quality.md",
+            "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+            "first_package": "R3-0956",
+            "last_package": "R3-0966",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+            "eligible_after": "R3-0966",
+            "target_last_package": "R3-0966"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "68-75-product-strategy-innovation.md",
+        "lines": [
+          23
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/68-75-product-strategy-innovation.md",
+            "blob": "5c1fa8c65e02abad6122aa9518355b1cd0d9b437",
+            "first_package": "R3-0967",
+            "last_package": "R3-0987",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5c1fa8c65e02abad6122aa9518355b1cd0d9b437",
+            "eligible_after": "R3-0987",
+            "target_last_package": "R3-0987"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "76-independent-technical-audit.md",
+        "lines": [
+          24
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/76-independent-technical-audit.md",
+            "blob": "268618815e7dcfc6131afded2fb1f90603952bef",
+            "first_package": "R3-0988",
+            "last_package": "R3-0989",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "268618815e7dcfc6131afded2fb1f90603952bef",
+            "eligible_after": "R3-0989",
+            "target_last_package": "R3-0989"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "77-LUMA-MASTER-BLUEPRINT.md",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/77-LUMA-MASTER-BLUEPRINT.md",
+            "blob": "106b0412ab33650c54f882b8def775f0d58210fe",
+            "first_package": "R3-0990",
+            "last_package": "R3-0990",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "106b0412ab33650c54f882b8def775f0d58210fe",
+            "eligible_after": "R3-0990",
+            "target_last_package": "R3-0990"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "78-92-inmp441-i2s-dsp-audio-reactive.md",
+        "lines": [
+          26
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/78-92-inmp441-i2s-dsp-audio-reactive.md",
+            "blob": "55aa41664779c5f23991c094a79408b91f141996",
+            "first_package": "R3-0991",
+            "last_package": "R3-1012",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "55aa41664779c5f23991c094a79408b91f141996",
+            "eligible_after": "R3-1012",
+            "target_last_package": "R3-1012"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "ACCEPTANCE_CRITERIA.md",
+        "lines": [
+          51
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/ACCEPTANCE_CRITERIA.md",
+            "blob": "7c73904dedf83c4bec94c7949de8190cb21e3175",
+            "first_package": "R3-1165",
+            "last_package": "R3-1165",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7c73904dedf83c4bec94c7949de8190cb21e3175",
+            "eligible_after": "R3-1165",
+            "target_last_package": "R3-1165"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "ARCHITECTURE_DECISIONS.md",
+        "lines": [
+          36
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/ARCHITECTURE_DECISIONS.md",
+            "blob": "9a6c2a3a04d9292d8af97aca1552d834bfd9f727",
+            "first_package": "R3-1166",
+            "last_package": "R3-1166",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9a6c2a3a04d9292d8af97aca1552d834bfd9f727",
+            "eligible_after": "R3-1166",
+            "target_last_package": "R3-1166"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DEVELOPMENT_ROADMAP.md",
+        "lines": [
+          52
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DEVELOPMENT_ROADMAP.md",
+            "blob": "eb649aff498ed1bb29b5994fadb7d448b9ee265f",
+            "first_package": "R3-1167",
+            "last_package": "R3-1167",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "eb649aff498ed1bb29b5994fadb7d448b9ee265f",
+            "eligible_after": "R3-1167",
+            "target_last_package": "R3-1167"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PARTITIONS_CANDIDATE.csv",
+        "lines": [
+          34
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PARTITIONS_CANDIDATE.csv",
+            "blob": "cdce3013cbb2da3cfc0c893bfd1cf51c96458898",
+            "first_package": "R3-1168",
+            "last_package": "R3-1168",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "cdce3013cbb2da3cfc0c893bfd1cf51c96458898",
+            "eligible_after": "R3-1168",
+            "target_last_package": "R3-1168"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          29
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_MODEL_RESULTS.md",
+        "lines": [
+          37
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_MODEL_RESULTS.md",
+            "blob": "fb6b534c9eb4c1a6c85542a9bca6bcb3472c41ba",
+            "first_package": "R3-1015",
+            "last_package": "R3-1015",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "fb6b534c9eb4c1a6c85542a9bca6bcb3472c41ba",
+            "eligible_after": "R3-1015",
+            "target_last_package": "R3-1015"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_TEST_PLAN.md",
+        "lines": [
+          35
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_TEST_PLAN.md",
+            "blob": "cfbba311845a15a32c877075b5a042b75bd7044b",
+            "first_package": "R3-1026",
+            "last_package": "R3-1026",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "cfbba311845a15a32c877075b5a042b75bd7044b",
+            "eligible_after": "R3-1026",
+            "target_last_package": "R3-1026"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          32
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESOURCE_BUDGET.md",
+        "lines": [
+          33
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESOURCE_BUDGET.md",
+            "blob": "806a2a5a076efd6ab80b33118c5ea45832a17a27",
+            "first_package": "R3-1173",
+            "last_package": "R3-1174",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "806a2a5a076efd6ab80b33118c5ea45832a17a27",
+            "eligible_after": "R3-1174",
+            "target_last_package": "R3-1174"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "FEATURE_DECISIONS.md",
+        "lines": [
+          49
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/FEATURE_DECISIONS.md",
+            "blob": "a4a962536f9e02b908a311f5f00f33db295f6829",
+            "first_package": "R3-1175",
+            "last_package": "R3-1176",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a4a962536f9e02b908a311f5f00f33db295f6829",
+            "eligible_after": "R3-1176",
+            "target_last_package": "R3-1176"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_BASELINE.md",
+        "lines": [
+          42
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_BASELINE.md",
+            "blob": "a0d97999acb643077f12513dfd945c03fd2a7fce",
+            "first_package": "R3-1016",
+            "last_package": "R3-1017",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a0d97999acb643077f12513dfd945c03fd2a7fce",
+            "eligible_after": "R3-1017",
+            "target_last_package": "R3-1017"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_DESIGN_CHECKS.md",
+        "lines": [
+          46
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_DESIGN_CHECKS.md",
+            "blob": "48c471de10d37ae1e0092ffe363aabcc0e2de08b",
+            "first_package": "R3-1018",
+            "last_package": "R3-1018",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "48c471de10d37ae1e0092ffe363aabcc0e2de08b",
+            "eligible_after": "R3-1018",
+            "target_last_package": "R3-1018"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_PARTITIONS_CANDIDATE.csv",
+        "lines": [
+          45
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_PARTITIONS_CANDIDATE.csv",
+            "blob": "3d516f27336b6ef88d0b542d1c485dadf7e111ce",
+            "first_package": "R3-1019",
+            "last_package": "R3-1019",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3d516f27336b6ef88d0b542d1c485dadf7e111ce",
+            "eligible_after": "R3-1019",
+            "target_last_package": "R3-1019"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_PROFILE.json",
+        "lines": [
+          44
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_PROFILE.json",
+            "blob": "8f7e04e70002485b0014d68a0642d24ca9205783",
+            "first_package": "R3-1019",
+            "last_package": "R3-1019",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "8f7e04e70002485b0014d68a0642d24ca9205783",
+            "eligible_after": "R3-1019",
+            "target_last_package": "R3-1019"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_RESEARCH_CROSSWALK.md",
+        "lines": [
+          43
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_RESEARCH_CROSSWALK.md",
+            "blob": "1eb13ad146321b272eca2ace578fbe00d0f822e9",
+            "first_package": "R3-1020",
+            "last_package": "R3-1021",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1eb13ad146321b272eca2ace578fbe00d0f822e9",
+            "eligible_after": "R3-1021",
+            "target_last_package": "R3-1021"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "LUMA_EFFECT_ENGINE_VISION.md",
+        "lines": [
+          63
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/LUMA_EFFECT_ENGINE_VISION.md",
+            "blob": "846e82f72effc4534011444dd381603aeab052a0",
+            "first_package": "R3-1177",
+            "last_package": "R3-1178",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "846e82f72effc4534011444dd381603aeab052a0",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-1178"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "PLATFORM_PARITY.md",
+        "lines": [
+          31
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/PLATFORM_PARITY.md",
+            "blob": "79c3e2acccf5979f7001f35151b8bec24a852b8c",
+            "first_package": "R3-1179",
+            "last_package": "R3-1179",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "79c3e2acccf5979f7001f35151b8bec24a852b8c",
+            "eligible_after": "R3-1179",
+            "target_last_package": "R3-1179"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "REFERENCE_HARDWARE.json",
+        "lines": [
+          30
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/REFERENCE_HARDWARE.json",
+            "blob": "86cb98e1a02d54fb883c6b6fbc3f623b2f28d067",
+            "first_package": "R3-1180",
+            "last_package": "R3-1180",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86cb98e1a02d54fb883c6b6fbc3f623b2f28d067",
+            "eligible_after": "R3-1180",
+            "target_last_package": "R3-1180"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "RISK_REGISTER.md",
+        "lines": [
+          50
+        ],
+        "source_packages": [
+          "R3-0027"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/RISK_REGISTER.md",
+            "blob": "b61dc5653710b2b50cd88130a00801a9c3042e4a",
+            "first_package": "R3-1181",
+            "last_package": "R3-1181",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b61dc5653710b2b50cd88130a00801a9c3042e4a",
+            "eligible_after": "R3-1181",
+            "target_last_package": "R3-1181"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/LUMA_EFFECT_ENGINE_VISION.md",
+    "blob": "846e82f72effc4534011444dd381603aeab052a0",
+    "first_package": "R3-1177",
+    "last_package": "R3-1178",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/LUMA_EFFECT_ENGINE_VISION.md",
+        "blob": "8437fc22742f1b434ede27d54bb8d8fb1e10a4db",
+        "first_package": "R3-0012",
+        "last_package": "R3-0014",
+        "role": "CONTEXT_REVIEW"
+      },
+      "eligible_after": "R3-1178"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/DECISION_AUTHORITY.md",
+        "lines": [
+          167
+        ],
+        "source_packages": [
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/DECISION_AUTHORITY.md",
+            "blob": "d29b8a3e734e2fff94e5ee15252701fbe12a49aa",
+            "first_package": "R3-1124",
+            "last_package": "R3-1124",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d29b8a3e734e2fff94e5ee15252701fbe12a49aa",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-1124"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/HOME_ASSISTANT_INTEGRATION.md",
+        "lines": [
+          3,
+          165
+        ],
+        "source_packages": [
+          "R3-1177",
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/HOME_ASSISTANT_INTEGRATION.md",
+            "blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+            "first_package": "R3-0067",
+            "last_package": "R3-0067",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-0067"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/MODULE_CATALOG.md",
+        "lines": [
+          165
+        ],
+        "source_packages": [
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/MODULE_CATALOG.md",
+            "blob": "ffe04dd10aaffd033b6ea62fe9a6b18c079dd1d3",
+            "first_package": "R3-1128",
+            "last_package": "R3-1128",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ffe04dd10aaffd033b6ea62fe9a6b18c079dd1d3",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-1128"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/README.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1177"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/README.md",
+            "blob": "a0ef9c75844d7769b8300565b963c9d91a0c9e62",
+            "first_package": "R3-1132",
+            "last_package": "R3-1132",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a0ef9c75844d7769b8300565b963c9d91a0c9e62",
+            "eligible_after": "R3-1177",
+            "target_last_package": "R3-1132"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "04-wled-effects-usermods.md",
+        "lines": [
+          162
+        ],
+        "source_packages": [
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/04-wled-effects-usermods.md",
+            "blob": "151399427d5047e32be350cff2f6eeee278d4f5f",
+            "first_package": "R3-0892",
+            "last_package": "R3-0893",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "151399427d5047e32be350cff2f6eeee278d4f5f",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-0893"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "18-27-effects-color-rendering.md",
+        "lines": [
+          15,
+          161
+        ],
+        "source_packages": [
+          "R3-1177",
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/18-27-effects-color-rendering.md",
+            "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+            "first_package": "R3-0908",
+            "last_package": "R3-0917",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-0917"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "28-37-ui-ux-web-application.md",
+        "lines": [
+          162
+        ],
+        "source_packages": [
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/28-37-ui-ux-web-application.md",
+            "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+            "first_package": "R3-0918",
+            "last_package": "R3-0939",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-0939"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "78-92-inmp441-i2s-dsp-audio-reactive.md",
+        "lines": [
+          108,
+          162
+        ],
+        "source_packages": [
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/78-92-inmp441-i2s-dsp-audio-reactive.md",
+            "blob": "55aa41664779c5f23991c094a79408b91f141996",
+            "first_package": "R3-0991",
+            "last_package": "R3-1012",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "55aa41664779c5f23991c094a79408b91f141996",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-1012"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "ACCEPTANCE_CRITERIA.md",
+        "lines": [
+          162
+        ],
+        "source_packages": [
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/ACCEPTANCE_CRITERIA.md",
+            "blob": "7c73904dedf83c4bec94c7949de8190cb21e3175",
+            "first_package": "R3-1165",
+            "last_package": "R3-1165",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7c73904dedf83c4bec94c7949de8190cb21e3175",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-1165"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DEVELOPMENT_ROADMAP.md",
+        "lines": [
+          28,
+          162
+        ],
+        "source_packages": [
+          "R3-1177",
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DEVELOPMENT_ROADMAP.md",
+            "blob": "eb649aff498ed1bb29b5994fadb7d448b9ee265f",
+            "first_package": "R3-1167",
+            "last_package": "R3-1167",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "eb649aff498ed1bb29b5994fadb7d448b9ee265f",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-1167"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1177"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1177",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_TEST_PLAN.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1177"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_TEST_PLAN.md",
+            "blob": "cfbba311845a15a32c877075b5a042b75bd7044b",
+            "first_package": "R3-1026",
+            "last_package": "R3-1026",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "cfbba311845a15a32c877075b5a042b75bd7044b",
+            "eligible_after": "R3-1177",
+            "target_last_package": "R3-1026"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1177"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1177",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESOURCE_BUDGET.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-1177"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESOURCE_BUDGET.md",
+            "blob": "806a2a5a076efd6ab80b33118c5ea45832a17a27",
+            "first_package": "R3-1173",
+            "last_package": "R3-1174",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "806a2a5a076efd6ab80b33118c5ea45832a17a27",
+            "eligible_after": "R3-1177",
+            "target_last_package": "R3-1174"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "FEATURE_DECISIONS.md",
+        "lines": [
+          28,
+          162
+        ],
+        "source_packages": [
+          "R3-1177",
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/FEATURE_DECISIONS.md",
+            "blob": "a4a962536f9e02b908a311f5f00f33db295f6829",
+            "first_package": "R3-1175",
+            "last_package": "R3-1176",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a4a962536f9e02b908a311f5f00f33db295f6829",
+            "eligible_after": "R3-1178",
+            "target_last_package": "R3-1176"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "HW394_BASELINE.md",
+        "lines": [
+          15
+        ],
+        "source_packages": [
+          "R3-1177"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/HW394_BASELINE.md",
+            "blob": "a0d97999acb643077f12513dfd945c03fd2a7fce",
+            "first_package": "R3-1016",
+            "last_package": "R3-1017",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a0d97999acb643077f12513dfd945c03fd2a7fce",
+            "eligible_after": "R3-1177",
+            "target_last_package": "R3-1017"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "RISK_REGISTER.md",
+        "lines": [
+          162
+        ],
+        "source_packages": [
+          "R3-1178"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/RISK_REGISTER.md",
+            "blob": "b61dc5653710b2b50cd88130a00801a9c3042e4a",
+            "first_package": "R3-1181",
+            "last_package": "R3-1181",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "b61dc5653710b2b50cd88130a00801a9c3042e4a",
+            "eligible_after": "R3-1181",
+            "target_last_package": "R3-1181"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/PLATFORM_PARITY.md",
+    "blob": "79c3e2acccf5979f7001f35151b8bec24a852b8c",
+    "first_package": "R3-1179",
+    "last_package": "R3-1179",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/PLATFORM_PARITY.md",
+        "blob": "3653a8e58b8ffab391efff7aeffdda5952f64699",
+        "first_package": "R3-0015",
+        "last_package": "R3-0015",
+        "role": "CONTEXT_REVIEW"
+      },
+      "eligible_after": "R3-1179"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/HOME_ASSISTANT_INTEGRATION.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1179"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/HOME_ASSISTANT_INTEGRATION.md",
+            "blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+            "first_package": "R3-0067",
+            "last_package": "R3-0067",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "dbed8f168e745dbe4a289a3b5a0faef3f004d17a",
+            "eligible_after": "R3-1179",
+            "target_last_package": "R3-0067"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../architecture/README.md",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1179"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/architecture/README.md",
+            "blob": "a0ef9c75844d7769b8300565b963c9d91a0c9e62",
+            "first_package": "R3-1132",
+            "last_package": "R3-1132",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a0ef9c75844d7769b8300565b963c9d91a0c9e62",
+            "eligible_after": "R3-1179",
+            "target_last_package": "R3-1132"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/REFERENCE_HARDWARE.json",
+    "blob": "86cb98e1a02d54fb883c6b6fbc3f623b2f28d067",
+    "first_package": "R3-1180",
+    "last_package": "R3-1180",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/REFERENCE_HARDWARE.json",
+        "blob": "cd2deb4b99763aa047f3fa4b585a295d37ca1f91",
+        "first_package": "R3-1022",
+        "last_package": "R3-1022",
+        "role": "CONTEXT_REVIEW"
+      },
+      "eligible_after": "R3-1180"
+    },
+    "edges": []
+  }
+]

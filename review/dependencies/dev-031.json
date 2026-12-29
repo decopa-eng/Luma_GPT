@@ -1,0 +1,650 @@
+[
+  {
+    "ref": "dev",
+    "path": "simulator/include/luma/simulator/allocation_fault.hpp",
+    "blob": "cc14ac44fbcb2c9ee08c06e99364f0aee0c57ee8",
+    "first_package": "R3-0604",
+    "last_package": "R3-0604",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdint",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0604"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/result.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0604"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/result.hpp",
+            "blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+            "first_package": "R3-0161",
+            "last_package": "R3-0161",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+            "eligible_after": "R3-0604",
+            "target_last_package": "R3-0161"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "simulator/include/luma/simulator/virtual_board.hpp",
+    "blob": "de7d9b1bb3e9aeaf99353fb9801ff87e69cb1fcc",
+    "first_package": "R3-0604",
+    "last_package": "R3-0604",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/device_capabilities.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0604"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/device_capabilities.hpp",
+            "blob": "7c412aec13173f49de12e57c7f9e77e151109042",
+            "first_package": "R3-0154",
+            "last_package": "R3-0154",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7c412aec13173f49de12e57c7f9e77e151109042",
+            "eligible_after": "R3-0604",
+            "target_last_package": "R3-0154"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/simulator/virtual_clock.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0604"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "simulator/include/luma/simulator/virtual_clock.hpp",
+            "blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+            "first_package": "R3-0605",
+            "last_package": "R3-0605",
+            "role": "TEST_OR_HOST_MODEL"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+            "eligible_after": "R3-0605",
+            "target_last_package": "R3-0605"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "simulator/include/luma/simulator/virtual_clock.hpp",
+    "blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+    "first_package": "R3-0605",
+    "last_package": "R3-0605",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdint",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0605"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/checked_arithmetic.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0605"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/checked_arithmetic.hpp",
+            "blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+            "first_package": "R3-0151",
+            "last_package": "R3-0151",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+            "eligible_after": "R3-0605",
+            "target_last_package": "R3-0151"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/result.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0605"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/result.hpp",
+            "blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+            "first_package": "R3-0161",
+            "last_package": "R3-0161",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+            "eligible_after": "R3-0605",
+            "target_last_package": "R3-0161"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "optional",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0605"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "simulator/include/luma/simulator/virtual_led.hpp",
+    "blob": "3118a644c72902816ca27810d576053bf959a949",
+    "first_package": "R3-0606",
+    "last_package": "R3-0607",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "array",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0606"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstddef",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0606"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdint",
+        "lines": [
+          8
+        ],
+        "source_packages": [
+          "R3-0606"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/light_patch.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0606"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/light_patch.hpp",
+            "blob": "25c56c97228447fc5ecd94cc3ee320227dc87784",
+            "first_package": "R3-0156",
+            "last_package": "R3-0157",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "25c56c97228447fc5ecd94cc3ee320227dc87784",
+            "eligible_after": "R3-0606",
+            "target_last_package": "R3-0157"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/tx_lease.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0606"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/tx_lease.hpp",
+            "blob": "73b903fe2123da11c364241018ff8722a29b6291",
+            "first_package": "R3-0165",
+            "last_package": "R3-0165",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "73b903fe2123da11c364241018ff8722a29b6291",
+            "eligible_after": "R3-0606",
+            "target_last_package": "R3-0165"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/simulator/virtual_clock.hpp",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0606"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "simulator/include/luma/simulator/virtual_clock.hpp",
+            "blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+            "first_package": "R3-0605",
+            "last_package": "R3-0605",
+            "role": "TEST_OR_HOST_MODEL"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+            "eligible_after": "R3-0606",
+            "target_last_package": "R3-0605"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "optional",
+        "lines": [
+          9
+        ],
+        "source_packages": [
+          "R3-0606"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "span",
+        "lines": [
+          10
+        ],
+        "source_packages": [
+          "R3-0606"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "simulator/include/luma/simulator/virtual_microphone.hpp",
+    "blob": "ed12414735b21add64510255a48e88f3d856c3e0",
+    "first_package": "R3-0608",
+    "last_package": "R3-0608",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/audio_block.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0608"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/audio_block.hpp",
+            "blob": "aabefeea02534b70c2ddd6a25de24f8e37ee21b0",
+            "first_package": "R3-0150",
+            "last_package": "R3-0150",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "aabefeea02534b70c2ddd6a25de24f8e37ee21b0",
+            "eligible_after": "R3-0608",
+            "target_last_package": "R3-0150"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/simulator/virtual_clock.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0608"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "simulator/include/luma/simulator/virtual_clock.hpp",
+            "blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+            "first_package": "R3-0605",
+            "last_package": "R3-0605",
+            "role": "TEST_OR_HOST_MODEL"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+            "eligible_after": "R3-0608",
+            "target_last_package": "R3-0605"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "simulator/include/luma/simulator/virtual_network.hpp",
+    "blob": "44e993e4eecaf45c59ef64cd0f0b5ad113943b14",
+    "first_package": "R3-0609",
+    "last_package": "R3-0610",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "array",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0609"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstddef",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0609"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdint",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0609"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/simulator/virtual_clock.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0609"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "simulator/include/luma/simulator/virtual_clock.hpp",
+            "blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+            "first_package": "R3-0605",
+            "last_package": "R3-0605",
+            "role": "TEST_OR_HOST_MODEL"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c7b40aca02240d0ebbab0ff55c7b79239f15594e",
+            "eligible_after": "R3-0609",
+            "target_last_package": "R3-0605"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "span",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0609"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "simulator/include/luma/simulator/virtual_storage.hpp",
+    "blob": "d3ba742ca84dbb4854212b75687d5a1eea17fffc",
+    "first_package": "R3-0611",
+    "last_package": "R3-0611",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/checked_arithmetic.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0611"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/checked_arithmetic.hpp",
+            "blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+            "first_package": "R3-0151",
+            "last_package": "R3-0151",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "154e2b78384bab56958b0353d93b00b7ab5b94aa",
+            "eligible_after": "R3-0611",
+            "target_last_package": "R3-0151"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/storage_record.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0611"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/storage_record.hpp",
+            "blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+            "first_package": "R3-0164",
+            "last_package": "R3-0164",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e43c08c8c232ee9b3ba0adacbfa5183cbda2144c",
+            "eligible_after": "R3-0611",
+            "target_last_package": "R3-0164"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "optional",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0611"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "tests/qualification/CMakeLists.txt",
+    "blob": "e9efacce27b98a11eecbbbee403cea076394233d",
+    "first_package": "R3-0612",
+    "last_package": "R3-0612",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/qualification/reference_oracle.py",
+    "blob": "75ffa4b2298f301c24e44fc08562607afcaeae76",
+    "first_package": "R3-0612",
+    "last_package": "R3-0612",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/qualification/test_analyze_ev133_reproducibility.py",
+    "blob": "62f26afa6ea2fc5d9a0a355bad69c7948751453d",
+    "first_package": "R3-0613",
+    "last_package": "R3-0614",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/qualification/test_audit_mutants.py",
+    "blob": "3dffdb2d1f9ebfe9e4b981d81ad21dc1cfd9d9c1",
+    "first_package": "R3-0615",
+    "last_package": "R3-0615",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/qualification/test_build_boundary.py",
+    "blob": "99f9ffbf49081cc7f6ae22cc710648b76f661871",
+    "first_package": "R3-0616",
+    "last_package": "R3-0616",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  }
+]

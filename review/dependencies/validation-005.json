@@ -1,0 +1,742 @@
+[
+  {
+    "ref": "validation",
+    "path": "docs/adr/0047-shared-immutable-mqtt-request.md",
+    "blob": "76643604428dbbdc5413b84d60d82e3cd8140ff4",
+    "first_package": "R3-0129",
+    "last_package": "R3-0129",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0047-shared-immutable-mqtt-request.md",
+        "blob": "76643604428dbbdc5413b84d60d82e3cd8140ff4",
+        "first_package": "R3-0129",
+        "last_package": "R3-0129",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0129"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0045",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0129"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0045-coherent-initial-mqtt-publication.md",
+            "blob": "e60151d061c5ee883bf06c6e93a228ec36b1d468",
+            "first_package": "R3-0129",
+            "last_package": "R3-0129",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e60151d061c5ee883bf06c6e93a228ec36b1d468",
+            "eligible_after": "R3-0129",
+            "target_last_package": "R3-0129"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0046",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0129"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0046-registry-driven-light-discovery.md",
+            "blob": "cc17303fbd71b14398f98ec0f96f27995872099a",
+            "first_package": "R3-0129",
+            "last_package": "R3-0129",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "cc17303fbd71b14398f98ec0f96f27995872099a",
+            "eligible_after": "R3-0129",
+            "target_last_package": "R3-0129"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-089",
+        "lines": [
+          3,
+          5
+        ],
+        "source_packages": [
+          "R3-0129"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0048-bootstrap-clock-continuity.md",
+    "blob": "4f9b2c76c605c36432d060eba12b95f07bab2bda",
+    "first_package": "R3-0130",
+    "last_package": "R3-0130",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0048-bootstrap-clock-continuity.md",
+        "blob": "4f9b2c76c605c36432d060eba12b95f07bab2bda",
+        "first_package": "R3-0130",
+        "last_package": "R3-0130",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0130"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0043",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0130"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0043-initial-mqtt-availability-sequence.md",
+            "blob": "1a76111e885fb92bb7de011ad38d62fff319609d",
+            "first_package": "R3-0128",
+            "last_package": "R3-0128",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1a76111e885fb92bb7de011ad38d62fff319609d",
+            "eligible_after": "R3-0130",
+            "target_last_package": "R3-0128"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0046",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0130"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0046-registry-driven-light-discovery.md",
+            "blob": "cc17303fbd71b14398f98ec0f96f27995872099a",
+            "first_package": "R3-0129",
+            "last_package": "R3-0129",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "cc17303fbd71b14398f98ec0f96f27995872099a",
+            "eligible_after": "R3-0130",
+            "target_last_package": "R3-0129"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-090",
+        "lines": [
+          3,
+          5
+        ],
+        "source_packages": [
+          "R3-0130"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0049-bounded-mqtt-light-ingress.md",
+    "blob": "fd070ce91febce2911885d7ededd2dc76497c291",
+    "first_package": "R3-0130",
+    "last_package": "R3-0130",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0049-bounded-mqtt-light-ingress.md",
+        "blob": "fd070ce91febce2911885d7ededd2dc76497c291",
+        "first_package": "R3-0130",
+        "last_package": "R3-0130",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0130"
+    },
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-091",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0130"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0050-bounded-fragmented-mqtt-light-admission.md",
+    "blob": "ee20177fa55014ca43f7bb4b0a36b273090b8c02",
+    "first_package": "R3-0130",
+    "last_package": "R3-0130",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0050-bounded-fragmented-mqtt-light-admission.md",
+        "blob": "ee20177fa55014ca43f7bb4b0a36b273090b8c02",
+        "first_package": "R3-0130",
+        "last_package": "R3-0130",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0130"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0049",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0130"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0049-bounded-mqtt-light-ingress.md",
+            "blob": "fd070ce91febce2911885d7ededd2dc76497c291",
+            "first_package": "R3-0130",
+            "last_package": "R3-0130",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "fd070ce91febce2911885d7ededd2dc76497c291",
+            "eligible_after": "R3-0130",
+            "target_last_package": "R3-0130"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-092",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0130"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0051-checked-mqtt-preset-ingress.md",
+    "blob": "316582c4f92ac7f95fb2a0b2970ec179e1bbeda3",
+    "first_package": "R3-0131",
+    "last_package": "R3-0131",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0051-checked-mqtt-preset-ingress.md",
+        "blob": "316582c4f92ac7f95fb2a0b2970ec179e1bbeda3",
+        "first_package": "R3-0131",
+        "last_package": "R3-0131",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0131"
+    },
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-093",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0131"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0052-light-arrival-continuity.md",
+    "blob": "a646309eda93ad1642e2e0e11fd8389c3e047050",
+    "first_package": "R3-0131",
+    "last_package": "R3-0131",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0052-light-arrival-continuity.md",
+        "blob": "a646309eda93ad1642e2e0e11fd8389c3e047050",
+        "first_package": "R3-0131",
+        "last_package": "R3-0131",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0131"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0049",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0131"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0049-bounded-mqtt-light-ingress.md",
+            "blob": "fd070ce91febce2911885d7ededd2dc76497c291",
+            "first_package": "R3-0130",
+            "last_package": "R3-0130",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "fd070ce91febce2911885d7ededd2dc76497c291",
+            "eligible_after": "R3-0131",
+            "target_last_package": "R3-0130"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0050",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0131"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0050-bounded-fragmented-mqtt-light-admission.md",
+            "blob": "ee20177fa55014ca43f7bb4b0a36b273090b8c02",
+            "first_package": "R3-0130",
+            "last_package": "R3-0130",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ee20177fa55014ca43f7bb4b0a36b273090b8c02",
+            "eligible_after": "R3-0131",
+            "target_last_package": "R3-0130"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0051",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0131"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0051-checked-mqtt-preset-ingress.md",
+            "blob": "316582c4f92ac7f95fb2a0b2970ec179e1bbeda3",
+            "first_package": "R3-0131",
+            "last_package": "R3-0131",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "316582c4f92ac7f95fb2a0b2970ec179e1bbeda3",
+            "eligible_after": "R3-0131",
+            "target_last_package": "R3-0131"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-094",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0131"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0053-shared-mqtt-command-assembly.md",
+    "blob": "118596ef39a3c975610e701ff53b64a9f5842fea",
+    "first_package": "R3-0131",
+    "last_package": "R3-0131",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0053-shared-mqtt-command-assembly.md",
+        "blob": "118596ef39a3c975610e701ff53b64a9f5842fea",
+        "first_package": "R3-0131",
+        "last_package": "R3-0131",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0131"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0050",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0131"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0050-bounded-fragmented-mqtt-light-admission.md",
+            "blob": "ee20177fa55014ca43f7bb4b0a36b273090b8c02",
+            "first_package": "R3-0130",
+            "last_package": "R3-0130",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ee20177fa55014ca43f7bb4b0a36b273090b8c02",
+            "eligible_after": "R3-0131",
+            "target_last_package": "R3-0130"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0052",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0131"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0052-light-arrival-continuity.md",
+            "blob": "a646309eda93ad1642e2e0e11fd8389c3e047050",
+            "first_package": "R3-0131",
+            "last_package": "R3-0131",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "a646309eda93ad1642e2e0e11fd8389c3e047050",
+            "eligible_after": "R3-0131",
+            "target_last_package": "R3-0131"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-095",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0131"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0054-shared-command-clock-floor.md",
+    "blob": "895078a6249b9bedd3d1b4183a20afc4814a5d1d",
+    "first_package": "R3-0132",
+    "last_package": "R3-0132",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0054-shared-command-clock-floor.md",
+        "blob": "895078a6249b9bedd3d1b4183a20afc4814a5d1d",
+        "first_package": "R3-0132",
+        "last_package": "R3-0132",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0132"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0053",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0132"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0053-shared-mqtt-command-assembly.md",
+            "blob": "118596ef39a3c975610e701ff53b64a9f5842fea",
+            "first_package": "R3-0131",
+            "last_package": "R3-0131",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "118596ef39a3c975610e701ff53b64a9f5842fea",
+            "eligible_after": "R3-0132",
+            "target_last_package": "R3-0131"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-096",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0132"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0055-root-startup-command-composition.md",
+    "blob": "f6be2893cf0d28e3bb3786fbcc66d27b4d26b9d5",
+    "first_package": "R3-0132",
+    "last_package": "R3-0132",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0055-root-startup-command-composition.md",
+        "blob": "f6be2893cf0d28e3bb3786fbcc66d27b4d26b9d5",
+        "first_package": "R3-0132",
+        "last_package": "R3-0132",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0132"
+    },
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-098",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0132"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0056-bounded-mqtt-session-refresh.md",
+    "blob": "ca7077536b747b91cfcefce94a6c2106c2317a70",
+    "first_package": "R3-0132",
+    "last_package": "R3-0132",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0056-bounded-mqtt-session-refresh.md",
+        "blob": "ca7077536b747b91cfcefce94a6c2106c2317a70",
+        "first_package": "R3-0132",
+        "last_package": "R3-0132",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0132"
+    },
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-099",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0132"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0057-state-only-mqtt-refresh.md",
+    "blob": "09e1c9666da9e38b5354e869c69314fa294581bb",
+    "first_package": "R3-0133",
+    "last_package": "R3-0133",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0057-state-only-mqtt-refresh.md",
+        "blob": "09e1c9666da9e38b5354e869c69314fa294581bb",
+        "first_package": "R3-0133",
+        "last_package": "R3-0133",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0133"
+    },
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-100",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0133"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "docs/adr/0058-bounded-mqtt-cadence-deadline.md",
+    "blob": "b19232d553c4c65dfe48a3e0257f4a91a00761e0",
+    "first_package": "R3-0133",
+    "last_package": "R3-0133",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/adr/0058-bounded-mqtt-cadence-deadline.md",
+        "blob": "b19232d553c4c65dfe48a3e0257f4a91a00761e0",
+        "first_package": "R3-0133",
+        "last_package": "R3-0133",
+        "role": "IMPLEMENTATION_CANDIDATE_ADR"
+      },
+      "eligible_after": "R3-0133"
+    },
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-101",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0133"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  }
+]

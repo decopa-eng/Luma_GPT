@@ -1,0 +1,774 @@
+[
+  {
+    "ref": "dev",
+    "path": "docs/adr/0058-bounded-mqtt-cadence-deadline.md",
+    "blob": "b19232d553c4c65dfe48a3e0257f4a91a00761e0",
+    "first_package": "R3-0133",
+    "last_package": "R3-0133",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-101",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0133"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0059-unsent-mqtt-state-repair.md",
+    "blob": "a1ea0810808cded0d98be8496a81143c66b2ea51",
+    "first_package": "R3-0133",
+    "last_package": "R3-0133",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-102",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0133"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0060-ack-bound-mqtt-state-repair.md",
+    "blob": "4e3bf9d2d2963852da1d92e19e0cc86bd5612d41",
+    "first_package": "R3-0134",
+    "last_package": "R3-0134",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-103",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0134"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0061-coalesced-ha-birth.md",
+    "blob": "819f6738de39190fa43c7495b1a75045b8f43a51",
+    "first_package": "R3-0134",
+    "last_package": "R3-0134",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-104",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0134"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0062-mqtt-native-continuation-topic.md",
+    "blob": "1e8c22519a6ab51366696b373c79bc3e5c60aad7",
+    "first_package": "R3-0134",
+    "last_package": "R3-0134",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-105",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0134"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0063-mqtt-signed-native-data-boundary.md",
+    "blob": "d24d6688a3bb99b6a99f409ff3a7f1533c12cd7a",
+    "first_package": "R3-0135",
+    "last_package": "R3-0135",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-106",
+        "lines": [
+          3,
+          9
+        ],
+        "source_packages": [
+          "R3-0135"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0064-mqtt-synchronous-native-capture.md",
+    "blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+    "first_package": "R3-0135",
+    "last_package": "R3-0135",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-107",
+        "lines": [
+          3,
+          7
+        ],
+        "source_packages": [
+          "R3-0135"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-107B",
+        "lines": [
+          9
+        ],
+        "source_packages": [
+          "R3-0135"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-107C",
+        "lines": [
+          15
+        ],
+        "source_packages": [
+          "R3-0135"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0065-complete-native-ha-birth-capture.md",
+    "blob": "d5465c69861aac867eb3ddd3cfda306408b707db",
+    "first_package": "R3-0136",
+    "last_package": "R3-0136",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0064",
+        "lines": [
+          6
+        ],
+        "source_packages": [
+          "R3-0136"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0064-mqtt-synchronous-native-capture.md",
+            "blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+            "first_package": "R3-0135",
+            "last_package": "R3-0135",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+            "eligible_after": "R3-0136",
+            "target_last_package": "R3-0135"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-108",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-0136"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0066-native-callback-local-retirement.md",
+    "blob": "e17b8e26deeae4aae57214a096d96fc35a55caea",
+    "first_package": "R3-0136",
+    "last_package": "R3-0136",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0136"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0136",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0064",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0136"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0064-mqtt-synchronous-native-capture.md",
+            "blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+            "first_package": "R3-0135",
+            "last_package": "R3-0135",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+            "eligible_after": "R3-0136",
+            "target_last_package": "R3-0135"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0065",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0136"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0065-complete-native-ha-birth-capture.md",
+            "blob": "d5465c69861aac867eb3ddd3cfda306408b707db",
+            "first_package": "R3-0136",
+            "last_package": "R3-0136",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d5465c69861aac867eb3ddd3cfda306408b707db",
+            "eligible_after": "R3-0136",
+            "target_last_package": "R3-0136"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-109",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0136"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0067-native-callback-reentry-guard.md",
+    "blob": "14bc632875883b631596f0d3739e05b6d72a147f",
+    "first_package": "R3-0137",
+    "last_package": "R3-0137",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0137"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0137",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0064",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0137"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0064-mqtt-synchronous-native-capture.md",
+            "blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+            "first_package": "R3-0135",
+            "last_package": "R3-0135",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+            "eligible_after": "R3-0137",
+            "target_last_package": "R3-0135"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0065",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0137"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0065-complete-native-ha-birth-capture.md",
+            "blob": "d5465c69861aac867eb3ddd3cfda306408b707db",
+            "first_package": "R3-0136",
+            "last_package": "R3-0136",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d5465c69861aac867eb3ddd3cfda306408b707db",
+            "eligible_after": "R3-0137",
+            "target_last_package": "R3-0136"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0066",
+        "lines": [
+          3,
+          13
+        ],
+        "source_packages": [
+          "R3-0137"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0066-native-callback-local-retirement.md",
+            "blob": "e17b8e26deeae4aae57214a096d96fc35a55caea",
+            "first_package": "R3-0136",
+            "last_package": "R3-0136",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e17b8e26deeae4aae57214a096d96fc35a55caea",
+            "eligible_after": "R3-0137",
+            "target_last_package": "R3-0136"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-110",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0137"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-110B",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0137"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0068-native-command-floor-postcondition.md",
+    "blob": "4716e987d7cb1dd53221c63ba9004782706acd14",
+    "first_package": "R3-0138",
+    "last_package": "R3-0138",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0138"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0138",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0064",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0138"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0064-mqtt-synchronous-native-capture.md",
+            "blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+            "first_package": "R3-0135",
+            "last_package": "R3-0135",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+            "eligible_after": "R3-0138",
+            "target_last_package": "R3-0135"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0065",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0138"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0065-complete-native-ha-birth-capture.md",
+            "blob": "d5465c69861aac867eb3ddd3cfda306408b707db",
+            "first_package": "R3-0136",
+            "last_package": "R3-0136",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d5465c69861aac867eb3ddd3cfda306408b707db",
+            "eligible_after": "R3-0138",
+            "target_last_package": "R3-0136"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0066",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0138"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0066-native-callback-local-retirement.md",
+            "blob": "e17b8e26deeae4aae57214a096d96fc35a55caea",
+            "first_package": "R3-0136",
+            "last_package": "R3-0136",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e17b8e26deeae4aae57214a096d96fc35a55caea",
+            "eligible_after": "R3-0138",
+            "target_last_package": "R3-0136"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0067",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0138"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0067-native-callback-reentry-guard.md",
+            "blob": "14bc632875883b631596f0d3739e05b6d72a147f",
+            "first_package": "R3-0137",
+            "last_package": "R3-0137",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "14bc632875883b631596f0d3739e05b6d72a147f",
+            "eligible_after": "R3-0138",
+            "target_last_package": "R3-0137"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-111",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0138"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0069-native-discard-lease-exact-floor.md",
+    "blob": "94889cd33c2d0abddd3ce416eb182c82127676ce",
+    "first_package": "R3-0139",
+    "last_package": "R3-0139",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0139"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0139",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0064",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0139"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0064-mqtt-synchronous-native-capture.md",
+            "blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+            "first_package": "R3-0135",
+            "last_package": "R3-0135",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "11b59bab6bda71c780a0f5cf052460c1400d24e8",
+            "eligible_after": "R3-0139",
+            "target_last_package": "R3-0135"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0068",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0139"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0068-native-command-floor-postcondition.md",
+            "blob": "4716e987d7cb1dd53221c63ba9004782706acd14",
+            "first_package": "R3-0138",
+            "last_package": "R3-0138",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "4716e987d7cb1dd53221c63ba9004782706acd14",
+            "eligible_after": "R3-0139",
+            "target_last_package": "R3-0138"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-112",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0139"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  }
+]

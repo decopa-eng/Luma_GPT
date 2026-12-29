@@ -1,0 +1,521 @@
+[
+  {
+    "ref": "validation",
+    "path": "docs/validation/evidence/host04/arithmetic-mutant.log",
+    "blob": "371116764493121ded13e9ccb4125d4629e2033c",
+    "first_package": "R3-1114",
+    "last_package": "R3-1114",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/validation/evidence/host04/arithmetic-mutant.log",
+        "blob": "371116764493121ded13e9ccb4125d4629e2033c",
+        "first_package": "R3-1114",
+        "last_package": "R3-1114",
+        "role": "EVIDENCE_RECORD_NOT_NEW_TEST"
+      },
+      "eligible_after": "R3-1114"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "docs/validation/evidence/host04/clang-result-test.log",
+    "blob": "cfa1242442d6745b5332d64de22a2ff7673e1695",
+    "first_package": "R3-1114",
+    "last_package": "R3-1114",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/validation/evidence/host04/clang-result-test.log",
+        "blob": "cfa1242442d6745b5332d64de22a2ff7673e1695",
+        "first_package": "R3-1114",
+        "last_package": "R3-1114",
+        "role": "EVIDENCE_RECORD_NOT_NEW_TEST"
+      },
+      "eligible_after": "R3-1114"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "docs/validation/evidence/host04/environment.log",
+    "blob": "ab7870f74d1f0c09f7f580adf3d1f691ac72a134",
+    "first_package": "R3-1114",
+    "last_package": "R3-1114",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/validation/evidence/host04/environment.log",
+        "blob": "ab7870f74d1f0c09f7f580adf3d1f691ac72a134",
+        "first_package": "R3-1114",
+        "last_package": "R3-1114",
+        "role": "EVIDENCE_RECORD_NOT_NEW_TEST"
+      },
+      "eligible_after": "R3-1114"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "docs/validation/evidence/host04/gcc-result-test.log",
+    "blob": "8f04fc7d4245f104eead57eae60e8a320041d572",
+    "first_package": "R3-1115",
+    "last_package": "R3-1115",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/validation/evidence/host04/gcc-result-test.log",
+        "blob": "8f04fc7d4245f104eead57eae60e8a320041d572",
+        "first_package": "R3-1115",
+        "last_package": "R3-1115",
+        "role": "EVIDENCE_RECORD_NOT_NEW_TEST"
+      },
+      "eligible_after": "R3-1115"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "docs/validation/evidence/host04/operational-baseline.json",
+    "blob": "5b4d46cb8e6bd61669468a2209aa42977e22dbee",
+    "first_package": "R3-1116",
+    "last_package": "R3-1116",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/validation/evidence/host04/operational-baseline.json",
+        "blob": "5b4d46cb8e6bd61669468a2209aa42977e22dbee",
+        "first_package": "R3-1116",
+        "last_package": "R3-1116",
+        "role": "EVIDENCE_RECORD_NOT_NEW_TEST"
+      },
+      "eligible_after": "R3-1116"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "docs/validation/evidence/host04/operational-mutant.log",
+    "blob": "592d11b74bf8e0048cd5a861f3499bbfa268a452",
+    "first_package": "R3-1117",
+    "last_package": "R3-1117",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/validation/evidence/host04/operational-mutant.log",
+        "blob": "592d11b74bf8e0048cd5a861f3499bbfa268a452",
+        "first_package": "R3-1117",
+        "last_package": "R3-1117",
+        "role": "EVIDENCE_RECORD_NOT_NEW_TEST"
+      },
+      "eligible_after": "R3-1117"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "docs/validation/evidence/host04/operational-updated.json",
+    "blob": "22000cd12444c92a34720f3d2ddc780e67e30bab",
+    "first_package": "R3-1118",
+    "last_package": "R3-1118",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/validation/evidence/host04/operational-updated.json",
+        "blob": "22000cd12444c92a34720f3d2ddc780e67e30bab",
+        "first_package": "R3-1118",
+        "last_package": "R3-1118",
+        "role": "EVIDENCE_RECORD_NOT_NEW_TEST"
+      },
+      "eligible_after": "R3-1118"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "docs/validation/evidence/host04/result-negative.log",
+    "blob": "fe810515ec54e71a6fc17152a74728d6745c85f5",
+    "first_package": "R3-1119",
+    "last_package": "R3-1119",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/validation/evidence/host04/result-negative.log",
+        "blob": "fe810515ec54e71a6fc17152a74728d6745c85f5",
+        "first_package": "R3-1119",
+        "last_package": "R3-1119",
+        "role": "EVIDENCE_RECORD_NOT_NEW_TEST"
+      },
+      "eligible_after": "R3-1119"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "firmware/CMakeLists.txt",
+    "blob": "7d191673be388a6f47320e138820a85af14b3d74",
+    "first_package": "R3-1284",
+    "last_package": "R3-1284",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "firmware/CMakeLists.txt",
+        "blob": "339eb2a0d1c8c9e86480fb0643df7d216d2759e8",
+        "first_package": "R3-0359",
+        "last_package": "R3-0359",
+        "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+      },
+      "eligible_after": "R3-1284"
+    },
+    "edges": []
+  },
+  {
+    "ref": "validation",
+    "path": "firmware/README.md",
+    "blob": "6cb34dca145cbfaea72ee7ae985362c9e3e01f62",
+    "first_package": "R3-1285",
+    "last_package": "R3-1285",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "DIFFERENT_BLOB_SAME_PATH",
+      "target": {
+        "ref": "dev",
+        "path": "firmware/README.md",
+        "blob": "40107c0240e75b591f131a8808ee3e0be085eedb",
+        "first_package": "R3-0360",
+        "last_package": "R3-0360",
+        "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+      },
+      "eligible_after": "R3-1285"
+    },
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0003",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-1285"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0003-sdk6-toolchain-qualification.md",
+            "blob": "136d434c3a3a19c58a56f949288c2153284443ed",
+            "first_package": "R3-0105",
+            "last_package": "R3-0105",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "136d434c3a3a19c58a56f949288c2153284443ed",
+            "eligible_after": "R3-1285",
+            "target_last_package": "R3-0105"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0031",
+        "lines": [
+          28
+        ],
+        "source_packages": [
+          "R3-1285"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0031-native-qualification-project.md",
+            "blob": "7593bf44f4fc42981edc8974ca0fe355f8f0a436",
+            "first_package": "R3-0123",
+            "last_package": "R3-0123",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7593bf44f4fc42981edc8974ca0fe355f8f0a436",
+            "eligible_after": "R3-1285",
+            "target_last_package": "R3-0123"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../docs/adr/0031-native-qualification-project.md",
+        "lines": [
+          28
+        ],
+        "source_packages": [
+          "R3-1285"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/adr/0031-native-qualification-project.md",
+            "blob": "7593bf44f4fc42981edc8974ca0fe355f8f0a436",
+            "first_package": "R3-0123",
+            "last_package": "R3-0123",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7593bf44f4fc42981edc8974ca0fe355f8f0a436",
+            "eligible_after": "R3-1285",
+            "target_last_package": "R3-0123"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../docs/architecture/TOOLCHAIN_QUALIFICATION.md",
+        "lines": [
+          28
+        ],
+        "source_packages": [
+          "R3-1285"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/architecture/TOOLCHAIN_QUALIFICATION.md",
+            "blob": "07c00f14394d6d957a84def58e58513d4e097d7d",
+            "first_package": "R3-1137",
+            "last_package": "R3-1137",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "07c00f14394d6d957a84def58e58513d4e097d7d",
+            "eligible_after": "R3-1285",
+            "target_last_package": "R3-1137"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../docs/validation/EVIDENCE_INDEX.md",
+        "lines": [
+          28
+        ],
+        "source_packages": [
+          "R3-1285"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+            "first_package": "R3-1241",
+            "last_package": "R3-1283",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "f1452bc1beb9e7ba859128ec9f656f99df469277",
+            "eligible_after": "R3-1285",
+            "target_last_package": "R3-1283"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-073",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-1285"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-074",
+        "lines": [
+          30
+        ],
+        "source_packages": [
+          "R3-1285"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP02",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-1285"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "firmware/components/audio_dsp/include/luma/audio_dsp/audio_levels.hpp",
+    "blob": "ddfaa446367616b91615344090d8c569fad9813b",
+    "first_package": "R3-0193",
+    "last_package": "R3-0193",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/audio_levels.hpp",
+        "blob": "ddfaa446367616b91615344090d8c569fad9813b",
+        "first_package": "R3-0193",
+        "last_package": "R3-0193",
+        "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+      },
+      "eligible_after": "R3-0193"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/audio_block.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0193"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/contracts/include/luma/contracts/audio_block.hpp",
+            "blob": "aabefeea02534b70c2ddd6a25de24f8e37ee21b0",
+            "first_package": "R3-0150",
+            "last_package": "R3-0150",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "aabefeea02534b70c2ddd6a25de24f8e37ee21b0",
+            "eligible_after": "R3-0193",
+            "target_last_package": "R3-0150"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/result.hpp",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0193"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/contracts/include/luma/contracts/result.hpp",
+            "blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+            "first_package": "R3-0161",
+            "last_package": "R3-0161",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9f49cf39b339c8a5619c70e9ab16ff29b3680f09",
+            "eligible_after": "R3-0193",
+            "target_last_package": "R3-0161"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "validation",
+    "path": "firmware/components/audio_dsp/include/luma/audio_dsp/filter_candidate.hpp",
+    "blob": "e0c4273b94816d00c6f6b29c34266cc61dc77b97",
+    "first_package": "R3-0193",
+    "last_package": "R3-0193",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "firmware/components/audio_dsp/include/luma/audio_dsp/filter_candidate.hpp",
+        "blob": "e0c4273b94816d00c6f6b29c34266cc61dc77b97",
+        "first_package": "R3-0193",
+        "last_package": "R3-0193",
+        "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+      },
+      "eligible_after": "R3-0193"
+    },
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "luma/audio_dsp/reference_fft.hpp",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0193"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "validation",
+            "path": "firmware/components/audio_dsp/include/luma/audio_dsp/reference_fft.hpp",
+            "blob": "1fa5aa3f6e23e4bed92975936211312f14c46985",
+            "first_package": "R3-0194",
+            "last_package": "R3-0195",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "1fa5aa3f6e23e4bed92975936211312f14c46985",
+            "eligible_after": "R3-0195",
+            "target_last_package": "R3-0195"
+          }
+        ]
+      }
+    ]
+  }
+]

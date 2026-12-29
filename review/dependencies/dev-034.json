@@ -1,0 +1,451 @@
+[
+  {
+    "ref": "dev",
+    "path": "tests/qualification/test_sdk_transport_qualification.py",
+    "blob": "5c7fc8693d996882159ffa729747f5a8fb92d805",
+    "first_package": "R3-0684",
+    "last_package": "R3-0685",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/qualification/test_toolchain_packages.py",
+    "blob": "691c7aa78107cec184fd06862cc1297ffffe146f",
+    "first_package": "R3-0686",
+    "last_package": "R3-0690",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/qualification/test_transport_research_batch.py",
+    "blob": "18f31ac5e7955be859f0600f6587c1e006e1c4f9",
+    "first_package": "R3-0691",
+    "last_package": "R3-0693",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/reference/decision_consistency.js",
+    "blob": "11f26eaad2c63e297bb582917df05cf2b04f4ddb",
+    "first_package": "R3-0694",
+    "last_package": "R3-0695",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/reference/dual_platform_models.js",
+    "blob": "961e58eb55cd29d380653a9d30c81d8e20be7523",
+    "first_package": "R3-0696",
+    "last_package": "R3-0696",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/reference/operational_contract_models.js",
+    "blob": "b9b56ad30b50131b605d7c3b4e6f32d6ee073538",
+    "first_package": "R3-0697",
+    "last_package": "R3-0697",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/reference/work_plan_consistency.js",
+    "blob": "76ddea7f9c2ed562abdeae82ef99a0f6400815b6",
+    "first_package": "R3-0698",
+    "last_package": "R3-0698",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "WORK_ID",
+        "token": "WP01",
+        "lines": [
+          39
+        ],
+        "source_packages": [
+          "R3-0698"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP01.01",
+        "lines": [
+          39
+        ],
+        "source_packages": [
+          "R3-0698"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP05",
+        "lines": [
+          23,
+          37
+        ],
+        "source_packages": [
+          "R3-0698"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP10",
+        "lines": [
+          22
+        ],
+        "source_packages": [
+          "R3-0698"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP13",
+        "lines": [
+          22,
+          23,
+          28
+        ],
+        "source_packages": [
+          "R3-0698"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP14",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-0698"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP15",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-0698"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "tests/unit/CMakeLists.txt",
+    "blob": "f2beef6c90b258b058befa59a9558cd2be8b2a97",
+    "first_package": "R3-0699",
+    "last_package": "R3-0705",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": []
+  },
+  {
+    "ref": "dev",
+    "path": "tests/unit/animated_effects_test.cpp",
+    "blob": "f68ccb94656f1d3e5eee59cfc6b164089fc16eaa",
+    "first_package": "R3-0706",
+    "last_package": "R3-0706",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0706"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "limits",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0706"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/effects/basic_effects.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0706"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+            "blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+            "first_package": "R3-0179",
+            "last_package": "R3-0181",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+            "eligible_after": "R3-0706",
+            "target_last_package": "R3-0181"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "tests/unit/audio_modulation_timing_test.cpp",
+    "blob": "1db283e3ceb6b86c3cef4c0812e8439369c96141",
+    "first_package": "R3-0707",
+    "last_package": "R3-0707",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0707"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "limits",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0707"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/render/audio_modulation.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0707"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/render/include/luma/render/audio_modulation.hpp",
+            "blob": "4130b97f366a0899e80d6f3c181fb5431757cf2b",
+            "first_package": "R3-0183",
+            "last_package": "R3-0184",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "4130b97f366a0899e80d6f3c181fb5431757cf2b",
+            "eligible_after": "R3-0707",
+            "target_last_package": "R3-0184"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "tests/unit/basic_effects_test.cpp",
+    "blob": "4d41555b64d7cdabe0e91b3673eff5692637ba9a",
+    "first_package": "R3-0708",
+    "last_package": "R3-0708",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cmath",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0708"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0708"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/effects/basic_effects.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0708"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/effects/include/luma/effects/basic_effects.hpp",
+            "blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+            "first_package": "R3-0179",
+            "last_package": "R3-0181",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "65dce77cf5a3148384e5a440c1efb3a7fa5ad547",
+            "eligible_after": "R3-0708",
+            "target_last_package": "R3-0181"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "tests/unit/bounded_queue_test.cpp",
+    "blob": "cfc73781c1345e55ae19bfb9d96a91ed688ff008",
+    "first_package": "R3-0709",
+    "last_package": "R3-0709",
+    "role": "TEST_OR_HOST_MODEL",
+    "edges": [
+      {
+        "kind": "INCLUDE",
+        "token": "cstdint",
+        "lines": [
+          2
+        ],
+        "source_packages": [
+          "R3-0709"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "cstdio",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0709"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "deque",
+        "lines": [
+          4
+        ],
+        "source_packages": [
+          "R3-0709"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "luma/contracts/bounded_queue.hpp",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0709"
+        ],
+        "resolution": "INCLUDE_ROOT_HINT",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "firmware/components/contracts/include/luma/contracts/bounded_queue.hpp",
+            "blob": "3277004d5ee90e8f8c9aa749b979e323b19b2d80",
+            "first_package": "R3-0151",
+            "last_package": "R3-0151",
+            "role": "IMPLEMENTATION_NOT_PRODUCT_PROOF"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3277004d5ee90e8f8c9aa749b979e323b19b2d80",
+            "eligible_after": "R3-0709",
+            "target_last_package": "R3-0151"
+          }
+        ]
+      },
+      {
+        "kind": "INCLUDE",
+        "token": "type_traits",
+        "lines": [
+          5
+        ],
+        "source_packages": [
+          "R3-0709"
+        ],
+        "resolution": "EXTERNAL_OR_UNRESOLVED",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  }
+]

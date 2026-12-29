@@ -1,0 +1,1174 @@
+[
+  {
+    "ref": "main",
+    "path": "docs/research/01-wled-overview.md",
+    "blob": "eb5e7e08723efe205068a67f7dd0f1e5cbff4a38",
+    "first_package": "R3-0889",
+    "last_package": "R3-0889",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/01-wled-overview.md",
+        "blob": "eb5e7e08723efe205068a67f7dd0f1e5cbff4a38",
+        "first_package": "R3-0889",
+        "last_package": "R3-0889",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0889"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0889"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0889"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/02-wled-source-architecture.md",
+    "blob": "397d22ded7f0f5abd7c6682b7fe7f677d0fb92cd",
+    "first_package": "R3-0890",
+    "last_package": "R3-0890",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/02-wled-source-architecture.md",
+        "blob": "397d22ded7f0f5abd7c6682b7fe7f677d0fb92cd",
+        "first_package": "R3-0890",
+        "last_package": "R3-0890",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0890"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0890"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0890"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/03-wled-security-reliability.md",
+    "blob": "efffe520315c4609571d4dab7a56dbeaf4e65d7c",
+    "first_package": "R3-0891",
+    "last_package": "R3-0891",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/03-wled-security-reliability.md",
+        "blob": "efffe520315c4609571d4dab7a56dbeaf4e65d7c",
+        "first_package": "R3-0891",
+        "last_package": "R3-0891",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0891"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0891"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0891"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/04-wled-effects-usermods.md",
+    "blob": "151399427d5047e32be350cff2f6eeee278d4f5f",
+    "first_package": "R3-0892",
+    "last_package": "R3-0893",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/04-wled-effects-usermods.md",
+        "blob": "151399427d5047e32be350cff2f6eeee278d4f5f",
+        "first_package": "R3-0892",
+        "last_package": "R3-0893",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0893"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0892"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0892"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/05-wled-hardware.md",
+    "blob": "d143952387e3d7cd2966fac02ba1ed7b9e66bc0a",
+    "first_package": "R3-0894",
+    "last_package": "R3-0894",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/05-wled-hardware.md",
+        "blob": "d143952387e3d7cd2966fac02ba1ed7b9e66bc0a",
+        "first_package": "R3-0894",
+        "last_package": "R3-0894",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0894"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0894"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0894"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/06-luma-design-directions.md",
+    "blob": "64783c359ffdefe123815c5a561463a79628f6c5",
+    "first_package": "R3-0895",
+    "last_package": "R3-0895",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/06-luma-design-directions.md",
+        "blob": "64783c359ffdefe123815c5a561463a79628f6c5",
+        "first_package": "R3-0895",
+        "last_package": "R3-0895",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0895"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0895"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0895"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/07-wled-related-projects.md",
+    "blob": "9ec8347919bf66d2aa57aba2c91a01a5c330fb7c",
+    "first_package": "R3-0896",
+    "last_package": "R3-0897",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/07-wled-related-projects.md",
+        "blob": "9ec8347919bf66d2aa57aba2c91a01a5c330fb7c",
+        "first_package": "R3-0896",
+        "last_package": "R3-0897",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0897"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0896"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0896"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/08-17-firmware-architecture-performance.md",
+    "blob": "391e8c8715cc7f041814b2c7de0b878f91c7eb16",
+    "first_package": "R3-0898",
+    "last_package": "R3-0907",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/08-17-firmware-architecture-performance.md",
+        "blob": "391e8c8715cc7f041814b2c7de0b878f91c7eb16",
+        "first_package": "R3-0898",
+        "last_package": "R3-0907",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0907"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0898"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0898"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/18-27-effects-color-rendering.md",
+    "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+    "first_package": "R3-0908",
+    "last_package": "R3-0917",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/18-27-effects-color-rendering.md",
+        "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+        "first_package": "R3-0908",
+        "last_package": "R3-0917",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0917"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0908"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0908"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/28-37-ui-ux-web-application.md",
+    "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+    "first_package": "R3-0918",
+    "last_package": "R3-0939",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/28-37-ui-ux-web-application.md",
+        "blob": "c3d7a23419750893f825c50e11d9cb5b1d0fb7a6",
+        "first_package": "R3-0918",
+        "last_package": "R3-0939",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0939"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "08-17-firmware-architecture-performance.md",
+        "lines": [
+          815,
+          1254
+        ],
+        "source_packages": [
+          "R3-0931",
+          "R3-0937"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/08-17-firmware-architecture-performance.md",
+            "blob": "391e8c8715cc7f041814b2c7de0b878f91c7eb16",
+            "first_package": "R3-0898",
+            "last_package": "R3-0907",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "391e8c8715cc7f041814b2c7de0b878f91c7eb16",
+            "eligible_after": "R3-0937",
+            "target_last_package": "R3-0907"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "18-27-effects-color-rendering.md",
+        "lines": [
+          816,
+          1258
+        ],
+        "source_packages": [
+          "R3-0931",
+          "R3-0937"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/18-27-effects-color-rendering.md",
+            "blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+            "first_package": "R3-0908",
+            "last_package": "R3-0917",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "e27461ade16653a8d86bbacec888aeac8b2690ef",
+            "eligible_after": "R3-0937",
+            "target_last_package": "R3-0917"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "38-47-network-automation-integrations.md",
+        "lines": [
+          817,
+          1255
+        ],
+        "source_packages": [
+          "R3-0931",
+          "R3-0937"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/38-47-network-automation-integrations.md",
+            "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+            "first_package": "R3-0940",
+            "last_package": "R3-0948",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+            "eligible_after": "R3-0948",
+            "target_last_package": "R3-0948"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "48-57-hardware-electronics.md",
+        "lines": [
+          1256
+        ],
+        "source_packages": [
+          "R3-0937"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/48-57-hardware-electronics.md",
+            "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+            "first_package": "R3-0949",
+            "last_package": "R3-0955",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+            "eligible_after": "R3-0955",
+            "target_last_package": "R3-0955"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "58-67-security-reliability-quality.md",
+        "lines": [
+          818,
+          1257
+        ],
+        "source_packages": [
+          "R3-0931",
+          "R3-0937"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/58-67-security-reliability-quality.md",
+            "blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+            "first_package": "R3-0956",
+            "last_package": "R3-0966",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "539599a08a47a57915e35baf4d9d109ce7bcc9f7",
+            "eligible_after": "R3-0966",
+            "target_last_package": "R3-0966"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0918"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0918"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/38-47-network-automation-integrations.md",
+    "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+    "first_package": "R3-0940",
+    "last_package": "R3-0948",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/38-47-network-automation-integrations.md",
+        "blob": "6a5f79cc91f26444e20430ee9b4ee8ae0c863318",
+        "first_package": "R3-0940",
+        "last_package": "R3-0948",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0948"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0940"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0940"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "path": "docs/research/48-57-hardware-electronics.md",
+    "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+    "first_package": "R3-0949",
+    "last_package": "R3-0955",
+    "role": "ALTERNATE_SNAPSHOT_CONTEXT",
+    "dev_comparison": {
+      "relation": "SAME_BLOB_DIFFERENT_CONTEXT",
+      "target": {
+        "ref": "dev",
+        "path": "docs/research/48-57-hardware-electronics.md",
+        "blob": "2a6dfd8d6da1bd6802a3e0ffb209f68571027c62",
+        "first_package": "R3-0949",
+        "last_package": "R3-0955",
+        "role": "HISTORICAL_RESEARCH"
+      },
+      "eligible_after": "R3-0955"
+    },
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "05-wled-hardware.md",
+        "lines": [
+          7,
+          441
+        ],
+        "source_packages": [
+          "R3-0949",
+          "R3-0955"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/05-wled-hardware.md",
+            "blob": "d143952387e3d7cd2966fac02ba1ed7b9e66bc0a",
+            "first_package": "R3-0894",
+            "last_package": "R3-0894",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "d143952387e3d7cd2966fac02ba1ed7b9e66bc0a",
+            "eligible_after": "R3-0955",
+            "target_last_package": "R3-0894"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "06-luma-design-directions.md",
+        "lines": [
+          7,
+          441
+        ],
+        "source_packages": [
+          "R3-0949",
+          "R3-0955"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/06-luma-design-directions.md",
+            "blob": "64783c359ffdefe123815c5a561463a79628f6c5",
+            "first_package": "R3-0895",
+            "last_package": "R3-0895",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "64783c359ffdefe123815c5a561463a79628f6c5",
+            "eligible_after": "R3-0955",
+            "target_last_package": "R3-0895"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_PLATFORM_BASELINE.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0949"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_PLATFORM_BASELINE.md",
+            "blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "first_package": "R3-1024",
+            "last_package": "R3-1025",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "33c4bf2c97da36d28cb03e985b6c27cdb3de6a2f",
+            "eligible_after": "R3-1025",
+            "target_last_package": "R3-1025"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "DUAL_RESEARCH_AUDIT.md",
+        "lines": [
+          1
+        ],
+        "source_packages": [
+          "R3-0949"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/DUAL_RESEARCH_AUDIT.md",
+            "blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "first_package": "R3-1169",
+            "last_package": "R3-1172",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "111f428507d932c77ca090c57b239cbb087d5fcb",
+            "eligible_after": "R3-1172",
+            "target_last_package": "R3-1172"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "INDEX.md",
+        "lines": [
+          7
+        ],
+        "source_packages": [
+          "R3-0949"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "main",
+            "path": "docs/research/INDEX.md",
+            "blob": "838b433b30135ca361b8dbd2663e37fb27db2af7",
+            "first_package": "R3-0027",
+            "last_package": "R3-0028",
+            "role": "ALTERNATE_SNAPSHOT_CONTEXT"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "838b433b30135ca361b8dbd2663e37fb27db2af7",
+            "eligible_after": "R3-0949",
+            "target_last_package": "R3-0028"
+          }
+        ]
+      }
+    ]
+  }
+]

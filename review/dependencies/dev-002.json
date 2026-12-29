@@ -1,0 +1,2175 @@
+[
+  {
+    "ref": "dev",
+    "path": "docs/adr/0010-preset-noop-and-encoded-lookup.md",
+    "blob": "811b38e60d4ed5e625096cdce47bf022ef34921b",
+    "first_package": "R3-0109",
+    "last_package": "R3-0109",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0109"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0109",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0007",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0109"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0007-scene-preset-codec-candidate.md",
+            "blob": "c050fb57d4317c98407ae4c5890b6e5cacedb110",
+            "first_package": "R3-0108",
+            "last_package": "R3-0108",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c050fb57d4317c98407ae4c5890b6e5cacedb110",
+            "eligible_after": "R3-0109",
+            "target_last_package": "R3-0108"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0008",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0109"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0008-preset-catalog-candidate.md",
+            "blob": "eb4eb417f1abb9abb0b5aa966b3d6b9ec8fa48e1",
+            "first_package": "R3-0108",
+            "last_package": "R3-0108",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "eb4eb417f1abb9abb0b5aa966b3d6b9ec8fa48e1",
+            "eligible_after": "R3-0109",
+            "target_last_package": "R3-0108"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0009",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0109"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0009-preset-store-owner-port.md",
+            "blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+            "first_package": "R3-0109",
+            "last_package": "R3-0109",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+            "eligible_after": "R3-0109",
+            "target_last_package": "R3-0109"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0109"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-052",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0109"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0011-authorized-preset-catalog-access.md",
+    "blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+    "first_package": "R3-0110",
+    "last_package": "R3-0110",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          15
+        ],
+        "source_packages": [
+          "R3-0110"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-053",
+        "lines": [
+          3,
+          15
+        ],
+        "source_packages": [
+          "R3-0110"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0012-owned-preset-reference.md",
+    "blob": "9e79375e3607267f63e037919234c1bb53e510cc",
+    "first_package": "R3-0110",
+    "last_package": "R3-0110",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0110"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0110",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0009",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0110"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0009-preset-store-owner-port.md",
+            "blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+            "first_package": "R3-0109",
+            "last_package": "R3-0109",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+            "eligible_after": "R3-0110",
+            "target_last_package": "R3-0109"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0011",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0110"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0011-authorized-preset-catalog-access.md",
+            "blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+            "first_package": "R3-0110",
+            "last_package": "R3-0110",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+            "eligible_after": "R3-0110",
+            "target_last_package": "R3-0110"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0013",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-0110"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0013-aligned-compact-command-storage.md",
+            "blob": "770e421f58c18e0831385570359722cf4e9a7148",
+            "first_package": "R3-0111",
+            "last_package": "R3-0111",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "770e421f58c18e0831385570359722cf4e9a7148",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0111"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0110"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "0013-aligned-compact-command-storage.md",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-0110"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0013-aligned-compact-command-storage.md",
+            "blob": "770e421f58c18e0831385570359722cf4e9a7148",
+            "first_package": "R3-0111",
+            "last_package": "R3-0111",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "770e421f58c18e0831385570359722cf4e9a7148",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0111"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-054",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0110"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0013-aligned-compact-command-storage.md",
+    "blob": "770e421f58c18e0831385570359722cf4e9a7148",
+    "first_package": "R3-0111",
+    "last_package": "R3-0111",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0004",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0004-compact-owned-command-storage.md",
+            "blob": "ff286441ae1a6a13908db468b4e2425d07656eac",
+            "first_package": "R3-0106",
+            "last_package": "R3-0106",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "ff286441ae1a6a13908db468b4e2425d07656eac",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0106"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0005",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0005-independent-segment-style.md",
+            "blob": "299824c02b4b7287872498c81ed0d0679153d7bb",
+            "first_package": "R3-0106",
+            "last_package": "R3-0106",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "299824c02b4b7287872498c81ed0d0679153d7bb",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0106"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0012",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0012-owned-preset-reference.md",
+            "blob": "9e79375e3607267f63e037919234c1bb53e510cc",
+            "first_package": "R3-0110",
+            "last_package": "R3-0110",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9e79375e3607267f63e037919234c1bb53e510cc",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0110"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          11
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-054",
+        "lines": [
+          11
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-055",
+        "lines": [
+          3,
+          11
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0014-preset-history-selector.md",
+    "blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+    "first_package": "R3-0111",
+    "last_package": "R3-0111",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0008",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0008-preset-catalog-candidate.md",
+            "blob": "eb4eb417f1abb9abb0b5aa966b3d6b9ec8fa48e1",
+            "first_package": "R3-0108",
+            "last_package": "R3-0108",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "eb4eb417f1abb9abb0b5aa966b3d6b9ec8fa48e1",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0108"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0009",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0009-preset-store-owner-port.md",
+            "blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+            "first_package": "R3-0109",
+            "last_package": "R3-0109",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0109"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0010",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0010-preset-noop-and-encoded-lookup.md",
+            "blob": "811b38e60d4ed5e625096cdce47bf022ef34921b",
+            "first_package": "R3-0109",
+            "last_package": "R3-0109",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "811b38e60d4ed5e625096cdce47bf022ef34921b",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0109"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0011",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0011-authorized-preset-catalog-access.md",
+            "blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+            "first_package": "R3-0110",
+            "last_package": "R3-0110",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0110"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0012",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0012-owned-preset-reference.md",
+            "blob": "9e79375e3607267f63e037919234c1bb53e510cc",
+            "first_package": "R3-0110",
+            "last_package": "R3-0110",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "9e79375e3607267f63e037919234c1bb53e510cc",
+            "eligible_after": "R3-0111",
+            "target_last_package": "R3-0110"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0015",
+        "lines": [
+          23
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0015-preset-history-port-floor-journal.md",
+            "blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+            "first_package": "R3-0112",
+            "last_package": "R3-0112",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+            "eligible_after": "R3-0112",
+            "target_last_package": "R3-0112"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          15
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "0015-preset-history-port-floor-journal.md",
+        "lines": [
+          23
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0015-preset-history-port-floor-journal.md",
+            "blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+            "first_package": "R3-0112",
+            "last_package": "R3-0112",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+            "eligible_after": "R3-0112",
+            "target_last_package": "R3-0112"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-056",
+        "lines": [
+          3,
+          15
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "WORK_ID",
+        "token": "WP12",
+        "lines": [
+          21
+        ],
+        "source_packages": [
+          "R3-0111"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0015-preset-history-port-floor-journal.md",
+    "blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+    "first_package": "R3-0112",
+    "last_package": "R3-0112",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0112"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0112",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0009",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0112"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0009-preset-store-owner-port.md",
+            "blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+            "first_package": "R3-0109",
+            "last_package": "R3-0109",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "56c5ac4a82c9e46ec3a6f245b7b1f5c0df3b629f",
+            "eligible_after": "R3-0112",
+            "target_last_package": "R3-0109"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0010",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0112"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0010-preset-noop-and-encoded-lookup.md",
+            "blob": "811b38e60d4ed5e625096cdce47bf022ef34921b",
+            "first_package": "R3-0109",
+            "last_package": "R3-0109",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "811b38e60d4ed5e625096cdce47bf022ef34921b",
+            "eligible_after": "R3-0112",
+            "target_last_package": "R3-0109"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0011",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0112"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0011-authorized-preset-catalog-access.md",
+            "blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+            "first_package": "R3-0110",
+            "last_package": "R3-0110",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "64a3da71669dcdf667858d7aaf612f53f5f3ad0e",
+            "eligible_after": "R3-0112",
+            "target_last_package": "R3-0110"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0014",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0112"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0014-preset-history-selector.md",
+            "blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+            "first_package": "R3-0111",
+            "last_package": "R3-0111",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+            "eligible_after": "R3-0112",
+            "target_last_package": "R3-0111"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0016",
+        "lines": [
+          23
+        ],
+        "source_packages": [
+          "R3-0112"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0016-preset-history-admitted-scratch.md",
+            "blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+            "first_package": "R3-0113",
+            "last_package": "R3-0113",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+            "eligible_after": "R3-0113",
+            "target_last_package": "R3-0113"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          15
+        ],
+        "source_packages": [
+          "R3-0112"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "0016-preset-history-admitted-scratch.md",
+        "lines": [
+          23
+        ],
+        "source_packages": [
+          "R3-0112"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0016-preset-history-admitted-scratch.md",
+            "blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+            "first_package": "R3-0113",
+            "last_package": "R3-0113",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+            "eligible_after": "R3-0113",
+            "target_last_package": "R3-0113"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-057",
+        "lines": [
+          3,
+          15
+        ],
+        "source_packages": [
+          "R3-0112"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0016-preset-history-admitted-scratch.md",
+    "blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+    "first_package": "R3-0113",
+    "last_package": "R3-0113",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0113"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0113",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0014",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0113"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0014-preset-history-selector.md",
+            "blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+            "first_package": "R3-0111",
+            "last_package": "R3-0111",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+            "eligible_after": "R3-0113",
+            "target_last_package": "R3-0111"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0015",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0113"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0015-preset-history-port-floor-journal.md",
+            "blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+            "first_package": "R3-0112",
+            "last_package": "R3-0112",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+            "eligible_after": "R3-0113",
+            "target_last_package": "R3-0112"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0113"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-057",
+        "lines": [
+          13
+        ],
+        "source_packages": [
+          "R3-0113"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-058",
+        "lines": [
+          3,
+          13
+        ],
+        "source_packages": [
+          "R3-0113"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+    "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+    "first_package": "R3-0114",
+    "last_package": "R3-0114",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0114"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0114",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0014",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0114"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0014-preset-history-selector.md",
+            "blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+            "first_package": "R3-0111",
+            "last_package": "R3-0111",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "6eb717a395d10a1e030fd005a93b62d357db2c0e",
+            "eligible_after": "R3-0114",
+            "target_last_package": "R3-0111"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0015",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0114"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0015-preset-history-port-floor-journal.md",
+            "blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+            "first_package": "R3-0112",
+            "last_package": "R3-0112",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "db0097657af5ad9734a422f49e9e121cd942b411",
+            "eligible_after": "R3-0114",
+            "target_last_package": "R3-0112"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0016",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0114"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0016-preset-history-admitted-scratch.md",
+            "blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+            "first_package": "R3-0113",
+            "last_package": "R3-0113",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "07e4a8b605b5c5fc694b14b6c0b83902a34853e3",
+            "eligible_after": "R3-0114",
+            "target_last_package": "R3-0113"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0019",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0114"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0019-same-lease-signed-ota-handoff.md",
+            "blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+            "first_package": "R3-0116",
+            "last_package": "R3-0116",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+            "eligible_after": "R3-0116",
+            "target_last_package": "R3-0116"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          17
+        ],
+        "source_packages": [
+          "R3-0114"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "0019-same-lease-signed-ota-handoff.md",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0114"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0019-same-lease-signed-ota-handoff.md",
+            "blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+            "first_package": "R3-0116",
+            "last_package": "R3-0116",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+            "eligible_after": "R3-0116",
+            "target_last_package": "R3-0116"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-059",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-0114"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0018-portable-ota-manifest-admission.md",
+    "blob": "c3fe5be1c3a48654eeed0dccec5af25b18a6b108",
+    "first_package": "R3-0115",
+    "last_package": "R3-0115",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0115"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0115",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0017",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0115"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+            "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "first_package": "R3-0114",
+            "last_package": "R3-0114",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "eligible_after": "R3-0115",
+            "target_last_package": "R3-0114"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0019",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-0115"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0019-same-lease-signed-ota-handoff.md",
+            "blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+            "first_package": "R3-0116",
+            "last_package": "R3-0116",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+            "eligible_after": "R3-0116",
+            "target_last_package": "R3-0116"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "0019-same-lease-signed-ota-handoff.md",
+        "lines": [
+          19
+        ],
+        "source_packages": [
+          "R3-0115"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0019-same-lease-signed-ota-handoff.md",
+            "blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+            "first_package": "R3-0116",
+            "last_package": "R3-0116",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+            "eligible_after": "R3-0116",
+            "target_last_package": "R3-0116"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-060",
+        "lines": [
+          3,
+          15
+        ],
+        "source_packages": [
+          "R3-0115"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0019-same-lease-signed-ota-handoff.md",
+    "blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+    "first_package": "R3-0116",
+    "last_package": "R3-0116",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0116"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0116",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0017",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0116"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+            "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "first_package": "R3-0114",
+            "last_package": "R3-0114",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "eligible_after": "R3-0116",
+            "target_last_package": "R3-0114"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0018",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0116"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0018-portable-ota-manifest-admission.md",
+            "blob": "c3fe5be1c3a48654eeed0dccec5af25b18a6b108",
+            "first_package": "R3-0115",
+            "last_package": "R3-0115",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c3fe5be1c3a48654eeed0dccec5af25b18a6b108",
+            "eligible_after": "R3-0116",
+            "target_last_package": "R3-0115"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0020",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0116"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0020-independent-release-journal.md",
+            "blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+            "first_package": "R3-0117",
+            "last_package": "R3-0117",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+            "eligible_after": "R3-0117",
+            "target_last_package": "R3-0117"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          17
+        ],
+        "source_packages": [
+          "R3-0116"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "0020-independent-release-journal.md",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0116"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0020-independent-release-journal.md",
+            "blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+            "first_package": "R3-0117",
+            "last_package": "R3-0117",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+            "eligible_after": "R3-0117",
+            "target_last_package": "R3-0117"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-061",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-0116"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0020-independent-release-journal.md",
+    "blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+    "first_package": "R3-0117",
+    "last_package": "R3-0117",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0117"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0117",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0017",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0117"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+            "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "first_package": "R3-0114",
+            "last_package": "R3-0114",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "eligible_after": "R3-0117",
+            "target_last_package": "R3-0114"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0018",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0117"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0018-portable-ota-manifest-admission.md",
+            "blob": "c3fe5be1c3a48654eeed0dccec5af25b18a6b108",
+            "first_package": "R3-0115",
+            "last_package": "R3-0115",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "c3fe5be1c3a48654eeed0dccec5af25b18a6b108",
+            "eligible_after": "R3-0117",
+            "target_last_package": "R3-0115"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0019",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0117"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0019-same-lease-signed-ota-handoff.md",
+            "blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+            "first_package": "R3-0116",
+            "last_package": "R3-0116",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "7812939bf3cf8db4493f654003e3c89fdac352cc",
+            "eligible_after": "R3-0117",
+            "target_last_package": "R3-0116"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          17
+        ],
+        "source_packages": [
+          "R3-0117"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-062",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-0117"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  },
+  {
+    "ref": "dev",
+    "path": "docs/adr/0021-bounded-inactive-slot-installer.md",
+    "blob": "1eab093f636844d37e5dbdcf53d19769c18d99f1",
+    "first_package": "R3-0118",
+    "last_package": "R3-0118",
+    "role": "IMPLEMENTATION_CANDIDATE_ADR",
+    "edges": [
+      {
+        "kind": "ADR_MENTION",
+        "token": "0006",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0118"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0006-focused-development-execution.md",
+            "blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "first_package": "R3-0107",
+            "last_package": "R3-0107",
+            "role": "APPROVED_EXECUTION_ONLY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "5dfdc158b97b34b1b6cd1d2bf763c6a576fafa0a",
+            "eligible_after": "R3-0118",
+            "target_last_package": "R3-0107"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0017",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0118"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0017-portable-image-schema-ota-handoff.md",
+            "blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "first_package": "R3-0114",
+            "last_package": "R3-0114",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "760e4cfe25377371b028eda41eb8cdd1820abb31",
+            "eligible_after": "R3-0118",
+            "target_last_package": "R3-0114"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0020",
+        "lines": [
+          3
+        ],
+        "source_packages": [
+          "R3-0118"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0020-independent-release-journal.md",
+            "blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+            "first_package": "R3-0117",
+            "last_package": "R3-0117",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "70fc0bda54c8fa714cb1508c08f3ac84cdc16295",
+            "eligible_after": "R3-0118",
+            "target_last_package": "R3-0117"
+          }
+        ]
+      },
+      {
+        "kind": "ADR_MENTION",
+        "token": "0022",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0118"
+        ],
+        "resolution": "TEXT_REFERENCE_NOT_SUPERSESSION",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0022-selected-boot-reconciliation.md",
+            "blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+            "first_package": "R3-0119",
+            "last_package": "R3-0119",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+            "eligible_after": "R3-0119",
+            "target_last_package": "R3-0119"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "../validation/EVIDENCE_INDEX.md",
+        "lines": [
+          17
+        ],
+        "source_packages": [
+          "R3-0118"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/validation/EVIDENCE_INDEX.md",
+            "blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "first_package": "R3-1062",
+            "last_package": "R3-1113",
+            "role": "EVIDENCE_AUTHORITY"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "86565812a4f22c4de6e1a2bb460d8db346ba6a2c",
+            "eligible_after": "R3-1113",
+            "target_last_package": "R3-1113"
+          }
+        ]
+      },
+      {
+        "kind": "DOC_LINK",
+        "token": "0022-selected-boot-reconciliation.md",
+        "lines": [
+          25
+        ],
+        "source_packages": [
+          "R3-0118"
+        ],
+        "resolution": "RELATIVE_LINK",
+        "targets": [
+          {
+            "ref": "dev",
+            "path": "docs/adr/0022-selected-boot-reconciliation.md",
+            "blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+            "first_package": "R3-0119",
+            "last_package": "R3-0119",
+            "role": "IMPLEMENTATION_CANDIDATE_ADR"
+          }
+        ],
+        "eligible_checks": [
+          {
+            "target_blob": "3935d66e2b0d37c9188ffb5634add67afa314bce",
+            "eligible_after": "R3-0119",
+            "target_last_package": "R3-0119"
+          }
+        ]
+      },
+      {
+        "kind": "EVIDENCE_ID",
+        "token": "EV-HOST-063",
+        "lines": [
+          3,
+          17
+        ],
+        "source_packages": [
+          "R3-0118"
+        ],
+        "resolution": "ID_MENTION",
+        "targets": [],
+        "eligible_checks": []
+      }
+    ]
+  }
+]

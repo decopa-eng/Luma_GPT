@@ -25,11 +25,10 @@ Her bulgu sabit kaynak revizyonu, dosya/konum, kanıt sınıfı, açık belirsiz
 
 ## Aktif çalışma: LGRP-PREP-10 (hazırlık)
 
-- [Hazırlık planı ve kuralları](review/preparation/README.md)
-- [Güncel hazırlık STATE](review/preparation/STATE.json), [devir](review/preparation/HANDOFF.md)
-- [P01 kaynak aktarım](review/preparation/rounds/P01.md), [P02 kapsam denetimi](review/preparation/rounds/P02.md)
-- [Immutable baseline](review/baseline/manifest.json), [doğrulanmış kapsam](review/baseline/SCOPE.json), [dev](sources/LB-2026-12-29-01/dev/), [main](sources/LB-2026-12-29-01/main/), [validation](sources/LB-2026-12-29-01/validation/)
-- [Kaynak erişimi](review/SOURCE-ACCESS.md), [Upstream delta](review/delta/STATE.json)
-- [Önceki provisional plan](review/WORK-PLAN.md), [anlamsal STATE](review/STATE.json) — PAUSED, P10 öncesi yürütme yok.
+- [Hazırlık planı](review/preparation/README.md), [STATE](review/preparation/STATE.json), [devir](review/preparation/HANDOFF.md)
+- [P01 kaynak aktarımı](review/preparation/rounds/P01.md), [P02 kapsam](review/preparation/rounds/P02.md), [P03 gerçekçi iş yükü](review/preparation/rounds/P03.md)
+- [Immutable baseline](review/baseline/manifest.json), [sabit kapsam](review/baseline/SCOPE.json), [dev](sources/LB-2026-12-29-01/dev/), [main](sources/LB-2026-12-29-01/main/), [validation](sources/LB-2026-12-29-01/validation/)
+- [LGRP-003 aday exact plan](review/plan-v3/INDEX.json), [workload](review/plan-v3/WORKLOAD.json), [upstream delta](review/delta/STATE.json)
+- [Önceki LGRP-002 planı](review/WORK-PLAN.md), [anlamsal STATE](review/STATE.json) — PAUSED, P10 öncesi yürütme yok.
 
-P02 tamamlandı (2/10), P03 sıradaki. Frozen kaynaklar ana Luma'nın canlı gelişmesinden ayrı. 13 bulgu korunuyor.
+P03 tamamlandı (3/10), P04 sıradaki. 1366 aday paket, final total P10. 13 bulgu korunuyor.

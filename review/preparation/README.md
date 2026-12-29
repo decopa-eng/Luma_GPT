@@ -9,3 +9,5 @@ Kaynaklar `sources/LB-2026-12-29-01/{dev,main,validation}/` altında; root .gith
 P01 tamamlandı: [kayıt](rounds/P01.md), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52507513665), [exact import](https://github.com/decopa-eng/Luma_GPT/commit/bb2d661833d1017ec67851d3490223ba887fccfc). Sıradaki [P02](STATE.json). Aktarım workflow'u kapatılıp manual read-only verifier yapıldı; write import tarihçede.
 
 P02 DONE: [kanıt](rounds/P02.md), [sabit kapsam](../baseline/SCOPE.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52508598174), [delta policy](../delta/POLICY.md). 14 fixture ve 769 exact provisional source slice PASS. Aktif hazırlık pointer P03. 8 tur kaldı.
+
+P03 DONE: [kanıt](rounds/P03.md), [LGRP-003 candidate](../plan-v3/INDEX.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52511543612). 1366 aday paket; 12 fixture ve exact source workload/coverage + deterministic regeneration PASS. P04 sıradaki, 7 tur kaldı. P10 öncesi yürütme yok.

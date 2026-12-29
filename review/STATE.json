@@ -2,7 +2,7 @@
   "schema": 2,
   "plan_version": "LGRP-002",
   "plan_index": "review/plan-v2/INDEX.json",
-  "revision": 4,
+  "revision": 5,
   "status": "READY",
   "claim": null,
   "active_package": null,
@@ -29,10 +29,19 @@
   "tests": "NOT_RUN",
   "upstream_modified": false,
   "execution_paused": true,
-  "pause_reason": "LGRP-PREP-10; do not execute semantic READ/GATE packages until P10 acceptance and frozen-plan activation.",
+  "pause_reason": "LGRP-PREP-10; prior LGRP-002 is a paused historical execution scaffold; candidate LGRP-003 is also paused. Activate only P10 accepted frozen plan.",
   "preparation_state": "review/preparation/STATE.json",
   "baseline_id": "LB-2026-12-29-01",
   "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
   "scope_record": "review/baseline/SCOPE.json",
-  "delta_state": "review/delta/STATE.json"
+  "delta_state": "review/delta/STATE.json",
+  "preparation_candidate": {
+    "version": "LGRP-003",
+    "index": "review/plan-v3/INDEX.json",
+    "commit": "f0501b9c6bf2ca6837186cb47f7f3e3c1db52245",
+    "total_packages": 1366,
+    "read_packages": 1356,
+    "gate_packages": 10,
+    "status": "PROVISIONAL_PAUSED"
+  }
 }

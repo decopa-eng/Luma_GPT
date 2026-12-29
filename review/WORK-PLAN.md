@@ -1,3 +1,5 @@
+> **P03 notu:** Bu LGRP-002 dokümanı tarihsel, paused scaffold. Yeni [LGRP-003 aday atamaları](plan-v3/INDEX.json) 1366 paket, kaynak kapsamı aynı; hazırlık [P04](preparation/STATE.json) devam eder. Her iki plan da P10 öncesi yürütülmez.
+
 > **DURAKLATILDI / PROVISIONAL:** Kullanıcı 10 hazırlık turu istedi. Aktif sıra [LGRP-PREP-10](preparation/STATE.json); P10 freeze öncesi bu yürütme planı başlatılmaz. Kaynak tabanı artık bu deponun [immutable baseline](baseline/manifest.json) ağaçlarıdır. Bu belge hazırlık denetiminde revize edilecek.
 
 # Kademeli LUMA inceleme planı — LGRP-002

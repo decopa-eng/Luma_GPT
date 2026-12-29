@@ -1,44 +1,28 @@
-name: Generate bounded LUMA review candidate P03
+name: Verify bounded LUMA review candidate P03
 on:
-  push:
-    branches: [main]
-    paths: ['review/preparation/requests/P03.json']
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
-  group: luma-gpt-p03-workload
+  group: luma-gpt-p03-verify
   cancel-in-progress: false
 jobs:
-  plan:
+  verify:
     if: github.repository == 'decopa-eng/Luma_GPT' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 6
     steps:
-      - name: Generate verify and commit candidate plan only
+      - name: Verify recorded candidate at fixed commit
         shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git init work
           cd work
           git remote add origin https://github.com/decopa-eng/Luma_GPT.git
-          git fetch --no-tags --depth=1 origin main
+          git fetch --no-tags --depth=1 origin f0501b9c6bf2ca6837186cb47f7f3e3c1db52245
           git checkout --detach FETCH_HEAD
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD)" = "f0501b9c6bf2ca6837186cb47f7f3e3c1db52245"
           git fetch --no-tags --depth=1 origin bb2d661833d1017ec67851d3490223ba887fccfc
           export PYTHONDONTWRITEBYTECODE=1
           python3 tools/test_plan_workload.py
-          python3 tools/plan_workload.py . --write
-          python3 tools/plan_workload.py . > /tmp/luma-p03-verification.json
-          echo 'Deterministic candidate regeneration: PASS'
-          git add -- review/plan-v3
-          test -n "$(git diff --cached --name-only)"
-          if git diff --cached --name-only | grep -v '^review/plan-v3/'; then exit 1; fi
-          git config user.name 'Luma_GPT plan generator'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Generate verified provisional LGRP-003 bounded review schedule'
-          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
-          echo "::add-mask::$auth"
-          git -c "http.extraHeader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/main
-          echo "CANDIDATE_COMMIT=$(git rev-parse HEAD)"
+          python3 tools/plan_workload.py .

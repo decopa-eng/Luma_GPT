@@ -26,6 +26,6 @@ Tarihsel öncelikler: SDK argv ve bağımsız MQTT. Aktif sıra aşağıdaki pla
 
 ## Aktif çalışma — 10 turluk plan sağlamlaştırma
 
-[Hazırlık STATE](review/preparation/STATE.json) · [Devir](review/preparation/HANDOFF.md) · [Baseline manifest](review/baseline/manifest.json) · [Doğrulanmış kapsam](review/baseline/SCOPE.json) · [Delta](review/delta/STATE.json).
+[Hazırlık STATE](review/preparation/STATE.json) · [Devir](review/preparation/HANDOFF.md) · [Sabit kapsam](review/baseline/SCOPE.json) · [Yeni aday plan](review/plan-v3/INDEX.json) · [P03](review/preparation/rounds/P03.md).
 
-**P02 DONE, P03 sıradaki; 2/10, 8 hazırlık turu kaldı.** Kaynaklar `sources/LB-2026-12-29-01/` import commit `bb2d661833d1017ec67851d3490223ba887fccfc`: 1086 path, 669 blob, 7559471 byte, 78932 satır. P02 actual inventory/769 slice/14 test PASS, default frozen source reader. D0001 upstream delta 0 at observation. LGRP-002 0/382 provisional ve PAUSED; P10 freeze öncesi semantik yürütme yok. 13 önceki ürün bulgusu korunuyor. Sıradaki iş gerçekçi iş yükü ve kesin paket atamaları; final count P10. Ana Luma değişmedi, ürün testi yok.
+**P03 DONE, P04 sıradaki; 3/10, 7 hazırlık turu kaldı.** LGRP-003 candidate 1366 packages (1356 READ + 10 gate), 1460 exact slices, full frozen scope 669 blob/78932 LF/7559471 bytes; max 140 LF, median 59. Runner actual coverage/caps/12 tests/deterministic regeneration PASS. Prior LGRP-002 0/382 is paused historical scaffold, candidate 0/1366 is also paused. Final execution count only P10. P04 decision authority/dependency audit. 13 findings retained; source/upstream unchanged, product tests NOT_RUN.

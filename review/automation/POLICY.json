@@ -4,7 +4,7 @@
   "branch": "main",
   "runner": "ubuntu-24.04 standard GitHub-hosted",
   "paid_runner_allowed": false,
-  "workflow_count": 10,
+  "workflow_count": 11,
   "automatic_workflows": [
     {
       "path": ".github/workflows/review-bridge.yml",
@@ -37,6 +37,7 @@
     ".github/workflows/generate-p06.yml",
     ".github/workflows/import-frozen-sources.yml",
     ".github/workflows/index-p04.yml",
+    ".github/workflows/rehearse-p09.yml",
     ".github/workflows/review-bridge.yml",
     ".github/workflows/verify-frozen-scope.yml",
     ".github/workflows/verify-p06-status.yml",
@@ -45,8 +46,10 @@
   ],
   "verified_runs": [
     52530813877,
-    52531326578
+    52531326578,
+    52537019687,
+    52537251542
   ],
-  "phase": "P08",
-  "note": "All active workflow permissions checked after closure. No recurring jobs. One read-only bridge run per explicit request. Retained manual verification suites are not automatically rerun."
+  "phase": "P09",
+  "note": "P09 rehearsal manual only after closure; ordinary bridge remains sole automatic scoped request job. All contents read. Do not rerun unrelated product/fixture tests on ordinary source query."
 }

@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "cycle": "LGRP-PREP-10",
+  "round": 9,
+  "id": "P09",
+  "status": "DONE",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "acceptance": {
+    "representative_actual_source_assignments_replayed": true,
+    "all_five_unit_kinds_exercised": true,
+    "isolated_git_and_framed_bridge_transactions": true,
+    "checkpoint_partial_restart_takeover": true,
+    "source_specific_fixture_facts": true,
+    "synthetic_question_and_legacy_disposition": true,
+    "cumulative_fields_and_gate_receipts_derived_and_verified": true,
+    "due_obligation_query": true,
+    "record_page_reassembly": true,
+    "negative_cases_rejected": 6,
+    "real_candidate_unchanged": true,
+    "source_and_schedule_unchanged": true,
+    "free_read_only_runner": true
+  },
+  "evidence": {
+    "initial": {
+      "run": 52537019687,
+      "job": 162544787088,
+      "commit": "7919a67cbd344f402561a2d9f6417e7b7fb0e37a",
+      "conclusion": "success",
+      "regression_passed": 19,
+      "rehearsal": "PASS"
+    },
+    "final": {
+      "run": 52537251542,
+      "job": 162545576508,
+      "commit": "aae2c248bae48e56f09c9bbd6b9e7fc1f1a9acf1",
+      "tree": "0444377aadbf65891ab001d16769707f3730d1ef",
+      "conclusion": "success",
+      "runner": "ubuntu-24.04 standard hosted",
+      "permissions": "contents: read",
+      "regressions": {
+        "gateway": 12,
+        "progress": 19,
+        "total": 31,
+        "passed": 31
+      },
+      "rehearsal": {
+        "status": "PASS",
+        "fixture_units": 6,
+        "actual_source_read_units": 2,
+        "actual_source_lines": 117,
+        "actual_source_slices": 5,
+        "source_facts": 25,
+        "attempts": {
+          "total": 8,
+          "DONE": 6,
+          "PARTIAL": 1,
+          "BLOCKED": 1
+        },
+        "actions": {
+          "CLAIM": 7,
+          "CHECKPOINT": 1,
+          "PARTIAL": 1,
+          "TAKEOVER": 1,
+          "DONE": 6
+        },
+        "negative_cases": [
+          "checkpoint regression",
+          "stale claimant",
+          "unread slice",
+          "forged mechanical fields",
+          "missing legacy disposition",
+          "undisposed due question"
+        ],
+        "legacy_fixture_disposition": 1,
+        "open_required": 0,
+        "record_paging": "PASS",
+        "due_obligation_query": "PASS",
+        "max_proposal_bytes": 25281,
+        "proposal_cap": 65536,
+        "max_draft_record_bytes": 16378,
+        "max_notes_bytes": 1553,
+        "elapsed_seconds": 1.798,
+        "real_semantic_credit": 0,
+        "real_execution_paused": true,
+        "source_executed": false
+      }
+    },
+    "tools": [
+      {
+        "path": "tools/review_progress.py",
+        "blob": "c652252aa4ddd172841aa06aef9b2b5aceea635d",
+        "bytes": 16698
+      },
+      {
+        "path": "tools/review_transaction.py",
+        "blob": "a74deb206d80721d1cd23b4a5aebb3dec5f489f8",
+        "bytes": 14021
+      },
+      {
+        "path": "tools/review_gateway.py",
+        "blob": "07b2d2f036c836280c17b6583f7fa21127eaca46",
+        "bytes": 6954
+      },
+      {
+        "path": "tools/review_bridge.py",
+        "blob": "1ac2026d20bc789b7dc7d7e70419167c5792b65f",
+        "bytes": 2761
+      },
+      {
+        "path": "tools/rehearse_review.py",
+        "blob": "4342f587e26b13f5988ea93cbbbc14bb0dae7edf",
+        "bytes": 16866
+      },
+      {
+        "path": "tools/test_review_gateway.py",
+        "blob": "7b36cc0c644cb1510e42e26467fd1834f3f90a28",
+        "bytes": 3240
+      },
+      {
+        "path": "tools/test_review_progress.py",
+        "blob": "b027aadac1d76343d6c0694a9cb8abf9fd804899",
+        "bytes": 6716
+      },
+      {
+        "path": "tools/review_publish.py",
+        "blob": "1c897f476ce0fbc63e1f68d741c9cec29e906be1",
+        "bytes": 5182
+      },
+      {
+        "path": "tools/execution_status.py",
+        "blob": "b51d14b626c4e6c00d8227a5fa81ed9902f73293",
+        "bytes": 6113
+      }
+    ],
+    "firmware_tests": "NOT_RUN",
+    "real_semantic_credit": 0
+  },
+  "contract": "review/automation/REHEARSAL.md",
+  "limitations": [
+    "Six-unit disposable plan uses the first two real READ assignments plus four synthetic reduction/closure units. This is not execution of all 1761 units, full semantic calibration, physical/product qualification or actual legacy finding disposition.",
+    "Mechanical fixture timing (1.798 seconds) excludes agent reading/reasoning and does not establish actual turn duration or full-prefix scalability. Two READ examples are document profiles only; no code/test/data workload timing guarantee. P03 limits and P08 all-READ wire checks cover structural sizing, not semantic effort.",
+    "Proposal application used real local Git CAS in a remote-free disposable repo; live bridge transport previously passed P08, but live semantic publication remains prohibited until P10. No claim of actual live race.",
+    "Mechanical field derivation and due-obligation query reduce hidden manual bookkeeping; agent must still author truthful facts, all required checks, issue dispositions and full notes. No independent semantic certification from fixtures.",
+    "A future record can exceed proposal/query budget or need more review. Use bounded pages/local verified path or PARTIAL without credit; exact remaining successful units differs from actual turn count. P10 independent verification required."
+  ],
+  "next": "P10",
+  "remaining_preparation_rounds": 1
+}

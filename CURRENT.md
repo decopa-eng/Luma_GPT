@@ -18,4 +18,8 @@ Durum: aktif öğrenme ve geliştirme hazırlığı, ürün geliştirme henüz t
 
 Son upstream kayıtlı araştırma EV-ESP32-135BA: native derleme çifti yapısal PASS, katı argv karşılaştırması FAIL. Ürün firmware'i ve fiziksel kabul açık. Bu turda firmware/test yürütülmedi. Önceki öğrenme çalışmalarının eksiksiz semantik denetim olduğu iddia edilmez.
 
-Sonraki iş: tüm kalan semantik kapsamı dosya bazında kaydet; bulguları yeniden üretilebilir, commit'e bağlı kanıtlarla genişlet; öncelikle SDK argv, test doğrulama güvenilirliği ve native adaptör sözleşmeleri. Kod geliştirme ancak kullanıcı talimatıyla.
+## Son inceleme: host evidence
+
+[Kaynak bazlı denetim](docs/reviews/2026-12-29-host-evidence.md): LG-009/LG-010 statik doğrulandı; LG-013 açıldı. LG-008 optional Clang sözleşmesi netleştirildi. 13 açık bulgu, 11 OBSERVED, 2 CANDIDATE. Firmware ve test yürütülmedi.
+
+Sonraki iş: SDK argv karşılaştırma kodu ve EV135BA kanıt zincirini ayrıntılı incele; LG-003 hipotezini gerçek kanıtla ayır. Kalan semantik kapsam ve MQTT dal eşdeğerliği açık. Kod geliştirme ancak kullanıcı talimatıyla.

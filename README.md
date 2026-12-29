@@ -19,6 +19,6 @@ Her bulgu sabit kaynak revizyonu, dosya/konum, kanıt sınıfı, açık belirsiz
 - [Bağlayıcı çalışma ilkeleri](AGENTS.md)
 - [Ürün ve mimari](docs/PRODUCT-ARCHITECTURE.md)
 - [İnceleme kapsamı](docs/REVIEW-COVERAGE.md)
-- [12 açık bulgu](docs/FINDINGS.md)
+- [13 açık bulgu](docs/FINDINGS.md)
 - [Devam planı](docs/NEXT-STEPS.md)
 - [Makine okunabilir snapshot](records/snapshot-2026-12-29.json)

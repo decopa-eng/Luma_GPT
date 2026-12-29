@@ -87,12 +87,12 @@
     {
       "id": "LG-009",
       "status": "OPEN",
-      "classification": "CANDIDATE"
+      "classification": "OBSERVED"
     },
     {
       "id": "LG-010",
       "status": "OPEN",
-      "classification": "CANDIDATE"
+      "classification": "OBSERVED"
     },
     {
       "id": "LG-011",
@@ -103,6 +103,20 @@
       "id": "LG-012",
       "status": "OPEN",
       "classification": "OBSERVED"
+    },
+    {
+      "id": "LG-013",
+      "status": "OPEN",
+      "classification": "OBSERVED"
     }
-  ]
+  ],
+  "latest_review": {
+    "kind": "static-host-evidence-review",
+    "path": "docs/reviews/2026-12-29-host-evidence.md",
+    "tests": "NOT_RUN",
+    "unit_python_assert_files": 39,
+    "unit_python_assert_nodes": 47,
+    "common_ctest_names": 19,
+    "common_python_entrypoints": 18
+  }
 }

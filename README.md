@@ -26,9 +26,9 @@ Her bulgu sabit kaynak revizyonu, dosya/konum, kanıt sınıfı, açık belirsiz
 ## Aktif çalışma: LGRP-PREP-10 (hazırlık)
 
 - [Hazırlık planı](review/preparation/README.md), [STATE](review/preparation/STATE.json), [devir](review/preparation/HANDOFF.md)
-- [P01](review/preparation/rounds/P01.md), [P02](review/preparation/rounds/P02.md), [P03](review/preparation/rounds/P03.md), [P04](review/preparation/rounds/P04.md), [P05](review/preparation/rounds/P05.md), [P06](review/preparation/rounds/P06.md)
+- [P01](review/preparation/rounds/P01.md), [P02](review/preparation/rounds/P02.md), [P03](review/preparation/rounds/P03.md), [P04](review/preparation/rounds/P04.md), [P05](review/preparation/rounds/P05.md), [P06](review/preparation/rounds/P06.md), [P07](review/preparation/rounds/P07.md)
 - [Immutable baseline](review/baseline/manifest.json), [sabit kapsam](review/baseline/SCOPE.json), [upstream delta](review/delta/STATE.json)
-- [Exact candidate plan](review/execution-candidate/INDEX.json), [forecast](review/execution-candidate/FORECAST.json), [candidate STATE](review/execution/STATE.json), [ledger contract](review/execution/CONTRACT.md)
+- [Exact candidate plan](review/execution-candidate/INDEX.json), [forecast](review/execution-candidate/FORECAST.json), [candidate STATE](review/execution/STATE.json), [ledger contract](review/execution/CONTRACT.md), [atomic handoff](review/execution/HANDOFF-PROTOCOL.md)
 - [Acceptance](review/acceptance/CONTRACT.md), [deliverables](review/acceptance/DELIVERABLES.json), [authority](review/dependencies/AUTHORITY.md)
 
-P06 tamamlandı (6/10), P07 sıradaki. 1761 aday görev; final count P10. 13 bulgu korunuyor. Tüm yürütme PAUSED.
+P07 tamamlandı (7/10), P08 sıradaki. 1761 aday görev; final count P10. 13 bulgu korunuyor. Tüm yürütme PAUSED.

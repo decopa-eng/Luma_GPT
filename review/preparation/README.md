@@ -17,3 +17,5 @@ P04 DONE: [kanıt](rounds/P04.md), [authority](../dependencies/AUTHORITY.md), [o
 P05 DONE: [kanıt](rounds/P05.md), [acceptance assignments](../acceptance/INDEX.json), [contract](../acceptance/CONTRACT.md), [deliverables](../acceptance/DELIVERABLES.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52514603564). 1761 provisional units, 14 fixtures and deterministic regeneration PASS. P06 next, 5 prep turns remain. All execution paused.
 
 P06 DONE: [kanıt](rounds/P06.md), [exact candidate](../execution-candidate/INDEX.json), [forecast](../execution-candidate/FORECAST.json), [ledger](../execution/CONTRACT.md), 19+11 fixtures PASS. P07 next; 4 prep turns remain. No execution before P10.
+
+P07 DONE: [kanıt](rounds/P07.md), [devir protokolü](../execution/HANDOFF-PROTOCOL.md), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52522345048). 52 final targeted fixtures PASS. P08 next; 3 prep turns remain. No execution before P10.

@@ -2,8 +2,8 @@
   "schema": 1,
   "cycle": "LGRP-PREP-10",
   "status": "READY",
-  "current_round": 7,
-  "completed_rounds": 6,
+  "current_round": 8,
+  "completed_rounds": 7,
   "total_rounds": 10,
   "execution_paused": true,
   "baseline_id": "LB-2026-12-29-01",
@@ -60,7 +60,9 @@
       "n": 7,
       "title": "Ajan devir ve kesinti kurtarma",
       "acceptance": "Claim/ownership, atomic commit, stale takeover and line checkpoint fixtures; no conversation dependency.",
-      "status": "PLANNED"
+      "status": "DONE",
+      "record": "review/preparation/rounds/P07.json",
+      "notes": "review/preparation/rounds/P07.md"
     },
     {
       "n": 8,
@@ -82,9 +84,9 @@
     }
   ],
   "rule": "One numbered preparation round per user turn; keep earlier evidence, do not mark DONE without verified acceptance. All semantic execution stays paused until round 10 freeze; a blocker does not count as a completed round. Schedule is exact only for frozen scope under one successfully closed package per turn; unforeseen blockers and new upstream scope cannot be guaranteed away.",
-  "remaining_rounds": 4,
-  "last_completed_round": 6,
-  "next_round": "P07",
+  "remaining_rounds": 3,
+  "last_completed_round": 7,
+  "next_round": "P08",
   "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
   "final_execution_package_count": "UNFROZEN_UNTIL_P10",
   "scope_record": "review/baseline/SCOPE.json",
@@ -136,7 +138,9 @@
       },
       "execution_state": "review/execution/STATE.json",
       "status": "PROVISIONAL_PAUSED",
-      "verified_state_commit": "f5187be7335f544d75e9ebeb19f0803ba5ffd1ea"
+      "verified_state_commit": "f5187be7335f544d75e9ebeb19f0803ba5ffd1ea",
+      "handoff_protocol": "review/execution/HANDOFF-PROTOCOL.md",
+      "handoff_verified_commit": "1255bbfc7c9750b5978f81a265da92ac740c2f87"
     }
   }
 }

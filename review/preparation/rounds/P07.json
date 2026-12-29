@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "cycle": "LGRP-PREP-10",
+  "round": 7,
+  "id": "P07",
+  "status": "DONE",
+  "baseline_id": "LB-2026-12-29-01",
+  "baseline_commit": "bb2d661833d1017ec67851d3490223ba887fccfc",
+  "acceptance": {
+    "claim_identity_and_generation": true,
+    "append_only_lifecycle_replay": true,
+    "exact_revision_and_head_request": true,
+    "durable_hash_bound_checkpoint": true,
+    "partial_and_blocked_no_credit": true,
+    "explicit_takeover_and_old_claim_rejection": true,
+    "actual_isolated_git_cas_conflict_rejected": true,
+    "actual_restart_resume_and_done": true,
+    "persisted_attempt_record_owner_binding": true,
+    "orphan_draft_rejected": true,
+    "freeze_activation_required": true,
+    "actual_candidate_remains_paused": true,
+    "source_and_schedule_unchanged": true
+  },
+  "evidence": {
+    "first_run": {
+      "run": 52522098746,
+      "job": 162493836047,
+      "verified_commit": "59d934e414262a4de1877d6920eb78d492e3524f",
+      "tests": 46,
+      "conclusion": "success",
+      "superseded_by_final_hardening": true
+    },
+    "final_run": {
+      "run": 52522345048,
+      "job": 162494677071,
+      "verified_commit": "1255bbfc7c9750b5978f81a265da92ac740c2f87",
+      "verified_tree": "43b9efb14cda3ab8e54ab1631942fa4e0a411bcb",
+      "tests": {
+        "lifecycle": 16,
+        "atomic_git": 6,
+        "status_regression": 11,
+        "progress_regression": 19,
+        "total": 52,
+        "passed": 52
+      },
+      "conclusion": "success",
+      "actual_paused_state": "PASS",
+      "runner": "ubuntu-24.04 standard GitHub-hosted",
+      "permissions": "contents: read"
+    },
+    "tools": [
+      {
+        "path": "tools/review_transaction.py",
+        "blob": "6b433f45ec4fa4235cfb4dea8f79652f8ef4cf02",
+        "bytes": 13659
+      },
+      {
+        "path": "tools/execution_status.py",
+        "blob": "b51d14b626c4e6c00d8227a5fa81ed9902f73293",
+        "bytes": 6113
+      },
+      {
+        "path": "tools/test_review_transaction.py",
+        "blob": "0ac443ebe03febd6d3d8163a6c9433421cd52fe2",
+        "bytes": 5318
+      },
+      {
+        "path": "tools/test_atomic_git_transaction.py",
+        "blob": "68670618996060122427f02c623dfafea7ce0257",
+        "bytes": 6932
+      },
+      {
+        "path": "tools/review_progress.py",
+        "blob": "c0f63957787de08a40d9f80d80c186e256fe6940",
+        "bytes": 15163
+      },
+      {
+        "path": "tools/test_review_progress.py",
+        "blob": "b027aadac1d76343d6c0694a9cb8abf9fd804899",
+        "bytes": 6716
+      },
+      {
+        "path": "tools/test_execution_status.py",
+        "blob": "db35f425fe0a0b89eeeb0ec03245527236541069",
+        "bytes": 2749
+      },
+      {
+        "path": ".github/workflows/verify-p07.yml",
+        "blob": "d44f4bb625a960e50671965ff2cbfb9d81e4301f",
+        "bytes": 1034
+      }
+    ],
+    "source_executed": false,
+    "firmware_tests": "NOT_RUN",
+    "semantic_credit": 0
+  },
+  "contract": "review/execution/HANDOFF-PROTOCOL.md",
+  "limitations": [
+    "The actual compare-and-swap race was tested with a disposable local Git repository on a hosted runner, not competing writes to the live GitHub main branch. Connector integration and bounded transport are P08; full rehearsal P09.",
+    "Claim IDs are cooperative concurrency identities, not credentials or a security boundary against a malicious repository writer. Takeover requires real user/delegate authorization, not merely a nonempty authorization string. A trusted agent must validate authorization before submitting a transaction.",
+    "Checkpoint cursor represents persisted draft position, not semantic coverage. Uncommitted work may need redoing; a successor must review the saved notes and exact source before attesting DONE.",
+    "Transaction planner emits proposed write set; caller applies one CAS commit, verifies exact head/tree/paths and rereads state. P08 must harden connector-facing application and readback; P09 full representative rehearsal.",
+    "Activation requires P10 accepted freeze binding, still absent in actual candidate. Final plan count remains provisional. No product test or real source review credit."
+  ],
+  "next": "P08",
+  "remaining_preparation_rounds": 3
+}

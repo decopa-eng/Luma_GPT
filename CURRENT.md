@@ -26,6 +26,4 @@ Tarihsel öncelikler: SDK argv ve bağımsız MQTT. Aktif sıra aşağıdaki pla
 
 ## Aktif çalışma — 10 turluk plan sağlamlaştırma
 
-[Hazırlık STATE](review/preparation/STATE.json) · [Devir](review/preparation/HANDOFF.md) · [Sabit kapsam](review/baseline/SCOPE.json) · [Yeni aday plan](review/plan-v3/INDEX.json) · [P03](review/preparation/rounds/P03.md).
-
-**P03 DONE, P04 sıradaki; 3/10, 7 hazırlık turu kaldı.** LGRP-003 candidate 1366 packages (1356 READ + 10 gate), 1460 exact slices, full frozen scope 669 blob/78932 LF/7559471 bytes; max 140 LF, median 59. Runner actual coverage/caps/12 tests/deterministic regeneration PASS. Prior LGRP-002 0/382 is paused historical scaffold, candidate 0/1366 is also paused. Final execution count only P10. P04 decision authority/dependency audit. 13 findings retained; source/upstream unchanged, product tests NOT_RUN.
+**P04 DONE, P05 sıradaki; 4/10, 6 hazırlık turu kaldı.** [STATE](review/preparation/STATE.json) · [Devir](review/preparation/HANDOFF.md) · [P04](review/preparation/rounds/P04.md) · [Authority](review/dependencies/AUTHORITY.md) · [Ordering](review/dependencies/ORDERING.json) · [22 cross-review](review/dependencies/CROSS-REVIEW-ASSIGNMENTS.json). LGRP-003 provisional 1366; P04 early order correction and source navigation, no semantic execution. Frozen scope 1086 paths/669 blobs/78932 lines unchanged. P05/P06 bounded cross units and gate sizing; final count P10. 13 findings retained, source and upstream unchanged, firmware tests NOT_RUN.

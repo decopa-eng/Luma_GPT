@@ -1,44 +1,25 @@
-name: Index LUMA decision and dependency navigation P04
+name: Verify LUMA dependency navigation P04
 on:
-  push:
-    branches: [main]
-    paths: ['review/preparation/requests/P04.json']
+  workflow_dispatch:
 permissions:
-  contents: write
-concurrency:
-  group: luma-gpt-p04-dependencies
-  cancel-in-progress: false
+  contents: read
 jobs:
-  index:
+  verify:
     if: github.repository == 'decopa-eng/Luma_GPT' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 6
     steps:
-      - name: Build and verify source navigation only
+      - name: Verify recorded P04 index only
         shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git init work
           cd work
           git remote add origin https://github.com/decopa-eng/Luma_GPT.git
-          git fetch --no-tags --depth=1 origin main
+          git fetch --no-tags --depth=1 origin 4894bf2393f99580d2589279892fa2a6c4507829
           git checkout --detach FETCH_HEAD
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD)" = "4894bf2393f99580d2589279892fa2a6c4507829"
           git fetch --no-tags --depth=1 origin bb2d661833d1017ec67851d3490223ba887fccfc
           export PYTHONDONTWRITEBYTECODE=1
           python3 tools/test_index_dependencies.py
-          python3 tools/index_dependencies.py . --write
-          python3 tools/index_dependencies.py . > /tmp/luma-p04-verify.json
-          echo 'Deterministic dependency regeneration PASS'
-          git add -- review/dependencies
-          test -n "$(git diff --cached --name-only)"
-          if git diff --cached --name-only | grep -v '^review/dependencies/'; then exit 1; fi
-          git config user.name 'Luma_GPT dependency indexer'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Index source-linked authority and dependency navigation for P04'
-          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
-          echo "::add-mask::$auth"
-          git -c "http.extraHeader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/main
-          echo "P04_INDEX_COMMIT=$(git rev-parse HEAD)"
+          python3 tools/index_dependencies.py .

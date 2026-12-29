@@ -11,3 +11,5 @@ P01 tamamlandı: [kayıt](rounds/P01.md), [runner](https://github.com/decopa-eng
 P02 DONE: [kanıt](rounds/P02.md), [sabit kapsam](../baseline/SCOPE.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52508598174), [delta policy](../delta/POLICY.md). 14 fixture ve 769 exact provisional source slice PASS. Aktif hazırlık pointer P03. 8 tur kaldı.
 
 P03 DONE: [kanıt](rounds/P03.md), [LGRP-003 candidate](../plan-v3/INDEX.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52511543612). 1366 aday paket; 12 fixture ve exact source workload/coverage + deterministic regeneration PASS. P04 sıradaki, 7 tur kaldı. P10 öncesi yürütme yok.
+
+P04 DONE: [kanıt](rounds/P04.md), [authority](../dependencies/AUTHORITY.md), [ordering overlay](../dependencies/ORDERING.json), [22 cross-review topics](../dependencies/CROSS-REVIEW-ASSIGNMENTS.json), [runner](https://github.com/decopa-eng/Luma_GPT/actions/runs/52512764915). 11 fixture and deterministic index PASS. P05 next; 6 prep turns remain. All execution paused.

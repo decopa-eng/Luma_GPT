@@ -2,7 +2,7 @@
   "schema": 2,
   "plan_version": "LGRP-002",
   "plan_index": "review/plan-v2/INDEX.json",
-  "revision": 5,
+  "revision": 6,
   "status": "READY",
   "claim": null,
   "active_package": null,
@@ -42,6 +42,9 @@
     "total_packages": 1366,
     "read_packages": 1356,
     "gate_packages": 10,
-    "status": "PROVISIONAL_PAUSED"
+    "status": "PROVISIONAL_PAUSED",
+    "authority_overlay": "review/dependencies/ORDERING.json",
+    "cross_review": "review/dependencies/CROSS-REVIEW-ASSIGNMENTS.json",
+    "cross_review_topics": 22
   }
 }

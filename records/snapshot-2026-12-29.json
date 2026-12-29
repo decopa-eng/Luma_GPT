@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "source_repository": "decopa-eng/Luma",
+  "workspace_repository": "decopa-eng/Luma_GPT",
+  "branches": [
+    {
+      "name": "main",
+      "commit": "788281d82736f1366e82716bc2c2ded674fb725a",
+      "files": 79,
+      "lines": 12133
+    },
+    {
+      "name": "docs/wp01-execution-readiness",
+      "commit": "c58c97656f242bb959449073ae957992fd2adf31",
+      "files": 573,
+      "lines": 66651
+    },
+    {
+      "name": "validation/ev103-independent-ack-repair",
+      "commit": "7c18c0d3d34b9cc0cfd217d7f6e8f60876510c7a",
+      "files": 434,
+      "lines": 47159
+    }
+  ],
+  "archive_crc": "PASS",
+  "utf8": "PASS",
+  "unique_contents": 669,
+  "validation_changed_common_paths": 80,
+  "semantic_review": "PARTIAL",
+  "research_topics": 92,
+  "feature_decisions": 51,
+  "adrs": 80,
+  "work_packages": 16,
+  "tasks": 225,
+  "new_tests": "NOT_RUN",
+  "upstream_modified": false,
+  "recorded_evidence": {
+    "id": "EV-ESP32-135BA",
+    "native_structural_pair": "PASS",
+    "strict_argv_comparison": "FAIL",
+    "os_image_bytes": 123696,
+    "o2_image_bytes": 132752,
+    "physical_product_acceptance": "NOT_RUN"
+  },
+  "findings": [
+    {
+      "id": "LG-001",
+      "status": "OPEN",
+      "classification": "OBSERVED"
+    },
+    {
+      "id": "LG-002",
+      "status": "OPEN",
+      "classification": "OBSERVED"
+    },
+    {
+      "id": "LG-003",
+      "status": "OPEN",
+      "classification": "CANDIDATE"
+    },
+    {
+      "id": "LG-004",
+      "status": "OPEN",
+      "classification": "OBSERVED"
+    },
+    {
+      "id": "LG-005",
+      "status": "OPEN",
+      "classification": "OBSERVED"
+    },
+    {
+      "id": "LG-006",
+      "status": "OPEN",
+      "classification": "OBSERVED"
+    },
+    {
+      "id": "LG-007",
+      "status": "OPEN",
+      "classification": "OBSERVED"
+    },
+    {
+      "id": "LG-008",
+      "status": "OPEN",
+      "classification": "OBSERVED"
+    },
+    {
+      "id": "LG-009",
+      "status": "OPEN",
+      "classification": "CANDIDATE"
+    },
+    {
+      "id": "LG-010",
+      "status": "OPEN",
+      "classification": "CANDIDATE"
+    },
+    {
+      "id": "LG-011",
+      "status": "OPEN",
+      "classification": "CANDIDATE"
+    },
+    {
+      "id": "LG-012",
+      "status": "OPEN",
+      "classification": "OBSERVED"
+    }
+  ]
+}

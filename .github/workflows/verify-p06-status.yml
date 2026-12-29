@@ -1,8 +1,5 @@
 name: Verify LUMA candidate status P06
 on:
-  push:
-    branches: [main]
-    paths: ['review/preparation/requests/P06-status.json']
   workflow_dispatch:
 permissions:
   contents: read

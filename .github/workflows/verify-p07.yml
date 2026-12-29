@@ -1,8 +1,6 @@
 name: Verify LUMA transaction and handoff P07
 on:
-  push:
-    branches: [main]
-    paths: ['review/preparation/requests/P07.json']
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:

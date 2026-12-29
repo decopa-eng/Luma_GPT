@@ -1,0 +1,34 @@
+name: Verify LUMA bounded gateway and publication P08
+on:
+  push:
+    branches: [main]
+    paths: ['review/preparation/requests/P08.json']
+permissions:
+  contents: read
+concurrency:
+  group: luma-gpt-p08
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'decopa-eng/Luma_GPT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - name: Validate exact source transport and publication without writing refs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init work
+          cd work
+          git remote add origin https://github.com/decopa-eng/Luma_GPT.git
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git fetch --no-tags --depth=1 origin bb2d661833d1017ec67851d3490223ba887fccfc
+          export PYTHONDONTWRITEBYTECODE=1
+          unset PYTHONOPTIMIZE
+          python3 tools/test_review_gateway.py
+          python3 tools/review_gateway.py . audit-source --preparation-probe
+          python3 tools/review_gateway.py . source --preparation-probe > /tmp/p08-source.json
+          python3 tools/review_gateway.py . status --forecast 100
+          python3 -c 'import json; x=json.load(open("/tmp/p08-source.json")); assert x["verified"] and x["semantic_credit"]==0; print("Bounded first-unit source probe PASS")'

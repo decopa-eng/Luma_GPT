@@ -1,0 +1,7 @@
+# 10 turluk plan sağlamlaştırması
+
+Kullanıcı talimatı 2026-12-29: kaynak ZIP'lerini kendi Luma_GPT depomuzda izole et; ana Luma gelişmeye devam eder; tur sayısı azaltma hedefi yok. Planı 10 ayrı turda denetle; kesin kaynak kapsamı, gerçekçi paket, deterministik ilerleme ve anında devir. Ücretsiz GitHub-hosted runner yetkili, ücretli runner yok.
+
+[STATE.json](STATE.json) hazırlık turları için ayrı otorite. [Mevcut inceleme STATE](../STATE.json) LGRP-002 şimdilik dondurulmuş, 0/382; hazırlık bitmeden anlamsal paket yürütme yok. Hazırlık ve inceleme turu sayaçları karıştırılmaz. Baseline manifest [burada](../baseline/manifest.json). Her hazırlık turu tek kayıt, gerçek acceptance ve sonraki sıra; açık engel varsa kapanmaz. Gelecekte upstream değişiklikleri ayrı delta kapsamı; sabit baseline sonu hesaplanabilir, gelecekteki bilinmeyen değişikliklere kesin toplam uydurulmaz.
+
+Kaynaklar `sources/LB-2026-12-29-01/{dev,main,validation}/` altında; root .github dışında arşiv CI dosyaları yürütülmez. Orijinal ZIP sıkıştırılmış kapsayıcı baytları değil birebir açılmış dosya içeriği saklanır. ZIP SHA256 kimliği, Git tree ve her dosya SHA256 içeren manifest digest'leri kaydedildi. Lisans durumu ayrı inceleme konusu; kullanıcı kendi public repo içeriğinin çalışma reposuna aktarımını açıkça yetkilendirdi. Harici dağıtım lisansı çıkarımı yapılmaz.

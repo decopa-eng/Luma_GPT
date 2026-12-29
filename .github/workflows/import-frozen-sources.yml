@@ -1,0 +1,42 @@
+name: Import frozen LUMA source baseline
+on:
+  push:
+    branches: [main]
+    paths: ['review/baseline/import-request.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: luma-gpt-frozen-baseline-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.repository == 'decopa-eng/Luma_GPT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Import verified source trees (no source execution)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git init work
+          cd work
+          git remote add origin https://github.com/decopa-eng/Luma_GPT.git
+          git fetch --no-tags --depth=1 origin main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git config user.name 'Luma_GPT baseline importer'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-tree HEAD sources/LB-2026-12-29-01 | grep -q .; then
+            python3 tools/import_frozen_sources.py --verify-only
+            exit 0
+          fi
+          python3 tools/import_frozen_sources.py
+          python3 tools/import_frozen_sources.py --verify-only
+          # Non-force push rejects competing main changes. Never write to upstream.
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          git -c "http.extraHeader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/main
+          echo 'Snapshot import pushed successfully.'

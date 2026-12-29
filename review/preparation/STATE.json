@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "cycle": "LGRP-PREP-10",
+  "status": "IN_PROGRESS",
+  "current_round": 1,
+  "completed_rounds": 0,
+  "total_rounds": 10,
+  "execution_paused": true,
+  "baseline_id": "LB-2026-12-29-01",
+  "rounds": [
+    {
+      "n": 1,
+      "title": "Kaynak izolasyonu ve sabit snapshot",
+      "acceptance": "Three ZIP-matched source trees independently available and verified in Luma_GPT; original upstream unchanged."
+    },
+    {
+      "n": 2,
+      "title": "Tam kaynak envanteri ve değişmez kapsam",
+      "acceptance": "All path/blob/line mappings, aliases, imports, frozen baseline and separately queued deltas reconcile."
+    },
+    {
+      "n": 3,
+      "title": "Gerçekçi iş yükü ve kesin paket atamaları",
+      "acceptance": "Line, byte, complexity and output budgets; exact dependencies, no empty/oversized packages; defined split rules and calibration."
+    },
+    {
+      "n": 4,
+      "title": "Karar otoritesi ve inceleme bağımlılıkları",
+      "acceptance": "Decision precedence, historical vs active, cross-file obligations, no missing integration or evidence layer."
+    },
+    {
+      "n": 5,
+      "title": "Tamamlanma ölçütleri ve gerçek teknik çıktı",
+      "acceptance": "Per-file-type review checklist, reproducible notes, proof classifications, open obligations and final readiness defined."
+    },
+    {
+      "n": 6,
+      "title": "Ledger, ilerleme ve tur tahmini",
+      "acceptance": "Exact ordered remaining count for frozen plan; n-turn forecast, gate counts, blocked/partial and revision accounting derived not guessed."
+    },
+    {
+      "n": 7,
+      "title": "Ajan devir ve kesinti kurtarma",
+      "acceptance": "Claim/ownership, atomic commit, stale takeover and line checkpoint fixtures; no conversation dependency."
+    },
+    {
+      "n": 8,
+      "title": "Ücretsiz CI ve güvenli otomasyon",
+      "acceptance": "Minimal runner checks, isolated code execution, least privilege, cost limits, negative tests; no upstream mutation."
+    },
+    {
+      "n": 9,
+      "title": "Uçtan uca prova ve adversarial plan denetimi",
+      "acceptance": "Small representative simulated workflow incl. restart, broken inputs, rejected stale write and phase/final reconciliation; no fake product credit."
+    },
+    {
+      "n": 10,
+      "title": "Bağımsız nihai kabul ve plan dondurma",
+      "acceptance": "All prep acceptance gates pass or explicit blocker; exact active schedule, count, forecast and handoff; user sees plan freeze before semantic execution."
+    }
+  ],
+  "rule": "One numbered preparation round per user turn; keep earlier evidence, do not mark DONE without verified acceptance. All semantic execution stays paused until round 10 freeze; a blocker does not count as a completed round. Schedule is exact only for frozen scope under one successfully closed package per turn; unforeseen blockers and new upstream scope cannot be guaranteed away."
+}

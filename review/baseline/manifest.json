@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "baseline_id": "LB-2026-12-29-01",
+  "source_repository": "decopa-eng/Luma",
+  "destination_repository": "decopa-eng/Luma_GPT",
+  "scope": "Immutable contents of three user supplied GitHub ZIP archives; preserve files and relative paths, not original ZIP container bytes.",
+  "mode": "100644",
+  "snapshots": [
+    {
+      "key": "dev",
+      "branch": "docs/wp01-execution-readiness",
+      "archive": "Luma-docs-wp01-execution-readiness.zip",
+      "archive_bytes": 2275321,
+      "archive_sha256": "3a9cc0c548b5a1baca08ce70821c0c2d250a543b5ea1168ad33509fac68fe2fa",
+      "upstream_commit": "c58c97656f242bb959449073ae957992fd2adf31",
+      "tree_sha1": "65dac307bc91ebdb7232c452ad1042e583cf345c",
+      "content_manifest_sha256": "47b24437ac923ce6c5ebb12af175e3d2e614025fe9229d68b34ef864fc5fc410",
+      "files": 573,
+      "bytes": 6091689,
+      "destination": "sources/LB-2026-12-29-01/dev"
+    },
+    {
+      "key": "main",
+      "branch": "main",
+      "archive": "Luma-main.zip",
+      "archive_bytes": 680464,
+      "archive_sha256": "4e46e46df739ab4c065bb34b006cc82d787b787e853c45758bcec769f963a2e0",
+      "upstream_commit": "788281d82736f1366e82716bc2c2ded674fb725a",
+      "tree_sha1": "ac0bc718716c72e6ca2cd90e78ea9405b0a76982",
+      "content_manifest_sha256": "aa47dbaf41c4531777aca3dbac956bc122ad246a7f4761ca3ab574dbf98d3bc0",
+      "files": 79,
+      "bytes": 1588950,
+      "destination": "sources/LB-2026-12-29-01/main"
+    },
+    {
+      "key": "validation",
+      "branch": "validation/ev103-independent-ack-repair",
+      "archive": "Luma-validation-ev103-independent-ack-repair.zip",
+      "archive_bytes": 1749710,
+      "archive_sha256": "49cd7f44f3480e72f77b7ccfa3fb380c8d15a2d1add914a9fca5fcacf32413eb",
+      "upstream_commit": "7c18c0d3d34b9cc0cfd217d7f6e8f60876510c7a",
+      "tree_sha1": "99f1b59f6d37a2df0db966b09313124e039851f9",
+      "content_manifest_sha256": "3252363727aff405916801ef219bbe4373f1f928b269fb41546cc3b33ea7935c",
+      "files": 434,
+      "bytes": 4616909,
+      "destination": "sources/LB-2026-12-29-01/validation"
+    }
+  ],
+  "digest_encoding": "SHA256 of UTF-8 rows path TAB mode TAB git_blob_sha1 TAB decimal_byte_length TAB file_sha256 LF, sorted by Unicode path; path controls rejected",
+  "archive_crc": "PASS",
+  "zip_utf8": "PASS",
+  "local_tree_computed_using_live_git_mode": true,
+  "original_archive_bytes_uploaded": false
+}
